@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gallery A11y Watch｜ギャラリー掲載サイトのアクセシビリティ定点観測</title>
+<meta name="description" content="Webデザインギャラリーに掲載されたサイトのアクセシビリティを毎日計測し、木曜日にベスト候補を選びます。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2214%22 fill=%22%230a5a48%22/%3E%3Cpath d=%22M16 2a14 14 0 0 1 0 28z%22 fill=%22%23f6f4ef%22/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script src="config.js"></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">本文へ移動</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <p class="brand"><span class="brand-mark" aria-hidden="true">◐</span> Gallery A11y Watch</p>
+    <nav aria-label="ページ内">
+      <ul>
+        <li><a href="#pick">今週のベスト</a></li>
+        <li><a href="#check">URLを確認</a></li>
+        <li><a href="#ranking">ランキング</a></li>
+        <li><a href="#archive">過去の木曜ピック</a></li>
+        <li><a href="#method">計測方法</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <div class="wrap">
+    <section class="intro" aria-labelledby="intro-title">
+      <h1 id="intro-title">ギャラリー掲載サイトの<br>アクセシビリティ定点観測</h1>
+      <p class="lead">11のWebデザインギャラリーとPR TIMESを毎朝巡回し、新しく掲載されたサイトを自動で計測しています。毎週木曜日に、その週いちばんアクセシブルなサイトを選びます。</p>
+      <dl class="stats" id="stats" aria-live="polite">
+        <div><dt>最終更新</dt><dd id="stat-updated">—</dd></div>
+        <div><dt>計測済み</dt><dd id="stat-count">—</dd></div>
+        <div><dt>計測待ち</dt><dd id="stat-queue">—</dd></div>
+        <div><dt>次の選出日</dt><dd id="stat-next">—</dd></div>
+      </dl>
+    </section>
+
+    <section id="pick" class="block" aria-labelledby="pick-title">
+      <div class="block-head">
+        <h2 id="pick-title">今週のベスト候補</h2>
+        <p class="block-note" id="pick-note"></p>
+      </div>
+      <div id="pick-body"><p class="muted">読み込み中…</p></div>
+    </section>
+
+    <section id="check" class="block" aria-labelledby="check-title">
+      <div class="block-head">
+        <h2 id="check-title">URLを指定して確認する</h2>
+        <p class="block-note">送信するとGitHubで計測が始まり、数分後に結果がIssueへのコメントとこのページの「手動チェック」に届きます（このリポジトリの持ち主のアカウントでログインしている必要があります）。</p>
+      </div>
+      <form id="check-form" class="check-form" novalidate>
+        <label for="check-url">サイトのURL</label>
+        <div class="check-row">
+          <input id="check-url" name="url" type="url" inputmode="url" autocomplete="url" placeholder="https://example.com/" required aria-describedby="check-error">
+          <button type="submit" class="btn">計測を依頼する</button>
+        </div>
+        <p id="check-error" class="error" role="alert"></p>
+      </form>
+      <h3 class="sub">最近の手動チェック</h3>
+      <div id="manual-list"><p class="muted">まだありません。</p></div>
+    </section>
+
+    <section id="ranking" class="block" aria-labelledby="ranking-title">
+      <div class="block-head">
+        <h2 id="ranking-title">ランキング</h2>
+      </div>
+      <form class="filters" id="filters" aria-label="ランキングの絞り込み">
+        <div class="field">
+          <label for="f-period">期間</label>
+          <select id="f-period">
+            <option value="week">今週（金〜木）</option>
+            <option value="30">直近30日</option>
+            <option value="all">すべて</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-source">掲載元</label>
+          <select id="f-source"><option value="">すべて</option></select>
+        </div>
+        <div class="field grow">
+          <label for="f-q">サイト名・URLで検索</label>
+          <input id="f-q" type="search">
+        </div>
+      </form>
+      <p id="rank-count" class="muted" aria-live="polite"></p>
+      <div class="table-wrap" tabindex="0" role="region" aria-labelledby="ranking-title">
+        <table class="rank">
+          <caption class="visually-hidden">ランキング。総合点の高い順。</caption>
+          <thead>
+            <tr>
+              <th scope="col">順位</th>
+              <th scope="col">サイト</th>
+              <th scope="col">総合</th>
+              <th scope="col"><abbr title="axe-coreの自動チェック">axe</abbr></th>
+              <th scope="col">コントラスト</th>
+              <th scope="col">キーボード</th>
+              <th scope="col">構造</th>
+              <th scope="col">掲載元</th>
+              <th scope="col">計測日</th>
+            </tr>
+          </thead>
+          <tbody id="rank-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="archive" class="block" aria-labelledby="archive-title">
+      <div class="block-head"><h2 id="archive-title">過去の木曜ピック</h2></div>
+      <ol id="archive-list" class="archive"><li class="muted">まだありません。</li></ol>
+    </section>
+
+    <section id="method" class="block" aria-labelledby="method-title">
+      <div class="block-head"><h2 id="method-title">計測方法と配点</h2></div>
+      <div class="method">
+        <div>
+          <h3>axe-core（30%）</h3>
+          <p>WCAG 2.2 A/AA とベストプラクティスのルールで、PC幅（1440px）とスマホ幅（390px）の両方を検査します。違反1種類ごとに、重要度（致命的25・重大15・中7・軽微3点）と該当数に応じて減点します。</p>
+        </div>
+        <div>
+          <h3>実画面のコントラスト（25%）</h3>
+          <p>実際に描画した画面から文字だけを消したスクリーンショットを撮り、各テキストの背後のピクセルと文字色のコントラスト比を測ります。グラデーションや写真の上の文字も判定できます。AA合格率がそのまま点数になります。</p>
+        </div>
+        <div>
+          <h3>キーボード操作（25%）</h3>
+          <p>Tabキーで最大80か所を移動し、フォーカスで見た目が変わるか、フォーカス枠と背景の差、見えない要素へのフォーカス、キーボードトラップ、スキップリンクを確認します。スマホ幅ではメニューボタンの名前・開閉・フォーカス管理・Escキーも試します。</p>
+        </div>
+        <div>
+          <h3>構造（20%）</h3>
+          <p>lang・title・h1・mainランドマーク・拡大の禁止・alt属性・幅320pxでの横スクロール・「動きを減らす」設定での無限アニメーションを確認します。</p>
+        </div>
+      </div>
+      <p class="muted small">自動計測には限界があります。スクリーンリーダーでの読み上げの自然さや、内容の分かりやすさは測れません。ベスト候補は、最終的に人の目で確かめてください。</p>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap"><p>Gallery A11y Watch — GitHub Actions で毎朝4時（日本時間）に更新</p></div>
+</footer>
+
+<dialog id="detail" aria-labelledby="detail-title">
+  <div class="dialog-inner">
+    <div class="dialog-head">
+      <h2 id="detail-title">サイトの詳細</h2>
+      <button type="button" class="btn-close" id="detail-close">閉じる</button>
+    </div>
+    <div id="detail-body"></div>
+  </div>
+</dialog>
+</body>
+</html>

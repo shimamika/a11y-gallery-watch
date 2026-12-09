@@ -1,0 +1,22 @@
+{
+  "name": "a11y-gallery-watch",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Webデザインギャラリー掲載サイトのアクセシビリティを毎日計測し、木曜日にベスト候補を選ぶツール",
+  "scripts": {
+    "collect": "node src/collect.js",
+    "audit": "node src/run-queue.js",
+    "check": "node src/check-one.js",
+    "build": "node src/build.js",
+    "weekly": "node src/weekly.js",
+    "daily": "node src/collect.js && node src/run-queue.js && node src/build.js"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "axe-core": "^4.10.0",
+    "cheerio": "^1.0.0",
+    "playwright": "^1.50.0",
+    "pngjs": "^7.0.0"
+  }
+}
