@@ -1,0 +1,67 @@
+name: URLを指定して計測
+
+on:
+  issues:
+    types: [opened]
+  workflow_dispatch:
+    inputs:
+      url:
+        description: '計測するURL'
+        required: true
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: a11y-data
+  cancel-in-progress: false
+
+jobs:
+  check:
+    # 他人が Issue を立てても動かないよう、リポジトリの持ち主の依頼だけを受け付ける
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      ((startsWith(github.event.issue.title, '[計測]') || contains(github.event.issue.labels.*.name, 'a11y-check')) &&
+       github.event.issue.user.login == github.repository_owner &&
+       github.event.issue.state == 'open')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: pw-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
+      - run: npx playwright install --with-deps chromium
+      - name: 計測
+        env:
+          CHECK_URL: ${{ github.event.inputs.url }}
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          PAGES_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+        run: npm run check
+      - run: npm run build
+      - name: 結果を保存
+        run: |
+          git config user.name "a11y-gallery-watch"
+          git config user.email "actions@users.noreply.github.com"
+          git add data docs/data
+          git diff --cached --quiet || git commit -m "manual check"
+          git pull --rebase --autostash
+          git push
+      - name: Issue に結果を書き込んで閉じる
+        if: always() && github.event_name == 'issues'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -f check-summary.md ]; then
+            gh issue comment ${{ github.event.issue.number }} --repo ${{ github.repository }} --body-file check-summary.md
+          else
+            gh issue comment ${{ github.event.issue.number }} --repo ${{ github.repository }} --body "❌ 計測中にエラーが起きました。Actions のログを確認してください。"
+          fi
+          gh issue close ${{ github.event.issue.number }} --repo ${{ github.repository }}
