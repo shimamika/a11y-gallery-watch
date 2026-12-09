@@ -1,0 +1,592 @@
+{
+ "id": "18fa59e41504",
+ "url": "https://www.ntds.co.jp/recruit/",
+ "domain": "ntds.co.jp",
+ "sources": [
+  "901-design"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-09",
+ "date": "2026-12-09",
+ "auditedAt": "2026-12-09T09:50:19.646Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.ntds.co.jp/recruit/",
+ "static": {
+  "title": "採用 | 日本鉄道電気設計株式会社",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "RECRUIT"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 14,
+  "imgNoAlt": 0,
+  "ogImage": "http://www.ntds.co.jp/recruit/wp-content/uploads/2023/10/ogp.png",
+  "description": "日本鉄道電気設計株式会社の採用情報をご紹介します。"
+ },
+ "axePC": [
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".c-slidebar-button",
+     "html": "<button class=\"c-slidebar-button js-slidebar-button is-fixed\" type=\"button\"><span class=\"c-slidebar-button__inner\"><span class=\"c-slidebar-button__line\"><span><"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 8,
+   "samples": [
+    {
+     "target": ".is-secondary.l-header__button",
+     "html": "<a class=\"l-header__button is-secondary\" href=\"/recruit/requirements/jobreturn/\">ジョブリターン</a>"
+    },
+    {
+     "target": ".l-footer__parent > li:nth-child(1) > a[href$=\"profile/\"]",
+     "html": "<a href=\"/recruit/company/profile/\">会社概要</a>"
+    },
+    {
+     "target": ".l-footer__parent > li:nth-child(2) > a[href$=\"training/\"]",
+     "html": "<a href=\"/recruit/company/training/\">研修・福利厚生</a>"
+    }
+   ]
+  },
+  {
+   "id": "landmark-main-is-top-level",
+   "impact": "moderate",
+   "help": "Main landmark should not be contained in another landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-main-is-top-level?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "main > main",
+     "html": "<main class=\"l-main\">"
+    }
+   ]
+  },
+  {
+   "id": "landmark-no-duplicate-main",
+   "impact": "moderate",
+   "help": "Document should not have more than one main landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-no-duplicate-main?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "body > main",
+     "html": "<main class=\"l-main\">"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "body > main",
+     "html": "<main class=\"l-main\">"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".js-anchor",
+     "html": "<a class=\"js-anchor\" href=\".#top\" data-anchor-target=\"html\"></a>"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 3,
+   "samples": [
+    {
+     "target": ".c-main-visual",
+     "html": "<div class=\"c-main-visual\">"
+    },
+    {
+     "target": ".l-offer",
+     "html": "<div class=\"l-offer\">"
+    },
+    {
+     "target": ".c-cta-banner__link",
+     "html": "<a class=\"c-cta-banner__link\" href=\"https://job.mynavi.jp/28/pc/corpinfo/displaySeminarList/index/?corpId=259666\" target=\"_blank\" rel=\"noopener\">"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 52,
+  "trapped": false,
+  "indicatorRatio": 0.9607843137254902,
+  "noIndicator": [
+   "a「仕事を知る」",
+   "a「数字で見るNDS」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [
+   "div「」"
+  ],
+  "hiddenFocusCount": 1,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 66,
+  "passAA": 59,
+  "passAAA": 36,
+  "min": 2.53,
+  "fails": [
+   {
+    "text": "ジョブリターン",
+    "ratio": 2.53,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "会社概要",
+    "ratio": 3.72,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(123,123,123)"
+   },
+   {
+    "text": "研修・福利厚生",
+    "ratio": 3.72,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(123,123,123)"
+   },
+   {
+    "text": "新卒採用情報",
+    "ratio": 3.72,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(123,123,123)"
+   },
+   {
+    "text": "中途採用情報",
+    "ratio": 3.72,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(123,123,123)"
+   },
+   {
+    "text": "Copyright © Nippon Tetsudou Denkisekkei ",
+    "ratio": 3.72,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(123,123,123)"
+   },
+   {
+    "text": "コーポレートサイト",
+    "ratio": 4.13,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(34,130,108)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".c-slidebar-button",
+     "html": "<button class=\"c-slidebar-button js-slidebar-button is-fixed\" type=\"button\"><span class=\"c-slidebar-button__inner\"><span class=\"c-slidebar-button__line\"><span><"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 8,
+   "samples": [
+    {
+     "target": ".c-top-numbers__card:nth-child(1) > .c-top-numbers__inline > .c-top-numbers__data > .c-top-numbers__value > .c-top-numbers__unit",
+     "html": "<div class=\"c-top-numbers__unit\">時間</div>"
+    },
+    {
+     "target": ".l-footer__parent > li:nth-child(1) > a[href$=\"profile/\"]",
+     "html": "<a href=\"/recruit/company/profile/\">会社概要</a>"
+    },
+    {
+     "target": ".l-footer__parent > li:nth-child(2) > a[href$=\"training/\"]",
+     "html": "<a href=\"/recruit/company/training/\">研修・福利厚生</a>"
+    }
+   ]
+  },
+  {
+   "id": "landmark-main-is-top-level",
+   "impact": "moderate",
+   "help": "Main landmark should not be contained in another landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-main-is-top-level?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "main > main",
+     "html": "<main class=\"l-main\">"
+    }
+   ]
+  },
+  {
+   "id": "landmark-no-duplicate-main",
+   "impact": "moderate",
+   "help": "Document should not have more than one main landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-no-duplicate-main?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "body > main",
+     "html": "<main class=\"l-main\">"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "body > main",
+     "html": "<main class=\"l-main\">"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".js-anchor",
+     "html": "<a class=\"js-anchor\" href=\".#top\" data-anchor-target=\"html\"></a>"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 4,
+   "samples": [
+    {
+     "target": ".c-main-visual__title",
+     "html": "<div class=\"c-main-visual__title\">\n            <img src=\"https://www.ntds.co.jp/recruit/wp-content/themes/ntds-recruit-html/dist/assets/images/img-mv-title.svg\""
+    },
+    {
+     "target": ".c-main-visual__subtitle",
+     "html": "<div class=\"c-main-visual__subtitle\">EVOLVING RAILWAYS AND SOCIETY.\n        </div>"
+    },
+    {
+     "target": ".l-offer > .l-container",
+     "html": "<div class=\"l-container\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 358,
+  "overflow": 38
+ },
+ "durationSec": 48,
+ "score": 62,
+ "breakdown": {
+  "axe": 9,
+  "contrast": 89,
+  "keyboard": 75,
+  "structure": 93
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[致命的] Buttons must have discernible text（button-name・1か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・8か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Links must have discernible text（link-name・1か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 1か所（例：div「」）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Main landmark should not be contained in another landmark（landmark-main-is-top-level・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Document should not have more than one main landmark（landmark-no-duplicate-main・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Landmarks should have a unique role or role/label/title (i.e. accessible name) combination（landmark-unique・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・4か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 7/66 個のテキストがAA未満（例：「ジョブリターン」2.53:1、「会社概要」3.72:1、「研修・福利厚生」3.72:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 4%（例：a「仕事を知る」、a「数字で見るNDS」）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "幅320pxで横スクロールが発生（38pxはみ出し）"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".c-slidebar-button",
+     "html": "<button class=\"c-slidebar-button js-slidebar-button is-fixed\" type=\"button\"><span class=\"c-slidebar-button__inner\"><span class=\"c-slidebar-button__line\"><span><"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 8,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".is-secondary.l-header__button",
+     "html": "<a class=\"l-header__button is-secondary\" href=\"/recruit/requirements/jobreturn/\">ジョブリターン</a>"
+    },
+    {
+     "target": ".l-footer__parent > li:nth-child(1) > a[href$=\"profile/\"]",
+     "html": "<a href=\"/recruit/company/profile/\">会社概要</a>"
+    },
+    {
+     "target": ".l-footer__parent > li:nth-child(2) > a[href$=\"training/\"]",
+     "html": "<a href=\"/recruit/company/training/\">研修・福利厚生</a>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".js-anchor",
+     "html": "<a class=\"js-anchor\" href=\".#top\" data-anchor-target=\"html\"></a>"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "landmark-main-is-top-level",
+   "impact": "moderate",
+   "help": "Main landmark should not be contained in another landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-main-is-top-level?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "main > main",
+     "html": "<main class=\"l-main\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "landmark-no-duplicate-main",
+   "impact": "moderate",
+   "help": "Document should not have more than one main landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-no-duplicate-main?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "body > main",
+     "html": "<main class=\"l-main\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "body > main",
+     "html": "<main class=\"l-main\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 4,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".c-main-visual",
+     "html": "<div class=\"c-main-visual\">"
+    },
+    {
+     "target": ".l-offer",
+     "html": "<div class=\"l-offer\">"
+    },
+    {
+     "target": ".c-cta-banner__link",
+     "html": "<a class=\"c-cta-banner__link\" href=\"https://job.mynavi.jp/28/pc/corpinfo/displaySeminarList/index/?corpId=259666\" target=\"_blank\" rel=\"noopener\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

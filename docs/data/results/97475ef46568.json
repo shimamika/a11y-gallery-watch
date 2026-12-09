@@ -1,0 +1,446 @@
+{
+ "id": "97475ef46568",
+ "url": "https://burbia.studio/",
+ "domain": "burbia.studio",
+ "sources": [
+  "minimal-gallery"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-09",
+ "date": "2026-12-09",
+ "auditedAt": "2026-12-09T09:39:43.230Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://burbia.studio/",
+ "static": {
+  "title": "Burbia",
+  "lang": "en-GB",
+  "h1Count": 0,
+  "h1Text": [],
+  "hasMain": false,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 391,
+  "imgNoAlt": 0,
+  "ogImage": "",
+  "description": ""
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 6,
+   "samples": [
+    {
+     "target": "#nav_showcase",
+     "html": "<a href=\"#showcase\" class=\"nav-item button nav-item-showcase\" id=\"nav_showcase\">showcase</a>"
+    },
+    {
+     "target": "#nav_gallery",
+     "html": "<a href=\"#gallery\" class=\"nav-item button nav-item-gallery\" id=\"nav_gallery\">gallery</a>"
+    },
+    {
+     "target": "#nav_library",
+     "html": "<a href=\"#library\" class=\"nav-item button nav-item-library\" id=\"nav_library\">library</a>"
+    }
+   ]
+  },
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "help": "Document should have one main landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"en-GB\" class=\"no-js\">"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "nav:nth-child(1)",
+     "html": "<nav class=\"site-header-nav\">"
+    }
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"en-GB\" class=\"no-js\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".bgLogo",
+     "html": "<div class=\"bgLogo\"><div class=\"inner\"> <video class=\"splash-video\" playsinline=\"\" muted=\"\" style=\"display: inline-block;\"> <source type=\"video/mp4\" src=\"https:"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 6,
+  "trapped": false,
+  "indicatorRatio": 0,
+  "noIndicator": [
+   "a「showcase」",
+   "a「gallery」",
+   "a「library」",
+   "a「people」",
+   "a「shop」",
+   "a「Information」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 9,
+  "passAA": 3,
+  "passAAA": 3,
+  "min": 2.75,
+  "fails": [
+   {
+    "text": "showcase",
+    "ratio": 2.75,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "gallery",
+    "ratio": 2.75,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "library",
+    "ratio": 2.75,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "people",
+    "ratio": 2.75,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "shop",
+    "ratio": 2.75,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "Information",
+    "ratio": 2.75,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".site-header-menu-toggle",
+     "html": "<button type=\"button\" class=\"site-header-menu-toggle nav-item button\" aria-expanded=\"false\" data-a11yw-menu=\"\">Menu</button>"
+    },
+    {
+     "target": ".nav-item-info",
+     "html": "<a href=\"#info\" title=\"Information\" class=\"button nav-item-info\"> Information </a>"
+    }
+   ]
+  },
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "help": "Document should have one main landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"en-GB\" class=\"no-js\">"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "nav:nth-child(1)",
+     "html": "<nav class=\"site-header-nav\">"
+    }
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"en-GB\" class=\"no-js\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".bgLogo",
+     "html": "<div class=\"bgLogo\"><div class=\"inner\"> <video class=\"splash-video\" playsinline=\"\" muted=\"\" style=\"display: inline-block;\"> <source type=\"video/mp4\" src=\"https:"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "Menu",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": false,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "durationSec": 16,
+ "score": 48,
+ "breakdown": {
+  "axe": 52,
+  "contrast": 33,
+  "keyboard": 36,
+  "structure": 75
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・6か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 6/9 個のテキストがAA未満（例：「showcase」2.75:1、「gallery」2.75:1、「library」2.75:1）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 100%（例：a「showcase」、a「gallery」、a「library」）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Document should have one main landmark（landmark-one-main・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Landmarks should have a unique role or role/label/title (i.e. accessible name) combination（landmark-unique・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Page should contain a level-one heading（page-has-heading-one・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escキーでメニューが閉じない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "h1 がない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "main ランドマークがない"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 6,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#nav_showcase",
+     "html": "<a href=\"#showcase\" class=\"nav-item button nav-item-showcase\" id=\"nav_showcase\">showcase</a>"
+    },
+    {
+     "target": "#nav_gallery",
+     "html": "<a href=\"#gallery\" class=\"nav-item button nav-item-gallery\" id=\"nav_gallery\">gallery</a>"
+    },
+    {
+     "target": "#nav_library",
+     "html": "<a href=\"#library\" class=\"nav-item button nav-item-library\" id=\"nav_library\">library</a>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "help": "Document should have one main landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"en-GB\" class=\"no-js\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "nav:nth-child(1)",
+     "html": "<nav class=\"site-header-nav\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"en-GB\" class=\"no-js\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".bgLogo",
+     "html": "<div class=\"bgLogo\"><div class=\"inner\"> <video class=\"splash-video\" playsinline=\"\" muted=\"\" style=\"display: inline-block;\"> <source type=\"video/mp4\" src=\"https:"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

@@ -1,0 +1,431 @@
+{
+ "id": "bc0da3305475",
+ "url": "https://www.hyperion.co.jp/",
+ "domain": "hyperion.co.jp",
+ "sources": [
+  "webdesigngarden",
+  "s5-style"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-09",
+ "date": "2026-12-09",
+ "auditedAt": "2026-12-09T09:42:58.589Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.hyperion.co.jp/",
+ "static": {
+  "title": "株式会社ハイペリオン｜変幻自在の裏方集団",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "変幻自在の裏方集団"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 38,
+  "imgNoAlt": 0,
+  "ogImage": "https://www.hyperion.co.jp/assets/img/og/og-img.jpg",
+  "description": "株式会社HYPERIONは企業の裏方として、そこに潜む本質的な課題を探り当て、しっかりと光をあてて、その解決に導く集団です。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 8,
+   "samples": [
+    {
+     "target": "a[aria-label=\"MESSAGE メッセージ\"] > .btn-text",
+     "html": "<span class=\"btn-text\">MESSAGE</span>"
+    },
+    {
+     "target": "a[aria-label=\"PEOPLE ハイペリオンな人たち\"] > .btn-text",
+     "html": "<span class=\"btn-text\">VIEW ALL</span>"
+    },
+    {
+     "target": "a[aria-label=\"CAREER 採用情報\"] > .btn-text",
+     "html": "<span class=\"btn-text\">CAREER</span>"
+    }
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 10,
+   "samples": [
+    {
+     "target": "a[aria-label=\"PEOPLE ハイペリオンな人たち\"]",
+     "html": "<a href=\"/people/\" class=\"btn-item\" aria-label=\"PEOPLE ハイペリオンな人たち\">"
+    },
+    {
+     "target": "a[aria-label=\"COMPANY 企業情報\"]",
+     "html": "<a href=\"/company/\" class=\"btn-item\" aria-label=\"COMPANY 企業情報\">"
+    },
+    {
+     "target": "a[aria-label=\"NEWS お知らせ\"]",
+     "html": "<a href=\"/news/\" class=\"btn-item\" aria-label=\"NEWS お知らせ\">"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "div[data-header-logo=\"\"] > a[href=\"/\"][data-no-swup=\"\"][data-menu-close=\"\"]",
+     "html": "<a href=\"/\" data-menu-close=\"\" data-no-swup=\"\">"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "infiniteReduced": 6,
+  "infiniteNormal": 6,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 8,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 52,
+  "passAA": 40,
+  "passAAA": 30,
+  "min": 2.29,
+  "fails": [
+   {
+    "text": "Google Map",
+    "ratio": 2.29,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,96,0)"
+   },
+   {
+    "text": "MESSAGE",
+    "ratio": 3.03,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "お客さまのニーズに応じた、",
+    "ratio": 3.03,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "VIEW ALL",
+    "ratio": 3.03,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "CAREER",
+    "ratio": 3.03,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "CONTACT",
+    "ratio": 3.03,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "Member of the Board / COO, CSO",
+    "ratio": 4.33,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(102,102,102)"
+   },
+   {
+    "text": "Sales Representative,",
+    "ratio": 4.33,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(102,102,102)"
+   },
+   {
+    "text": "Director / Project Manager,",
+    "ratio": 4.33,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(102,102,102)"
+   },
+   {
+    "text": "2026.10.30",
+    "ratio": 4.33,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(102,102,102)"
+   },
+   {
+    "text": "2026.10.22",
+    "ratio": 4.33,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(102,102,102)"
+   },
+   {
+    "text": "2026.07.22",
+    "ratio": 4.33,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(102,102,102)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 11,
+   "samples": [
+    {
+     "target": "a[aria-label=\"MESSAGE メッセージ\"] > .btn-text",
+     "html": "<span class=\"btn-text\">MESSAGE</span>"
+    },
+    {
+     "target": "a[href$=\"shuji/\"] > .position",
+     "html": "<p class=\"position\">Member of the Board / COO, CSO</p>"
+    },
+    {
+     "target": "a[href$=\"katsu/\"] > .position",
+     "html": "<p class=\"position\">Director / Project Manager, <br class=\"sm\">Consulting &amp; IT</p>"
+    }
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 10,
+   "samples": [
+    {
+     "target": "a[aria-label=\"PEOPLE ハイペリオンな人たち\"]",
+     "html": "<a href=\"/people/\" class=\"btn-item\" aria-label=\"PEOPLE ハイペリオンな人たち\">"
+    },
+    {
+     "target": "a[aria-label=\"COMPANY 企業情報\"]",
+     "html": "<a href=\"/company/\" class=\"btn-item\" aria-label=\"COMPANY 企業情報\">"
+    },
+    {
+     "target": "a[aria-label=\"NEWS お知らせ\"]",
+     "html": "<a href=\"/news/\" class=\"btn-item\" aria-label=\"NEWS お知らせ\">"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "div[data-header-logo=\"\"] > a[href=\"/\"][data-no-swup=\"\"][data-menu-close=\"\"]",
+     "html": "<a href=\"/\" data-menu-close=\"\" data-no-swup=\"\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "メニューボタン",
+  "hasExpanded": false,
+  "expandedToggles": false,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": false,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "durationSec": 34,
+ "score": 67,
+ "breakdown": {
+  "axe": 45,
+  "contrast": 77,
+  "keyboard": 67,
+  "structure": 85
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・11か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must have their visible text as part of their accessible name（label-content-name-mismatch・10か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Links must have discernible text（link-name・1か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 12/52 個のテキストがAA未満（例：「Google Map」2.29:1、「MESSAGE」3.03:1、「お客さまのニーズに応じた、」3.03:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューボタンに aria-expanded がない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escキーでメニューが閉じない"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも無限ループのアニメーションが 6 個動いている（停止ボタンなし）"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 8 か所すべてでフォーカスが見える"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 11,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "a[aria-label=\"MESSAGE メッセージ\"] > .btn-text",
+     "html": "<span class=\"btn-text\">MESSAGE</span>"
+    },
+    {
+     "target": "a[aria-label=\"PEOPLE ハイペリオンな人たち\"] > .btn-text",
+     "html": "<span class=\"btn-text\">VIEW ALL</span>"
+    },
+    {
+     "target": "a[aria-label=\"CAREER 採用情報\"] > .btn-text",
+     "html": "<span class=\"btn-text\">CAREER</span>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "count": 10,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "a[aria-label=\"PEOPLE ハイペリオンな人たち\"]",
+     "html": "<a href=\"/people/\" class=\"btn-item\" aria-label=\"PEOPLE ハイペリオンな人たち\">"
+    },
+    {
+     "target": "a[aria-label=\"COMPANY 企業情報\"]",
+     "html": "<a href=\"/company/\" class=\"btn-item\" aria-label=\"COMPANY 企業情報\">"
+    },
+    {
+     "target": "a[aria-label=\"NEWS お知らせ\"]",
+     "html": "<a href=\"/news/\" class=\"btn-item\" aria-label=\"NEWS お知らせ\">"
+    }
+   ],
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "div[data-header-logo=\"\"] > a[href=\"/\"][data-no-swup=\"\"][data-menu-close=\"\"]",
+     "html": "<a href=\"/\" data-menu-close=\"\" data-no-swup=\"\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ]
+  }
+ ]
+}

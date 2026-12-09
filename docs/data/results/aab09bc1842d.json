@@ -1,0 +1,198 @@
+{
+ "id": "aab09bc1842d",
+ "url": "https://www.ohtake.ac.jp/bbs/",
+ "domain": "ohtake.ac.jp",
+ "sources": [
+  "io3000"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-09",
+ "date": "2026-12-09",
+ "auditedAt": "2026-12-09T09:41:53.622Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.ohtake.ac.jp/bbs/",
+ "static": {
+  "title": "在校生に質問できる「はてなポスト」 | 大竹高等専修学校 | 東京で高校から調理師・美容師を目指す",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "はてなポスト"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 189,
+  "imgNoAlt": 0,
+  "ogImage": "https://www.ohtake.ac.jp/wp/wp-content/uploads/2024/02/ogimage-1024x538.png",
+  "description": "学校生活や授業、行事などの疑問を在校生に質問できる大竹高等専修学校の掲示板です。気になることを先輩に聞いてみませんか？"
+ },
+ "axePC": [],
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 40,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [
+   "a「質問する質問する」"
+  ],
+  "hiddenFocusCount": 1,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 43,
+  "passAA": 31,
+  "passAAA": 29,
+  "min": 2.3,
+  "fails": [
+   {
+    "text": "なんでも聞ける、大竹学園の質問掲示板。",
+    "ratio": 2.3,
+    "fs": 17,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "page",
+    "ratio": 2.3,
+    "fs": 21,
+    "large": true,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "2",
+    "ratio": 2.3,
+    "fs": 21,
+    "large": true,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "page",
+    "ratio": 2.3,
+    "fs": 21,
+    "large": true,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "...",
+    "ratio": 2.3,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "page",
+    "ratio": 2.3,
+    "fs": 21,
+    "large": true,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "14",
+    "ratio": 2.3,
+    "fs": 21,
+    "large": true,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "次のページに移動する",
+    "ratio": 2.3,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "どんな質問も大歓迎！",
+    "ratio": 2.3,
+    "fs": 17,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "学校法人 大竹学園",
+    "ratio": 2.3,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "© Ohtake food & beauty. All Right Reserv",
+    "ratio": 2.3,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "3",
+    "ratio": 2.48,
+    "fs": 21,
+    "large": true,
+    "color": "rgb(255,255,255)"
+   }
+  ]
+ },
+ "axeSP": [],
+ "menu": {
+  "found": true,
+  "name": "メニューを開く",
+  "hasExpanded": false,
+  "expandedToggles": false,
+  "opened": false,
+  "focusStays": null,
+  "escCloses": null,
+  "focusReturns": null
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "durationSec": 25,
+ "score": 83,
+ "breakdown": {
+  "axe": 100,
+  "contrast": 72,
+  "keyboard": 58,
+  "structure": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 12/43 個のテキストがAA未満（例：「なんでも聞ける、大竹学園の質」2.3:1、「page」2.3:1、「2」2.3:1）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 1か所（例：a「質問する質問する」）"
+  },
+  {
+   "level": "bad",
+   "area": "スマホメニュー",
+   "text": "Enterキーでメニューが開かない"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "good",
+   "area": "axe",
+   "text": "axe-core（WCAG 2.2 A/AA＋ベストプラクティス）の違反ゼロ"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 40 か所すべてでフォーカスが見える"
+  }
+ ],
+ "axeMerged": []
+}

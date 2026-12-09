@@ -1,0 +1,420 @@
+{
+ "id": "f77370a3f544",
+ "url": "https://www.sa-nu.com/owners/",
+ "domain": "sa-nu.com",
+ "sources": [
+  "brilliantdesign"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-09",
+ "date": "2026-12-09",
+ "auditedAt": "2026-12-09T09:46:37.777Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.sa-nu.com/owners",
+ "static": {
+  "title": "SANU 2nd Home Owners｜感性を育む、新しい所有のかたち",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "Own your 2nd Home."
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 17,
+  "imgNoAlt": 4,
+  "ogImage": "https://www.sa-nu.com/owners/assets/img/common/meta/ogp.jpg",
+  "description": "自然と共に生きるための、もうひとつの家。SANU 2nd Home Ownersは、 日本各地の自然へひらかれた場所に、 別荘を持つことができる新しい不動産所有サービスです。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 3,
+   "samples": [
+    {
+     "target": ".company > .lead_tit.font_prop_12.font_prop_13_sp",
+     "html": "<div class=\"lead_tit font_prop font_prop_12 font_prop_13_sp\">Company</div>"
+    },
+    {
+     "target": ".social_list.col-20.col > .lead_tit.font_prop_12.font_prop_13_sp",
+     "html": "<div class=\"lead_tit font_prop font_prop_12 font_prop_13_sp\">Follow Us</div>"
+    },
+    {
+     "target": ".other_service > .lead_tit.font_prop_12.font_prop_13_sp",
+     "html": "<div class=\"lead_tit font_prop font_prop_12 font_prop_13_sp\">Other Service</div>"
+    }
+   ]
+  },
+  {
+   "id": "empty-heading",
+   "impact": "minor",
+   "help": "Headings should not be empty",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/empty-heading?application=axeAPI",
+   "wcag": [],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".col_logo > h2",
+     "html": "<h2><a href=\"https://www.sa-nu.com/owners/\"><img src=\"/owners/assets/img/common/logo.svg\" alt=\"\"></a></h2>"
+    },
+    {
+     "target": ".col-logo.col-20.col > h2",
+     "html": "<h2><a href=\"https://www.sa-nu.com/owners/\"><img src=\"/owners/assets/img/common/logo.svg\" alt=\"\"></a></h2>"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".col_global_nav",
+     "html": "<nav class=\"col_global_nav font_sta\">"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".col_logo > h2 > a[href$=\"owners/\"]",
+     "html": "<a href=\"https://www.sa-nu.com/owners/\"><img src=\"/owners/assets/img/common/logo.svg\" alt=\"\"></a>"
+    },
+    {
+     "target": ".col-logo.col-20.col > h2 > a[href$=\"owners/\"]",
+     "html": "<a href=\"https://www.sa-nu.com/owners/\"><img src=\"/owners/assets/img/common/logo.svg\" alt=\"\"></a>"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "infiniteReduced": 1,
+  "infiniteNormal": 1,
+  "autoplayVideosReduced": 1,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 22,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [
+   "a「About」",
+   "a「Details」",
+   "a「Details」",
+   "a「Details」"
+  ],
+  "hiddenFocusCount": 4,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 258,
+  "passAA": 253,
+  "passAAA": 54,
+  "min": 2.25,
+  "fails": [
+   {
+    "text": "SOLD OUT",
+    "ratio": 2.25,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(152,147,136)"
+   },
+   {
+    "text": "Company",
+    "ratio": 2.91,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(152,147,136)"
+   },
+   {
+    "text": "Follow Us",
+    "ratio": 2.91,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(152,147,136)"
+   },
+   {
+    "text": "Other Service",
+    "ratio": 2.91,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(152,147,136)"
+   },
+   {
+    "text": "SOLD OUT",
+    "ratio": 3.97,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(152,147,136)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 4,
+   "samples": [
+    {
+     "target": ".current.font_prop_14.font_prop_13_sp",
+     "html": "<div class=\"current font_prop font_prop_14 font_prop_13_sp\">Home</div>"
+    },
+    {
+     "target": ".company > .lead_tit.font_prop_12.font_prop_13_sp",
+     "html": "<div class=\"lead_tit font_prop font_prop_12 font_prop_13_sp\">Company</div>"
+    },
+    {
+     "target": ".social_list.col-20.col > .lead_tit.font_prop_12.font_prop_13_sp",
+     "html": "<div class=\"lead_tit font_prop font_prop_12 font_prop_13_sp\">Follow Us</div>"
+    }
+   ]
+  },
+  {
+   "id": "empty-heading",
+   "impact": "minor",
+   "help": "Headings should not be empty",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/empty-heading?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".col-logo.col-20.col > h2",
+     "html": "<h2><a href=\"https://www.sa-nu.com/owners/\"><img src=\"/owners/assets/img/common/logo.svg\" alt=\"\"></a></h2>"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".col-logo.col-20.col > h2 > a[href$=\"owners/\"]",
+     "html": "<a href=\"https://www.sa-nu.com/owners/\"><img src=\"/owners/assets/img/common/logo.svg\" alt=\"\"></a>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "Home",
+  "hasExpanded": false,
+  "expandedToggles": false,
+  "opened": true,
+  "focusStays": false,
+  "escCloses": false,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "durationSec": 50,
+ "score": 72,
+ "breakdown": {
+  "axe": 56,
+  "contrast": 98,
+  "keyboard": 57,
+  "structure": 81
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・4か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Links must have discernible text（link-name・2か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 4か所（例：a「About」、a「Details」）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Landmarks should have a unique role or role/label/title (i.e. accessible name) combination（landmark-unique・1か所・PC）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[軽微] Headings should not be empty（empty-heading・2か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 5/258 個のテキストがAA未満（例：「SOLD OUT」2.25:1、「Company」2.91:1、「Follow Us」2.91:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューボタンに aria-expanded がない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューを開いたままTabを押すと、背後のページにフォーカスが移る"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escキーでメニューが閉じない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "alt 属性がない画像 4個"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも無限ループのアニメーションが 1 個動いている（停止ボタンなし）"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 22 か所すべてでフォーカスが見える"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 4,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".company > .lead_tit.font_prop_12.font_prop_13_sp",
+     "html": "<div class=\"lead_tit font_prop font_prop_12 font_prop_13_sp\">Company</div>"
+    },
+    {
+     "target": ".social_list.col-20.col > .lead_tit.font_prop_12.font_prop_13_sp",
+     "html": "<div class=\"lead_tit font_prop font_prop_12 font_prop_13_sp\">Follow Us</div>"
+    },
+    {
+     "target": ".other_service > .lead_tit.font_prop_12.font_prop_13_sp",
+     "html": "<div class=\"lead_tit font_prop font_prop_12 font_prop_13_sp\">Other Service</div>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".col_logo > h2 > a[href$=\"owners/\"]",
+     "html": "<a href=\"https://www.sa-nu.com/owners/\"><img src=\"/owners/assets/img/common/logo.svg\" alt=\"\"></a>"
+    },
+    {
+     "target": ".col-logo.col-20.col > h2 > a[href$=\"owners/\"]",
+     "html": "<a href=\"https://www.sa-nu.com/owners/\"><img src=\"/owners/assets/img/common/logo.svg\" alt=\"\"></a>"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": ".col_global_nav",
+     "html": "<nav class=\"col_global_nav font_sta\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "empty-heading",
+   "impact": "minor",
+   "help": "Headings should not be empty",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/empty-heading?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".col_logo > h2",
+     "html": "<h2><a href=\"https://www.sa-nu.com/owners/\"><img src=\"/owners/assets/img/common/logo.svg\" alt=\"\"></a></h2>"
+    },
+    {
+     "target": ".col-logo.col-20.col > h2",
+     "html": "<h2><a href=\"https://www.sa-nu.com/owners/\"><img src=\"/owners/assets/img/common/logo.svg\" alt=\"\"></a></h2>"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

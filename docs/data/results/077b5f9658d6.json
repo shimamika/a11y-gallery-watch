@@ -1,0 +1,291 @@
+{
+ "id": "077b5f9658d6",
+ "url": "https://cornrevolution.resn.global/",
+ "domain": "cornrevolution.resn.global",
+ "sources": [
+  "1guu"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-09",
+ "date": "2026-12-09",
+ "auditedAt": "2026-12-09T09:44:51.709Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://cornrevolution.resn.global/",
+ "static": {
+  "title": "Pioneer – Corn. Revolutionized.",
+  "lang": "",
+  "h1Count": 0,
+  "h1Text": [],
+  "hasMain": false,
+  "skipLink": null,
+  "zoomBlocked": true,
+  "imgTotal": 2,
+  "imgNoAlt": 1,
+  "ogImage": "https://d1hl9u9k5hiqxp.cloudfront.net/fb.jpg",
+  "description": "From start to finish, it’s corn seed development that will change farming."
+ },
+ "axePC": [
+  {
+   "id": "html-has-lang",
+   "impact": "serious",
+   "help": "<html> element must have a lang attribute",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag311"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html class=\"desktop landscape\">"
+    }
+   ]
+  },
+  {
+   "id": "meta-viewport",
+   "impact": "moderate",
+   "help": "Zooming and scaling must not be disabled",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag144"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "meta[name=\"viewport\"]",
+     "html": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, minimal-ui\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 2,
+   "samples": [
+    {
+     "target": "canvas",
+     "html": "<canvas width=\"1440\" height=\"900\" style=\"position: absolute; top: 0px; left: 0px; width: 1440px; height: 900px;\"></canvas>"
+    },
+    {
+     "target": ".progress-container",
+     "html": "<div class=\"progress-container\" data-ui=\"progress-container\">\n\t\t<p class=\"progress\" data-ui=\"progress\">86%</p>\n\t\t<p class=\"label\">Loading your experience.</p>\n\t"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 1,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 0,
+  "items": []
+ },
+ "axeSP": [
+  {
+   "id": "html-has-lang",
+   "impact": "serious",
+   "help": "<html> element must have a lang attribute",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag311"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html class=\"ios iphone mobile portrait\">"
+    }
+   ]
+  },
+  {
+   "id": "meta-viewport",
+   "impact": "moderate",
+   "help": "Zooming and scaling must not be disabled",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag144"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "meta[name=\"viewport\"]",
+     "html": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, minimal-ui\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "canvas",
+     "html": "<canvas width=\"390\" height=\"844\" style=\"position: absolute; top: 0px; left: 0px; width: 390px; height: 844px;\"></canvas>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "durationSec": 29,
+ "score": 63,
+ "breakdown": {
+  "axe": 69,
+  "contrast": 50,
+  "keyboard": 78,
+  "structure": 49
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] <html> element must have a lang attribute（html-has-lang・1か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "構造",
+   "text": "html要素に lang 属性がない"
+  },
+  {
+   "level": "bad",
+   "area": "構造",
+   "text": "viewport の指定で拡大が禁止されている"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Zooming and scaling must not be disabled（meta-viewport・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・2か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "テキストを測定できませんでした（ローディング画面や重なった要素で文字が隠れている可能性）。目視での確認を推奨"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "h1 がない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "main ランドマークがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "alt 属性がない画像 1個"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 1 か所すべてでフォーカスが見える"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "html-has-lang",
+   "impact": "serious",
+   "help": "<html> element must have a lang attribute",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html class=\"desktop landscape\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag311"
+   ]
+  },
+  {
+   "id": "meta-viewport",
+   "impact": "moderate",
+   "help": "Zooming and scaling must not be disabled",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "meta[name=\"viewport\"]",
+     "html": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, minimal-ui\">"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag144"
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "canvas",
+     "html": "<canvas width=\"1440\" height=\"900\" style=\"position: absolute; top: 0px; left: 0px; width: 1440px; height: 900px;\"></canvas>"
+    },
+    {
+     "target": ".progress-container",
+     "html": "<div class=\"progress-container\" data-ui=\"progress-container\">\n\t\t<p class=\"progress\" data-ui=\"progress\">86%</p>\n\t\t<p class=\"label\">Loading your experience.</p>\n\t"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

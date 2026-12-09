@@ -1,0 +1,312 @@
+{
+ "id": "73303d3055be",
+ "url": "https://asaginyo.com/",
+ "domain": "asaginyo.com",
+ "sources": [
+  "webdesigngarden",
+  "s5-style",
+  "muuuuu"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-09",
+ "date": "2026-12-09",
+ "auditedAt": "2026-12-09T09:43:29.648Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://asaginyo.com/",
+ "static": {
+  "title": "あさぎーにょ オフィシャルサイト",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "あさぎーにょ"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 110,
+  "imgNoAlt": 0,
+  "ogImage": "https://asaginyo.com/assets/img/meta/og.jpg?v=202611301128",
+  "description": "ポップクリエイター(YouTuber/アートディレクター)あさぎーにょ公式サイト。「ワクワクを抱きしめよう」の想いから広がる、多彩な活動と実績をご紹介。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 12,
+   "samples": [
+    {
+     "target": ".__de.fs_item.js_fsItem:nth-child(4) > .fs_itemInner.js_fsItemInner > .fs_itemCat > .t_sgo13.t_pgo13",
+     "html": "<span class=\"t_pgo13 t_sgo13\">ワクワクを</span>"
+    },
+    {
+     "target": ".__de.fs_item.js_fsItem:nth-child(4) > .fs_itemInner.js_fsItemInner > .fs_itemCat > .t_sgo15n.t_pgo16",
+     "html": "<span class=\"t_pgo16 t_sgo15n\">届ける</span>"
+    },
+    {
+     "target": ".__de.fs_item.js_fsItem:nth-child(4) > .fs_itemInner.js_fsItemInner > .fs_itemRole > .fs_itemRole_text.t_sgo18.__ja",
+     "html": "<div class=\"fs_itemRole_text __ja t_pgo20n t_sgo18\">歌手</div>"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 80,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [
+   "a「<img src=\"/assets/img/pj/_r/dr_gongcha@2」(2.27:1)",
+   "a「<img src=\"/assets/img/pj/_r/dr_hetras@2x」(1.03:1)",
+   "a「<img src=\"/assets/img/pj/_r/dr_HomeParty」(1.81:1)",
+   "a「<img src=\"/assets/img/pj/_r/dr_tieup_ykk」(1.16:1)",
+   "a「<img src=\"/assets/img/pj/_r/dr_tieup_ykk」(1.16:1)",
+   "a「<img src=\"/assets/img/pj/_r/dr_popmatsur」(2.68:1)",
+   "a「<img src=\"/assets/img/pj/_r/dr_HomeParty」(1.81:1)",
+   "a「<img src=\"/assets/img/pj/_r/dr_tieup_ykk」(1.16:1)",
+   "a「<img src=\"/assets/img/pj/_r/dr_sisu@2x.w」(2.91:1)",
+   "a「<img src=\"/assets/img/pj/_r/dr_poppy_2nd」(1.52:1)"
+  ],
+  "weakOutlineCount": 19,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 441,
+  "passAA": 354,
+  "passAAA": 338,
+  "min": 1.74,
+  "fails": [
+   {
+    "text": "ワコール",
+    "ratio": 1.74,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "5",
+    "ratio": 1.74,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "日",
+    "ratio": 1.74,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "間",
+    "ratio": 1.74,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "で",
+    "ratio": 1.74,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "ブ",
+    "ratio": 1.74,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "ラ",
+    "ratio": 1.74,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "ジ",
+    "ratio": 1.74,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "ャ",
+    "ratio": 1.74,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "ー",
+    "ratio": 1.74,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "約",
+    "ratio": 1.74,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "1",
+    "ratio": 1.74,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "万",
+    "ratio": 1.74,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "枚",
+    "ratio": 1.74,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "を",
+    "ratio": 1.74,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 11,
+   "samples": [
+    {
+     "target": ".__de.fs_item.js_fsItem:nth-child(4) > .fs_itemInner.js_fsItemInner > .fs_itemCat > .t_sgo13.t_pgo13",
+     "html": "<span class=\"t_pgo13 t_sgo13\">ワクワクを</span>"
+    },
+    {
+     "target": ".__de.fs_item.js_fsItem:nth-child(4) > .fs_itemInner.js_fsItemInner > .fs_itemCat > .t_sgo15n.t_pgo16",
+     "html": "<span class=\"t_pgo16 t_sgo15n\">届ける</span>"
+    },
+    {
+     "target": ".__de.fs_item.js_fsItem:nth-child(4) > .fs_itemInner.js_fsItemInner > .fs_itemRole > .fs_itemRole_text.t_sgo18.__ja",
+     "html": "<div class=\"fs_itemRole_text __ja t_pgo20n t_sgo18\">役者</div>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "メニューを開く",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": true,
+  "focusReturns": true
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "durationSec": 33,
+ "score": 82,
+ "breakdown": {
+  "axe": 80,
+  "contrast": 80,
+  "keyboard": 70,
+  "structure": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・12か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 87/441 個のテキストがAA未満（例：「ワコール」1.74:1、「5」1.74:1、「日」1.74:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカス枠と背景のコントラストが3:1未満 19か所（例：a「<img src=\"/assets/img/pj/_r/dr_gongcha@2」(2.27:1)、a「<img src=\"/assets/img/pj/_r/dr_hetras@2x」(1.03:1)）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 80 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "スマホメニュー",
+   "text": "メニューボタン「メニューを開く」は開閉・フォーカス管理・Escまで正しく動く"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 12,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".__de.fs_item.js_fsItem:nth-child(4) > .fs_itemInner.js_fsItemInner > .fs_itemCat > .t_sgo13.t_pgo13",
+     "html": "<span class=\"t_pgo13 t_sgo13\">ワクワクを</span>"
+    },
+    {
+     "target": ".__de.fs_item.js_fsItem:nth-child(4) > .fs_itemInner.js_fsItemInner > .fs_itemCat > .t_sgo15n.t_pgo16",
+     "html": "<span class=\"t_pgo16 t_sgo15n\">届ける</span>"
+    },
+    {
+     "target": ".__de.fs_item.js_fsItem:nth-child(4) > .fs_itemInner.js_fsItemInner > .fs_itemRole > .fs_itemRole_text.t_sgo18.__ja",
+     "html": "<div class=\"fs_itemRole_text __ja t_pgo20n t_sgo18\">歌手</div>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  }
+ ]
+}

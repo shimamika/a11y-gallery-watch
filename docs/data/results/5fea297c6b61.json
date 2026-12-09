@@ -1,0 +1,296 @@
+{
+ "id": "5fea297c6b61",
+ "url": "https://www.finalfinal.pro/",
+ "domain": "finalfinal.pro",
+ "sources": [
+  "muuuuu"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-09",
+ "date": "2026-12-09",
+ "auditedAt": "2026-12-09T09:49:48.208Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.finalfinal.pro/",
+ "static": {
+  "title": "Music Collaboration & File Sharing Platform | FinalFinal",
+  "lang": "en",
+  "h1Count": 1,
+  "h1Text": [
+   "Too many tabs. Not enough music."
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 17,
+  "imgNoAlt": 0,
+  "ogImage": "https://www.finalfinal.pro/og-image.png",
+  "description": "Store, review, share, and finish tracks in one secure workspace. Manage versions, timestamped feedback, credits, splits, and collaborators with FinalFinal."
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".vc4__card--blue > .vc4__text[data-astro-cid-uwdt6dam=\"\"] > .vc4__role[data-astro-cid-uwdt6dam=\"\"]",
+     "html": "<p class=\"vc4__role\" data-astro-cid-uwdt6dam=\"\">3 Time Grammy Winner</p>"
+    },
+    {
+     "target": ".vc4__card--green > .vc4__text[data-astro-cid-uwdt6dam=\"\"] > .vc4__role[data-astro-cid-uwdt6dam=\"\"]",
+     "html": "<p class=\"vc4__role\" data-astro-cid-uwdt6dam=\"\">Author, Magnetic Magazine</p>"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".n4__links",
+     "html": "<nav class=\"n4__links\" aria-label=\"Primary\" data-astro-cid-gxuxrqlw=\"\">"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 4,
+   "samples": [
+    {
+     "target": ".u.r[href$=\"features\"]",
+     "html": "<a class=\"r u\" style=\"--d:1\" href=\"/features\" data-astro-cid-2jle3gbs=\"\">Features</a>"
+    },
+    {
+     "target": ".u.r[href$=\"about\"]",
+     "html": "<a class=\"r u\" style=\"--d:2\" href=\"/about\" data-astro-cid-2jle3gbs=\"\">About</a>"
+    },
+    {
+     "target": ".u.r[rel=\"noopener noreferrer\"]",
+     "html": "<a class=\"r u\" style=\"--d:3\" href=\"https://final-final.zendesk.com/hc/en-us\" target=\"_blank\" rel=\"noopener noreferrer\" data-astro-cid-2jle3gbs=\"\">Support</a>"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 6,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 50,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [
+   "a「Start your free trial」(1:1)",
+   "button「Annual billing」(1:1)",
+   "a「Select Essentials plan」(1.85:1)",
+   "a「Learn more about FinalFinal features」(1:1)",
+   "a「Subscribe」(1:1)",
+   "a「Features」(1:1)",
+   "a「About」(1:1)",
+   "a「Support」(1:1)",
+   "a「Contact」(1:1)",
+   "a「Instagram」(1:1)"
+  ],
+  "weakOutlineCount": 18,
+  "hiddenFocus": [
+   "a「FinalFinal home」",
+   "a「Features」",
+   "a「About」",
+   "a「Support」",
+   "a「Contact」",
+   "a「Log in」",
+   "a「Start your free trialFree trial」"
+  ],
+  "hiddenFocusCount": 7,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 108,
+  "passAA": 106,
+  "passAAA": 97,
+  "min": 2.73,
+  "fails": [
+   {
+    "text": "3 Time Grammy Winner",
+    "ratio": 2.73,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(63,61,60)"
+   },
+   {
+    "text": "Author, Magnetic Magazine",
+    "ratio": 3.49,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(63,61,60)"
+   }
+  ]
+ },
+ "axeSP": [],
+ "menu": {
+  "found": true,
+  "name": "Menu",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": false,
+  "escCloses": true,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "durationSec": 27,
+ "score": 76,
+ "breakdown": {
+  "axe": 60,
+  "contrast": 98,
+  "keyboard": 55,
+  "structure": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・2か所・PC）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] All touch targets must be 24px large, or leave sufficient space（target-size・4か所・PC）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 7か所（例：a「FinalFinal home」、a「Features」）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Landmarks should have a unique role or role/label/title (i.e. accessible name) combination（landmark-unique・1か所・PC）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 2/108 個のテキストがAA未満（例：「3 Time Grammy 」2.73:1、「Author, Magnet」3.49:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカス枠と背景のコントラストが3:1未満 18か所（例：a「Start your free trial」(1:1)、button「Annual billing」(1:1)）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューを開いたままTabを押すと、背後のページにフォーカスが移る"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escで閉じた後、フォーカスがメニューボタンに戻らない"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 50 か所すべてでフォーカスが見える"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": ".vc4__card--blue > .vc4__text[data-astro-cid-uwdt6dam=\"\"] > .vc4__role[data-astro-cid-uwdt6dam=\"\"]",
+     "html": "<p class=\"vc4__role\" data-astro-cid-uwdt6dam=\"\">3 Time Grammy Winner</p>"
+    },
+    {
+     "target": ".vc4__card--green > .vc4__text[data-astro-cid-uwdt6dam=\"\"] > .vc4__role[data-astro-cid-uwdt6dam=\"\"]",
+     "html": "<p class=\"vc4__role\" data-astro-cid-uwdt6dam=\"\">Author, Magnetic Magazine</p>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "count": 4,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": ".u.r[href$=\"features\"]",
+     "html": "<a class=\"r u\" style=\"--d:1\" href=\"/features\" data-astro-cid-2jle3gbs=\"\">Features</a>"
+    },
+    {
+     "target": ".u.r[href$=\"about\"]",
+     "html": "<a class=\"r u\" style=\"--d:2\" href=\"/about\" data-astro-cid-2jle3gbs=\"\">About</a>"
+    },
+    {
+     "target": ".u.r[rel=\"noopener noreferrer\"]",
+     "html": "<a class=\"r u\" style=\"--d:3\" href=\"https://final-final.zendesk.com/hc/en-us\" target=\"_blank\" rel=\"noopener noreferrer\" data-astro-cid-2jle3gbs=\"\">Support</a>"
+    }
+   ],
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": ".n4__links",
+     "html": "<nav class=\"n4__links\" aria-label=\"Primary\" data-astro-cid-gxuxrqlw=\"\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "3e001e426a84",
+ "url": "https://serotoninn.com/",
+ "domain": "serotoninn.com",
+ "sources": [
+  "good-web-design"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-09",
+ "date": "2026-12-09",
+ "auditedAt": "2026-12-09T09:39:38.783Z",
+ "ok": false,
+ "status": 429,
+ "finalUrl": "https://serotoninn.com/",
+ "error": "HTTP 429",
+ "durationSec": 3
+}

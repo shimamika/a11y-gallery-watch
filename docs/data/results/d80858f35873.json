@@ -1,0 +1,411 @@
+{
+ "id": "d80858f35873",
+ "url": "https://non-standardworld.github.io/stone_engine_js/",
+ "domain": "non-standardworld.github.io",
+ "sources": [
+  "good-web-design"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-09",
+ "date": "2026-12-09",
+ "auditedAt": "2026-12-09T09:39:41.903Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://non-standardworld.github.io/stone_engine_js/",
+ "static": {
+  "title": "stone-engine.js — ブラウザのための日本語組版エンジン",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "縦書きも禁則も、Web フォントのまま組む。"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 0,
+  "imgNoAlt": 0,
+  "ogImage": "",
+  "description": "縦書き・禁則処理・約物の詰め・縦中横を、Web フォントのままブラウザで組む日本語組版エンジン。React コンポーネント同梱。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 28,
+   "samples": [
+    {
+     "target": "article:nth-child(1) > details > summary",
+     "html": "<summary>コードを見る</summary>"
+    },
+    {
+     "target": "article:nth-child(2) > .sample__stage > .sample__row > .sample__col:nth-child(1) > .sample__label",
+     "html": "<div class=\"sample__label\">kinsoku（既定）</div>"
+    },
+    {
+     "target": "article:nth-child(2) > .sample__stage > .sample__row > .sample__col:nth-child(2) > .sample__label",
+     "html": "<div class=\"sample__label\">kinsoku={false}</div>"
+    }
+   ]
+  },
+  {
+   "id": "link-in-text-block",
+   "impact": "serious",
+   "help": "Links must be distinguishable without relying on color",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag141"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": "p:nth-child(3) > a[target=\"_blank\"][rel=\"noreferrer\"]",
+     "html": "<a href=\"https://github.com/ndc-stone/stone_engine\" target=\"_blank\" rel=\"noreferrer\">stone_engine</a>"
+    },
+    {
+     "target": "p:nth-child(2) > a[target=\"_blank\"][rel=\"noreferrer\"]",
+     "html": "<a href=\"https://github.com/non-standardworld/stone_engine_js\" target=\"_blank\" rel=\"noreferrer\">GitHub</a>"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 12,
+  "trapped": true,
+  "indicatorRatio": 0.8333333333333334,
+  "noIndicator": [
+   "video「stone-engine.js の紹介動画（約 80 秒、音声なし）」",
+   "video「stone-engine.js の紹介動画（約 80 秒、音声なし）」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 239,
+  "passAA": 218,
+  "passAAA": 215,
+  "min": 3.64,
+  "fails": [
+   {
+    "text": "kinsoku（既定）",
+    "ratio": 3.64,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(138,132,124)"
+   },
+   {
+    "text": "textIndent=",
+    "ratio": 3.64,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(138,132,124)"
+   },
+   {
+    "text": "コードを見る",
+    "ratio": 3.64,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(138,132,124)"
+   },
+   {
+    "text": "kinsoku=",
+    "ratio": 3.64,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(138,132,124)"
+   },
+   {
+    "text": "コードを見る",
+    "ratio": 3.64,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(138,132,124)"
+   },
+   {
+    "text": "letterSpacing=",
+    "ratio": 3.64,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(138,132,124)"
+   },
+   {
+    "text": "コードを見る",
+    "ratio": 3.64,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(138,132,124)"
+   },
+   {
+    "text": "punctuationMode=\"",
+    "ratio": 3.64,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(138,132,124)"
+   },
+   {
+    "text": "punctuationMode=\"",
+    "ratio": 3.64,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(138,132,124)"
+   },
+   {
+    "text": "punctuationMode=\"",
+    "ratio": 3.64,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(138,132,124)"
+   },
+   {
+    "text": "コードを見る",
+    "ratio": 3.64,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(138,132,124)"
+   },
+   {
+    "text": "コードを見る",
+    "ratio": 3.64,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(138,132,124)"
+   },
+   {
+    "text": "横書き",
+    "ratio": 3.64,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(138,132,124)"
+   },
+   {
+    "text": "direction=\"tbRl\"",
+    "ratio": 3.64,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(138,132,124)"
+   },
+   {
+    "text": "コードを見る",
+    "ratio": 3.64,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(138,132,124)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 28,
+   "samples": [
+    {
+     "target": "article:nth-child(1) > details > summary",
+     "html": "<summary>コードを見る</summary>"
+    },
+    {
+     "target": "article:nth-child(2) > .sample__stage > .sample__row > .sample__col:nth-child(1) > .sample__label",
+     "html": "<div class=\"sample__label\">kinsoku（既定）</div>"
+    },
+    {
+     "target": "article:nth-child(2) > .sample__stage > .sample__row > .sample__col:nth-child(2) > .sample__label",
+     "html": "<div class=\"sample__label\">kinsoku={false}</div>"
+    }
+   ]
+  },
+  {
+   "id": "link-in-text-block",
+   "impact": "serious",
+   "help": "Links must be distinguishable without relying on color",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag141"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": "p:nth-child(3) > a[target=\"_blank\"][rel=\"noreferrer\"]",
+     "html": "<a href=\"https://github.com/ndc-stone/stone_engine\" target=\"_blank\" rel=\"noreferrer\">stone_engine</a>"
+    },
+    {
+     "target": "p:nth-child(2) > a[target=\"_blank\"][rel=\"noreferrer\"]",
+     "html": "<a href=\"https://github.com/non-standardworld/stone_engine_js\" target=\"_blank\" rel=\"noreferrer\">GitHub</a>"
+    }
+   ]
+  },
+  {
+   "id": "scrollable-region-focusable",
+   "impact": "serious",
+   "help": "Scrollable region must have keyboard access",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag211",
+    "wcag213"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".table-wrap",
+     "html": "<div class=\"table-wrap\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 369,
+  "overflow": 49
+ },
+ "durationSec": 27,
+ "score": 71,
+ "breakdown": {
+  "axe": 49,
+  "contrast": 91,
+  "keyboard": 68,
+  "structure": 85
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・28か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Links must be distinguishable without relying on color（link-in-text-block・2か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Scrollable region must have keyboard access（scrollable-region-focusable・1か所・スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 17%（例：video「stone-engine.js の紹介動画（約 80 秒、音声なし）」、video「stone-engine.js の紹介動画（約 80 秒、音声なし）」）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスが同じ要素から抜け出せない（キーボードトラップ）"
+  },
+  {
+   "level": "bad",
+   "area": "構造",
+   "text": "幅320pxで横スクロールが発生（49pxはみ出し）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 21/239 個のテキストがAA未満（例：「kinsoku（既定）」3.64:1、「textIndent=」3.64:1、「コードを見る」3.64:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 28,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "article:nth-child(1) > details > summary",
+     "html": "<summary>コードを見る</summary>"
+    },
+    {
+     "target": "article:nth-child(2) > .sample__stage > .sample__row > .sample__col:nth-child(1) > .sample__label",
+     "html": "<div class=\"sample__label\">kinsoku（既定）</div>"
+    },
+    {
+     "target": "article:nth-child(2) > .sample__stage > .sample__row > .sample__col:nth-child(2) > .sample__label",
+     "html": "<div class=\"sample__label\">kinsoku={false}</div>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "link-in-text-block",
+   "impact": "serious",
+   "help": "Links must be distinguishable without relying on color",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "p:nth-child(3) > a[target=\"_blank\"][rel=\"noreferrer\"]",
+     "html": "<a href=\"https://github.com/ndc-stone/stone_engine\" target=\"_blank\" rel=\"noreferrer\">stone_engine</a>"
+    },
+    {
+     "target": "p:nth-child(2) > a[target=\"_blank\"][rel=\"noreferrer\"]",
+     "html": "<a href=\"https://github.com/non-standardworld/stone_engine_js\" target=\"_blank\" rel=\"noreferrer\">GitHub</a>"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag141"
+   ]
+  },
+  {
+   "id": "scrollable-region-focusable",
+   "impact": "serious",
+   "help": "Scrollable region must have keyboard access",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axeAPI",
+   "count": 1,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".table-wrap",
+     "html": "<div class=\"table-wrap\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag211",
+    "wcag213"
+   ]
+  }
+ ]
+}

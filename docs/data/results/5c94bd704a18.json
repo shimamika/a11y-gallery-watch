@@ -1,0 +1,400 @@
+{
+ "id": "5c94bd704a18",
+ "url": "https://pdgorille.com/",
+ "domain": "pdgorille.com",
+ "sources": [
+  "sankoudesign"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-09",
+ "date": "2026-12-09",
+ "auditedAt": "2026-12-09T09:45:20.574Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://pdgorille.com/",
+ "static": {
+  "title": "エッセンシャルウェディング | pensée de gorille",
+  "lang": "ja",
+  "h1Count": 0,
+  "h1Text": [],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 0,
+  "imgNoAlt": 0,
+  "ogImage": "https://pdgorille.com/assets/config/ogp.jpg",
+  "description": "オリジナルウェディングを再定義する、結婚式プロデュースブランドpensée de gorille。結婚式当日までのプロセスも完全オーダーメイド。プロデューサーとアートディレクターが二人の希望に合わせて、会場選びから当日までの過ごし方に至るまで、丁寧に伴走します。派手さはなくとも、二人のこれまでの日々を丁寧に抽出し、目に"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 4,
+   "samples": [
+    {
+     "target": ".pb-60 > .tl\\:justify-between.gap-40.tl\\:flex-row > .tl\\:w-\\[calc\\(96200\\%\\/1160\\)\\].gap-60.tl\\:justify-between > .tl\\:w-\\[calc\\(56500\\%\\/962\\)\\].gap-30.al > .-mb-3.-mt-2.flex > .text-current\\/50.leading-14.a--gd",
+     "html": "<p class=\"text-14 leading-14 text-current/50 f--en a--gd -tdi\">The time leading up to your wedding is <br>part of the celebration.</p>"
+    },
+    {
+     "target": ".tl\\:w-pc-367 > .tl\\:\\[\\&\\.is-h\\]\\:flex-row.tl\\:\\[\\&\\.is-h\\]\\:gap-0.group\\/rd > .group-\\[\\.is-h\\]\\/rd\\:tl\\:w-\\[calc\\(36700\\%\\/565\\)\\].gap-60.tl\\:gap-80 > .group-\\[\\.is-h\\]\\/rd\\:tl\\:max-w-268.tl\\:gap-80.gap-30 > .gap-30.al > .-mb-3.-mt-2.flex > .text-current\\/50.leading-14.a--gd",
+     "html": "<p class=\"text-14 leading-14 text-current/50 f--en a--gd -tdi\">Every wedding begins with a unique story.<br>Discover the moments woven together <br>through the "
+    },
+    {
+     "target": "#guide > .gap-80.tl\\:justify-between.tl\\:flex-row > .tl\\:w-\\[calc\\(36700\\%\\/1160\\)\\] > .tl\\:\\[\\&\\.is-h\\]\\:flex-row.tl\\:\\[\\&\\.is-h\\]\\:gap-0.group\\/rd > .group-\\[\\.is-h\\]\\/rd\\:tl\\:w-\\[calc\\(36700\\%\\/565\\)\\].gap-60.tl\\:gap-80 > .group-\\[\\.is-h\\]\\/rd\\:tl\\:max-w-268.tl\\:gap-80.gap-30 > .gap-30.al > .-mb-3.-mt-2.flex > .text-current\\/50.leading-14.a--gd",
+     "html": "<p class=\"text-14 leading-14 text-current/50 f--en a--gd -tdi\">Everything you need to know before beginning <br>your wedding journey.</p>"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 7,
+   "samples": [
+    {
+     "target": ".blcok > .sr-only",
+     "html": "<span class=\"sr-only\">pensée de gorille</span>"
+    },
+    {
+     "target": "li:nth-child(3)",
+     "html": "<li><a class=\"flex items-center justify-center -my-5\" href=\"/#team\"><span class=\"block relative\"><span class=\"block relative z-10 text-13 leading-18 f--en\">Our "
+    },
+    {
+     "target": "li:nth-child(8)",
+     "html": "<li>"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 65,
+  "trapped": false,
+  "indicatorRatio": 0.9782608695652174,
+  "noIndicator": [
+   "iframe「reCAPTCHA」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [
+   "button「Member 01ProducerRIKURead More」",
+   "button「Member 02ProducerWatanabe MayuRead More」",
+   "button「Member 03Art DirectorSomeya AiriRead Mor」",
+   "button「Member 04Art DirectorYamagata UkaRead Mo」",
+   "button「View All day」",
+   "button「Open Today Modal」",
+   "a「View All Case」",
+   "a「Case 01Jumpei & Ayami“結婚式は3時間”の概念を超えてBey」",
+   "a「Case 02Michiyasu & Yuka富士山の麓で美食と美酒に酔いしれる」",
+   "a「Instagram写真や動画を通して、目で見て楽しむ結婚式の魅力を伝えていきます」"
+  ],
+  "hiddenFocusCount": 19,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 102,
+  "passAA": 82,
+  "passAAA": 75,
+  "min": 1.82,
+  "fails": [
+   {
+    "text": "View All day",
+    "ratio": 1.82,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "Q",
+    "ratio": 1.82,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(157,0,0)"
+   },
+   {
+    "text": "準備期間はどのくらい必要ですか？",
+    "ratio": 2.05,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "Michiyasu & Yuka",
+    "ratio": 2.13,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "Next",
+    "ratio": 2.16,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "Case 02",
+    "ratio": 2.27,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "Q",
+    "ratio": 2.36,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(157,0,0)"
+   },
+   {
+    "text": "富士山の麓で",
+    "ratio": 2.61,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "Youtube",
+    "ratio": 2.61,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "お支払い方法と時期を教えてください。",
+    "ratio": 2.86,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "Read More",
+    "ratio": 2.97,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "Q",
+    "ratio": 3.05,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(157,0,0)"
+   },
+   {
+    "text": "今日という日に合わせて選んだ、",
+    "ratio": 3.25,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "Voice",
+    "ratio": 3.46,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(143,0,0)"
+   },
+   {
+    "text": "Instagram",
+    "ratio": 3.57,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 4,
+   "samples": [
+    {
+     "target": ".pb-60 > .tl\\:justify-between.tl\\:flex-row.tl\\:gap-0 > .tl\\:w-\\[calc\\(96200\\%\\/1160\\)\\].gap-60.tl\\:justify-between > .tl\\:w-\\[calc\\(56500\\%\\/962\\)\\].gap-30.al > .-mb-3.-mt-2.flex > .text-current\\/50.leading-14.a--gd",
+     "html": "<p class=\"text-14 leading-14 text-current/50 f--en a--gd -tdi\">The time leading up to your wedding is <br>part of the celebration.</p>"
+    },
+    {
+     "target": ".tl\\:w-pc-367 > .tl\\:\\[\\&\\.is-h\\]\\:flex-row.tl\\:\\[\\&\\.is-h\\]\\:gap-0.group\\/rd > .group-\\[\\.is-h\\]\\/rd\\:tl\\:w-\\[calc\\(36700\\%\\/565\\)\\].gap-60.tl\\:gap-80 > .group-\\[\\.is-h\\]\\/rd\\:tl\\:max-w-268.tl\\:gap-80.gap-30 > .gap-30.al > .-mb-3.-mt-2.flex > .text-current\\/50.leading-14.a--gd",
+     "html": "<p class=\"text-14 leading-14 text-current/50 f--en a--gd -tdi\">Every wedding begins with a unique story.<br>Discover the moments woven together <br>through the "
+    },
+    {
+     "target": "#guide > .gap-80.tl\\:justify-between.tl\\:flex-row > .tl\\:w-\\[calc\\(36700\\%\\/1160\\)\\] > .tl\\:\\[\\&\\.is-h\\]\\:flex-row.tl\\:\\[\\&\\.is-h\\]\\:gap-0.group\\/rd > .group-\\[\\.is-h\\]\\/rd\\:tl\\:w-\\[calc\\(36700\\%\\/565\\)\\].gap-60.tl\\:gap-80 > .group-\\[\\.is-h\\]\\/rd\\:tl\\:max-w-268.tl\\:gap-80.gap-30 > .gap-30.al > .-mb-3.-mt-2.flex > .text-current\\/50.leading-14.a--gd",
+     "html": "<p class=\"text-14 leading-14 text-current/50 f--en a--gd -tdi\">Everything you need to know before beginning <br>your wedding journey.</p>"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 3,
+   "samples": [
+    {
+     "target": ".blcok > .sr-only",
+     "html": "<span class=\"sr-only\">pensée de gorille</span>"
+    },
+    {
+     "target": "canvas",
+     "html": "<canvas class=\"block size-full absolute top-0 left-0 z-0\" data-engine=\"three.js r186\" width=\"390\" height=\"844\"></canvas>"
+    },
+    {
+     "target": ".z-949",
+     "html": "<div class=\"fixed bottom-24 right-sp-20 z-949 al pointer-events-none tl:bottom-55 tl:right-pc-60\"><span class=\"inline-block text-B/50 text-13 leading-14 -my-3 f"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "Open navigation",
+  "hasExpanded": false,
+  "expandedToggles": false,
+  "opened": true,
+  "focusStays": false,
+  "escCloses": false,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "durationSec": 33,
+ "score": 72,
+ "breakdown": {
+  "axe": 73,
+  "contrast": 80,
+  "keyboard": 54,
+  "structure": 85
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・4か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 20/102 個のテキストがAA未満（例：「View All day」1.82:1、「Q」1.82:1、「準備期間はどのくらい必要です」2.05:1）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 19か所（例：button「Member 01ProducerRIKURead More」、button「Member 02ProducerWatanabe MayuRead More」）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・7か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 2%（例：iframe「reCAPTCHA」）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューボタンに aria-expanded がない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューを開いたままTabを押すと、背後のページにフォーカスが移る"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escキーでメニューが閉じない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "h1 がない"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 4,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".pb-60 > .tl\\:justify-between.gap-40.tl\\:flex-row > .tl\\:w-\\[calc\\(96200\\%\\/1160\\)\\].gap-60.tl\\:justify-between > .tl\\:w-\\[calc\\(56500\\%\\/962\\)\\].gap-30.al > .-mb-3.-mt-2.flex > .text-current\\/50.leading-14.a--gd",
+     "html": "<p class=\"text-14 leading-14 text-current/50 f--en a--gd -tdi\">The time leading up to your wedding is <br>part of the celebration.</p>"
+    },
+    {
+     "target": ".tl\\:w-pc-367 > .tl\\:\\[\\&\\.is-h\\]\\:flex-row.tl\\:\\[\\&\\.is-h\\]\\:gap-0.group\\/rd > .group-\\[\\.is-h\\]\\/rd\\:tl\\:w-\\[calc\\(36700\\%\\/565\\)\\].gap-60.tl\\:gap-80 > .group-\\[\\.is-h\\]\\/rd\\:tl\\:max-w-268.tl\\:gap-80.gap-30 > .gap-30.al > .-mb-3.-mt-2.flex > .text-current\\/50.leading-14.a--gd",
+     "html": "<p class=\"text-14 leading-14 text-current/50 f--en a--gd -tdi\">Every wedding begins with a unique story.<br>Discover the moments woven together <br>through the "
+    },
+    {
+     "target": "#guide > .gap-80.tl\\:justify-between.tl\\:flex-row > .tl\\:w-\\[calc\\(36700\\%\\/1160\\)\\] > .tl\\:\\[\\&\\.is-h\\]\\:flex-row.tl\\:\\[\\&\\.is-h\\]\\:gap-0.group\\/rd > .group-\\[\\.is-h\\]\\/rd\\:tl\\:w-\\[calc\\(36700\\%\\/565\\)\\].gap-60.tl\\:gap-80 > .group-\\[\\.is-h\\]\\/rd\\:tl\\:max-w-268.tl\\:gap-80.gap-30 > .gap-30.al > .-mb-3.-mt-2.flex > .text-current\\/50.leading-14.a--gd",
+     "html": "<p class=\"text-14 leading-14 text-current/50 f--en a--gd -tdi\">Everything you need to know before beginning <br>your wedding journey.</p>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 7,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".blcok > .sr-only",
+     "html": "<span class=\"sr-only\">pensée de gorille</span>"
+    },
+    {
+     "target": "li:nth-child(3)",
+     "html": "<li><a class=\"flex items-center justify-center -my-5\" href=\"/#team\"><span class=\"block relative\"><span class=\"block relative z-10 text-13 leading-18 f--en\">Our "
+    },
+    {
+     "target": "li:nth-child(8)",
+     "html": "<li>"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

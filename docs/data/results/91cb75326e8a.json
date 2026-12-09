@@ -1,0 +1,103 @@
+{
+ "id": "91cb75326e8a",
+ "url": "https://mannadesign.net/",
+ "domain": "mannadesign.net",
+ "sources": [
+  "minimal-gallery"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-09",
+ "date": "2026-12-09",
+ "auditedAt": "2026-12-09T09:40:08.502Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://mannadesign.net/",
+ "static": {
+  "title": "Manna | Branding & Web Design Agency, Donegal, Ireland",
+  "lang": "en-GB",
+  "h1Count": 1,
+  "h1Text": [
+   "Be seen for the business you have become."
+  ],
+  "hasMain": true,
+  "skipLink": "Skip to content",
+  "zoomBlocked": false,
+  "imgTotal": 14,
+  "imgNoAlt": 0,
+  "ogImage": "https://mannadesign.net/wp-content/uploads/2026/10/manna-share-2026.webp",
+  "description": "Strategy-led branding and websites for established companies that have outgrown their brand. Award-winning studio in Donegal, Ireland, working worldwide."
+ },
+ "axePC": [],
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 52,
+  "trapped": false,
+  "indicatorRatio": 0.9807692307692307,
+  "noIndicator": [
+   "div「Privacy Settings We use essential cookie」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 68,
+  "passAA": 68,
+  "passAAA": 49,
+  "min": 3.79,
+  "fails": []
+ },
+ "axeSP": [],
+ "menu": {
+  "found": true,
+  "name": "Menu",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": true,
+  "focusReturns": true
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "durationSec": 35,
+ "score": 96,
+ "breakdown": {
+  "axe": 100,
+  "contrast": 100,
+  "keyboard": 84,
+  "structure": 100
+ },
+ "findings": [
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 2%（例：div「Privacy Settings We use essential cookie」）"
+  },
+  {
+   "level": "good",
+   "area": "axe",
+   "text": "axe-core（WCAG 2.2 A/AA＋ベストプラクティス）の違反ゼロ"
+  },
+  {
+   "level": "good",
+   "area": "コントラスト",
+   "text": "実画面で測った 68 個のテキストがすべてAA合格（AAA合格 49個）"
+  },
+  {
+   "level": "good",
+   "area": "スマホメニュー",
+   "text": "メニューボタン「Menu」は開閉・フォーカス管理・Escまで正しく動く"
+  }
+ ],
+ "axeMerged": []
+}

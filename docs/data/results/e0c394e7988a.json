@@ -1,0 +1,359 @@
+{
+ "id": "e0c394e7988a",
+ "url": "https://www.arax.co.jp/uuuu/",
+ "domain": "arax.co.jp",
+ "sources": [
+  "sankoudesign"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-09",
+ "date": "2026-12-09",
+ "auditedAt": "2026-12-09T09:45:53.667Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.arax.co.jp/uuuu/",
+ "static": {
+  "title": "香りを自ユ―――に楽しむフレグランスブランド『UUUU（ユー）』｜ 株式会社アラクス",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "UUUU"
+  ],
+  "hasMain": false,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 80,
+  "imgNoAlt": 2,
+  "ogImage": "https://www.arax.co.jp/uuuu/images/common/ogp.jpg",
+  "description": "香りを自ユ―――に楽しむフレグランスブランド『UUUU（ユー）』｜ 株式会社アラクス"
+ },
+ "axePC": [
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": "#nav-sns > li:nth-child(1) > a[target=\"_blank\"] > img[src$=\"insta-icon.webp\"]",
+     "html": "<img src=\"images/common/insta-icon.webp\" id=\"Instagram\">"
+    },
+    {
+     "target": "img[src$=\"insta-icon.webp\"][loading=\"lazy\"][decoding=\"async\"]",
+     "html": "<img src=\"images/common/insta-icon.webp\" id=\"Instagram\" loading=\"lazy\" decoding=\"async\">"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": "#nav-sns > li:nth-child(1) > a[target=\"_blank\"]",
+     "html": "<a href=\"https://www.instagram.com/uuuu_arax.official/\" target=\"_blank\"><img src=\"images/common/insta-icon.webp\" id=\"Instagram\"></a>"
+    },
+    {
+     "target": "#footer-sns-link > li:nth-child(1) > a[target=\"_blank\"]",
+     "html": "<a href=\"https://www.instagram.com/uuuu_arax.official/\" target=\"_blank\"><img src=\"images/common/insta-icon.webp\" id=\"Instagram\" loading=\"lazy\" decoding=\"async\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 34,
+   "samples": [
+    {
+     "target": "#bgVideo",
+     "html": "<video id=\"bgVideo\" autoplay=\"\" muted=\"\" playsinline=\"\" webkit-playsinline=\"\" preload=\"auto\" poster=\"images/top/movie-poster.webp\" src=\"images/top/movie.mp4\" cl"
+    },
+    {
+     "target": "#concept-out",
+     "html": "<div id=\"concept-out\">"
+    },
+    {
+     "target": "#uuuu-logo-back-out",
+     "html": "<div id=\"uuuu-logo-back-out\" class=\"scroll\">\n    <img src=\"images/top/uuuu-logo-back.webp\" alt=\"UUUU\" loading=\"lazy\" decoding=\"async\">\n</div>"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "infiniteReduced": 15,
+  "infiniteNormal": 15,
+  "autoplayVideosReduced": 1,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 40,
+  "trapped": true,
+  "indicatorRatio": 0.6363636363636364,
+  "noIndicator": [
+   "button「」",
+   "a「UUUU」",
+   "a「CONCEPT」",
+   "a「PRODUCT」",
+   "a「FRAGRANCE」",
+   "a「ONLINE SHOP」",
+   "a「」",
+   "a「X」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [
+   "div「」",
+   "a「」",
+   "a「」",
+   "a「」",
+   "a「」",
+   "a「」",
+   "a「」",
+   "a「」",
+   "a「」",
+   "a「」"
+  ],
+  "hiddenFocusCount": 18,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 9,
+  "passAA": 8,
+  "passAAA": 8,
+  "min": 1.33,
+  "fails": [
+   {
+    "text": "ARAX",
+    "ratio": 1.33,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(0,0,238)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "img[src$=\"insta-icon.webp\"][loading=\"lazy\"][decoding=\"async\"]",
+     "html": "<img src=\"images/common/insta-icon.webp\" id=\"Instagram\" loading=\"lazy\" decoding=\"async\">"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#footer-sns-link > li:nth-child(1) > a[target=\"_blank\"]",
+     "html": "<a href=\"https://www.instagram.com/uuuu_arax.official/\" target=\"_blank\"><img src=\"images/common/insta-icon.webp\" id=\"Instagram\" loading=\"lazy\" decoding=\"async\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 34,
+   "samples": [
+    {
+     "target": "#bgVideo",
+     "html": "<video id=\"bgVideo\" autoplay=\"\" muted=\"\" playsinline=\"\" webkit-playsinline=\"\" preload=\"auto\" poster=\"images/top/movie-poster.webp\" src=\"images/top/tbsp-movie.mp"
+    },
+    {
+     "target": "#concept-text",
+     "html": "<div id=\"concept-text\" class=\"scroll\">"
+    },
+    {
+     "target": "#uuuu-logo-back-out",
+     "html": "<div id=\"uuuu-logo-back-out\" class=\"scroll\">\n    <img src=\"images/top/uuuu-logo-back.webp\" alt=\"UUUU\" loading=\"lazy\" decoding=\"async\">\n</div>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "durationSec": 44,
+ "score": 64,
+ "breakdown": {
+  "axe": 46,
+  "contrast": 89,
+  "keyboard": 54,
+  "structure": 73
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[致命的] Images must have alternative text（image-alt・2か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Links must have discernible text（link-name・2か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 36%（例：button「」、a「UUUU」、a「CONCEPT」）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 18か所（例：div「」、a「」）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスが同じ要素から抜け出せない（キーボードトラップ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・34か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 1/9 個のテキストがAA未満（例：「ARAX」1.33:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "main ランドマークがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "alt 属性がない画像 2個"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも無限ループのアニメーションが 15 個動いている（停止ボタンなし）"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#nav-sns > li:nth-child(1) > a[target=\"_blank\"] > img[src$=\"insta-icon.webp\"]",
+     "html": "<img src=\"images/common/insta-icon.webp\" id=\"Instagram\">"
+    },
+    {
+     "target": "img[src$=\"insta-icon.webp\"][loading=\"lazy\"][decoding=\"async\"]",
+     "html": "<img src=\"images/common/insta-icon.webp\" id=\"Instagram\" loading=\"lazy\" decoding=\"async\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#nav-sns > li:nth-child(1) > a[target=\"_blank\"]",
+     "html": "<a href=\"https://www.instagram.com/uuuu_arax.official/\" target=\"_blank\"><img src=\"images/common/insta-icon.webp\" id=\"Instagram\"></a>"
+    },
+    {
+     "target": "#footer-sns-link > li:nth-child(1) > a[target=\"_blank\"]",
+     "html": "<a href=\"https://www.instagram.com/uuuu_arax.official/\" target=\"_blank\"><img src=\"images/common/insta-icon.webp\" id=\"Instagram\" loading=\"lazy\" decoding=\"async\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 34,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#bgVideo",
+     "html": "<video id=\"bgVideo\" autoplay=\"\" muted=\"\" playsinline=\"\" webkit-playsinline=\"\" preload=\"auto\" poster=\"images/top/movie-poster.webp\" src=\"images/top/movie.mp4\" cl"
+    },
+    {
+     "target": "#concept-out",
+     "html": "<div id=\"concept-out\">"
+    },
+    {
+     "target": "#uuuu-logo-back-out",
+     "html": "<div id=\"uuuu-logo-back-out\" class=\"scroll\">\n    <img src=\"images/top/uuuu-logo-back.webp\" alt=\"UUUU\" loading=\"lazy\" decoding=\"async\">\n</div>"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

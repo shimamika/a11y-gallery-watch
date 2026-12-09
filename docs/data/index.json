@@ -1,0 +1,1091 @@
+{
+ "generatedAt": "2026-12-09T09:53:14.769Z",
+ "today": "2026-12-09",
+ "nextThursday": "2026-12-10",
+ "weekRange": {
+  "from": "2026-12-04",
+  "to": "2026-12-10"
+ },
+ "thisWeek": [
+  "91cb75326e8a",
+  "aab09bc1842d",
+  "73303d3055be",
+  "a67f2b6009ae",
+  "6915d76de4a8"
+ ],
+ "queueLength": 4,
+ "lastCollect": {
+  "date": "2026-12-09",
+  "at": "2026-12-09T09:38:25.671Z",
+  "sources": [
+   {
+    "id": "good-web-design",
+    "found": 24,
+    "added": 5
+   },
+   {
+    "id": "minimal-gallery",
+    "found": 23,
+    "added": 5
+   },
+   {
+    "id": "io3000",
+    "found": 12,
+    "added": 5
+   },
+   {
+    "id": "webdesigngarden",
+    "found": 10,
+    "added": 5
+   },
+   {
+    "id": "1guu",
+    "found": 20,
+    "added": 5
+   },
+   {
+    "id": "sankoudesign",
+    "found": 81,
+    "added": 3
+   },
+   {
+    "id": "brilliantdesign",
+    "found": 84,
+    "added": 4
+   },
+   {
+    "id": "s5-style",
+    "found": 120,
+    "added": 2
+   },
+   {
+    "id": "muuuuu",
+    "found": 96,
+    "added": 4
+   },
+   {
+    "id": "901-design",
+    "found": 12,
+    "added": 1
+   },
+   {
+    "id": "prtimes",
+    "found": 14,
+    "added": 5,
+    "note": "タイトル条件に合うリリース 15件 "
+   }
+  ]
+ },
+ "sources": [
+  {
+   "id": "good-web-design",
+   "name": "Good Web Design"
+  },
+  {
+   "id": "minimal-gallery",
+   "name": "minimal.gallery"
+  },
+  {
+   "id": "io3000",
+   "name": "I/O 3000"
+  },
+  {
+   "id": "webdesigngarden",
+   "name": "Web Design Garden"
+  },
+  {
+   "id": "1guu",
+   "name": "1guu"
+  },
+  {
+   "id": "sankoudesign",
+   "name": "SANKOU!"
+  },
+  {
+   "id": "brilliantdesign",
+   "name": "Brilliant Design"
+  },
+  {
+   "id": "s5-style",
+   "name": "S5-Style"
+  },
+  {
+   "id": "muuuuu",
+   "name": "MUUUUU.ORG"
+  },
+  {
+   "id": "901-design",
+   "name": "Design Decode. 901"
+  },
+  {
+   "id": "prtimes",
+   "name": "PR TIMES"
+  }
+ ],
+ "sites": [
+  {
+   "id": "91cb75326e8a",
+   "url": "https://mannadesign.net/",
+   "domain": "mannadesign.net",
+   "title": "Manna | Branding & Web Design Agency, Donegal, Ireland",
+   "ogImage": "https://mannadesign.net/wp-content/uploads/2026/10/manna-share-2026.webp",
+   "sources": [
+    "minimal-gallery"
+   ],
+   "manual": false,
+   "date": "2026-12-09",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 96,
+   "breakdown": {
+    "axe": 100,
+    "contrast": 100,
+    "keyboard": 84,
+    "structure": 100
+   },
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 1
+  },
+  {
+   "id": "aab09bc1842d",
+   "url": "https://www.ohtake.ac.jp/bbs/",
+   "domain": "ohtake.ac.jp",
+   "title": "在校生に質問できる「はてなポスト」 | 大竹高等専修学校 | 東京で高校から調理師・美容師を目指す",
+   "ogImage": "https://www.ohtake.ac.jp/wp/wp-content/uploads/2024/02/ogimage-1024x538.png",
+   "sources": [
+    "io3000"
+   ],
+   "manual": false,
+   "date": "2026-12-09",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 83,
+   "breakdown": {
+    "axe": 100,
+    "contrast": 72,
+    "keyboard": 58,
+    "structure": 100
+   },
+   "axeSevere": 0,
+   "bad": 3,
+   "warn": 1
+  },
+  {
+   "id": "73303d3055be",
+   "url": "https://asaginyo.com/",
+   "domain": "asaginyo.com",
+   "title": "あさぎーにょ オフィシャルサイト",
+   "ogImage": "https://asaginyo.com/assets/img/meta/og.jpg?v=202611301128",
+   "sources": [
+    "webdesigngarden",
+    "s5-style",
+    "muuuuu"
+   ],
+   "manual": false,
+   "date": "2026-12-09",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 82,
+   "breakdown": {
+    "axe": 80,
+    "contrast": 80,
+    "keyboard": 70,
+    "structure": 100
+   },
+   "axeSevere": 1,
+   "bad": 2,
+   "warn": 2
+  },
+  {
+   "id": "6915d76de4a8",
+   "url": "https://aitormurillo.com/",
+   "domain": "aitormurillo.com",
+   "title": "Aitor Murillo – Front-end developer in Barcelona",
+   "ogImage": "https://cdn.sanity.io/images/akyj99kb/production/11d7daa0037ce2e17a2d678653f14789575cf73c-1512x982.webp?rect=0,94,1512,794&w=1200&h=630&fm=jpg&q=85&fit=crop",
+   "sources": [
+    "minimal-gallery"
+   ],
+   "manual": false,
+   "date": "2026-12-09",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 81,
+   "breakdown": {
+    "axe": 75,
+    "contrast": 88,
+    "keyboard": 67,
+    "structure": 100
+   },
+   "axeSevere": 1,
+   "bad": 1,
+   "warn": 5
+  },
+  {
+   "id": "a67f2b6009ae",
+   "url": "https://fucura.com/",
+   "domain": "fucura.com",
+   "title": "FUCURA | つづく縁起の、かたち。",
+   "ogImage": "https://fucura.com/img/ogp.png",
+   "sources": [
+    "1guu",
+    "sankoudesign"
+   ],
+   "manual": false,
+   "date": "2026-12-09",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 81,
+   "breakdown": {
+    "axe": 85,
+    "contrast": 93,
+    "keyboard": 59,
+    "structure": 85
+   },
+   "axeSevere": 1,
+   "bad": 2,
+   "warn": 5
+  },
+  {
+   "id": "46746254e9fe",
+   "url": "https://career.82group.jp/",
+   "domain": "career.82group.jp",
+   "title": "八十二キャリアリンク | 長野県のハイクラス人材紹介・転職支援・採用支援",
+   "ogImage": "https://career.82group.jp/cms/wp-content/themes/careerlink/assets/img/common/OGP.jpg",
+   "sources": [
+    "io3000"
+   ],
+   "manual": false,
+   "date": "2026-12-09",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 80,
+   "breakdown": {
+    "axe": 77,
+    "contrast": 76,
+    "keyboard": 70,
+    "structure": 100
+   },
+   "axeSevere": 1,
+   "bad": 2,
+   "warn": 3
+  },
+  {
+   "id": "47d83aad82ef",
+   "url": "https://corekara.co.jp/scratch/20261208_conference/",
+   "domain": "corekara.co.jp",
+   "title": "E-1グランプリ2026｜ECで一番成果があった施策選手権",
+   "ogImage": "https://corekara.co.jp/scratch/20261208_conference/images/ogp.jpg",
+   "sources": [
+    "s5-style"
+   ],
+   "manual": false,
+   "date": "2026-12-09",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 78,
+   "breakdown": {
+    "axe": 72,
+    "contrast": 76,
+    "keyboard": 70,
+    "structure": 100
+   },
+   "axeSevere": 1,
+   "bad": 3,
+   "warn": 2
+  },
+  {
+   "id": "476ed3050412",
+   "url": "https://www.inaba-box.jp/",
+   "domain": "inaba-box.jp",
+   "title": "トランクルーム・レンタル倉庫ならイナバボックス",
+   "ogImage": "https://www.inaba-box.jp/ogp.jpg",
+   "sources": [
+    "io3000"
+   ],
+   "manual": false,
+   "date": "2026-12-09",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 76,
+   "breakdown": {
+    "axe": 81,
+    "contrast": 50,
+    "keyboard": 78,
+    "structure": 100
+   },
+   "axeSevere": 1,
+   "bad": 1,
+   "warn": 3
+  },
+  {
+   "id": "5fea297c6b61",
+   "url": "https://www.finalfinal.pro/",
+   "domain": "finalfinal.pro",
+   "title": "Music Collaboration & File Sharing Platform | FinalFinal",
+   "ogImage": "https://www.finalfinal.pro/og-image.png",
+   "sources": [
+    "muuuuu"
+   ],
+   "manual": false,
+   "date": "2026-12-09",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 76,
+   "breakdown": {
+    "axe": 60,
+    "contrast": 98,
+    "keyboard": 55,
+    "structure": 100
+   },
+   "axeSevere": 2,
+   "bad": 3,
+   "warn": 6
+  },
+  {
+   "id": "21ad895e37cc",
+   "url": "https://newtown.tokyo/",
+   "domain": "newtown.tokyo",
+   "title": "NEWTOWN｜Webデザイン・グラフィックデザイン",
+   "ogImage": "https://storage.googleapis.com/production-os-assets/assets/00f3bdd5-2104-49e3-840d-a31732140580",
+   "sources": [
+    "io3000"
+   ],
+   "manual": false,
+   "date": "2026-12-09",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 75,
+   "breakdown": {
+    "axe": 53,
+    "contrast": 91,
+    "keyboard": 78,
+    "structure": 85
+   },
+   "axeSevere": 2,
+   "bad": 2,
+   "warn": 4
+  },
+  {
+   "id": "5c94bd704a18",
+   "url": "https://pdgorille.com/",
+   "domain": "pdgorille.com",
+   "title": "エッセンシャルウェディング | pensée de gorille",
+   "ogImage": "https://pdgorille.com/assets/config/ogp.jpg",
+   "sources": [
+    "sankoudesign"
+   ],
+   "manual": false,
+   "date": "2026-12-09",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 72,
+   "breakdown": {
+    "axe": 73,
+    "contrast": 80,
+    "keyboard": 54,
+    "structure": 85
+   },
+   "axeSevere": 1,
+   "bad": 3,
+   "warn": 7
+  },
+  {
+   "id": "f77370a3f544",
+   "url": "https://www.sa-nu.com/owners/",
+   "domain": "sa-nu.com",
+   "title": "SANU 2nd Home Owners｜感性を育む、新しい所有のかたち",
+   "ogImage": "https://www.sa-nu.com/owners/assets/img/common/meta/ogp.jpg",
+   "sources": [
+    "brilliantdesign"
+   ],
+   "manual": false,
+   "date": "2026-12-09",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 72,
+   "breakdown": {
+    "axe": 56,
+    "contrast": 98,
+    "keyboard": 57,
+    "structure": 81
+   },
+   "axeSevere": 2,
+   "bad": 3,
+   "warn": 9
+  },
+  {
+   "id": "733e3ba9c431",
+   "url": "https://www.east-daily.jp/",
+   "domain": "east-daily.jp",
+   "title": "広告・集客の悩みを解決｜イースト・デイリー",
+   "ogImage": "https://www.east-daily.jp/wp-content/themes/BONE/common/img/ogp.jpg",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-09",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 71,
+   "breakdown": {
+    "axe": 38,
+    "contrast": 86,
+    "keyboard": 78,
+    "structure": 95
+   },
+   "axeSevere": 3,
+   "bad": 3,
+   "warn": 5
+  },
+  {
+   "id": "d80858f35873",
+   "url": "https://non-standardworld.github.io/stone_engine_js/",
+   "domain": "non-standardworld.github.io",
+   "title": "stone-engine.js — ブラウザのための日本語組版エンジン",
+   "ogImage": "",
+   "sources": [
+    "good-web-design"
+   ],
+   "manual": false,
+   "date": "2026-12-09",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 71,
+   "breakdown": {
+    "axe": 49,
+    "contrast": 91,
+    "keyboard": 68,
+    "structure": 85
+   },
+   "axeSevere": 3,
+   "bad": 6,
+   "warn": 2
+  },
+  {
+   "id": "0fcc645c807b",
+   "url": "https://withmidwife.jp/",
+   "domain": "withmidwife.jp",
+   "title": "株式会社With Midwife - 助産師があなたの世界を明るくする。",
+   "ogImage": "https://withmidwife.jp/2022wp/wp-content/uploads/2022/12/ogp.jpg",
+   "sources": [
+    "1guu"
+   ],
+   "manual": false,
+   "date": "2026-12-09",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 69,
+   "breakdown": {
+    "axe": 38,
+    "contrast": 99,
+    "keyboard": 63,
+    "structure": 85
+   },
+   "axeSevere": 2,
+   "bad": 2,
+   "warn": 9
+  },
+  {
+   "id": "b1bb9a5e40eb",
+   "url": "https://atami-sanga.jp/",
+   "domain": "atami-sanga.jp",
+   "title": "山龢（さんが）【公式】",
+   "ogImage": "https://storage.googleapis.com/production-os-assets/assets/1522a449-b7fb-457b-b556-f7e8841ef6ec",
+   "sources": [
+    "brilliantdesign",
+    "s5-style",
+    "muuuuu"
+   ],
+   "manual": false,
+   "date": "2026-12-09",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 69,
+   "breakdown": {
+    "axe": 53,
+    "contrast": 79,
+    "keyboard": 75,
+    "structure": 75
+   },
+   "axeSevere": 2,
+   "bad": 3,
+   "warn": 5
+  },
+  {
+   "id": "abc49b6d2583",
+   "url": "https://madeinevolve.com/",
+   "domain": "madeinevolve.com",
+   "title": "eCommerce Innovation Agency · Shopify Plus | Made in Evolve",
+   "ogImage": "https://cdn.madeinevolve.com/v2/assets/media/case-autry.webp",
+   "sources": [
+    "muuuuu"
+   ],
+   "manual": false,
+   "date": "2026-12-09",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 68,
+   "breakdown": {
+    "axe": 46,
+    "contrast": 87,
+    "keyboard": 69,
+    "structure": 75
+   },
+   "axeSevere": 2,
+   "bad": 3,
+   "warn": 7
+  },
+  {
+   "id": "bc0da3305475",
+   "url": "https://www.hyperion.co.jp/",
+   "domain": "hyperion.co.jp",
+   "title": "株式会社ハイペリオン｜変幻自在の裏方集団",
+   "ogImage": "https://www.hyperion.co.jp/assets/img/og/og-img.jpg",
+   "sources": [
+    "webdesigngarden",
+    "s5-style"
+   ],
+   "manual": false,
+   "date": "2026-12-09",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 67,
+   "breakdown": {
+    "axe": 45,
+    "contrast": 77,
+    "keyboard": 67,
+    "structure": 85
+   },
+   "axeSevere": 3,
+   "bad": 4,
+   "warn": 4
+  },
+  {
+   "id": "9fd196ec2e84",
+   "url": "https://ysmgroup-inc.com/",
+   "domain": "ysmgroup-inc.com",
+   "title": "トキメキと感動、幸せの1ピースを。 | YSM Group",
+   "ogImage": "https://www.ysmgroup-inc.com/_wp/wp-content/uploads/2026/09/OGP.png",
+   "sources": [
+    "webdesigngarden"
+   ],
+   "manual": false,
+   "date": "2026-12-09",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 64,
+   "breakdown": {
+    "axe": 52,
+    "contrast": 50,
+    "keyboard": 62,
+    "structure": 100
+   },
+   "axeSevere": 2,
+   "bad": 3,
+   "warn": 5
+  },
+  {
+   "id": "e0c394e7988a",
+   "url": "https://www.arax.co.jp/uuuu/",
+   "domain": "arax.co.jp",
+   "title": "香りを自ユ―――に楽しむフレグランスブランド『UUUU（ユー）』｜ 株式会社アラクス",
+   "ogImage": "https://www.arax.co.jp/uuuu/images/common/ogp.jpg",
+   "sources": [
+    "sankoudesign"
+   ],
+   "manual": false,
+   "date": "2026-12-09",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 64,
+   "breakdown": {
+    "axe": 46,
+    "contrast": 89,
+    "keyboard": 54,
+    "structure": 73
+   },
+   "axeSevere": 2,
+   "bad": 5,
+   "warn": 6
+  },
+  {
+   "id": "077b5f9658d6",
+   "url": "https://cornrevolution.resn.global/",
+   "domain": "cornrevolution.resn.global",
+   "title": "Pioneer – Corn. Revolutionized.",
+   "ogImage": "https://d1hl9u9k5hiqxp.cloudfront.net/fb.jpg",
+   "sources": [
+    "1guu"
+   ],
+   "manual": false,
+   "date": "2026-12-09",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 63,
+   "breakdown": {
+    "axe": 69,
+    "contrast": 50,
+    "keyboard": 78,
+    "structure": 49
+   },
+   "axeSevere": 1,
+   "bad": 3,
+   "warn": 7
+  },
+  {
+   "id": "2ae1f3526a10",
+   "url": "https://www.lovably.com/",
+   "domain": "lovably.com",
+   "title": "Lovably: Brand Strategy & Design, New York",
+   "ogImage": "https://cdn.prod.website-files.com/67742d9da4c6f5e5f3fb829d/6899361eabfa9b08137c088b_59eab3413f806a4e996139c6b677145c_opengraph.jpg",
+   "sources": [
+    "minimal-gallery"
+   ],
+   "manual": false,
+   "date": "2026-12-09",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 63,
+   "breakdown": {
+    "axe": 44,
+    "contrast": 43,
+    "keyboard": 78,
+    "structure": 100
+   },
+   "axeSevere": 3,
+   "bad": 4,
+   "warn": 1
+  },
+  {
+   "id": "9c6cdb2587ac",
+   "url": "https://leslie.world/",
+   "domain": "leslie.world",
+   "title": "LESLIE.WORLD",
+   "ogImage": "",
+   "sources": [
+    "minimal-gallery"
+   ],
+   "manual": false,
+   "date": "2026-12-09",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 63,
+   "breakdown": {
+    "axe": 52,
+    "contrast": 50,
+    "keyboard": 72,
+    "structure": 83
+   },
+   "axeSevere": 1,
+   "bad": 2,
+   "warn": 6
+  },
+  {
+   "id": "c5d9ca77bea5",
+   "url": "https://oddk.in/",
+   "domain": "oddk.in",
+   "title": "Oddkin | Food Shop & Delivery in Berlin Prenzlauer Berg",
+   "ogImage": "https://oddk.in/cdn/shop/files/tike.png?v=1742504480",
+   "sources": [
+    "1guu"
+   ],
+   "manual": false,
+   "date": "2026-12-09",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 63,
+   "breakdown": {
+    "axe": 6,
+    "contrast": 96,
+    "keyboard": 78,
+    "structure": 90
+   },
+   "axeSevere": 5,
+   "bad": 7,
+   "warn": 2
+  },
+  {
+   "id": "18fa59e41504",
+   "url": "https://www.ntds.co.jp/recruit/",
+   "domain": "ntds.co.jp",
+   "title": "採用 | 日本鉄道電気設計株式会社",
+   "ogImage": "http://www.ntds.co.jp/recruit/wp-content/uploads/2023/10/ogp.png",
+   "sources": [
+    "901-design"
+   ],
+   "manual": false,
+   "date": "2026-12-09",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 62,
+   "breakdown": {
+    "axe": 9,
+    "contrast": 89,
+    "keyboard": 75,
+    "structure": 93
+   },
+   "axeSevere": 3,
+   "bad": 4,
+   "warn": 8
+  },
+  {
+   "id": "78394c32d298",
+   "url": "https://apekon.com/",
+   "domain": "apekon.com",
+   "title": "Apekon | Digital Product Strategy & Engineering",
+   "ogImage": "https://apekon.com/icons/og-image.png",
+   "sources": [
+    "muuuuu"
+   ],
+   "manual": false,
+   "date": "2026-12-09",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 62,
+   "breakdown": {
+    "axe": 50,
+    "contrast": 32,
+    "keyboard": 76,
+    "structure": 100
+   },
+   "axeSevere": 2,
+   "bad": 4,
+   "warn": 4
+  },
+  {
+   "id": "369b017a635e",
+   "url": "https://vs-goods.store/",
+   "domain": "vs-goods.store",
+   "title": "VS/Goods - Plug-and-play mockups created by hot designers for real creators",
+   "ogImage": "https://vs-goods.store/app/themes/vs-assets/assets/img/share.jpg",
+   "sources": [
+    "brilliantdesign"
+   ],
+   "manual": false,
+   "date": "2026-12-09",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 61,
+   "breakdown": {
+    "axe": 62,
+    "contrast": 63,
+    "keyboard": 37,
+    "structure": 85
+   },
+   "axeSevere": 1,
+   "bad": 3,
+   "warn": 6
+  },
+  {
+   "id": "030b9ef7e1d5",
+   "url": "https://cansho.com/",
+   "domain": "cansho.com",
+   "title": "CANSHO",
+   "ogImage": "https://cansho.com/ogp.jpg",
+   "sources": [
+    "good-web-design",
+    "sankoudesign"
+   ],
+   "manual": false,
+   "date": "2026-12-09",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 60,
+   "breakdown": {
+    "axe": 77,
+    "contrast": 50,
+    "keyboard": 29,
+    "structure": 85
+   },
+   "axeSevere": 1,
+   "bad": 2,
+   "warn": 7
+  },
+  {
+   "id": "08c4a4102fd3",
+   "url": "https://giftee-biz-10th.com/",
+   "domain": "giftee-biz-10th.com",
+   "title": "「関係性」の引力と効力を考え続ける｜giftee for Business 10周年",
+   "ogImage": "https://storage.googleapis.com/production-os-assets/assets/c7a35617-4d3f-4677-9db2-f6ea32d0f1f3",
+   "sources": [
+    "muuuuu"
+   ],
+   "manual": false,
+   "date": "2026-12-09",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 59,
+   "breakdown": {
+    "axe": 37,
+    "contrast": 83,
+    "keyboard": 55,
+    "structure": 68
+   },
+   "axeSevere": 2,
+   "bad": 6,
+   "warn": 6
+  },
+  {
+   "id": "68c7c567b1c7",
+   "url": "https://brulo.jp/",
+   "domain": "brulo.jp",
+   "title": "BRULO(ブルーロ) - 0.5%の本格派 - 上質なノンアル体験をどんなシーンでも",
+   "ogImage": "https://framerusercontent.com/images/nnEMGPYBvVYSOmiymlqKfhLFOnM.png",
+   "sources": [
+    "io3000"
+   ],
+   "manual": false,
+   "date": "2026-12-09",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 59,
+   "breakdown": {
+    "axe": 0,
+    "contrast": 87,
+    "keyboard": 78,
+    "structure": 90
+   },
+   "axeSevere": 5,
+   "bad": 5,
+   "warn": 6
+  },
+  {
+   "id": "d7c19b3adb5a",
+   "url": "https://record.monakadesign.com/",
+   "domain": "record.monakadesign.com",
+   "title": "monaka design. — Web & Brand Design Studio",
+   "ogImage": "https://framerusercontent.com/assets/jZkagUS9xZZGc6Bvn2NZKMWTvYE.png",
+   "sources": [
+    "webdesigngarden",
+    "s5-style"
+   ],
+   "manual": false,
+   "date": "2026-12-09",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 59,
+   "breakdown": {
+    "axe": 45,
+    "contrast": 50,
+    "keyboard": 73,
+    "structure": 75
+   },
+   "axeSevere": 2,
+   "bad": 3,
+   "warn": 6
+  },
+  {
+   "id": "89a82d703df3",
+   "url": "https://butai.link/",
+   "domain": "butai.link",
+   "title": "株式会社BUTAI",
+   "ogImage": "https://butai.link/dev/wp-content/uploads/2026/11/ogp-butai.png",
+   "sources": [
+    "s5-style"
+   ],
+   "manual": false,
+   "date": "2026-12-09",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 58,
+   "breakdown": {
+    "axe": 89,
+    "contrast": 50,
+    "keyboard": 20,
+    "structure": 70
+   },
+   "axeSevere": 0,
+   "bad": 3,
+   "warn": 6
+  },
+  {
+   "id": "4c1fdfbff245",
+   "url": "https://motionsickness.company/",
+   "domain": "motionsickness.company",
+   "title": "Award-winning Creative Agency in NZ | Motion Sickness",
+   "ogImage": "https://images.prismic.io/motionsickness/aZ9zA8FoBIGEg0j0_ImageOpenGraph.png?auto=format,compress",
+   "sources": [
+    "good-web-design"
+   ],
+   "manual": false,
+   "date": "2026-12-09",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 53,
+   "breakdown": {
+    "axe": 0,
+    "contrast": 100,
+    "keyboard": 52,
+    "structure": 75
+   },
+   "axeSevere": 4,
+   "bad": 7,
+   "warn": 6
+  },
+  {
+   "id": "e3562200487f",
+   "url": "https://www.globalwine.co.jp/muni/",
+   "domain": "globalwine.co.jp",
+   "title": "暮らしを彩るワインセラーmuni",
+   "ogImage": "https://www.globalwine.co.jp/muni/img/common/ogp.jpg",
+   "sources": [
+    "1guu"
+   ],
+   "manual": false,
+   "date": "2026-12-09",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 50,
+   "breakdown": {
+    "axe": 24,
+    "contrast": 50,
+    "keyboard": 54,
+    "structure": 85
+   },
+   "axeSevere": 3,
+   "bad": 5,
+   "warn": 7
+  },
+  {
+   "id": "97475ef46568",
+   "url": "https://burbia.studio/",
+   "domain": "burbia.studio",
+   "title": "Burbia",
+   "ogImage": "",
+   "sources": [
+    "minimal-gallery"
+   ],
+   "manual": false,
+   "date": "2026-12-09",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 48,
+   "breakdown": {
+    "axe": 52,
+    "contrast": 33,
+    "keyboard": 36,
+    "structure": 75
+   },
+   "axeSevere": 1,
+   "bad": 3,
+   "warn": 8
+  },
+  {
+   "id": "65c60e1280d9",
+   "url": "https://www.ntt-west.co.jp/newgrad/",
+   "domain": "ntt-west.co.jp",
+   "title": "NTT西日本 新卒採用WEBサイト",
+   "ogImage": "https://www.ntt-west.co.jp/newgrad/assets/images/common/ogp.png",
+   "sources": [
+    "webdesigngarden",
+    "s5-style"
+   ],
+   "manual": false,
+   "date": "2026-12-09",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 46,
+   "breakdown": {
+    "axe": 0,
+    "contrast": 80,
+    "keyboard": 53,
+    "structure": 65
+   },
+   "axeSevere": 5,
+   "bad": 9,
+   "warn": 5
+  },
+  {
+   "id": "d9a1555c6bbd",
+   "url": "https://www.easyseller.it/",
+   "domain": "easyseller.it",
+   "title": "EASYSELLER | Sales Digital Agency",
+   "ogImage": "https://www.easyseller.it/wp-content/themes/easyseller_ego55/img/anteprima-social.png",
+   "sources": [
+    "brilliantdesign"
+   ],
+   "manual": false,
+   "date": "2026-12-09",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 34,
+   "breakdown": {
+    "axe": 0,
+    "contrast": 50,
+    "keyboard": 24,
+    "structure": 75
+   },
+   "axeSevere": 5,
+   "bad": 9,
+   "warn": 6
+  },
+  {
+   "id": "18673581f9df",
+   "url": "https://www.sanko-group.info/",
+   "domain": "sanko-group.info",
+   "title": "三幸学園 採用サイト",
+   "ogImage": "https://www.sanko-group.info/wp-content/uploads/2026/09/ogp.webp",
+   "sources": [
+    "sankoudesign",
+    "s5-style",
+    "muuuuu",
+    "901-design"
+   ],
+   "manual": false,
+   "date": "2026-12-09",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 30,
+   "breakdown": {
+    "axe": 0,
+    "contrast": 45,
+    "keyboard": 18,
+    "structure": 70
+   },
+   "axeSevere": 4,
+   "bad": 8,
+   "warn": 6
+  },
+  {
+   "id": "3e001e426a84",
+   "url": "https://serotoninn.com/",
+   "domain": "serotoninn.com",
+   "title": "",
+   "ogImage": "",
+   "sources": [
+    "good-web-design"
+   ],
+   "manual": false,
+   "date": "2026-12-09",
+   "discoveredAt": "2026-12-09",
+   "ok": false,
+   "error": "HTTP 429",
+   "score": null,
+   "breakdown": null,
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 0
+  },
+  {
+   "id": "b3c0054a77a8",
+   "url": "https://tympanus.net/Demos/TextCharacterAnimations/",
+   "domain": "tympanus.net",
+   "title": "",
+   "ogImage": "",
+   "sources": [
+    "good-web-design"
+   ],
+   "manual": false,
+   "date": "2026-12-09",
+   "discoveredAt": "2026-12-09",
+   "ok": false,
+   "error": "HTTP 403",
+   "score": null,
+   "breakdown": null,
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 0
+  }
+ ]
+}

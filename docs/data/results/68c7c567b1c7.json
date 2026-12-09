@@ -1,0 +1,644 @@
+{
+ "id": "68c7c567b1c7",
+ "url": "https://brulo.jp/",
+ "domain": "brulo.jp",
+ "sources": [
+  "io3000"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-09",
+ "date": "2026-12-09",
+ "auditedAt": "2026-12-09T09:41:23.010Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://brulo.jp/",
+ "static": {
+  "title": "BRULO(ブルーロ) - 0.5%の本格派 - 上質なノンアル体験をどんなシーンでも",
+  "lang": "ja-JP",
+  "h1Count": 1,
+  "h1Text": [
+   "0.5%の本格派。"
+  ],
+  "hasMain": false,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 49,
+  "imgNoAlt": 0,
+  "ogImage": "https://framerusercontent.com/images/nnEMGPYBvVYSOmiymlqKfhLFOnM.png",
+  "description": "BRULO(ブルーロ) はベルギー産の低アルのクラフトビールです。2026年から0.5%ABVとなり、味わいとパッケージも刷新されました。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 11,
+   "samples": [
+    {
+     "target": ".framer-styles-preset-3mtpa1",
+     "html": "<p class=\"framer-text framer-styles-preset-3mtpa1\" data-styles-preset=\"wNk7rWhLY\" dir=\"auto\" style=\"--framer-text-color:var(--token-1a223723-47c8-4db7-bdd7-9d77"
+    },
+    {
+     "target": ".framer-wlyhx9[data-framer-name=\"アイテム\"]:nth-child(1) > .hidden-t4710u.hidden-dz3gpf.ssr-variant > .framer-xhk0pd-container > .hidden-4h9t9z.ssr-variant > .framer-D7yv7.framer-vszmR.framer-mNJe3 > .framer-q3u3rg[data-framer-name=\"text-area\"][data-border=\"true\"] > .framer-1seauvq > .framer-cwg00y[data-framer-name=\"text\"][data-framer-component-type=\"RichTextContainer\"] > .framer-styles-preset-hltsn8[data-styles-preset=\"rZzkwdMcO\"][dir=\"auto\"]",
+     "html": "<p class=\"framer-text framer-styles-preset-hltsn8\" data-styles-preset=\"rZzkwdMcO\" dir=\"auto\" style=\"--framer-text-color:var(--extracted-r6o4lv, var(--token-0946"
+    },
+    {
+     "target": ".framer-wlyhx9[data-framer-name=\"アイテム\"]:nth-child(2) > .hidden-t4710u.hidden-dz3gpf.ssr-variant > .framer-xhk0pd-container > .hidden-4h9t9z.ssr-variant > .framer-D7yv7.framer-vszmR.framer-mNJe3 > .framer-q3u3rg[data-framer-name=\"text-area\"][data-border=\"true\"] > .framer-1seauvq > .framer-cwg00y[data-framer-name=\"text\"][data-framer-component-type=\"RichTextContainer\"] > .framer-styles-preset-hltsn8[data-styles-preset=\"rZzkwdMcO\"][dir=\"auto\"]",
+     "html": "<p class=\"framer-text framer-styles-preset-hltsn8\" data-styles-preset=\"rZzkwdMcO\" dir=\"auto\" style=\"--framer-text-color:var(--extracted-r6o4lv, var(--token-0946"
+    }
+   ]
+  },
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "help": "Document should have one main landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja-JP\" dir=\"ltr\">"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".framer-u8ojot",
+     "html": "<a class=\"framer-u8ojot framer-1kph0wb\" data-framer-name=\"logo\" href=\"./\" data-framer-page-link-current=\"true\" style=\"opacity: 1;\">"
+    }
+   ]
+  },
+  {
+   "id": "list",
+   "impact": "serious",
+   "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag131"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".framer-1o4if0h > ul",
+     "html": "<ul style=\"display:flex;position:relative;list-style-type:none;padding:0;margin:0;justify-content:flex-start;flex-direction:row;gap:0px;opacity:0;align-items:ce"
+    }
+   ]
+  },
+  {
+   "id": "listitem",
+   "impact": "serious",
+   "help": "<li> elements must be contained in a <ul> or <ol>",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/listitem?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag131"
+   ],
+   "count": 7,
+   "samples": [
+    {
+     "target": "li[aria-posinset=\"1\"][data-item-index=\"0\"][aria-setsize=\"7\"]",
+     "html": "<li class=\"ticker-item\" aria-hidden=\"false\" aria-posinset=\"1\" aria-setsize=\"7\" data-item-index=\"0\" style=\"flex-grow:0;flex-shrink:0;position:relative;height:fit"
+    },
+    {
+     "target": "li[aria-posinset=\"2\"][data-item-index=\"1\"][aria-setsize=\"7\"]",
+     "html": "<li class=\"ticker-item\" aria-hidden=\"false\" aria-posinset=\"2\" aria-setsize=\"7\" data-item-index=\"1\" style=\"flex-grow:0;flex-shrink:0;position:relative;height:fit"
+    },
+    {
+     "target": "li[aria-posinset=\"3\"][data-item-index=\"2\"][aria-setsize=\"7\"]",
+     "html": "<li class=\"ticker-item\" aria-hidden=\"false\" aria-posinset=\"3\" aria-setsize=\"7\" data-item-index=\"2\" style=\"flex-grow:0;flex-shrink:0;position:relative;height:fit"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 15,
+   "samples": [
+    {
+     "target": ".framer-1mcof6s",
+     "html": "<div class=\"framer-1mcof6s\" data-framer-name=\"FV\">"
+    },
+    {
+     "target": ".framer-ynl5ss-container > .hidden-dz3gpf.ssr-variant > .framer-RNsyv.framer-2hzm4i.framer-v-2hzm4i > .framer-1k9hihw > ul > li[aria-posinset=\"1\"][data-item-index=\"0\"][aria-setsize=\"3\"]",
+     "html": "<li class=\"ticker-item\" aria-hidden=\"false\" aria-posinset=\"1\" aria-setsize=\"3\" data-item-index=\"0\" style=\"flex-grow: 0; flex-shrink: 0; position: relative; heig"
+    },
+    {
+     "target": ".framer-ynl5ss-container > .hidden-dz3gpf.ssr-variant > .framer-RNsyv.framer-2hzm4i.framer-v-2hzm4i > .framer-1k9hihw > ul > li[aria-posinset=\"2\"][data-item-index=\"1\"][aria-setsize=\"3\"]",
+     "html": "<li class=\"ticker-item\" aria-hidden=\"false\" aria-posinset=\"2\" aria-setsize=\"3\" data-item-index=\"1\" style=\"flex-grow: 0; flex-shrink: 0; position: relative; heig"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".framer-1odmact",
+     "html": "<span class=\"framer-1odmact framer-lux5qc\" data-framer-name=\"text\" href=\"./releases/202603-new-brulo\" target=\"_blank\" data-nested-link=\"true\" role=\"link\" tabind"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 39,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 85,
+  "passAA": 74,
+  "passAAA": 67,
+  "min": 3.65,
+  "fails": [
+   {
+    "text": "2026年よりBRULOはリニューアルし、アルコール分は0.5%へ。味わいとパッ",
+    "ratio": 3.65,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(0,14,32)"
+   },
+   {
+    "text": "BRULOの人気フレーバー6種の詰め合わせ。お試しにも最適",
+    "ratio": 3.98,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "一番人気のフラッグシップビール 。風味、苦味、飲みやすさの完璧なバランス",
+    "ratio": 3.98,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "7種の穀物と7種のホップの組み合わせ。フルボディの本格的IPA",
+    "ratio": 3.98,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "ジューシーなホップのフレーバーとアロマで、南国気分も味わえるトロピカルIPA",
+    "ratio": 3.98,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "バニラビーンズがまろやかで上品な余韻。一日中楽しめる贅沢なNEIPA。",
+    "ratio": 3.98,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "5種類のフルーツを使った爽やかなゴーゼ。普段ビールを飲まない方からも大人気。",
+    "ratio": 3.98,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "軽い苦味が飲みやすいラガービール。鮮やかな黄金色でふんわりとした白い泡立ち。",
+    "ratio": 3.98,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "ダークでホッピーな黒ビール。チョコレートやコーヒーの風味としっかりした苦味。",
+    "ratio": 3.98,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "BRULO の人気IPA4種をお得な価格で。",
+    "ratio": 3.98,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "母の日、父の日、お中元、お歳暮など特別な贈答・プレゼント用に最適",
+    "ratio": 3.98,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 11,
+   "samples": [
+    {
+     "target": ".framer-4vzqk3 > .framer-styles-preset-14rw7l3[data-styles-preset=\"kQvcks1yJ\"][dir=\"auto\"]",
+     "html": "<p class=\"framer-text framer-styles-preset-14rw7l3\" data-styles-preset=\"kQvcks1yJ\" dir=\"auto\" style=\"--framer-text-color: var(--token-1a223723-47c8-4db7-bdd7-9d"
+    },
+    {
+     "target": ".framer-wlyhx9[data-framer-name=\"アイテム\"]:nth-child(1) > .framer-xhk0pd-container > .framer-D7yv7.framer-vszmR.framer-mNJe3 > .framer-q3u3rg[data-framer-name=\"text-area\"][data-border=\"true\"] > .framer-1seauvq > .framer-cwg00y[data-framer-name=\"text\"][data-framer-component-type=\"RichTextContainer\"] > .framer-styles-preset-14rw7l3[data-styles-preset=\"kQvcks1yJ\"][dir=\"auto\"]",
+     "html": "<p class=\"framer-text framer-styles-preset-14rw7l3\" data-styles-preset=\"kQvcks1yJ\" dir=\"auto\" style=\"--framer-text-color: var(--extracted-r6o4lv, var(--token-09"
+    },
+    {
+     "target": ".framer-wlyhx9[data-framer-name=\"アイテム\"]:nth-child(2) > .framer-xhk0pd-container > .framer-D7yv7.framer-vszmR.framer-mNJe3 > .framer-q3u3rg[data-framer-name=\"text-area\"][data-border=\"true\"] > .framer-1seauvq > .framer-cwg00y[data-framer-name=\"text\"][data-framer-component-type=\"RichTextContainer\"] > .framer-styles-preset-14rw7l3[data-styles-preset=\"kQvcks1yJ\"][dir=\"auto\"]",
+     "html": "<p class=\"framer-text framer-styles-preset-14rw7l3\" data-styles-preset=\"kQvcks1yJ\" dir=\"auto\" style=\"--framer-text-color: var(--extracted-r6o4lv, var(--token-09"
+    }
+   ]
+  },
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "help": "Document should have one main landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja-JP\" dir=\"ltr\">"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".framer-u8ojot",
+     "html": "<a class=\"framer-u8ojot framer-1kph0wb\" data-framer-name=\"logo\" href=\"./\" data-framer-page-link-current=\"true\" style=\"opacity: 1;\">"
+    }
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja-JP\" dir=\"ltr\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 13,
+   "samples": [
+    {
+     "target": ".framer-1mcof6s",
+     "html": "<div class=\"framer-1mcof6s\" data-framer-name=\"FV\">"
+    },
+    {
+     "target": ".framer-ynl5ss-container",
+     "html": "<div class=\"framer-ynl5ss-container\">"
+    },
+    {
+     "target": ".framer-vi740e",
+     "html": "<div class=\"framer-vi740e\" data-framer-name=\"ご自宅でも、お店でも\" data-framer-component-type=\"RichTextContainer\" style=\"transform: none;\">"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".framer-1q4ln82",
+     "html": "<span class=\"framer-1q4ln82 framer-lux5qc\" data-framer-name=\"text\" href=\"./releases/202603-new-brulo\" target=\"_blank\" data-nested-link=\"true\" role=\"link\" tabind"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "durationSec": 31,
+ "score": 59,
+ "breakdown": {
+  "axe": 0,
+  "contrast": 87,
+  "keyboard": 78,
+  "structure": 90
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・11か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Links must have discernible text（link-name・1か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] <ul> and <ol> must only directly contain <li>, <script> or <template> elements（list・1か所・PC）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] <li> elements must be contained in a <ul> or <ol>（listitem・7か所・PC）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] All touch targets must be 24px large, or leave sufficient space（target-size・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Document should have one main landmark（landmark-one-main・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・15か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Page should contain a level-one heading（page-has-heading-one・1か所・スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 11/85 個のテキストがAA未満（例：「2026年よりBRULOはリ」3.65:1、「BRULOの人気フレーバー6」3.98:1、「一番人気のフラッグシップビー」3.98:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "main ランドマークがない"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 39 か所すべてでフォーカスが見える"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 11,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".framer-styles-preset-3mtpa1",
+     "html": "<p class=\"framer-text framer-styles-preset-3mtpa1\" data-styles-preset=\"wNk7rWhLY\" dir=\"auto\" style=\"--framer-text-color:var(--token-1a223723-47c8-4db7-bdd7-9d77"
+    },
+    {
+     "target": ".framer-wlyhx9[data-framer-name=\"アイテム\"]:nth-child(1) > .hidden-t4710u.hidden-dz3gpf.ssr-variant > .framer-xhk0pd-container > .hidden-4h9t9z.ssr-variant > .framer-D7yv7.framer-vszmR.framer-mNJe3 > .framer-q3u3rg[data-framer-name=\"text-area\"][data-border=\"true\"] > .framer-1seauvq > .framer-cwg00y[data-framer-name=\"text\"][data-framer-component-type=\"RichTextContainer\"] > .framer-styles-preset-hltsn8[data-styles-preset=\"rZzkwdMcO\"][dir=\"auto\"]",
+     "html": "<p class=\"framer-text framer-styles-preset-hltsn8\" data-styles-preset=\"rZzkwdMcO\" dir=\"auto\" style=\"--framer-text-color:var(--extracted-r6o4lv, var(--token-0946"
+    },
+    {
+     "target": ".framer-wlyhx9[data-framer-name=\"アイテム\"]:nth-child(2) > .hidden-t4710u.hidden-dz3gpf.ssr-variant > .framer-xhk0pd-container > .hidden-4h9t9z.ssr-variant > .framer-D7yv7.framer-vszmR.framer-mNJe3 > .framer-q3u3rg[data-framer-name=\"text-area\"][data-border=\"true\"] > .framer-1seauvq > .framer-cwg00y[data-framer-name=\"text\"][data-framer-component-type=\"RichTextContainer\"] > .framer-styles-preset-hltsn8[data-styles-preset=\"rZzkwdMcO\"][dir=\"auto\"]",
+     "html": "<p class=\"framer-text framer-styles-preset-hltsn8\" data-styles-preset=\"rZzkwdMcO\" dir=\"auto\" style=\"--framer-text-color:var(--extracted-r6o4lv, var(--token-0946"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".framer-u8ojot",
+     "html": "<a class=\"framer-u8ojot framer-1kph0wb\" data-framer-name=\"logo\" href=\"./\" data-framer-page-link-current=\"true\" style=\"opacity: 1;\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "list",
+   "impact": "serious",
+   "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": ".framer-1o4if0h > ul",
+     "html": "<ul style=\"display:flex;position:relative;list-style-type:none;padding:0;margin:0;justify-content:flex-start;flex-direction:row;gap:0px;opacity:0;align-items:ce"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag131"
+   ]
+  },
+  {
+   "id": "listitem",
+   "impact": "serious",
+   "help": "<li> elements must be contained in a <ul> or <ol>",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/listitem?application=axeAPI",
+   "count": 7,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": "li[aria-posinset=\"1\"][data-item-index=\"0\"][aria-setsize=\"7\"]",
+     "html": "<li class=\"ticker-item\" aria-hidden=\"false\" aria-posinset=\"1\" aria-setsize=\"7\" data-item-index=\"0\" style=\"flex-grow:0;flex-shrink:0;position:relative;height:fit"
+    },
+    {
+     "target": "li[aria-posinset=\"2\"][data-item-index=\"1\"][aria-setsize=\"7\"]",
+     "html": "<li class=\"ticker-item\" aria-hidden=\"false\" aria-posinset=\"2\" aria-setsize=\"7\" data-item-index=\"1\" style=\"flex-grow:0;flex-shrink:0;position:relative;height:fit"
+    },
+    {
+     "target": "li[aria-posinset=\"3\"][data-item-index=\"2\"][aria-setsize=\"7\"]",
+     "html": "<li class=\"ticker-item\" aria-hidden=\"false\" aria-posinset=\"3\" aria-setsize=\"7\" data-item-index=\"2\" style=\"flex-grow:0;flex-shrink:0;position:relative;height:fit"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag131"
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".framer-1odmact",
+     "html": "<span class=\"framer-1odmact framer-lux5qc\" data-framer-name=\"text\" href=\"./releases/202603-new-brulo\" target=\"_blank\" data-nested-link=\"true\" role=\"link\" tabind"
+    }
+   ],
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ]
+  },
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "help": "Document should have one main landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja-JP\" dir=\"ltr\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 15,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".framer-1mcof6s",
+     "html": "<div class=\"framer-1mcof6s\" data-framer-name=\"FV\">"
+    },
+    {
+     "target": ".framer-ynl5ss-container > .hidden-dz3gpf.ssr-variant > .framer-RNsyv.framer-2hzm4i.framer-v-2hzm4i > .framer-1k9hihw > ul > li[aria-posinset=\"1\"][data-item-index=\"0\"][aria-setsize=\"3\"]",
+     "html": "<li class=\"ticker-item\" aria-hidden=\"false\" aria-posinset=\"1\" aria-setsize=\"3\" data-item-index=\"0\" style=\"flex-grow: 0; flex-shrink: 0; position: relative; heig"
+    },
+    {
+     "target": ".framer-ynl5ss-container > .hidden-dz3gpf.ssr-variant > .framer-RNsyv.framer-2hzm4i.framer-v-2hzm4i > .framer-1k9hihw > ul > li[aria-posinset=\"2\"][data-item-index=\"1\"][aria-setsize=\"3\"]",
+     "html": "<li class=\"ticker-item\" aria-hidden=\"false\" aria-posinset=\"2\" aria-setsize=\"3\" data-item-index=\"1\" style=\"flex-grow: 0; flex-shrink: 0; position: relative; heig"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "count": 1,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja-JP\" dir=\"ltr\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

@@ -1,0 +1,696 @@
+{
+ "id": "65c60e1280d9",
+ "url": "https://www.ntt-west.co.jp/newgrad/",
+ "domain": "ntt-west.co.jp",
+ "sources": [
+  "webdesigngarden",
+  "s5-style"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-09",
+ "date": "2026-12-09",
+ "auditedAt": "2026-12-09T09:43:33.042Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.ntt-west.co.jp/newgrad/",
+ "static": {
+  "title": "NTT西日本 新卒採用WEBサイト",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "驚かせ、未来。"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": true,
+  "imgTotal": 133,
+  "imgNoAlt": 90,
+  "ogImage": "https://www.ntt-west.co.jp/newgrad/assets/images/common/ogp.png",
+  "description": "NTT西日本の新卒採用サイトです。NTT西日本の事業やさまざまなプロジェクトのご紹介をはじめ働く社員へのインタビュー、職種の紹介、採用情報、セミナーやイベント情報などを発信しています。"
+ },
+ "axePC": [
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 4,
+   "samples": [
+    {
+     "target": ".l-header__menu-guide-insta-btn",
+     "html": "<button class=\"l-header__menu-guide-insta-btn\"> <a href=\"https://www.instagram.com/nttwest_recruit/\" target=\"_blank\" rel=\"noopner\" class=\"l-header__menu-guide-i"
+    },
+    {
+     "target": ".l-header__menu-hamburger-btn",
+     "html": "<button class=\"l-header__menu-hamburger-btn\"> <div class=\"l-header__menu-hamburger-btn-inner\"> <span class=\"l-header__menu-hamburger-btn-bar\"></span> <span clas"
+    },
+    {
+     "target": ".c-top-newsItem__icon-wrap",
+     "html": "<button class=\"c-top-newsItem__icon-wrap c-hover js-modal\"> <span class=\"c-top-newsItem__icon c-icon-plus\"></span> </button>"
+    }
+   ]
+  },
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ],
+   "count": 86,
+   "samples": [
+    {
+     "target": "img[data-y=\"2.6\"]",
+     "html": "<img class=\"js-parallax js-parallax--onlySP js-parallax--zeroStart\" src=\"/newgrad/assets/images/top/layerGroup_11.webp\" width=\"1177\" height=\"695\" decoding=\"asyn"
+    },
+    {
+     "target": "img[data-y=\"2.2\"]",
+     "html": "<img class=\"js-parallax js-parallax--onlySP js-parallax--zeroStart\" src=\"/newgrad/assets/images/top/layerGroup_10.webp\" width=\"1177\" height=\"695\" decoding=\"asyn"
+    },
+    {
+     "target": "img[data-y=\"2.0\"]",
+     "html": "<img class=\"js-parallax js-parallax--onlySP js-parallax--zeroStart\" src=\"/newgrad/assets/images/top/layerGroup_09.webp\" width=\"1177\" height=\"695\" decoding=\"asyn"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".l-header__menu-nav",
+     "html": "<nav class=\"l-header__menu-nav\">"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".l-header__menu-guide-insta-link",
+     "html": "<a href=\"https://www.instagram.com/nttwest_recruit/\" target=\"_blank\" rel=\"noopner\" class=\"l-header__menu-guide-insta-link\"> <span class=\"l-header__menu-guide-in"
+    },
+    {
+     "target": ".l-footer__head-bottom-bnr-link",
+     "html": "<a href=\"https://www.ntt-west.co.jp/digre/\" target=\"_blank\" class=\"l-footer__head-bottom-bnr-link\">"
+    }
+   ]
+  },
+  {
+   "id": "meta-viewport",
+   "impact": "moderate",
+   "help": "Zooming and scaling must not be disabled",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag144"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "meta[name=\"viewport\"]",
+     "html": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0 ,maximum-scale=1.0\">"
+    }
+   ]
+  },
+  {
+   "id": "nested-interactive",
+   "impact": "serious",
+   "help": "Interactive controls must not be nested",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/nested-interactive?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 23,
+   "samples": [
+    {
+     "target": ".l-header__menu-guide-insta-btn",
+     "html": "<button class=\"l-header__menu-guide-insta-btn\"> <a href=\"https://www.instagram.com/nttwest_recruit/\" target=\"_blank\" rel=\"noopner\" class=\"l-header__menu-guide-i"
+    },
+    {
+     "target": ".l-header__menu-guide-challenged-wrap > .l-header__menu-guide-challenged.c-button",
+     "html": "<button class=\"c-button l-header__menu-guide-challenged\">"
+    },
+    {
+     "target": ".p-top-company__link",
+     "html": "<button class=\"c-button p-top-company__link\">"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "infiniteReduced": 27,
+  "infiniteNormal": 27,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 80,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 246,
+  "passAA": 197,
+  "passAAA": 145,
+  "min": 1.65,
+  "fails": [
+   {
+    "text": "w",
+    "ratio": 1.65,
+    "fs": 68,
+    "large": true,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "ENTRY",
+    "ratio": 2.56,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "03",
+    "ratio": 2.91,
+    "fs": 10,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "04",
+    "ratio": 3.13,
+    "fs": 10,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "こちら",
+    "ratio": 3.39,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(18,23,46)"
+   },
+   {
+    "text": "#",
+    "ratio": 3.39,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(18,23,46)"
+   },
+   {
+    "text": "#",
+    "ratio": 3.39,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(18,23,46)"
+   },
+   {
+    "text": "#",
+    "ratio": 3.39,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(18,23,46)"
+   },
+   {
+    "text": "#",
+    "ratio": 3.39,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(18,23,46)"
+   },
+   {
+    "text": "#",
+    "ratio": 3.39,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(18,23,46)"
+   },
+   {
+    "text": "#",
+    "ratio": 3.39,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(18,23,46)"
+   },
+   {
+    "text": "#",
+    "ratio": 3.39,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(18,23,46)"
+   },
+   {
+    "text": "#",
+    "ratio": 3.39,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(18,23,46)"
+   },
+   {
+    "text": "#",
+    "ratio": 3.39,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(18,23,46)"
+   },
+   {
+    "text": "#",
+    "ratio": 3.39,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(18,23,46)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 5,
+   "samples": [
+    {
+     "target": ".l-header__menu-guide-insta-btn",
+     "html": "<button class=\"l-header__menu-guide-insta-btn\" data-a11yw-menu=\"\"> <a href=\"https://www.instagram.com/nttwest_recruit/\" target=\"_blank\" rel=\"noopner\" class=\"l-h"
+    },
+    {
+     "target": ".l-header__menu-hamburger-btn",
+     "html": "<button class=\"l-header__menu-hamburger-btn\"> <div class=\"l-header__menu-hamburger-btn-inner\"> <span class=\"l-header__menu-hamburger-btn-bar\"></span> <span clas"
+    },
+    {
+     "target": ".c-top-newsItem__icon-wrap",
+     "html": "<button class=\"c-top-newsItem__icon-wrap c-hover js-modal\"> <span class=\"c-top-newsItem__icon c-icon-plus\"></span> </button>"
+    }
+   ]
+  },
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ],
+   "count": 86,
+   "samples": [
+    {
+     "target": "img[data-y=\"2.6\"]",
+     "html": "<img class=\"js-parallax js-parallax--onlySP js-parallax--zeroStart\" src=\"/newgrad/assets/images/top/layerGroup_11.webp\" width=\"1177\" height=\"695\" decoding=\"asyn"
+    },
+    {
+     "target": "img[data-y=\"2.2\"]",
+     "html": "<img class=\"js-parallax js-parallax--onlySP js-parallax--zeroStart\" src=\"/newgrad/assets/images/top/layerGroup_10.webp\" width=\"1177\" height=\"695\" decoding=\"asyn"
+    },
+    {
+     "target": "img[data-y=\"2.0\"]",
+     "html": "<img class=\"js-parallax js-parallax--onlySP js-parallax--zeroStart\" src=\"/newgrad/assets/images/top/layerGroup_09.webp\" width=\"1177\" height=\"695\" decoding=\"asyn"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".l-header__menu-guide-insta-link",
+     "html": "<a href=\"https://www.instagram.com/nttwest_recruit/\" target=\"_blank\" rel=\"noopner\" class=\"l-header__menu-guide-insta-link\"> <span class=\"l-header__menu-guide-in"
+    },
+    {
+     "target": ".l-footer__body > .l-sitemap > .l-sitemap__inner > .l-sitemap__nav > .l-sitemap__nav-right > .l-sitemap__bnrs-wrap > .l-sitemap__bnr-link[target=\"_blank\"]",
+     "html": "<a href=\"https://www.ntt-west.co.jp/digre/\" target=\"_blank\" class=\"l-sitemap__bnr-link\">"
+    }
+   ]
+  },
+  {
+   "id": "list",
+   "impact": "serious",
+   "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag131"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".l-footer__body > .l-sitemap > .l-sitemap__inner > .l-sitemap__nav > .l-sitemap__nav-right",
+     "html": "<ul class=\"l-sitemap__nav-right\">"
+    }
+   ]
+  },
+  {
+   "id": "meta-viewport",
+   "impact": "moderate",
+   "help": "Zooming and scaling must not be disabled",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag144"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "meta[name=\"viewport\"]",
+     "html": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0 ,maximum-scale=1.0\">"
+    }
+   ]
+  },
+  {
+   "id": "nested-interactive",
+   "impact": "serious",
+   "help": "Interactive controls must not be nested",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/nested-interactive?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 22,
+   "samples": [
+    {
+     "target": ".l-header__menu-guide-insta-btn",
+     "html": "<button class=\"l-header__menu-guide-insta-btn\" data-a11yw-menu=\"\"> <a href=\"https://www.instagram.com/nttwest_recruit/\" target=\"_blank\" rel=\"noopner\" class=\"l-h"
+    },
+    {
+     "target": ".p-top-company__link",
+     "html": "<button class=\"c-button p-top-company__link\">"
+    },
+    {
+     "target": ".p-top-people__item--1 > .p-top-people__item-txts > .p-top-people__item-txts-body > .p-top-people__item-txts-link.c-button",
+     "html": "<button class=\"c-button p-top-people__item-txts-link\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "",
+  "hasExpanded": false,
+  "expandedToggles": false,
+  "opened": false,
+  "focusStays": null,
+  "escCloses": null,
+  "focusReturns": null
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "durationSec": 36,
+ "score": 46,
+ "breakdown": {
+  "axe": 0,
+  "contrast": 80,
+  "keyboard": 53,
+  "structure": 65
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[致命的] Buttons must have discernible text（button-name・5か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[致命的] Images must have alternative text（image-alt・86か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Links must have discernible text（link-name・2か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Interactive controls must not be nested（nested-interactive・23か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] <ul> and <ol> must only directly contain <li>, <script> or <template> elements（list・1か所・スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 49/246 個のテキストがAA未満（例：「w」1.65:1、「ENTRY」2.56:1、「03」2.91:1）"
+  },
+  {
+   "level": "bad",
+   "area": "スマホメニュー",
+   "text": "メニューボタンに名前がない"
+  },
+  {
+   "level": "bad",
+   "area": "スマホメニュー",
+   "text": "Enterキーでメニューが開かない"
+  },
+  {
+   "level": "bad",
+   "area": "構造",
+   "text": "viewport の指定で拡大が禁止されている"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Landmarks should have a unique role or role/label/title (i.e. accessible name) combination（landmark-unique・1か所・PC）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Zooming and scaling must not be disabled（meta-viewport・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "alt 属性がない画像 90個"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも無限ループのアニメーションが 27 個動いている（停止ボタンなし）"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 80 か所すべてでフォーカスが見える"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+   "count": 5,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".l-header__menu-guide-insta-btn",
+     "html": "<button class=\"l-header__menu-guide-insta-btn\"> <a href=\"https://www.instagram.com/nttwest_recruit/\" target=\"_blank\" rel=\"noopner\" class=\"l-header__menu-guide-i"
+    },
+    {
+     "target": ".l-header__menu-hamburger-btn",
+     "html": "<button class=\"l-header__menu-hamburger-btn\"> <div class=\"l-header__menu-hamburger-btn-inner\"> <span class=\"l-header__menu-hamburger-btn-bar\"></span> <span clas"
+    },
+    {
+     "target": ".c-top-newsItem__icon-wrap",
+     "html": "<button class=\"c-top-newsItem__icon-wrap c-hover js-modal\"> <span class=\"c-top-newsItem__icon c-icon-plus\"></span> </button>"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "count": 86,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "img[data-y=\"2.6\"]",
+     "html": "<img class=\"js-parallax js-parallax--onlySP js-parallax--zeroStart\" src=\"/newgrad/assets/images/top/layerGroup_11.webp\" width=\"1177\" height=\"695\" decoding=\"asyn"
+    },
+    {
+     "target": "img[data-y=\"2.2\"]",
+     "html": "<img class=\"js-parallax js-parallax--onlySP js-parallax--zeroStart\" src=\"/newgrad/assets/images/top/layerGroup_10.webp\" width=\"1177\" height=\"695\" decoding=\"asyn"
+    },
+    {
+     "target": "img[data-y=\"2.0\"]",
+     "html": "<img class=\"js-parallax js-parallax--onlySP js-parallax--zeroStart\" src=\"/newgrad/assets/images/top/layerGroup_09.webp\" width=\"1177\" height=\"695\" decoding=\"asyn"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".l-header__menu-guide-insta-link",
+     "html": "<a href=\"https://www.instagram.com/nttwest_recruit/\" target=\"_blank\" rel=\"noopner\" class=\"l-header__menu-guide-insta-link\"> <span class=\"l-header__menu-guide-in"
+    },
+    {
+     "target": ".l-footer__head-bottom-bnr-link",
+     "html": "<a href=\"https://www.ntt-west.co.jp/digre/\" target=\"_blank\" class=\"l-footer__head-bottom-bnr-link\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "nested-interactive",
+   "impact": "serious",
+   "help": "Interactive controls must not be nested",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/nested-interactive?application=axeAPI",
+   "count": 23,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".l-header__menu-guide-insta-btn",
+     "html": "<button class=\"l-header__menu-guide-insta-btn\"> <a href=\"https://www.instagram.com/nttwest_recruit/\" target=\"_blank\" rel=\"noopner\" class=\"l-header__menu-guide-i"
+    },
+    {
+     "target": ".l-header__menu-guide-challenged-wrap > .l-header__menu-guide-challenged.c-button",
+     "html": "<button class=\"c-button l-header__menu-guide-challenged\">"
+    },
+    {
+     "target": ".p-top-company__link",
+     "html": "<button class=\"c-button p-top-company__link\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "list",
+   "impact": "serious",
+   "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list?application=axeAPI",
+   "count": 1,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".l-footer__body > .l-sitemap > .l-sitemap__inner > .l-sitemap__nav > .l-sitemap__nav-right",
+     "html": "<ul class=\"l-sitemap__nav-right\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag131"
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": ".l-header__menu-nav",
+     "html": "<nav class=\"l-header__menu-nav\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "meta-viewport",
+   "impact": "moderate",
+   "help": "Zooming and scaling must not be disabled",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "meta[name=\"viewport\"]",
+     "html": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0 ,maximum-scale=1.0\">"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag144"
+   ]
+  }
+ ]
+}

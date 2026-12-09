@@ -1,0 +1,231 @@
+{
+ "id": "030b9ef7e1d5",
+ "url": "https://cansho.com/",
+ "domain": "cansho.com",
+ "sources": [
+  "good-web-design",
+  "sankoudesign"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-09",
+ "date": "2026-12-09",
+ "auditedAt": "2026-12-09T09:39:16.738Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://cansho.com/",
+ "static": {
+  "title": "CANSHO",
+  "lang": "ja",
+  "h1Count": 0,
+  "h1Text": [],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 14,
+  "imgNoAlt": 0,
+  "ogImage": "https://cansho.com/ogp.jpg",
+  "description": "結婚式に欠かすことのできないドレス..空間…当日までの準備体験に至るまで一貫してデザイン、ディレクションをすることで、唯一無二の世界観づくりを目指します。"
+ },
+ "axePC": [
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": "a[href=\"/\"]",
+     "html": "<a href=\"/\">"
+    },
+    {
+     "target": ".p-top-mv__gallery",
+     "html": "<a class=\"p-top-mv__gallery js-stalker-show\" href=\"/dress/\">"
+    }
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja\" class=\"__variable_21b599 __variable_44dad8\" data-overlayscrollbars=\"\" data-overlayscrollbars-viewport=\"overflowXHidden overflowYHidden\">"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 4,
+  "trapped": false,
+  "indicatorRatio": 0,
+  "noIndicator": [
+   "a「」",
+   "a「Dress」",
+   "a「Instagram」",
+   "a「PENSÉE de GORILLE」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 0,
+  "items": []
+ },
+ "axeSP": [
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": "a[href=\"/\"]",
+     "html": "<a href=\"/\">"
+    },
+    {
+     "target": ".p-top-mv__gallery",
+     "html": "<a class=\"p-top-mv__gallery js-stalker-show\" href=\"/dress/\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "メニューを開く",
+  "hasExpanded": false,
+  "expandedToggles": false,
+  "opened": true,
+  "focusStays": false,
+  "escCloses": false,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "durationSec": 16,
+ "score": 60,
+ "breakdown": {
+  "axe": 77,
+  "contrast": 50,
+  "keyboard": 29,
+  "structure": 85
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Links must have discernible text（link-name・2か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 100%（例：a「」、a「Dress」、a「Instagram」）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Page should contain a level-one heading（page-has-heading-one・1か所・PC）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "テキストを測定できませんでした（ローディング画面や重なった要素で文字が隠れている可能性）。目視での確認を推奨"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューボタンに aria-expanded がない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューを開いたままTabを押すと、背後のページにフォーカスが移る"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escキーでメニューが閉じない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "h1 がない"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "a[href=\"/\"]",
+     "html": "<a href=\"/\">"
+    },
+    {
+     "target": ".p-top-mv__gallery",
+     "html": "<a class=\"p-top-mv__gallery js-stalker-show\" href=\"/dress/\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja\" class=\"__variable_21b599 __variable_44dad8\" data-overlayscrollbars=\"\" data-overlayscrollbars-viewport=\"overflowXHidden overflowYHidden\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

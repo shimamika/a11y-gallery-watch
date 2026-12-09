@@ -1,0 +1,344 @@
+{
+ "id": "47d83aad82ef",
+ "url": "https://corekara.co.jp/scratch/20261208_conference/",
+ "domain": "corekara.co.jp",
+ "sources": [
+  "s5-style"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-09",
+ "date": "2026-12-09",
+ "auditedAt": "2026-12-09T09:48:28.797Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://corekara.co.jp/scratch/20261208_conference/",
+ "static": {
+  "title": "E-1グランプリ2026｜ECで一番成果があった施策選手権",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "ECで一番成果があった施策選手権"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 140,
+  "imgNoAlt": 0,
+  "ogImage": "https://corekara.co.jp/scratch/20261208_conference/images/ogp.jpg",
+  "description": "2026年のEC施策を総決算。参加者の投票で、今年のEC施策No.1を決定するオンラインカンファレンス。2026年12月8日(火) 11:00〜14:15 Zoom開催・参加無料。"
+ },
+ "axePC": [
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 6,
+   "samples": [
+    {
+     "target": "#mvTitle > .hero__title-pc[src$=\"mv-title.svg\"][alt=\"ECで一番成果があった施策選手権\"]",
+     "html": "<img class=\"hero__title-pc\" src=\"images/mv-title.svg\" alt=\"ECで一番成果があった施策選手権\">"
+    },
+    {
+     "target": ".mv__center",
+     "html": "<div class=\"mv__center hero__center\">\n          <img class=\"hero__logo\" src=\"images/logo-e1.svg\" alt=\"E-1グランプリ2026\">\n          <p class=\"hero__name\">E-1 GRAND P"
+    },
+    {
+     "target": ".mv__corekara",
+     "html": "<img class=\"mv__corekara hero__corekara\" src=\"images/logo-corekara.svg\" alt=\".COREKARA\">"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 1,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 21,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [
+   "a「ページトップへ」",
+   "a「01 E-1グランプリとは」",
+   "a「02 タイムテーブル」",
+   "button「タイムテーブルの一覧を開く」",
+   "a「03 投票方法」",
+   "a「04 開催概要」",
+   "a「E-1 GRAND PRIX 2026 12.8 (TUE) 11:00 ~ 1」"
+  ],
+  "hiddenFocusCount": 7,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 205,
+  "passAA": 156,
+  "passAAA": 155,
+  "min": 2.61,
+  "fails": [
+   {
+    "text": "The Ultimate Showdown of 2026 E-Commerce",
+    "ratio": 2.61,
+    "fs": 9,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "A competition to determine which strateg",
+    "ratio": 2.61,
+    "fs": 9,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "Participants will vote to decide the No.",
+    "ratio": 2.61,
+    "fs": 9,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "Each company will have just 15 minutes t",
+    "ratio": 2.61,
+    "fs": 9,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "This hands-on conference brings together",
+    "ratio": 2.61,
+    "fs": 9,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "Selected by our team, which hosts\n      ",
+    "ratio": 2.61,
+    "fs": 9,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "(01)",
+    "ratio": 2.61,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(13,11,11)"
+   },
+   {
+    "text": "(02)",
+    "ratio": 2.61,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(13,11,11)"
+   },
+   {
+    "text": "(03)",
+    "ratio": 2.61,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(13,11,11)"
+   },
+   {
+    "text": "(01)",
+    "ratio": 2.61,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(13,11,11)"
+   },
+   {
+    "text": "(02)",
+    "ratio": 2.61,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(13,11,11)"
+   },
+   {
+    "text": "(03)",
+    "ratio": 2.61,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(13,11,11)"
+   },
+   {
+    "text": "(01)",
+    "ratio": 2.61,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(13,11,11)"
+   },
+   {
+    "text": "(02)",
+    "ratio": 2.61,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(13,11,11)"
+   },
+   {
+    "text": "(03)",
+    "ratio": 2.61,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(13,11,11)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 5,
+   "samples": [
+    {
+     "target": "#mvTitle > .hero__title-sp",
+     "html": "<span class=\"hero__title-sp\"><img src=\"images/mv-title-sp-1.svg\" alt=\"ECで一番成果があった\"><img src=\"images/mv-title-sp-2.svg\" alt=\"施策選手権\"></span>"
+    },
+    {
+     "target": ".mv__center",
+     "html": "<div class=\"mv__center hero__center\">\n          <img class=\"hero__logo\" src=\"images/logo-e1.svg\" alt=\"E-1グランプリ2026\">\n          <p class=\"hero__name\">E-1 GRAND P"
+    },
+    {
+     "target": ".mv__corekara",
+     "html": "<img class=\"mv__corekara hero__corekara\" src=\"images/logo-corekara.svg\" alt=\".COREKARA\">"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 7,
+   "samples": [
+    {
+     "target": "a[href$=\"nint.jp/\"]",
+     "html": "<a href=\"https://www.nint.jp/\" target=\"_blank\" rel=\"noopener\"><img src=\"images/sp-nint.png\" alt=\"株式会社Nint\"></a>"
+    },
+    {
+     "target": "a[href$=\"japan-ai.co.jp/\"]",
+     "html": "<a href=\"https://japan-ai.co.jp/\" target=\"_blank\" rel=\"noopener\"><img src=\"images/sp-japanai.png\" alt=\"JAPAN AI株式会社\"></a>"
+    },
+    {
+     "target": "li:nth-child(1) > .js-back-top[href$=\"#top\"]",
+     "html": "<a class=\"js-back-top\" href=\"#top\">TOP</a>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "durationSec": 40,
+ "score": 78,
+ "breakdown": {
+  "axe": 72,
+  "contrast": 76,
+  "keyboard": 70,
+  "structure": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] All touch targets must be 24px large, or leave sufficient space（target-size・7か所・スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 49/205 個のテキストがAA未満（例：「The Ultimate S」2.61:1、「A competition 」2.61:1、「Participants w」2.61:1）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 7か所（例：a「ページトップへ」、a「01 E-1グランプリとは」）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・6か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 21 か所すべてでフォーカスが見える"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "count": 7,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "a[href$=\"nint.jp/\"]",
+     "html": "<a href=\"https://www.nint.jp/\" target=\"_blank\" rel=\"noopener\"><img src=\"images/sp-nint.png\" alt=\"株式会社Nint\"></a>"
+    },
+    {
+     "target": "a[href$=\"japan-ai.co.jp/\"]",
+     "html": "<a href=\"https://japan-ai.co.jp/\" target=\"_blank\" rel=\"noopener\"><img src=\"images/sp-japanai.png\" alt=\"JAPAN AI株式会社\"></a>"
+    },
+    {
+     "target": "li:nth-child(1) > .js-back-top[href$=\"#top\"]",
+     "html": "<a class=\"js-back-top\" href=\"#top\">TOP</a>"
+    }
+   ],
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 6,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#mvTitle > .hero__title-pc[src$=\"mv-title.svg\"][alt=\"ECで一番成果があった施策選手権\"]",
+     "html": "<img class=\"hero__title-pc\" src=\"images/mv-title.svg\" alt=\"ECで一番成果があった施策選手権\">"
+    },
+    {
+     "target": ".mv__center",
+     "html": "<div class=\"mv__center hero__center\">\n          <img class=\"hero__logo\" src=\"images/logo-e1.svg\" alt=\"E-1グランプリ2026\">\n          <p class=\"hero__name\">E-1 GRAND P"
+    },
+    {
+     "target": ".mv__corekara",
+     "html": "<img class=\"mv__corekara hero__corekara\" src=\"images/logo-corekara.svg\" alt=\".COREKARA\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

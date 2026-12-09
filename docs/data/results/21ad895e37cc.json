@@ -1,0 +1,391 @@
+{
+ "id": "21ad895e37cc",
+ "url": "https://newtown.tokyo/",
+ "domain": "newtown.tokyo",
+ "sources": [
+  "io3000"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-09",
+ "date": "2026-12-09",
+ "auditedAt": "2026-12-09T09:41:48.860Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://newtown.tokyo/",
+ "static": {
+  "title": "NEWTOWN｜Webデザイン・グラフィックデザイン",
+  "lang": "ja",
+  "h1Count": 0,
+  "h1Text": [],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 32,
+  "imgNoAlt": 0,
+  "ogImage": "https://storage.googleapis.com/production-os-assets/assets/00f3bdd5-2104-49e3-840d-a31732140580",
+  "description": "NEWTOWNは東京富士見ヶ丘でWebデザイン・グラフィックデザインに携わるデザインスタジオです。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 12,
+   "samples": [
+    {
+     "target": "li[data-scope-v2-5db4cff309d2c7b7a60f4d60f1c53505=\"\"] > ._c23._p26._p1x > ._c24._p56._p63 > ._c25._p68._p27 > ._c26._p5e._p28 > ._c28._p29._p1k > ._c171._p3o._p1i",
+     "html": "<p class=\"text _c171 _p16 _p1i _p3o\">OYOGE</p>"
+    },
+    {
+     "target": "li[data-scope-v2-1ed602bbb0e1f6ecf6d68d1fe27de4ce=\"\"] > ._c23._p26._p1x > ._c24._p56._p63 > ._c25._p68._p27 > ._c26._p5e._p28 > ._c28._p29._p1k > ._c171._p3o._p1i",
+     "html": "<p class=\"text _c171 _p16 _p1i _p3o\">株式会社モリサワ</p>"
+    },
+    {
+     "target": "li[data-scope-v2-1502c09550ca897bfd1371e800045f29=\"\"] > ._c23._p26._p1x > ._c24._p56._p63 > ._c25._p68._p27 > ._c26._p5e._p28 > ._c28._p29._p1k > ._c171._p3o._p1i",
+     "html": "<p class=\"text _c171 _p16 _p1i _p3o\">パーソルキャリア株式会社</p>"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 7,
+   "samples": [
+    {
+     "target": "._c21._p25[href$=\"oyoge\"]",
+     "html": "<a class=\"box _c21 _pq _p1g _p1x _p25 _p2s _p2z _p55\" href=\"/work/oyoge\" target=\"_blank\">"
+    },
+    {
+     "target": "._c21._p25[href$=\"morisawa2026\"]",
+     "html": "<a class=\"box _c21 _pq _p1g _p1x _p25 _p2s _p2z _p55\" href=\"/work/morisawa2026\" target=\"_blank\">"
+    },
+    {
+     "target": "._c21._p25[href$=\"shigotozukan2026\"]",
+     "html": "<a class=\"box _c21 _pq _p1g _p1x _p25 _p2s _p2z _p55\" href=\"/work/shigotozukan2026\" target=\"_blank\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 4,
+   "samples": [
+    {
+     "target": "._c14",
+     "html": "<a class=\"box _c14 _p1 _p3 _p6 _pa _pb _pd _pf\" href=\"/\" data-current=\"\" data-scope-v2-83825c08739fa7f3c5a3e40dad4f7bad=\"\">"
+    },
+    {
+     "target": "._c2",
+     "html": "<p class=\"text _c2 _p2 _pa\">&nbsp;デザインを相談する</p>"
+    },
+    {
+     "target": "._c162",
+     "html": "<div class=\"box _c162 _p2w _p4e _p4k _p4s _p4x _p5y _p6m\">"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 32,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 79,
+  "passAA": 72,
+  "passAAA": 72,
+  "min": 4.48,
+  "fails": [
+   {
+    "text": "OYOGE",
+    "ratio": 4.48,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(119,119,119)"
+   },
+   {
+    "text": "株式会社モリサワ",
+    "ratio": 4.48,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(119,119,119)"
+   },
+   {
+    "text": "パーソルキャリア株式会社",
+    "ratio": 4.48,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(119,119,119)"
+   },
+   {
+    "text": "株式会社ギフティ",
+    "ratio": 4.48,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(119,119,119)"
+   },
+   {
+    "text": "ハンディ株式会社",
+    "ratio": 4.48,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(119,119,119)"
+   },
+   {
+    "text": "パーソルキャリア株式会社/B.LEAGUE",
+    "ratio": 4.48,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(119,119,119)"
+   },
+   {
+    "text": "日進化成株式会社",
+    "ratio": 4.48,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(119,119,119)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 12,
+   "samples": [
+    {
+     "target": "li[data-scope-v2-5db4cff309d2c7b7a60f4d60f1c53505=\"\"] > ._c23._p26._p1x > ._c24._p56._p63 > ._c25._p68._p27 > ._c26._p5e._p28 > ._c28._p29._p1k > ._c171._p3o._p1i",
+     "html": "<p class=\"text _c171 _p16 _p1i _p3o\">OYOGE</p>"
+    },
+    {
+     "target": "li[data-scope-v2-1ed602bbb0e1f6ecf6d68d1fe27de4ce=\"\"] > ._c23._p26._p1x > ._c24._p56._p63 > ._c25._p68._p27 > ._c26._p5e._p28 > ._c28._p29._p1k > ._c171._p3o._p1i",
+     "html": "<p class=\"text _c171 _p16 _p1i _p3o\">株式会社モリサワ</p>"
+    },
+    {
+     "target": "li[data-scope-v2-1502c09550ca897bfd1371e800045f29=\"\"] > ._c23._p26._p1x > ._c24._p56._p63 > ._c25._p68._p27 > ._c26._p5e._p28 > ._c28._p29._p1k > ._c171._p3o._p1i",
+     "html": "<p class=\"text _c171 _p16 _p1i _p3o\">パーソルキャリア株式会社</p>"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 7,
+   "samples": [
+    {
+     "target": "._c21._p25[href$=\"oyoge\"]",
+     "html": "<a class=\"box _c21 _pq _p1g _p1x _p25 _p2s _p2z _p55\" href=\"/work/oyoge\" target=\"_blank\">"
+    },
+    {
+     "target": "._c21._p25[href$=\"morisawa2026\"]",
+     "html": "<a class=\"box _c21 _pq _p1g _p1x _p25 _p2s _p2z _p55\" href=\"/work/morisawa2026\" target=\"_blank\">"
+    },
+    {
+     "target": "._c21._p25[href$=\"shigotozukan2026\"]",
+     "html": "<a class=\"box _c21 _pq _p1g _p1x _p25 _p2s _p2z _p55\" href=\"/work/shigotozukan2026\" target=\"_blank\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 3,
+   "samples": [
+    {
+     "target": "._c14",
+     "html": "<a class=\"box _c14 _p1 _p3 _p6 _pa _pb _pd _pf\" href=\"/\" data-current=\"\" data-scope-v2-83825c08739fa7f3c5a3e40dad4f7bad=\"\">"
+    },
+    {
+     "target": "._c162",
+     "html": "<div class=\"box _c162 _p2w _p4e _p4k _p4s _p4x _p5y _p6m\">"
+    },
+    {
+     "target": "._c168",
+     "html": "<div class=\"box _c168 _p2w _p4e _p4i _p4x\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "durationSec": 32,
+ "score": 75,
+ "breakdown": {
+  "axe": 53,
+  "contrast": 91,
+  "keyboard": 78,
+  "structure": 85
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・12か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Links must have discernible text（link-name・7か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・4か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 7/79 個のテキストがAA未満（例：「OYOGE」4.48:1、「株式会社モリサワ」4.48:1、「パーソルキャリア株式会社」4.48:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "h1 がない"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 32 か所すべてでフォーカスが見える"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 12,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "li[data-scope-v2-5db4cff309d2c7b7a60f4d60f1c53505=\"\"] > ._c23._p26._p1x > ._c24._p56._p63 > ._c25._p68._p27 > ._c26._p5e._p28 > ._c28._p29._p1k > ._c171._p3o._p1i",
+     "html": "<p class=\"text _c171 _p16 _p1i _p3o\">OYOGE</p>"
+    },
+    {
+     "target": "li[data-scope-v2-1ed602bbb0e1f6ecf6d68d1fe27de4ce=\"\"] > ._c23._p26._p1x > ._c24._p56._p63 > ._c25._p68._p27 > ._c26._p5e._p28 > ._c28._p29._p1k > ._c171._p3o._p1i",
+     "html": "<p class=\"text _c171 _p16 _p1i _p3o\">株式会社モリサワ</p>"
+    },
+    {
+     "target": "li[data-scope-v2-1502c09550ca897bfd1371e800045f29=\"\"] > ._c23._p26._p1x > ._c24._p56._p63 > ._c25._p68._p27 > ._c26._p5e._p28 > ._c28._p29._p1k > ._c171._p3o._p1i",
+     "html": "<p class=\"text _c171 _p16 _p1i _p3o\">パーソルキャリア株式会社</p>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "count": 7,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "._c21._p25[href$=\"oyoge\"]",
+     "html": "<a class=\"box _c21 _pq _p1g _p1x _p25 _p2s _p2z _p55\" href=\"/work/oyoge\" target=\"_blank\">"
+    },
+    {
+     "target": "._c21._p25[href$=\"morisawa2026\"]",
+     "html": "<a class=\"box _c21 _pq _p1g _p1x _p25 _p2s _p2z _p55\" href=\"/work/morisawa2026\" target=\"_blank\">"
+    },
+    {
+     "target": "._c21._p25[href$=\"shigotozukan2026\"]",
+     "html": "<a class=\"box _c21 _pq _p1g _p1x _p25 _p2s _p2z _p55\" href=\"/work/shigotozukan2026\" target=\"_blank\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 4,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "._c14",
+     "html": "<a class=\"box _c14 _p1 _p3 _p6 _pa _pb _pd _pf\" href=\"/\" data-current=\"\" data-scope-v2-83825c08739fa7f3c5a3e40dad4f7bad=\"\">"
+    },
+    {
+     "target": "._c2",
+     "html": "<p class=\"text _c2 _p2 _pa\">&nbsp;デザインを相談する</p>"
+    },
+    {
+     "target": "._c162",
+     "html": "<div class=\"box _c162 _p2w _p4e _p4k _p4s _p4x _p5y _p6m\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

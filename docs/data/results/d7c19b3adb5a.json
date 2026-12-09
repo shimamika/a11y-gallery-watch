@@ -1,0 +1,385 @@
+{
+ "id": "d7c19b3adb5a",
+ "url": "https://record.monakadesign.com/",
+ "domain": "record.monakadesign.com",
+ "sources": [
+  "webdesigngarden",
+  "s5-style"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-09",
+ "date": "2026-12-09",
+ "auditedAt": "2026-12-09T09:42:18.672Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://record.monakadesign.com/",
+ "static": {
+  "title": "monaka design. — Web & Brand Design Studio",
+  "lang": "en-US",
+  "h1Count": 1,
+  "h1Text": [
+   "Your Vision, Carefully Held."
+  ],
+  "hasMain": false,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 2,
+  "imgNoAlt": 0,
+  "ogImage": "https://framerusercontent.com/assets/jZkagUS9xZZGc6Bvn2NZKMWTvYE.png",
+  "description": "Your Vision, Carefully Held. ビジョンを包み込み、最中に寄り添う。monaka design. は埼玉を拠点にするWeb・ブランドデザインスタジオです。"
+ },
+ "axePC": [
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 9,
+   "samples": [
+    {
+     "target": "div[aria-label=\"Track 01 Brand & Identity\"]",
+     "html": "<div role=\"button\" tabindex=\"0\" aria-expanded=\"true\" aria-label=\"Track 01 Brand & Ide...\" style=\"position: absolute; ...\">"
+    },
+    {
+     "target": "div[aria-label=\"Track 02 Web Design\"]",
+     "html": "<div role=\"button\" tabindex=\"0\" aria-expanded=\"false\" aria-label=\"Track 02 Web Design\" style=\"position: absolute; ...\">"
+    },
+    {
+     "target": "div[aria-label=\"Track 03 Framer & Studio\"]",
+     "html": "<div role=\"button\" tabindex=\"0\" aria-expanded=\"false\" aria-label=\"Track 03 Framer & St...\" style=\"position: absolute; ...\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 70,
+   "samples": [
+    {
+     "target": ".framer-1pno7l8-container",
+     "html": "<div class=\"framer-1pno7l8-container\" data-code-component-plugin-id=\"api\" data-framer-name=\"Wordmark\" name=\"Wordmark\">"
+    },
+    {
+     "target": ".framer-1o6c9p3",
+     "html": "<div class=\"framer-1o6c9p3\" data-framer-appear-id=\"1o6c9p3\" data-framer-name=\"Meta row\" style=\"opacity: 1; transform: none; will-change: transform;\">"
+    },
+    {
+     "target": ".framer-1rgpafl > .ssr-variant",
+     "html": "<div class=\"ssr-variant\">"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 3,
+   "samples": [
+    {
+     "target": "button[aria-label=\"Work 2\"]",
+     "html": "<button type=\"button\" aria-label=\"Work 2\" style=\"width: 14px; height: 32px; padding: 0px; border: 0px; background: none; display: grid; align-items: center; cur"
+    },
+    {
+     "target": "button[aria-label=\"Work 3\"]",
+     "html": "<button type=\"button\" aria-label=\"Work 3\" style=\"width: 14px; height: 32px; padding: 0px; border: 0px; background: none; display: grid; align-items: center; cur"
+    },
+    {
+     "target": "button[aria-label=\"Work 4\"]",
+     "html": "<button type=\"button\" aria-label=\"Work 4\" style=\"width: 14px; height: 32px; padding: 0px; border: 0px; background: none; display: grid; align-items: center; cur"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "infiniteReduced": 1,
+  "infiniteNormal": 21,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 37,
+  "trapped": false,
+  "indicatorRatio": 0.8648648648648649,
+  "noIndicator": [
+   "input「」",
+   "input「」",
+   "select「Brand & IdentityWeb DesignFramer & Studi」",
+   "select「範囲を選択してください〜30万円30万〜100万円100万円以上未定 / まずは」",
+   "textarea「」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 0,
+  "items": []
+ },
+ "axeSP": [
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 3,
+   "samples": [
+    {
+     "target": "div[aria-label=\"Track 01 Brand & Identity\"]",
+     "html": "<div role=\"button\" tabindex=\"0\" aria-expanded=\"true\" aria-label=\"Track 01 Brand & Ide...\" style=\"position: absolute; ...\">"
+    },
+    {
+     "target": "div[aria-label=\"Track 02 Web Design\"]",
+     "html": "<div role=\"button\" tabindex=\"0\" aria-expanded=\"false\" aria-label=\"Track 02 Web Design\" style=\"position: absolute; ...\">"
+    },
+    {
+     "target": "div[aria-label=\"Track 03 Framer & Studio\"]",
+     "html": "<div role=\"button\" tabindex=\"0\" aria-expanded=\"false\" aria-label=\"Track 03 Framer & St...\" style=\"position: absolute; ...\">"
+    }
+   ]
+  },
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "help": "Document should have one main landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html dir=\"ltr\" lang=\"en-US\" style=\"\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 64,
+   "samples": [
+    {
+     "target": ".framer-1pno7l8-container",
+     "html": "<div class=\"framer-1pno7l8-container\" data-code-component-plugin-id=\"api\" data-framer-name=\"Wordmark\" name=\"Wordmark\">"
+    },
+    {
+     "target": ".framer-1o6c9p3",
+     "html": "<div class=\"framer-1o6c9p3\" data-framer-appear-id=\"1o6c9p3\" data-framer-name=\"Meta row\" style=\"opacity: 1; transform: none; will-change: transform;\">"
+    },
+    {
+     "target": ".framer-1rgpafl > .ssr-variant",
+     "html": "<div class=\"ssr-variant\">"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 3,
+   "samples": [
+    {
+     "target": "button[aria-label=\"Work 2\"]",
+     "html": "<button type=\"button\" aria-label=\"Work 2\" style=\"width: 14px; height: 32px; padding: 0px; border: 0px; background: none; display: grid; align-items: center; cur"
+    },
+    {
+     "target": "button[aria-label=\"Work 3\"]",
+     "html": "<button type=\"button\" aria-label=\"Work 3\" style=\"width: 14px; height: 32px; padding: 0px; border: 0px; background: none; display: grid; align-items: center; cur"
+    },
+    {
+     "target": "button[aria-label=\"Work 4\"]",
+     "html": "<button type=\"button\" aria-label=\"Work 4\" style=\"width: 14px; height: 32px; padding: 0px; border: 0px; background: none; display: grid; align-items: center; cur"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "durationSec": 40,
+ "score": 59,
+ "breakdown": {
+  "axe": 45,
+  "contrast": 50,
+  "keyboard": 73,
+  "structure": 75
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must have their visible text as part of their accessible name（label-content-name-mismatch・9か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] All touch targets must be 24px large, or leave sufficient space（target-size・3か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 14%（例：input「」、input「」、select「Brand & IdentityWeb DesignFramer & Studi」）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・70か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Document should have one main landmark（landmark-one-main・1か所・スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "テキストを測定できませんでした（ローディング画面や重なった要素で文字が隠れている可能性）。目視での確認を推奨"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "main ランドマークがない"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも無限ループのアニメーションが 1 個動いている（停止ボタンなし）"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "count": 9,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "div[aria-label=\"Track 01 Brand & Identity\"]",
+     "html": "<div role=\"button\" tabindex=\"0\" aria-expanded=\"true\" aria-label=\"Track 01 Brand & Ide...\" style=\"position: absolute; ...\">"
+    },
+    {
+     "target": "div[aria-label=\"Track 02 Web Design\"]",
+     "html": "<div role=\"button\" tabindex=\"0\" aria-expanded=\"false\" aria-label=\"Track 02 Web Design\" style=\"position: absolute; ...\">"
+    },
+    {
+     "target": "div[aria-label=\"Track 03 Framer & Studio\"]",
+     "html": "<div role=\"button\" tabindex=\"0\" aria-expanded=\"false\" aria-label=\"Track 03 Framer & St...\" style=\"position: absolute; ...\">"
+    }
+   ],
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "count": 3,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "button[aria-label=\"Work 2\"]",
+     "html": "<button type=\"button\" aria-label=\"Work 2\" style=\"width: 14px; height: 32px; padding: 0px; border: 0px; background: none; display: grid; align-items: center; cur"
+    },
+    {
+     "target": "button[aria-label=\"Work 3\"]",
+     "html": "<button type=\"button\" aria-label=\"Work 3\" style=\"width: 14px; height: 32px; padding: 0px; border: 0px; background: none; display: grid; align-items: center; cur"
+    },
+    {
+     "target": "button[aria-label=\"Work 4\"]",
+     "html": "<button type=\"button\" aria-label=\"Work 4\" style=\"width: 14px; height: 32px; padding: 0px; border: 0px; background: none; display: grid; align-items: center; cur"
+    }
+   ],
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 70,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".framer-1pno7l8-container",
+     "html": "<div class=\"framer-1pno7l8-container\" data-code-component-plugin-id=\"api\" data-framer-name=\"Wordmark\" name=\"Wordmark\">"
+    },
+    {
+     "target": ".framer-1o6c9p3",
+     "html": "<div class=\"framer-1o6c9p3\" data-framer-appear-id=\"1o6c9p3\" data-framer-name=\"Meta row\" style=\"opacity: 1; transform: none; will-change: transform;\">"
+    },
+    {
+     "target": ".framer-1rgpafl > .ssr-variant",
+     "html": "<div class=\"ssr-variant\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "help": "Document should have one main landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+   "count": 1,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html dir=\"ltr\" lang=\"en-US\" style=\"\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

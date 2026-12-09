@@ -1,0 +1,356 @@
+{
+ "id": "46746254e9fe",
+ "url": "https://career.82group.jp/",
+ "domain": "career.82group.jp",
+ "sources": [
+  "io3000"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-09",
+ "date": "2026-12-09",
+ "auditedAt": "2026-12-09T09:41:00.921Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://career.82group.jp/",
+ "static": {
+  "title": "八十二キャリアリンク | 長野県のハイクラス人材紹介・転職支援・採用支援",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "人生と経営の変化に併走する。"
+  ],
+  "hasMain": true,
+  "skipLink": "本文へ",
+  "zoomBlocked": false,
+  "imgTotal": 18,
+  "imgNoAlt": 0,
+  "ogImage": "https://career.82group.jp/cms/wp-content/themes/careerlink/assets/img/common/OGP.jpg",
+  "description": "八十二キャリアリンクは、八十二長野銀行が100%出資する、長野県の総合人材サービス会社です。企業向けの人材紹介・プロフェッショナル人材紹介・役員紹介・再就職支援から、個人向けの転職支援・人材紹介まで。人と経営の変化に併走します。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 27,
+   "samples": [
+    {
+     "target": ".-contact",
+     "html": "<a href=\"https://career.82group.jp/contact\" class=\"l-header__cta-item -contact\">お問い合わせ</a>"
+    },
+    {
+     "target": ".-jobsearch",
+     "html": "<a href=\"https://jobs.recruiting-cloud.jp/hachijuni-careerlink\" target=\"_blank\" rel=\"noreferer noopener\" class=\"l-header__cta-item -jobsearch\">"
+    },
+    {
+     "target": ".p-mv__news-item > .p-news-card__category > .important",
+     "html": "<li class=\"important\">重要なお知らせ</li>"
+    }
+   ]
+  },
+  {
+   "id": "presentation-role-conflict",
+   "impact": "minor",
+   "help": "Elements marked as presentational should be consistently ignored",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/presentation-role-conflict?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".p-home-business-head__figure",
+     "html": "<img src=\"https://career.82group.jp/cms/wp-content/themes/careerlink/assets/img/business/main/area.svg\" alt=\"\" class=\"p-home-business-head__figure\" aria-describ"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 39,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [
+   "a「」(2.05:1)",
+   "a「ホーム」(2.05:1)",
+   "button「事業案内」(2.05:1)",
+   "a「コンサルタント紹介」(2.05:1)",
+   "a「企業情報」(2.05:1)",
+   "a「お知らせ」(2.05:1)",
+   "a「お問い合わせ」(2.05:1)",
+   "a「求人検索」(2.05:1)",
+   "a「重要なお知らせ ホームページリニューアルのお知らせ」(2.05:1)",
+   "a「人材紹介」(2.25:1)"
+  ],
+  "weakOutlineCount": 39,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 100,
+  "passAA": 76,
+  "passAAA": 63,
+  "min": 3.16,
+  "fails": [
+   {
+    "text": "社／長野県内本社",
+    "ratio": 3.67,
+    "fs": 18,
+    "large": false,
+    "color": "rgb(0,143,121)"
+   },
+   {
+    "text": "％",
+    "ratio": 3.67,
+    "fs": 18,
+    "large": false,
+    "color": "rgb(0,143,121)"
+   },
+   {
+    "text": "件以上",
+    "ratio": 3.67,
+    "fs": 18,
+    "large": false,
+    "color": "rgb(0,143,121)"
+   },
+   {
+    "text": "%出資",
+    "ratio": 3.67,
+    "fs": 18,
+    "large": false,
+    "color": "rgb(0,143,121)"
+   },
+   {
+    "text": "％",
+    "ratio": 3.67,
+    "fs": 18,
+    "large": false,
+    "color": "rgb(0,143,121)"
+   },
+   {
+    "text": "年創業",
+    "ratio": 3.67,
+    "fs": 18,
+    "large": false,
+    "color": "rgb(0,143,121)"
+   },
+   {
+    "text": "お知らせ一覧を見る",
+    "ratio": 4.03,
+    "fs": 18,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "企業情報を詳しく見る",
+    "ratio": 4.03,
+    "fs": 18,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "ホーム",
+    "ratio": 4.03,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "事業内容",
+    "ratio": 4.03,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "コンサルタント紹介",
+    "ratio": 4.03,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "企業情報",
+    "ratio": 4.03,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "新着情報",
+    "ratio": 4.03,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "個人情報の取扱について",
+    "ratio": 4.03,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "利用規約",
+    "ratio": 4.03,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 26,
+   "samples": [
+    {
+     "target": "#js-hamburger",
+     "html": "<button type=\"button\" class=\"l-header__hamburger js-hamburger\" aria-expanded=\"false\" aria-controls=\"js-drawer\" id=\"js-hamburger\" data-a11yw-menu=\"\">\n      <span"
+    },
+    {
+     "target": ".p-mv__news-item > .p-news-card__category > .important",
+     "html": "<li class=\"important\">重要なお知らせ</li>"
+    },
+    {
+     "target": ".p-home-business--business > .p-home-business__head > .p-home-business__text > .p-home-business__title > .en[aria-hidden=\"true\"]",
+     "html": "<span class=\"en\" aria-hidden=\"true\">for Business</span>"
+    }
+   ]
+  },
+  {
+   "id": "presentation-role-conflict",
+   "impact": "minor",
+   "help": "Elements marked as presentational should be consistently ignored",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/presentation-role-conflict?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".p-home-business-head__figure",
+     "html": "<img src=\"https://career.82group.jp/cms/wp-content/themes/careerlink/assets/img/business/main/area.svg\" alt=\"\" class=\"p-home-business-head__figure\" aria-describ"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "menu",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": false,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "durationSec": 22,
+ "score": 80,
+ "breakdown": {
+  "axe": 77,
+  "contrast": 76,
+  "keyboard": 70,
+  "structure": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・27か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 24/100 個のテキストがAA未満（例：「社／長野県内本社」3.67:1、「％」3.67:1、「件以上」3.67:1）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[軽微] Elements marked as presentational should be consistently ignored（presentation-role-conflict・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカス枠と背景のコントラストが3:1未満 39か所（例：a「」(2.05:1)、a「ホーム」(2.05:1)）"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escキーでメニューが閉じない"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 39 か所すべてでフォーカスが見える"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 27,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".-contact",
+     "html": "<a href=\"https://career.82group.jp/contact\" class=\"l-header__cta-item -contact\">お問い合わせ</a>"
+    },
+    {
+     "target": ".-jobsearch",
+     "html": "<a href=\"https://jobs.recruiting-cloud.jp/hachijuni-careerlink\" target=\"_blank\" rel=\"noreferer noopener\" class=\"l-header__cta-item -jobsearch\">"
+    },
+    {
+     "target": ".p-mv__news-item > .p-news-card__category > .important",
+     "html": "<li class=\"important\">重要なお知らせ</li>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "presentation-role-conflict",
+   "impact": "minor",
+   "help": "Elements marked as presentational should be consistently ignored",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/presentation-role-conflict?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".p-home-business-head__figure",
+     "html": "<img src=\"https://career.82group.jp/cms/wp-content/themes/careerlink/assets/img/business/main/area.svg\" alt=\"\" class=\"p-home-business-head__figure\" aria-describ"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

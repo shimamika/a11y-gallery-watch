@@ -1,0 +1,206 @@
+{
+ "id": "a67f2b6009ae",
+ "url": "https://fucura.com/",
+ "domain": "fucura.com",
+ "sources": [
+  "1guu",
+  "sankoudesign"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-09",
+ "date": "2026-12-09",
+ "auditedAt": "2026-12-09T09:44:03.068Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://fucura.com/",
+ "static": {
+  "title": "FUCURA | つづく縁起の、かたち。",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "FUCURA"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 157,
+  "imgNoAlt": 0,
+  "ogImage": "https://fucura.com/img/ogp.png",
+  "description": "雪深い新潟・小国で漉かれる「小国和紙」から生まれた縁起物、FUCURA。一つずつ手で仕立てる、やわらかな和紙のかたち。特別な日だけでなく、日々の暮らしにそっと飾れるおめでたさをお届けします。"
+ },
+ "axePC": [
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".p-story__play-btn",
+     "html": "<button class=\"p-story__play-btn\" aria-label=\"動画を再生する\" data-video=\"https://www.youtube.com/embed/Us6t_d-Mtfs\">"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "infiniteReduced": 85,
+  "infiniteNormal": 85,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 29,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [
+   "a「JA」",
+   "a「EN」",
+   "a「詳細を見る」",
+   "a「詳細を見る」",
+   "a「ONLINE STOREONLINE STORE」",
+   "a「Instagram」",
+   "a「Instagram」",
+   "a「Instagram」",
+   "a「Instagram」",
+   "a「Instagram」"
+  ],
+  "hiddenFocusCount": 13,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 28,
+  "passAA": 26,
+  "passAAA": 26,
+  "min": 1.67,
+  "fails": [
+   {
+    "text": "EN",
+    "ratio": 1.67,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(136,132,128)"
+   },
+   {
+    "text": "JA",
+    "ratio": 2.65,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(44,40,35)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".p-story__play-btn",
+     "html": "<button class=\"p-story__play-btn\" aria-label=\"動画を再生する\" data-video=\"https://www.youtube.com/embed/Us6t_d-Mtfs\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "メニューを開く",
+  "hasExpanded": false,
+  "expandedToggles": false,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": false,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "durationSec": 22,
+ "score": 81,
+ "breakdown": {
+  "axe": 85,
+  "contrast": 93,
+  "keyboard": 59,
+  "structure": 85
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must have their visible text as part of their accessible name（label-content-name-mismatch・1か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 13か所（例：a「JA」、a「EN」）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 2/28 個のテキストがAA未満（例：「EN」1.67:1、「JA」2.65:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューボタンに aria-expanded がない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escキーでメニューが閉じない"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも無限ループのアニメーションが 85 個動いている（停止ボタンなし）"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 29 か所すべてでフォーカスが見える"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".p-story__play-btn",
+     "html": "<button class=\"p-story__play-btn\" aria-label=\"動画を再生する\" data-video=\"https://www.youtube.com/embed/Us6t_d-Mtfs\">"
+    }
+   ],
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,390 @@
+{
+ "id": "b1bb9a5e40eb",
+ "url": "https://atami-sanga.jp/",
+ "domain": "atami-sanga.jp",
+ "sources": [
+  "brilliantdesign",
+  "s5-style",
+  "muuuuu"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-09",
+ "date": "2026-12-09",
+ "auditedAt": "2026-12-09T09:45:55.590Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://atami-sanga.jp/",
+ "static": {
+  "title": "山龢（さんが）【公式】",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "山龢〈さんが〉【公式】"
+  ],
+  "hasMain": false,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 82,
+  "imgNoAlt": 0,
+  "ogImage": "https://storage.googleapis.com/production-os-assets/assets/1522a449-b7fb-457b-b556-f7e8841ef6ec",
+  "description": "山龢（さんが）は静岡県熱海市網代の全室露天風呂付き温泉旅館です。相模湾の景色と旬の味覚を楽しめる、静かな完全プライベート空間を提供します。グループや特別なご滞在には、全館貸切プランもございます。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 14,
+   "samples": [
+    {
+     "target": "._c127",
+     "html": "<span class=\"text _c127 _p32 _p37 _p39 _p3q _pbp\">メニュー</span>"
+    },
+    {
+     "target": "._c400",
+     "html": "<span class=\"text _c400 _p79 _p7i _p7q _p7s _p7x _pcu _pd4\">全室、相模湾の<br></span>"
+    },
+    {
+     "target": "._c396",
+     "html": "<span class=\"text _c396 _p79 _p7i _p7q _p7s _p7x _pc7 _pd4 _pdd\">朝を望む露天風呂</span>"
+    }
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "._c7",
+     "html": "<button class=\"box _c7 _p6 _p7 _p8 _pn _pp _pq _pz\" aria-label=\"ドロワーナビボタン\" data-modal=\"sd-modal-554cc9887b12ee19\" onclick=\"showModal(\"sd-modal-554cc9887b12ee19\""
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 51,
+   "samples": [
+    {
+     "target": "._c6",
+     "html": "<sd-video class=\"video _c6 _p2 _p9 _p...\" aria-label=\"ビジュアル動画\" src=\"https://storage.goog...\" muted=\"\" loop=\"\" autoplay=\"\" playsinline=\"\" poster=\"https://storage"
+    },
+    {
+     "target": "h1",
+     "html": "<h1 class=\"box _c68 _p4 _p7 _p8 _pp _pr\"><img class=\"img _c18 _p9 _pk _pbe\" aria-label=\"\" width=\"216\" height=\"234\" alt=\"山龢〈さんが〉【公式】\" src=\"https://storage.google"
+    },
+    {
+     "target": "._c406",
+     "html": "<div class=\"box _c406 _pa _pl _pp _pq _p1u _p2i _p2n _pbd _pbe\"><span class=\"text _c407 _pk _p1c _p1g _p1m _p1r _p28 _pbn\">山</span></div>"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "infiniteReduced": 7,
+  "infiniteNormal": 7,
+  "autoplayVideosReduced": 1,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 46,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 33,
+  "passAA": 26,
+  "passAAA": 25,
+  "min": 1.84,
+  "fails": [
+   {
+    "text": "眼前に広がる",
+    "ratio": 1.84,
+    "fs": 32,
+    "large": true,
+    "color": "rgb(230,230,230)"
+   },
+   {
+    "text": "A place where time",
+    "ratio": 2.82,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(51,51,51)"
+   },
+   {
+    "text": "simply lingers",
+    "ratio": 2.82,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(51,51,51)"
+   },
+   {
+    "text": "Nothing here",
+    "ratio": 2.82,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(51,51,51)"
+   },
+   {
+    "text": "but the sea.",
+    "ratio": 2.82,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(51,51,51)"
+   },
+   {
+    "text": "扉を開いた瞬間、",
+    "ratio": 3.87,
+    "fs": 19,
+    "large": false,
+    "color": "rgb(230,230,230)"
+   },
+   {
+    "text": "水平線が迎えに来る。",
+    "ratio": 4.25,
+    "fs": 19,
+    "large": false,
+    "color": "rgb(230,230,230)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 7,
+   "samples": [
+    {
+     "target": "._c92",
+     "html": "<span class=\"text _c92 _pac _pah _pbb _pbk\">(01)</span>"
+    },
+    {
+     "target": "._c126",
+     "html": "<span class=\"text _c126 _p2u _p32 _p37 _p39 _pbp\">(03)</span>"
+    },
+    {
+     "target": "._c127",
+     "html": "<span class=\"text _c127 _p32 _p37 _p39 _p3q _pbp\">メニュー</span>"
+    }
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "._c7",
+     "html": "<button class=\"box _c7 _p6 _p7 _p8 _pn _pp _pq _pz\" aria-label=\"ドロワーナビボタン\" data-modal=\"sd-modal-554cc9887b12ee19\" onclick=\"showModal(\"sd-modal-554cc9887b12ee19\""
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 48,
+   "samples": [
+    {
+     "target": "._c6",
+     "html": "<sd-video class=\"video _c6 _p2 _p9 _p...\" aria-label=\"ビジュアル動画\" src=\"https://storage.goog...\" muted=\"\" loop=\"\" autoplay=\"\" playsinline=\"\" poster=\"https://storage"
+    },
+    {
+     "target": "h1",
+     "html": "<h1 class=\"box _c68 _p4 _p7 _p8 _pp _pr\"><img class=\"img _c18 _p9 _pk _pbe\" aria-label=\"\" width=\"216\" height=\"234\" alt=\"山龢〈さんが〉【公式】\" src=\"https://storage.google"
+    },
+    {
+     "target": "._c406",
+     "html": "<div class=\"box _c406 _pa _pl _pp _pq _p1u _p2i _p2n _pbd _pbe\"><span class=\"text _c407 _pk _p1c _p1g _p1m _p1r _p28 _pbn\">山</span></div>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "ドロワーナビボタン",
+  "hasExpanded": false,
+  "expandedToggles": false,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": true,
+  "focusReturns": true
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "durationSec": 49,
+ "score": 69,
+ "breakdown": {
+  "axe": 53,
+  "contrast": 79,
+  "keyboard": 75,
+  "structure": 75
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・14か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must have their visible text as part of their accessible name（label-content-name-mismatch・1か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 7/33 個のテキストがAA未満（例：「眼前に広がる」1.84:1、「A place where 」2.82:1、「simply lingers」2.82:1）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・51か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューボタンに aria-expanded がない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "main ランドマークがない"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも無限ループのアニメーションが 7 個動いている（停止ボタンなし）"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 46 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "スマホメニュー",
+   "text": "メニューボタン「ドロワーナビボタン」は開閉・フォーカス管理・Escまで正しく動く"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 14,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "._c127",
+     "html": "<span class=\"text _c127 _p32 _p37 _p39 _p3q _pbp\">メニュー</span>"
+    },
+    {
+     "target": "._c400",
+     "html": "<span class=\"text _c400 _p79 _p7i _p7q _p7s _p7x _pcu _pd4\">全室、相模湾の<br></span>"
+    },
+    {
+     "target": "._c396",
+     "html": "<span class=\"text _c396 _p79 _p7i _p7q _p7s _p7x _pc7 _pd4 _pdd\">朝を望む露天風呂</span>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "._c7",
+     "html": "<button class=\"box _c7 _p6 _p7 _p8 _pn _pp _pq _pz\" aria-label=\"ドロワーナビボタン\" data-modal=\"sd-modal-554cc9887b12ee19\" onclick=\"showModal(\"sd-modal-554cc9887b12ee19\""
+    }
+   ],
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 51,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "._c6",
+     "html": "<sd-video class=\"video _c6 _p2 _p9 _p...\" aria-label=\"ビジュアル動画\" src=\"https://storage.goog...\" muted=\"\" loop=\"\" autoplay=\"\" playsinline=\"\" poster=\"https://storage"
+    },
+    {
+     "target": "h1",
+     "html": "<h1 class=\"box _c68 _p4 _p7 _p8 _pp _pr\"><img class=\"img _c18 _p9 _pk _pbe\" aria-label=\"\" width=\"216\" height=\"234\" alt=\"山龢〈さんが〉【公式】\" src=\"https://storage.google"
+    },
+    {
+     "target": "._c406",
+     "html": "<div class=\"box _c406 _pa _pl _pp _pq _p1u _p2i _p2n _pbd _pbe\"><span class=\"text _c407 _pk _p1c _p1g _p1m _p1r _p28 _pbn\">山</span></div>"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

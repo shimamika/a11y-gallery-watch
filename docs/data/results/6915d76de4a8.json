@@ -1,0 +1,234 @@
+{
+ "id": "6915d76de4a8",
+ "url": "https://aitormurillo.com/",
+ "domain": "aitormurillo.com",
+ "sources": [
+  "minimal-gallery"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-09",
+ "date": "2026-12-09",
+ "auditedAt": "2026-12-09T09:40:43.690Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://aitormurillo.com/",
+ "static": {
+  "title": "Aitor Murillo – Front-end developer in Barcelona",
+  "lang": "en",
+  "h1Count": 1,
+  "h1Text": [
+   "Aitor Murillo"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 3,
+  "imgNoAlt": 0,
+  "ogImage": "https://cdn.sanity.io/images/akyj99kb/production/11d7daa0037ce2e17a2d678653f14789575cf73c-1512x982.webp?rect=0,94,1512,794&w=1200&h=630&fm=jpg&q=85&fit=crop",
+  "description": "Front-end developer in Barcelona. I build fast, design-accurate websites for design studios and designers worldwide."
+ },
+ "axePC": [
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 5,
+   "samples": [
+    {
+     "target": ".max-md\\:hidden[aria-label=\"Main\"] > ul > li:nth-child(1) > .hover\\:text-blue.aria-\\[current\\=page\\]\\:text-blue[href$=\"archive/\"]",
+     "html": "<a href=\"/archive/\" class=\"transition-colors hover:text-blue aria-[current=page]:text-blue\"><!--[-->Archive<!--]--></a>"
+    },
+    {
+     "target": ".max-md\\:hidden[aria-label=\"Main\"] > ul > li:nth-child(2) > .hover\\:text-blue.aria-\\[current\\=page\\]\\:text-blue[href$=\"about/\"]",
+     "html": "<a href=\"/about/\" class=\"transition-colors hover:text-blue aria-[current=page]:text-blue\"><!--[-->About<!--]--></a>"
+    },
+    {
+     "target": ".justify-between > nav[aria-label=\"Language\"] > a[aria-current=\"true\"][lang=\"en\"][hreflang=\"en\"]",
+     "html": "<a aria-current=\"true\" href=\"/\" class=\"router-link-active router-link-exact-active uppercase transition-colors\" lang=\"en\" hreflang=\"en\">en</a>"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 19,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [
+   "a「Aitor Murillo」(1:1)",
+   "a「EST+6」(1:1)",
+   "a「Sala Razzmatazz」(1:1)",
+   "a「DOT.」(1:1)",
+   "a「Leo Calzoni」(1:1)",
+   "a「Maria Nualart」(1:1)",
+   "a「Walue」(1:1)",
+   "a「Panthalassa」(1:1)",
+   "a「Play-Time」(1:1)"
+  ],
+  "weakOutlineCount": 9,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 16,
+  "passAA": 14,
+  "passAAA": 12,
+  "min": 4.41,
+  "fails": [
+   {
+    "text": "ca",
+    "ratio": 4.41,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(118,118,118)"
+   },
+   {
+    "text": "es",
+    "ratio": 4.43,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(118,118,118)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "meta-viewport",
+   "impact": "moderate",
+   "help": "Zooming and scaling must not be disabled",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag144"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "meta[name=\"viewport\"]",
+     "html": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "+ Menu",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": true,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "durationSec": 17,
+ "score": 81,
+ "breakdown": {
+  "axe": 75,
+  "contrast": 88,
+  "keyboard": 67,
+  "structure": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] All touch targets must be 24px large, or leave sufficient space（target-size・5か所・PC）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Zooming and scaling must not be disabled（meta-viewport・1か所・スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 2/16 個のテキストがAA未満（例：「ca」4.41:1、「es」4.43:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカス枠と背景のコントラストが3:1未満 9か所（例：a「Aitor Murillo」(1:1)、a「EST+6」(1:1)）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escで閉じた後、フォーカスがメニューボタンに戻らない"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 19 か所すべてでフォーカスが見える"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "count": 5,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": ".max-md\\:hidden[aria-label=\"Main\"] > ul > li:nth-child(1) > .hover\\:text-blue.aria-\\[current\\=page\\]\\:text-blue[href$=\"archive/\"]",
+     "html": "<a href=\"/archive/\" class=\"transition-colors hover:text-blue aria-[current=page]:text-blue\"><!--[-->Archive<!--]--></a>"
+    },
+    {
+     "target": ".max-md\\:hidden[aria-label=\"Main\"] > ul > li:nth-child(2) > .hover\\:text-blue.aria-\\[current\\=page\\]\\:text-blue[href$=\"about/\"]",
+     "html": "<a href=\"/about/\" class=\"transition-colors hover:text-blue aria-[current=page]:text-blue\"><!--[-->About<!--]--></a>"
+    },
+    {
+     "target": ".justify-between > nav[aria-label=\"Language\"] > a[aria-current=\"true\"][lang=\"en\"][hreflang=\"en\"]",
+     "html": "<a aria-current=\"true\" href=\"/\" class=\"router-link-active router-link-exact-active uppercase transition-colors\" lang=\"en\" hreflang=\"en\">en</a>"
+    }
+   ],
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ]
+  },
+  {
+   "id": "meta-viewport",
+   "impact": "moderate",
+   "help": "Zooming and scaling must not be disabled",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axeAPI",
+   "count": 1,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "meta[name=\"viewport\"]",
+     "html": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1\">"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag144"
+   ]
+  }
+ ]
+}

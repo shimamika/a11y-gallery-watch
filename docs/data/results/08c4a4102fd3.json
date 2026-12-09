@@ -1,0 +1,481 @@
+{
+ "id": "08c4a4102fd3",
+ "url": "https://giftee-biz-10th.com/",
+ "domain": "giftee-biz-10th.com",
+ "sources": [
+  "muuuuu"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-09",
+ "date": "2026-12-09",
+ "auditedAt": "2026-12-09T09:49:08.647Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://giftee-biz-10th.com/",
+ "static": {
+  "title": "「関係性」の引力と効力を考え続ける｜giftee for Business 10周年",
+  "lang": "ja",
+  "h1Count": 3,
+  "h1Text": [
+   "「関係性」の",
+   "“引力”と“効力”を",
+   "考え続ける"
+  ],
+  "hasMain": false,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 221,
+  "imgNoAlt": 0,
+  "ogImage": "https://storage.googleapis.com/production-os-assets/assets/c7a35617-4d3f-4677-9db2-f6ea32d0f1f3",
+  "description": "人と人、人と企業、人と街。私たちを取り巻く「関係性」にはどのような引力と効力があるのか。『giftee for Business』10周年を機に、これまでのサービスの歩みや社会の変化、そして有識者との対話を通して関係性のあり方を考えます。"
+ },
+ "axePC": [
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "._c599",
+     "html": "<button class=\"box _c599 _pbg _pcb _pcu _pd1 _pdp _pdz _pe1 _pef _peg _pgx _pj8\" data-toggle-trigger=\"\" aria-expanded=\"true\" aria-controls=\"uid-447aebf9fdc76cec"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 7,
+   "samples": [
+    {
+     "target": "a[href$=\"giftee.biz/\"] > u",
+     "html": "<u>giftee for Business</u>"
+    },
+    {
+     "target": "a[href$=\"gifteebox/\"]",
+     "html": "<a target=\"_blank\" href=\"https://giftee.biz/gifteebox/\" data-has-link=\"true\" rel=\"noopener\">giftee Box®︎</a>"
+    },
+    {
+     "target": "a[data-has-link=\"true\"][rel=\"noopener\"][target=\"_blank\"]:nth-child(2)",
+     "html": "<a target=\"_blank\" href=\"https://giftee.biz/eraberu_pay/\" data-has-link=\"true\" rel=\"noopener\">えらべるPay®︎</a>"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 173,
+   "samples": [
+    {
+     "target": "#loading",
+     "html": "<div class=\"box _c51 _p9 _pl _ps _pu _p36 _p3k _pen _pey\" id=\"loading\" data-appear=\"\" data-inited-appear=\"\" style=\"\">"
+    },
+    {
+     "target": "._c60",
+     "html": "<div class=\"box _c60 _p8 _pv _p1h _p37 _p4p\" data-appear=\"\" data-inited-appear=\"\" style=\"\"><img class=\"img _c211\" width=\"179\" height=\"32\" alt=\"ギフティロゴ\" src=\"http"
+    },
+    {
+     "target": "._c61",
+     "html": "<div class=\"box _c61 _p8 _p20 _p36 _p3x _p4p _pf1 _phk\">"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "infiniteReduced": 6,
+  "infiniteNormal": 6,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 34,
+  "trapped": true,
+  "indicatorRatio": 0.6666666666666666,
+  "noIndicator": [
+   "iframe「埋め込みコンテンツ」",
+   "iframe「埋め込みコンテンツ」",
+   "iframe「埋め込みコンテンツ」",
+   "iframe「埋め込みコンテンツ」",
+   "iframe「埋め込みコンテンツ」",
+   "iframe「埋め込みコンテンツ」",
+   "iframe「埋め込みコンテンツ」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [
+   "a「<img class=\"img _c209 _pb _pt _pey _pf9 」",
+   "a「<img class=\"img _c209 _pb _pt _pey _pf9 」",
+   "a「<img class=\"img _c209 _pb _pt _pey _pf9 」",
+   "a「<img class=\"img _c209 _pb _pt _pey _pf9 」",
+   "a「Relationship Report」",
+   "a「gifteeBiz Conference」",
+   "iframe「埋め込みコンテンツ」",
+   "a「#vertical-copy { text-spacing-trim: trim」",
+   "a「#vertical-copy { text-spacing-trim: trim」",
+   "a「#vertical-copy { text-spacing-trim: trim」"
+  ],
+  "hiddenFocusCount": 13,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 89,
+  "passAA": 74,
+  "passAAA": 74,
+  "min": 1.96,
+  "fails": [
+   {
+    "text": "変容と成長、",
+    "ratio": 1.96,
+    "fs": 26,
+    "large": true,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "Read More",
+    "ratio": 1.97,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "私たちのいま、",
+    "ratio": 2.22,
+    "fs": 26,
+    "large": true,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "少し先の未来",
+    "ratio": 2.22,
+    "fs": 26,
+    "large": true,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "私たちの歩み",
+    "ratio": 2.49,
+    "fs": 26,
+    "large": true,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "Read More",
+    "ratio": 2.76,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "2017",
+    "ratio": 3.29,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "縦型ショート動画ブーム",
+    "ratio": 3.29,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "保険業界における金券規制",
+    "ratio": 3.29,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "giftee for Business",
+    "ratio": 3.77,
+    "fs": 17,
+    "large": false,
+    "color": "rgb(0,137,216)"
+   },
+   {
+    "text": "giftee Box®︎",
+    "ratio": 3.77,
+    "fs": 17,
+    "large": false,
+    "color": "rgb(0,137,216)"
+   },
+   {
+    "text": "えらべるPay®︎",
+    "ratio": 3.77,
+    "fs": 17,
+    "large": false,
+    "color": "rgb(0,137,216)"
+   },
+   {
+    "text": "STUDIO GIFTEE",
+    "ratio": 3.77,
+    "fs": 17,
+    "large": false,
+    "color": "rgb(0,137,216)"
+   },
+   {
+    "text": "giftee Benefit",
+    "ratio": 3.77,
+    "fs": 17,
+    "large": false,
+    "color": "rgb(0,137,216)"
+   },
+   {
+    "text": "e街プラットフォーム®︎",
+    "ratio": 3.77,
+    "fs": 17,
+    "large": false,
+    "color": "rgb(0,137,216)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 7,
+   "samples": [
+    {
+     "target": "a[href$=\"giftee.biz/\"] > u",
+     "html": "<u>giftee for Business</u>"
+    },
+    {
+     "target": "a[href$=\"gifteebox/\"]",
+     "html": "<a target=\"_blank\" href=\"https://giftee.biz/gifteebox/\" data-has-link=\"true\" rel=\"noopener\">giftee Box®︎</a>"
+    },
+    {
+     "target": "a[data-has-link=\"true\"][rel=\"noopener\"][target=\"_blank\"]:nth-child(2)",
+     "html": "<a target=\"_blank\" href=\"https://giftee.biz/eraberu_pay/\" data-has-link=\"true\" rel=\"noopener\">えらべるPay®︎</a>"
+    }
+   ]
+  },
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "help": "Document should have one main landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 167,
+   "samples": [
+    {
+     "target": "#loading",
+     "html": "<div class=\"box _c51 _p9 _pl _ps _pu _p36 _p3k _pen _pey\" id=\"loading\" data-appear=\"\" data-inited-appear=\"\" style=\"\">"
+    },
+    {
+     "target": "._c60",
+     "html": "<div class=\"box _c60 _p8 _pv _p1h _p37 _p4p\" data-appear=\"\" data-inited-appear=\"\" style=\"\"><img class=\"img _c211\" width=\"179\" height=\"32\" alt=\"ギフティロゴ\" src=\"http"
+    },
+    {
+     "target": "._c61",
+     "html": "<div class=\"box _c61 _p8 _p20 _p36 _p3x _p4p _pf1 _phk\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "durationSec": 40,
+ "score": 59,
+ "breakdown": {
+  "axe": 37,
+  "contrast": 83,
+  "keyboard": 55,
+  "structure": 68
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[致命的] Buttons must have discernible text（button-name・1か所・PC）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・7か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 15/89 個のテキストがAA未満（例：「変容と成長、」1.96:1、「Read More」1.97:1、「私たちのいま、」2.22:1）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 33%（例：iframe「埋め込みコンテンツ」、iframe「埋め込みコンテンツ」、iframe「埋め込みコンテンツ」）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 13か所（例：a「<img class=\"img _c209 _pb _pt _pey _pf9 」、a「<img class=\"img _c209 _pb _pt _pey _pf9 」）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスが同じ要素から抜け出せない（キーボードトラップ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・173か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Document should have one main landmark（landmark-one-main・1か所・スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "h1 が 3 個ある"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "main ランドマークがない"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも無限ループのアニメーションが 6 個動いている（停止ボタンなし）"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": "._c599",
+     "html": "<button class=\"box _c599 _pbg _pcb _pcu _pd1 _pdp _pdz _pe1 _pef _peg _pgx _pj8\" data-toggle-trigger=\"\" aria-expanded=\"true\" aria-controls=\"uid-447aebf9fdc76cec"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 7,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "a[href$=\"giftee.biz/\"] > u",
+     "html": "<u>giftee for Business</u>"
+    },
+    {
+     "target": "a[href$=\"gifteebox/\"]",
+     "html": "<a target=\"_blank\" href=\"https://giftee.biz/gifteebox/\" data-has-link=\"true\" rel=\"noopener\">giftee Box®︎</a>"
+    },
+    {
+     "target": "a[data-has-link=\"true\"][rel=\"noopener\"][target=\"_blank\"]:nth-child(2)",
+     "html": "<a target=\"_blank\" href=\"https://giftee.biz/eraberu_pay/\" data-has-link=\"true\" rel=\"noopener\">えらべるPay®︎</a>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 173,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#loading",
+     "html": "<div class=\"box _c51 _p9 _pl _ps _pu _p36 _p3k _pen _pey\" id=\"loading\" data-appear=\"\" data-inited-appear=\"\" style=\"\">"
+    },
+    {
+     "target": "._c60",
+     "html": "<div class=\"box _c60 _p8 _pv _p1h _p37 _p4p\" data-appear=\"\" data-inited-appear=\"\" style=\"\"><img class=\"img _c211\" width=\"179\" height=\"32\" alt=\"ギフティロゴ\" src=\"http"
+    },
+    {
+     "target": "._c61",
+     "html": "<div class=\"box _c61 _p8 _p20 _p36 _p3x _p4p _pf1 _phk\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "help": "Document should have one main landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+   "count": 1,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

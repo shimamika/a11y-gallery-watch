@@ -1,0 +1,244 @@
+{
+ "id": "89a82d703df3",
+ "url": "https://butai.link/",
+ "domain": "butai.link",
+ "sources": [
+  "s5-style"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-09",
+ "date": "2026-12-09",
+ "auditedAt": "2026-12-09T09:47:27.639Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://butai.link/",
+ "static": {
+  "title": "株式会社BUTAI",
+  "lang": "ja",
+  "h1Count": 0,
+  "h1Text": [],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 30,
+  "imgNoAlt": 0,
+  "ogImage": "https://butai.link/dev/wp-content/uploads/2026/11/ogp-butai.png",
+  "description": "株式会社BUTAIは、クリエイターコミュニティ「BCC」を運営する会社です。クリエイターの熱量を作品や仕事へとつなぎ、多様な才能が出会う環境をつくることで、才能が成長し長く活躍し続けられる挑戦の舞台を作っていきます。"
+ },
+ "axePC": [
+  {
+   "id": "empty-heading",
+   "impact": "minor",
+   "help": "Headings should not be empty",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/empty-heading?application=axeAPI",
+   "wcag": [],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".p-top-catch__copy",
+     "html": "<h2 class=\"p-top-catch__copy p-top-fix-sec\" style=\"translate: 0px 495px;\">"
+    },
+    {
+     "target": ".p-top-creator__header > .c-title.c-title-inview[data-vf-prepared=\"1\"]",
+     "html": "<h2 class=\"c-title c-title-inview\" data-effect-pc=\"200\" data-effect-sp=\"50\" data-vf-prepared=\"1\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".c-page-loader",
+     "html": "<div class=\"c-page-loader is-leaving\" data-page-loader=\"\" data-loading-tasks=\"fonts,images,video,three\" role=\"progressbar\" aria-valuemin=\"0\" aria-valuemax=\"100\""
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "infiniteReduced": 145,
+  "infiniteNormal": 157,
+  "autoplayVideosReduced": 1,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 16,
+  "trapped": false,
+  "indicatorRatio": 0,
+  "noIndicator": [
+   "a「COMMUNITYCOMMUNITYCOMMUNITY」",
+   "a「- 百花もふり - 花車ちとせ」",
+   "a「- みつお - ゆうちび - ピンポイント山田」",
+   "a「」",
+   "a「VIEW ALLVIEW ALLVIEW ALL」",
+   "a「NOVA2期生選抜 2026/11/25」",
+   "a「NOVA誕生 2026/11/25」",
+   "a「新ホームページ公開 2026/11/24」",
+   "a「LINE / JOIN BCC LINE登録してBCCに参加する」",
+   "a「COMPANY」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [
+   "a「ABOUT BUTAIABOUT BUTAIABOUT BUTAI」",
+   "a「VIEW MOREVIEW MOREVIEW MORE」",
+   "a「NEWSNEWSNEWS」",
+   "a「JOIN BCCJOIN BCCJOIN BCC」"
+  ],
+  "hiddenFocusCount": 4,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 0,
+  "items": []
+ },
+ "axeSP": [
+  {
+   "id": "empty-heading",
+   "impact": "minor",
+   "help": "Headings should not be empty",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/empty-heading?application=axeAPI",
+   "wcag": [],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".p-top-catch__copy",
+     "html": "<h2 class=\"p-top-catch__copy p-top-fix-sec\" style=\"translate: 0px 464.2px;\">"
+    },
+    {
+     "target": ".p-top-creator__header > .c-title.c-title-inview[data-vf-prepared=\"1\"]",
+     "html": "<h2 class=\"c-title c-title-inview\" data-effect-pc=\"200\" data-effect-sp=\"50\" data-vf-prepared=\"1\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".c-page-loader",
+     "html": "<div class=\"c-page-loader is-leaving\" data-page-loader=\"\" data-loading-tasks=\"fonts,images,video,three\" role=\"progressbar\" aria-valuemin=\"0\" aria-valuemax=\"100\""
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "メニューを開く",
+  "hasExpanded": false,
+  "expandedToggles": false,
+  "opened": false,
+  "focusStays": null,
+  "escCloses": null,
+  "focusReturns": null
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "durationSec": 136,
+ "score": 58,
+ "breakdown": {
+  "axe": 89,
+  "contrast": 50,
+  "keyboard": 20,
+  "structure": 70
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 100%（例：a「COMMUNITYCOMMUNITYCOMMUNITY」、a「- 百花もふり - 花車ちとせ」、a「- みつお - ゆうちび - ピンポイント山田」）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 4か所（例：a「ABOUT BUTAIABOUT BUTAIABOUT BUTAI」、a「VIEW MOREVIEW MOREVIEW MORE」）"
+  },
+  {
+   "level": "bad",
+   "area": "スマホメニュー",
+   "text": "Enterキーでメニューが開かない"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[軽微] Headings should not be empty（empty-heading・2か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "テキストを測定できませんでした（ローディング画面や重なった要素で文字が隠れている可能性）。目視での確認を推奨"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "h1 がない"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも無限ループのアニメーションが 145 個動いている（停止ボタンなし）"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".c-page-loader",
+     "html": "<div class=\"c-page-loader is-leaving\" data-page-loader=\"\" data-loading-tasks=\"fonts,images,video,three\" role=\"progressbar\" aria-valuemin=\"0\" aria-valuemax=\"100\""
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "empty-heading",
+   "impact": "minor",
+   "help": "Headings should not be empty",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/empty-heading?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".p-top-catch__copy",
+     "html": "<h2 class=\"p-top-catch__copy p-top-fix-sec\" style=\"translate: 0px 495px;\">"
+    },
+    {
+     "target": ".p-top-creator__header > .c-title.c-title-inview[data-vf-prepared=\"1\"]",
+     "html": "<h2 class=\"c-title c-title-inview\" data-effect-pc=\"200\" data-effect-sp=\"50\" data-vf-prepared=\"1\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

@@ -1,0 +1,243 @@
+{
+ "id": "9fd196ec2e84",
+ "url": "https://ysmgroup-inc.com/",
+ "domain": "ysmgroup-inc.com",
+ "sources": [
+  "webdesigngarden"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-09",
+ "date": "2026-12-09",
+ "auditedAt": "2026-12-09T09:42:20.715Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://ysmgroup-inc.com/",
+ "static": {
+  "title": "トキメキと感動、幸せの1ピースを。 | YSM Group",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "YSM Group"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 0,
+  "imgNoAlt": 0,
+  "ogImage": "https://www.ysmgroup-inc.com/_wp/wp-content/uploads/2026/09/OGP.png",
+  "description": "YSM Groupは、「トキメキと感動、幸せの1ピースを。」をミッションに、Darichをはじめとするアパレル・コスメブランドを展開しています。心が動く瞬間を、人から人へ。その一片を、生み出し続けていきます。"
+ },
+ "axePC": [
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "body > canvas[width=\"1440\"][height=\"900\"]",
+     "html": "<canvas width=\"1440\" height=\"900\" style=\"position: fixed; inset: 0px; width: 100%; height: 100%; pointer-events: none; z-index: 9999;\"></canvas>"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 9,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [
+   "a「View details」",
+   "a「View details」",
+   "a「View details」",
+   "button「INTRO」",
+   "button「ABOUT」",
+   "button「STORY」",
+   "button「GROUP」",
+   "button「MENU」"
+  ],
+  "hiddenFocusCount": 8,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 1,
+  "passAA": 1,
+  "passAAA": 1,
+  "min": 10.11,
+  "fails": []
+ },
+ "axeSP": [
+  {
+   "id": "aria-prohibited-attr",
+   "impact": "serious",
+   "help": "Elements must only use permitted ARIA attributes",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".sentence-intro",
+     "html": "<div class=\"sentence sentence-intro is-animating\" data-intro-copy=\"\" aria-label=\"トキメキと感動、 幸せの1ピースを。\" data-char-fade=\"\" style=\"--n: 17; --duration-in: 2s; --dela"
+    }
+   ]
+  },
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".scroll-down",
+     "html": "<button type=\"button\" data-hover-arrow-slide=\"\" x-on:click=\"toSceneEnd('intro')\" :style=\"`--intro-out: ${scrollDownOut}`\" class=\"scroll-down\" style=\"--intro-out"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "ハンバーガーメニューを開く",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": false,
+  "escCloses": true,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "durationSec": 69,
+ "score": 64,
+ "breakdown": {
+  "axe": 52,
+  "contrast": 50,
+  "keyboard": 62,
+  "structure": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[致命的] Buttons must have discernible text（button-name・1か所・スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must only use permitted ARIA attributes（aria-prohibited-attr・1か所・スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 8か所（例：a「View details」、a「View details」）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・1か所・PC）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "測定できたテキストが 1 個だけでした（canvas・画像中心のサイトの可能性）。目視での確認を推奨"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューを開いたままTabを押すと、背後のページにフォーカスが移る"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escで閉じた後、フォーカスがメニューボタンに戻らない"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 9 か所すべてでフォーカスが見える"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+   "count": 1,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".scroll-down",
+     "html": "<button type=\"button\" data-hover-arrow-slide=\"\" x-on:click=\"toSceneEnd('intro')\" :style=\"`--intro-out: ${scrollDownOut}`\" class=\"scroll-down\" style=\"--intro-out"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "aria-prohibited-attr",
+   "impact": "serious",
+   "help": "Elements must only use permitted ARIA attributes",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axeAPI",
+   "count": 1,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".sentence-intro",
+     "html": "<div class=\"sentence sentence-intro is-animating\" data-intro-copy=\"\" aria-label=\"トキメキと感動、 幸せの1ピースを。\" data-char-fade=\"\" style=\"--n: 17; --duration-in: 2s; --dela"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": "body > canvas[width=\"1440\"][height=\"900\"]",
+     "html": "<canvas width=\"1440\" height=\"900\" style=\"position: fixed; inset: 0px; width: 100%; height: 100%; pointer-events: none; z-index: 9999;\"></canvas>"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

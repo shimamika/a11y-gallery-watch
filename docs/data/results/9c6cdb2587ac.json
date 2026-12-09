@@ -1,0 +1,330 @@
+{
+ "id": "9c6cdb2587ac",
+ "url": "https://leslie.world/",
+ "domain": "leslie.world",
+ "sources": [
+  "minimal-gallery"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-09",
+ "date": "2026-12-09",
+ "auditedAt": "2026-12-09T09:40:34.508Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://leslie.world/",
+ "static": {
+  "title": "LESLIE.WORLD",
+  "lang": "en",
+  "h1Count": 1,
+  "h1Text": [
+   "LESLIE.WORLD"
+  ],
+  "hasMain": false,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 7,
+  "imgNoAlt": 7,
+  "ogImage": "",
+  "description": "Leslie Sharpe. Creative director, designer, writer, art director, CG artist. Some of it is good."
+ },
+ "axePC": [
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ],
+   "count": 7,
+   "samples": [
+    {
+     "target": ".offgrey",
+     "html": "<img class=\"offgrey\" src=\"plates_prev/hx_offgrey.webp?v=1789300000\" draggable=\"false\">"
+    },
+    {
+     "target": "#reflector",
+     "html": "<img class=\"reflector\" id=\"reflector\" src=\"plates_prev/hx_reflector.webp?v=1789300000\" draggable=\"false\">"
+    },
+    {
+     "target": "#baseplate",
+     "html": "<img class=\"plate\" id=\"baseplate\" src=\"plates_prev/hx_plate.webp?v=1789300000\" draggable=\"false\">"
+    }
+   ]
+  },
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "help": "Document should have one main landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"en\" style=\"--refl-o: 0.65; --re...\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 15,
+   "samples": [
+    {
+     "target": "body > div:nth-child(2)",
+     "html": "<div style=\"position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap\">"
+    },
+    {
+     "target": ".offgrey",
+     "html": "<img class=\"offgrey\" src=\"plates_prev/hx_offgrey.webp?v=1789300000\" draggable=\"false\">"
+    },
+    {
+     "target": "#screen",
+     "html": "<canvas id=\"screen\" width=\"127\" height=\"96\"></canvas>"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 6,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [
+   "a「Email」",
+   "a「Insta」",
+   "a「Linkedin」",
+   "a「ooft.studio」"
+  ],
+  "hiddenFocusCount": 4,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 1,
+  "passAA": 0,
+  "passAAA": 0,
+  "min": 1.85,
+  "fails": [
+   {
+    "text": "LinkedIn",
+    "ratio": 1.85,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(0,0,238)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ],
+   "count": 7,
+   "samples": [
+    {
+     "target": ".offgrey",
+     "html": "<img class=\"offgrey\" src=\"plates_prev/hx_offgrey.webp?v=1789300000\" draggable=\"false\">"
+    },
+    {
+     "target": "#reflector",
+     "html": "<img class=\"reflector\" id=\"reflector\" src=\"plates_prev/hx_reflector.webp?v=1789300000\" draggable=\"false\">"
+    },
+    {
+     "target": "#baseplate",
+     "html": "<img class=\"plate\" id=\"baseplate\" src=\"plates_prev/hx_plate.webp?v=1789300000\" draggable=\"false\">"
+    }
+   ]
+  },
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "help": "Document should have one main landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"en\" style=\"--refl-o: 0.65; --re...\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 15,
+   "samples": [
+    {
+     "target": "body > div:nth-child(2)",
+     "html": "<div style=\"position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap\">"
+    },
+    {
+     "target": ".offgrey",
+     "html": "<img class=\"offgrey\" src=\"plates_prev/hx_offgrey.webp?v=1789300000\" draggable=\"false\">"
+    },
+    {
+     "target": "#screen",
+     "html": "<canvas id=\"screen\" width=\"51\" height=\"38\"></canvas>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "durationSec": 43,
+ "score": 63,
+ "breakdown": {
+  "axe": 52,
+  "contrast": 50,
+  "keyboard": 72,
+  "structure": 83
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[致命的] Images must have alternative text（image-alt・7か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 4か所（例：a「Email」、a「Insta」）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Document should have one main landmark（landmark-one-main・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・15か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "測定できたテキストが 1 個だけでした（canvas・画像中心のサイトの可能性）。目視での確認を推奨"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "main ランドマークがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "alt 属性がない画像 7個"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 6 か所すべてでフォーカスが見える"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "count": 7,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".offgrey",
+     "html": "<img class=\"offgrey\" src=\"plates_prev/hx_offgrey.webp?v=1789300000\" draggable=\"false\">"
+    },
+    {
+     "target": "#reflector",
+     "html": "<img class=\"reflector\" id=\"reflector\" src=\"plates_prev/hx_reflector.webp?v=1789300000\" draggable=\"false\">"
+    },
+    {
+     "target": "#baseplate",
+     "html": "<img class=\"plate\" id=\"baseplate\" src=\"plates_prev/hx_plate.webp?v=1789300000\" draggable=\"false\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ]
+  },
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "help": "Document should have one main landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"en\" style=\"--refl-o: 0.65; --re...\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 15,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "body > div:nth-child(2)",
+     "html": "<div style=\"position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap\">"
+    },
+    {
+     "target": ".offgrey",
+     "html": "<img class=\"offgrey\" src=\"plates_prev/hx_offgrey.webp?v=1789300000\" draggable=\"false\">"
+    },
+    {
+     "target": "#screen",
+     "html": "<canvas id=\"screen\" width=\"127\" height=\"96\"></canvas>"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

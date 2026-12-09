@@ -1,0 +1,667 @@
+{
+ "id": "18673581f9df",
+ "url": "https://www.sanko-group.info/",
+ "domain": "sanko-group.info",
+ "sources": [
+  "sankoudesign",
+  "s5-style",
+  "muuuuu",
+  "901-design"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-09",
+ "date": "2026-12-09",
+ "auditedAt": "2026-12-09T09:45:25.755Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.sanko-group.info/",
+ "static": {
+  "title": "三幸学園 採用サイト",
+  "lang": "ja",
+  "h1Count": 0,
+  "h1Text": [],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 81,
+  "imgNoAlt": 0,
+  "ogImage": "https://www.sanko-group.info/wp-content/uploads/2026/09/ogp.webp",
+  "description": "「人を活かし、日本をそして世界を明るく元気にする」をミッションに掲げる三幸学園の採用サイトトップページです。昭和60年3月に法人としての産声をあげ、社会課題の解決に向けて専門学校・通信制高等学校・大学・短期大学・日本語学校・特別支援学校など全国で60校以上を運営しています。"
+ },
+ "axePC": [
+  {
+   "id": "aria-valid-attr-value",
+   "impact": "critical",
+   "help": "ARIA attributes must conform to valid values",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-valid-attr-value?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "img[aria-hidden=\"aria-hidden\"]",
+     "html": "<img src=\"https://www.sanko-group.info/wp-content/themes/sanko/assets/img/logo-wh.svg\" alt=\"三幸グループ採用サイト\" aria-hidden=\"aria-hidden\">"
+    }
+   ]
+  },
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".c-btn-circle-arrow--prev",
+     "html": "<button class=\"c-btn-circle-arrow c-btn-circle-arrow--prev swiper-prev\">"
+    },
+    {
+     "target": ".swiper-next",
+     "html": "<button class=\"c-btn-circle-arrow swiper-next\">"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".swiper-slide-prev > .c-card-interview > .c-card-interview__link > .c-card-interview__wrap > .c-card-interview__category",
+     "html": "<span class=\"c-card-interview__category\" style=\"background: #A875A1;\">Marketing</span>"
+    },
+    {
+     "target": ".swiper-slide-active > .c-card-interview > .c-card-interview__link > .c-card-interview__wrap > .c-card-interview__category",
+     "html": "<span class=\"c-card-interview__category\">Global</span>"
+    }
+   ]
+  },
+  {
+   "id": "landmark-no-duplicate-contentinfo",
+   "impact": "moderate",
+   "help": "Document should not have more than one contentinfo landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-no-duplicate-contentinfo?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".l-aside",
+     "html": "<footer class=\"l-aside\">"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".l-header-nav",
+     "html": "<nav class=\"l-header-nav\">"
+    },
+    {
+     "target": ".l-aside",
+     "html": "<footer class=\"l-aside\">"
+    }
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja\" data-overlayscrollbars=\"\" data-overlayscrollbars-viewport=\"overflowXHidden overflowYScroll\">"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 17,
+   "samples": [
+    {
+     "target": ".l-footer-nav > .cm-nav-main > .cm-nav-main__col:nth-child(1) > .cm-nav-main-block:nth-child(1) > .cm-nav-main-block__lv2 > li:nth-child(1) > .cm-nav-main-block__sub",
+     "html": "<a class=\"cm-nav-main-block__sub\" href=\"https://www.sanko-group.info/about/\">ミッション・ビジョン</a>"
+    },
+    {
+     "target": ".l-footer-nav > .cm-nav-main > .cm-nav-main__col:nth-child(1) > .cm-nav-main-block:nth-child(1) > .cm-nav-main-block__lv2 > li:nth-child(2) > .cm-nav-main-block__sub",
+     "html": "<a class=\"cm-nav-main-block__sub\" href=\"https://www.sanko-group.info/about/business/\">事業内容</a>"
+    },
+    {
+     "target": ".l-footer-nav > .cm-nav-main > .cm-nav-main__col:nth-child(1) > .cm-nav-main-block:nth-child(1) > .cm-nav-main-block__lv2 > li:nth-child(3) > .cm-nav-main-block__sub",
+     "html": "<a class=\"cm-nav-main-block__sub\" href=\"https://www.sanko-group.info/about/school/\">数字で見る三幸学園</a>"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "infiniteReduced": 2,
+  "infiniteNormal": 2,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 80,
+  "trapped": false,
+  "indicatorRatio": 0,
+  "noIndicator": [
+   "a「三幸グループ採用サイト」",
+   "a「三幸学園について」",
+   "a「仕事内容」",
+   "a「採用情報」",
+   "a「社員インタビュー」",
+   "a「お知らせ」",
+   "a「お知らせ」",
+   "a「三幸学園はどんなところ？」",
+   "a「1日をのぞいてみる」",
+   "a「Global 意志あるところに道は開ける。 2019年 新卒入社」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [
+   "a「三幸学園について」",
+   "a「ミッション・ビジョン」",
+   "a「事業内容」",
+   "a「数字で見る三幸学園」",
+   "a「仕事内容」",
+   "a「三幸学園の仕事」",
+   "a「現場レポート」",
+   "a「キャリア支援制度」",
+   "a「キャリアパス」",
+   "a「福利厚生」"
+  ],
+  "hiddenFocusCount": 27,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 255,
+  "passAA": 116,
+  "passAAA": 57,
+  "min": 1.28,
+  "fails": [
+   {
+    "text": "その一歩が、人と社会と明日をつくる。",
+    "ratio": 1.28,
+    "fs": 40,
+    "large": true,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "Global",
+    "ratio": 2.09,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "そ",
+    "ratio": 2.15,
+    "fs": 32,
+    "large": true,
+    "color": "rgb(49,49,49)"
+   },
+   {
+    "text": "う",
+    "ratio": 2.15,
+    "fs": 32,
+    "large": true,
+    "color": "rgb(49,49,49)"
+   },
+   {
+    "text": "や",
+    "ratio": 2.15,
+    "fs": 32,
+    "large": true,
+    "color": "rgb(49,49,49)"
+   },
+   {
+    "text": "っ",
+    "ratio": 2.15,
+    "fs": 32,
+    "large": true,
+    "color": "rgb(49,49,49)"
+   },
+   {
+    "text": "は",
+    "ratio": 2.15,
+    "fs": 32,
+    "large": true,
+    "color": "rgb(49,49,49)"
+   },
+   {
+    "text": "、",
+    "ratio": 2.15,
+    "fs": 32,
+    "large": true,
+    "color": "rgb(49,49,49)"
+   },
+   {
+    "text": "社",
+    "ratio": 2.15,
+    "fs": 32,
+    "large": true,
+    "color": "rgb(49,49,49)"
+   },
+   {
+    "text": "会",
+    "ratio": 2.15,
+    "fs": 32,
+    "large": true,
+    "color": "rgb(49,49,49)"
+   },
+   {
+    "text": "課",
+    "ratio": 2.15,
+    "fs": 32,
+    "large": true,
+    "color": "rgb(49,49,49)"
+   },
+   {
+    "text": "題",
+    "ratio": 2.15,
+    "fs": 32,
+    "large": true,
+    "color": "rgb(49,49,49)"
+   },
+   {
+    "text": "に",
+    "ratio": 2.15,
+    "fs": 32,
+    "large": true,
+    "color": "rgb(49,49,49)"
+   },
+   {
+    "text": "き",
+    "ratio": 2.15,
+    "fs": 32,
+    "large": true,
+    "color": "rgb(49,49,49)"
+   },
+   {
+    "text": "た",
+    "ratio": 2.15,
+    "fs": 32,
+    "large": true,
+    "color": "rgb(49,49,49)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "aria-valid-attr-value",
+   "impact": "critical",
+   "help": "ARIA attributes must conform to valid values",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-valid-attr-value?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "img[aria-hidden=\"aria-hidden\"]",
+     "html": "<img src=\"https://www.sanko-group.info/wp-content/themes/sanko/assets/img/logo-wh.svg\" alt=\"三幸グループ採用サイト\" aria-hidden=\"aria-hidden\">"
+    }
+   ]
+  },
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".c-btn-circle-arrow--prev",
+     "html": "<button class=\"c-btn-circle-arrow c-btn-circle-arrow--prev swiper-prev\">"
+    },
+    {
+     "target": ".swiper-next",
+     "html": "<button class=\"c-btn-circle-arrow swiper-next\">"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".swiper-slide-active > .c-card-interview > .c-card-interview__link > .c-card-interview__wrap > .c-card-interview__category",
+     "html": "<span class=\"c-card-interview__category\">Global</span>"
+    }
+   ]
+  },
+  {
+   "id": "landmark-no-duplicate-contentinfo",
+   "impact": "moderate",
+   "help": "Document should not have more than one contentinfo landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-no-duplicate-contentinfo?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".l-aside",
+     "html": "<footer class=\"l-aside\">"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".l-aside",
+     "html": "<footer class=\"l-aside\">"
+    }
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja\" data-overlayscrollbars=\"\" data-overlayscrollbars-viewport=\"overflowXHidden overflowYScroll\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "メニューを開く",
+  "hasExpanded": false,
+  "expandedToggles": false,
+  "opened": false,
+  "focusStays": null,
+  "escCloses": null,
+  "focusReturns": null
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "durationSec": 30,
+ "score": 30,
+ "breakdown": {
+  "axe": 0,
+  "contrast": 45,
+  "keyboard": 18,
+  "structure": 70
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[致命的] ARIA attributes must conform to valid values（aria-valid-attr-value・1か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[致命的] Buttons must have discernible text（button-name・2か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・2か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] All touch targets must be 24px large, or leave sufficient space（target-size・17か所・PC）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 139/255 個のテキストがAA未満（例：「その一歩が、人と社会と明日を」1.28:1、「Global」2.09:1、「そ」2.15:1）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 100%（例：a「三幸グループ採用サイト」、a「三幸学園について」、a「仕事内容」）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 27か所（例：a「三幸学園について」、a「ミッション・ビジョン」）"
+  },
+  {
+   "level": "bad",
+   "area": "スマホメニュー",
+   "text": "Enterキーでメニューが開かない"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Document should not have more than one contentinfo landmark（landmark-no-duplicate-contentinfo・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Landmarks should have a unique role or role/label/title (i.e. accessible name) combination（landmark-unique・2か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Page should contain a level-one heading（page-has-heading-one・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "h1 がない"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも無限ループのアニメーションが 2 個動いている（停止ボタンなし）"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "aria-valid-attr-value",
+   "impact": "critical",
+   "help": "ARIA attributes must conform to valid values",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-valid-attr-value?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "img[aria-hidden=\"aria-hidden\"]",
+     "html": "<img src=\"https://www.sanko-group.info/wp-content/themes/sanko/assets/img/logo-wh.svg\" alt=\"三幸グループ採用サイト\" aria-hidden=\"aria-hidden\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".c-btn-circle-arrow--prev",
+     "html": "<button class=\"c-btn-circle-arrow c-btn-circle-arrow--prev swiper-prev\">"
+    },
+    {
+     "target": ".swiper-next",
+     "html": "<button class=\"c-btn-circle-arrow swiper-next\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".swiper-slide-prev > .c-card-interview > .c-card-interview__link > .c-card-interview__wrap > .c-card-interview__category",
+     "html": "<span class=\"c-card-interview__category\" style=\"background: #A875A1;\">Marketing</span>"
+    },
+    {
+     "target": ".swiper-slide-active > .c-card-interview > .c-card-interview__link > .c-card-interview__wrap > .c-card-interview__category",
+     "html": "<span class=\"c-card-interview__category\">Global</span>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "count": 17,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": ".l-footer-nav > .cm-nav-main > .cm-nav-main__col:nth-child(1) > .cm-nav-main-block:nth-child(1) > .cm-nav-main-block__lv2 > li:nth-child(1) > .cm-nav-main-block__sub",
+     "html": "<a class=\"cm-nav-main-block__sub\" href=\"https://www.sanko-group.info/about/\">ミッション・ビジョン</a>"
+    },
+    {
+     "target": ".l-footer-nav > .cm-nav-main > .cm-nav-main__col:nth-child(1) > .cm-nav-main-block:nth-child(1) > .cm-nav-main-block__lv2 > li:nth-child(2) > .cm-nav-main-block__sub",
+     "html": "<a class=\"cm-nav-main-block__sub\" href=\"https://www.sanko-group.info/about/business/\">事業内容</a>"
+    },
+    {
+     "target": ".l-footer-nav > .cm-nav-main > .cm-nav-main__col:nth-child(1) > .cm-nav-main-block:nth-child(1) > .cm-nav-main-block__lv2 > li:nth-child(3) > .cm-nav-main-block__sub",
+     "html": "<a class=\"cm-nav-main-block__sub\" href=\"https://www.sanko-group.info/about/school/\">数字で見る三幸学園</a>"
+    }
+   ],
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ]
+  },
+  {
+   "id": "landmark-no-duplicate-contentinfo",
+   "impact": "moderate",
+   "help": "Document should not have more than one contentinfo landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-no-duplicate-contentinfo?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".l-aside",
+     "html": "<footer class=\"l-aside\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".l-header-nav",
+     "html": "<nav class=\"l-header-nav\">"
+    },
+    {
+     "target": ".l-aside",
+     "html": "<footer class=\"l-aside\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja\" data-overlayscrollbars=\"\" data-overlayscrollbars-viewport=\"overflowXHidden overflowYScroll\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

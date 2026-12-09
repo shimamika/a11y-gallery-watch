@@ -1,0 +1,624 @@
+{
+ "id": "d9a1555c6bbd",
+ "url": "https://www.easyseller.it/",
+ "domain": "easyseller.it",
+ "sources": [
+  "brilliantdesign"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-09",
+ "date": "2026-12-09",
+ "auditedAt": "2026-12-09T09:47:23.873Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.easyseller.it/",
+ "static": {
+  "title": "EASYSELLER | Sales Digital Agency",
+  "lang": "it-IT",
+  "h1Count": 1,
+  "h1Text": [
+   "Elevate Your Sales"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": true,
+  "imgTotal": 80,
+  "imgNoAlt": 0,
+  "ogImage": "https://www.easyseller.it/wp-content/themes/easyseller_ego55/img/anteprima-social.png",
+  "description": "Aiutiamo i brand e retail multibrand a crescere online attraverso percorsi completi di consulenza | digitalizzazione | gestione | promozione e-commerce."
+ },
+ "axePC": [
+  {
+   "id": "aria-allowed-attr",
+   "impact": "critical",
+   "help": "Elements must only use supported ARIA attributes",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".navbar-toggler",
+     "html": "<div class=\"navbar-toggler collapsed pe-2 ready\" data-bs-toggle=\"collapse\" data-bs-target=\"#navbar\" aria-expanded=\"false\" aria-controls=\"navbar\" aria-label=\"Tog"
+    }
+   ]
+  },
+  {
+   "id": "aria-prohibited-attr",
+   "impact": "serious",
+   "help": "Elements must only use permitted ARIA attributes",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 15,
+   "samples": [
+    {
+     "target": ".col-xl-4 > .wp_content.text_effect > p",
+     "html": "<p data-split=\"true\" aria-label=\"Dal 2013 il nostro obiettivo è aiutarti a vendere di più, acquisire più clienti e generare maggiore profitto, rendendo tutto se"
+    },
+    {
+     "target": ".section_title.py-5 > .container > .row > .col-12 > .wp_content.text_effect > p",
+     "html": "<p data-split=\"true\" aria-label=\"Alcuni dei brand che abbiamo supportato nel raggiungere nuovi risultati.\">"
+    },
+    {
+     "target": "p[aria-label=\"Woman | Man | KidsBeachwear\"]",
+     "html": "<p data-split=\"true\" aria-label=\"Woman | Man | KidsBeachwear\">"
+    }
+   ]
+  },
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".sib-default-btn",
+     "html": "<button class=\"sib-default-btn button\" type=\"submit\" style=\"transform: translate3d(0px, 0px, 0px);\"><span class=\"icon-arrow_big\"></span></button>"
+    }
+   ]
+  },
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "help": "Heading levels should only increase by one",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "h5",
+     "html": "<h5 data-text=\"DIGITAL SALES AGENCY\" data-split=\"true\" aria-label=\"DIGITAL SALES AGENCY\">"
+    }
+   ]
+  },
+  {
+   "id": "label",
+   "impact": "critical",
+   "help": "Form elements must have labels",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".sib-email-area",
+     "html": "<input type=\"email\" class=\"sib-email-area\" name=\"email\" required=\"required\">"
+    },
+    {
+     "target": "input[type=\"checkbox\"]",
+     "html": "<input type=\"checkbox\" name=\"terms\" required=\"required\">"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".header_logo > a[href$=\"easyseller.it/\"]",
+     "html": "<a href=\"https://www.easyseller.it/\">"
+    }
+   ]
+  },
+  {
+   "id": "meta-viewport",
+   "impact": "moderate",
+   "help": "Zooming and scaling must not be disabled",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag144"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "meta[name=\"viewport\"]",
+     "html": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".brand-hover-preview",
+     "html": "<div class=\"brand-hover-preview\" style=\"transform: translate(120px, 0px) translate(-50%, -50%);\">"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "infiniteReduced": 10,
+  "infiniteNormal": 10,
+  "autoplayVideosReduced": 4,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 19,
+  "trapped": false,
+  "indicatorRatio": 0.07692307692307693,
+  "noIndicator": [
+   "a「」",
+   "a「ScopriScopri」",
+   "a「ScopriScopri」",
+   "a「ScopriScopri」",
+   "a「ScopriScopri」",
+   "a「ScopriScopri」",
+   "a「ContattaciContattaci」",
+   "input「」",
+   "button「」",
+   "input「」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [
+   "a「info@easyseller.it」",
+   "a「Instagram」",
+   "a「LinkedIn」",
+   "a「Facebook」",
+   "a「Privacy policy」",
+   "a「Politica di Qualità」"
+  ],
+  "hiddenFocusCount": 6,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 0,
+  "items": []
+ },
+ "axeSP": [
+  {
+   "id": "aria-allowed-attr",
+   "impact": "critical",
+   "help": "Elements must only use supported ARIA attributes",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".navbar-toggler",
+     "html": "<div class=\"navbar-toggler collapsed pe-2 ready\" data-bs-toggle=\"collapse\" data-bs-target=\"#navbar\" aria-expanded=\"false\" aria-controls=\"navbar\" aria-label=\"Tog"
+    }
+   ]
+  },
+  {
+   "id": "aria-prohibited-attr",
+   "impact": "serious",
+   "help": "Elements must only use permitted ARIA attributes",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 15,
+   "samples": [
+    {
+     "target": ".col-xl-4 > .wp_content.text_effect > p",
+     "html": "<p data-split=\"true\" aria-label=\"Dal 2013 il nostro obiettivo è aiutarti a vendere di più, acquisire più clienti e generare maggiore profitto, rendendo tutto se"
+    },
+    {
+     "target": ".section_title.py-5 > .container > .row > .col-12 > .wp_content.text_effect > p",
+     "html": "<p data-split=\"true\" aria-label=\"Alcuni dei brand che abbiamo supportato nel raggiungere nuovi risultati.\">"
+    },
+    {
+     "target": "p[aria-label=\"Woman | Man | KidsBeachwear\"]",
+     "html": "<p data-split=\"true\" aria-label=\"Woman | Man | KidsBeachwear\">"
+    }
+   ]
+  },
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".sib-default-btn",
+     "html": "<button class=\"sib-default-btn button\" type=\"submit\"><span class=\"icon-arrow_big\"></span></button>"
+    }
+   ]
+  },
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "help": "Heading levels should only increase by one",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "h5",
+     "html": "<h5 data-text=\"DIGITAL SALES AGENCY\" data-split=\"true\" aria-label=\"DIGITAL SALES AGENCY\">"
+    }
+   ]
+  },
+  {
+   "id": "label",
+   "impact": "critical",
+   "help": "Form elements must have labels",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".sib-email-area",
+     "html": "<input type=\"email\" class=\"sib-email-area\" name=\"email\" required=\"required\">"
+    },
+    {
+     "target": "input[type=\"checkbox\"]",
+     "html": "<input type=\"checkbox\" name=\"terms\" required=\"required\">"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".header_logo > a[href$=\"easyseller.it/\"]",
+     "html": "<a href=\"https://www.easyseller.it/\">"
+    },
+    {
+     "target": "#nav_logo > a[href$=\"easyseller.it/\"][rel=\"noopener noreferrer\"]",
+     "html": "<a href=\"https://www.easyseller.it/\" rel=\"noopener noreferrer\"><video onloadeddata=\"this.play();\" preload=\"yes\" muted=\"\" autoplay=\"\" loop=\"\" playsinline=\"\"><sou"
+    }
+   ]
+  },
+  {
+   "id": "meta-viewport",
+   "impact": "moderate",
+   "help": "Zooming and scaling must not be disabled",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag144"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "meta[name=\"viewport\"]",
+     "html": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "Menu Chiudi",
+  "hasExpanded": true,
+  "expandedToggles": false,
+  "opened": false,
+  "focusStays": null,
+  "escCloses": null,
+  "focusReturns": null
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "durationSec": 65,
+ "score": 34,
+ "breakdown": {
+  "axe": 0,
+  "contrast": 50,
+  "keyboard": 24,
+  "structure": 75
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[致命的] Elements must only use supported ARIA attributes（aria-allowed-attr・1か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[致命的] Buttons must have discernible text（button-name・1か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[致命的] Form elements must have labels（label・2か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must only use permitted ARIA attributes（aria-prohibited-attr・15か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Links must have discernible text（link-name・2か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 92%（例：a「」、a「ScopriScopri」、a「ScopriScopri」）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 6か所（例：a「info@easyseller.it」、a「Instagram」）"
+  },
+  {
+   "level": "bad",
+   "area": "スマホメニュー",
+   "text": "Enterキーでメニューが開かない"
+  },
+  {
+   "level": "bad",
+   "area": "構造",
+   "text": "viewport の指定で拡大が禁止されている"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Heading levels should only increase by one（heading-order・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Zooming and scaling must not be disabled（meta-viewport・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・1か所・PC）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "テキストを測定できませんでした（ローディング画面や重なった要素で文字が隠れている可能性）。目視での確認を推奨"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも無限ループのアニメーションが 10 個動いている（停止ボタンなし）"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "aria-allowed-attr",
+   "impact": "critical",
+   "help": "Elements must only use supported ARIA attributes",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".navbar-toggler",
+     "html": "<div class=\"navbar-toggler collapsed pe-2 ready\" data-bs-toggle=\"collapse\" data-bs-target=\"#navbar\" aria-expanded=\"false\" aria-controls=\"navbar\" aria-label=\"Tog"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".sib-default-btn",
+     "html": "<button class=\"sib-default-btn button\" type=\"submit\" style=\"transform: translate3d(0px, 0px, 0px);\"><span class=\"icon-arrow_big\"></span></button>"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "label",
+   "impact": "critical",
+   "help": "Form elements must have labels",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".sib-email-area",
+     "html": "<input type=\"email\" class=\"sib-email-area\" name=\"email\" required=\"required\">"
+    },
+    {
+     "target": "input[type=\"checkbox\"]",
+     "html": "<input type=\"checkbox\" name=\"terms\" required=\"required\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "aria-prohibited-attr",
+   "impact": "serious",
+   "help": "Elements must only use permitted ARIA attributes",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axeAPI",
+   "count": 15,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".col-xl-4 > .wp_content.text_effect > p",
+     "html": "<p data-split=\"true\" aria-label=\"Dal 2013 il nostro obiettivo è aiutarti a vendere di più, acquisire più clienti e generare maggiore profitto, rendendo tutto se"
+    },
+    {
+     "target": ".section_title.py-5 > .container > .row > .col-12 > .wp_content.text_effect > p",
+     "html": "<p data-split=\"true\" aria-label=\"Alcuni dei brand che abbiamo supportato nel raggiungere nuovi risultati.\">"
+    },
+    {
+     "target": "p[aria-label=\"Woman | Man | KidsBeachwear\"]",
+     "html": "<p data-split=\"true\" aria-label=\"Woman | Man | KidsBeachwear\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".header_logo > a[href$=\"easyseller.it/\"]",
+     "html": "<a href=\"https://www.easyseller.it/\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "help": "Heading levels should only increase by one",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "h5",
+     "html": "<h5 data-text=\"DIGITAL SALES AGENCY\" data-split=\"true\" aria-label=\"DIGITAL SALES AGENCY\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "meta-viewport",
+   "impact": "moderate",
+   "help": "Zooming and scaling must not be disabled",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "meta[name=\"viewport\"]",
+     "html": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no\">"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag144"
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": ".brand-hover-preview",
+     "html": "<div class=\"brand-hover-preview\" style=\"transform: translate(120px, 0px) translate(-50%, -50%);\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

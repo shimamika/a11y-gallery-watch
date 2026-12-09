@@ -1,0 +1,17 @@
+{
+ "id": "b3c0054a77a8",
+ "url": "https://tympanus.net/Demos/TextCharacterAnimations/",
+ "domain": "tympanus.net",
+ "sources": [
+  "good-web-design"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-09",
+ "date": "2026-12-09",
+ "auditedAt": "2026-12-09T09:39:33.221Z",
+ "ok": false,
+ "status": 403,
+ "finalUrl": "https://tympanus.net/Demos/TextCharacterAnimations/",
+ "error": "HTTP 403",
+ "durationSec": 10
+}

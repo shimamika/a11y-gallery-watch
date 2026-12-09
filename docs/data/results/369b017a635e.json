@@ -1,0 +1,413 @@
+{
+ "id": "369b017a635e",
+ "url": "https://vs-goods.store/",
+ "domain": "vs-goods.store",
+ "sources": [
+  "brilliantdesign"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-09",
+ "date": "2026-12-09",
+ "auditedAt": "2026-12-09T09:46:44.745Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://vs-goods.store/",
+ "static": {
+  "title": "VS/Goods - Plug-and-play mockups created by hot designers for real creators",
+  "lang": "en-US",
+  "h1Count": 0,
+  "h1Text": [],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 120,
+  "imgNoAlt": 0,
+  "ogImage": "https://vs-goods.store/app/themes/vs-assets/assets/img/share.jpg",
+  "description": "Premium mockups, templates and creative assets for designers. Made for Figma, Jitter and more. Explore curated tools for your next project."
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".c-modal-product-push__price",
+     "html": "<p class=\"c-modal-product-push__price\">149,00&nbsp;€</p>"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 8,
+   "samples": [
+    {
+     "target": ".c-contact_window_header_title",
+     "html": "<p class=\"c-contact_window_header_title\" data-module-scramble=\"contactTitle\">Get in touch</p>"
+    },
+    {
+     "target": ".c-contact_form_header",
+     "html": "<div class=\"c-contact_form_header\">"
+    },
+    {
+     "target": ".c-contact_form_message",
+     "html": "<div class=\"c-contact_form_message\">\n\t\t\t\t\t\t<span class=\"c-contact_form_item_inner -full\">\n\t\t\t\t\t\t\t<textarea name=\"contactMessage\" id=\"contactMessage\" placeholder"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "infiniteReduced": 7,
+  "infiniteNormal": 9,
+  "autoplayVideosReduced": 0,
+  "pauseControl": true
+ },
+ "keyboard": {
+  "stops": 80,
+  "trapped": false,
+  "indicatorRatio": 0,
+  "noIndicator": [
+   "a「Specular Devices 149,00 € New」",
+   "a「Try for free Animated Screens Animated S」",
+   "a「New Specular Laptop Interactive Mockups 」",
+   "a「Staff Pick Bulge Interactive Gallery 49,」",
+   "a「Goodies Factory Production AI Workflow 5」",
+   "a「New Specular Horizontal DOOH Interactive」",
+   "a「Try for free Typography Animated Showcas」",
+   "a「Falling Out Of Frame Web Opener 49,00 €」",
+   "a「Staff Pick The Moonly Brand Book 69,00 €」",
+   "a「New Specular Vertical DOOH Interactive M」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 75,
+  "passAA": 47,
+  "passAAA": 39,
+  "min": 1.49,
+  "fails": [
+   {
+    "text": "Social media",
+    "ratio": 1.49,
+    "fs": 80,
+    "large": true,
+    "color": "rgb(34,36,35)"
+   },
+   {
+    "text": "Pitch decks",
+    "ratio": 1.49,
+    "fs": 80,
+    "large": true,
+    "color": "rgb(34,36,35)"
+   },
+   {
+    "text": "Web components",
+    "ratio": 1.49,
+    "fs": 80,
+    "large": true,
+    "color": "rgb(34,36,35)"
+   },
+   {
+    "text": "AI workflows",
+    "ratio": 1.49,
+    "fs": 80,
+    "large": true,
+    "color": "rgb(34,36,35)"
+   },
+   {
+    "text": "All assets",
+    "ratio": 1.49,
+    "fs": 80,
+    "large": true,
+    "color": "rgb(34,36,35)"
+   },
+   {
+    "text": "Shop Now",
+    "ratio": 2.42,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(247,245,242)"
+   },
+   {
+    "text": "Some are essential, some help us improve",
+    "ratio": 2.65,
+    "fs": 10,
+    "large": false,
+    "color": "rgb(34,36,35)"
+   },
+   {
+    "text": "preferences",
+    "ratio": 2.65,
+    "fs": 10,
+    "large": false,
+    "color": "rgb(34,36,35)"
+   },
+   {
+    "text": "Animated Showcase",
+    "ratio": 2.68,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(132,122,107)"
+   },
+   {
+    "text": "Animated Showcase",
+    "ratio": 2.72,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(132,122,107)"
+   },
+   {
+    "text": "39,00 €",
+    "ratio": 2.72,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(132,122,107)"
+   },
+   {
+    "text": "Animated Showcase",
+    "ratio": 2.72,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(132,122,107)"
+   },
+   {
+    "text": "29,00 €",
+    "ratio": 2.72,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(132,122,107)"
+   },
+   {
+    "text": "Animated Showcase",
+    "ratio": 2.72,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(132,122,107)"
+   },
+   {
+    "text": "29,00 €",
+    "ratio": 2.72,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(132,122,107)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 36,
+   "samples": [
+    {
+     "target": ".home-products-push--mobile > a[data-authors=\"[\\\"vendredi-society\\\"]\"][data-technologies=\"[\\\"jitter\\\"]\"][data-freebie=\"\"]:nth-child(1) > .c-product-card__inner > .c-product-card__content > .c-product-card__content-wrap > .c-product-card__type",
+     "html": "<p class=\"c-product-card__type\">Animated Showcase</p>"
+    },
+    {
+     "target": ".home-products-push--mobile > a[data-authors=\"[\\\"vendredi-society\\\"]\"][data-technologies=\"[\\\"jitter\\\"]\"][data-freebie=\"\"]:nth-child(1) > .c-product-card__inner > .c-product-card__content > .c-product-card__content-wrap > .c-product-card__price",
+     "html": "<p class=\"c-product-card__price\">29,00&nbsp;€</p>"
+    },
+    {
+     "target": ".home-products-push--mobile > .c-product-card[data-technologies=\"[\\\"three-js\\\",\\\"webgl\\\"]\"][data-card-media-owned=\"\"]:nth-child(2) > .c-product-card__inner > .c-product-card__content > .c-product-card__content-wrap > .c-product-card__type",
+     "html": "<p class=\"c-product-card__type\">Interactive Mockups</p>"
+    }
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"en-US\" class=\"pixel-ready has-contact-ready is-page-ready\" style=\"--tacTitleBanner: \"☝️ 🍪\";\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 8,
+   "samples": [
+    {
+     "target": ".c-contact_window_header_title",
+     "html": "<p class=\"c-contact_window_header_title\" data-module-scramble=\"contactTitle\">Get in touch</p>"
+    },
+    {
+     "target": ".c-contact_form_header",
+     "html": "<div class=\"c-contact_form_header\">"
+    },
+    {
+     "target": ".c-contact_form_message",
+     "html": "<div class=\"c-contact_form_message\">\n\t\t\t\t\t\t<span class=\"c-contact_form_item_inner -full\">\n\t\t\t\t\t\t\t<textarea name=\"contactMessage\" id=\"contactMessage\" placeholder"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "Menu Close Menu",
+  "hasExpanded": false,
+  "expandedToggles": false,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": true,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "durationSec": 39,
+ "score": 61,
+ "breakdown": {
+  "axe": 62,
+  "contrast": 63,
+  "keyboard": 37,
+  "structure": 85
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・36か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 28/75 個のテキストがAA未満（例：「Social media」1.49:1、「Pitch decks」1.49:1、「Web components」1.49:1）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 100%（例：a「Specular Devices 149,00 € New」、a「Try for free Animated Screens Animated S」、a「New Specular Laptop Interactive Mockups 」）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・8か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Page should contain a level-one heading（page-has-heading-one・1か所・スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューボタンに aria-expanded がない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escで閉じた後、フォーカスがメニューボタンに戻らない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "h1 がない"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "アニメーションを止めるボタンがある"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 36,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".c-modal-product-push__price",
+     "html": "<p class=\"c-modal-product-push__price\">149,00&nbsp;€</p>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 8,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".c-contact_window_header_title",
+     "html": "<p class=\"c-contact_window_header_title\" data-module-scramble=\"contactTitle\">Get in touch</p>"
+    },
+    {
+     "target": ".c-contact_form_header",
+     "html": "<div class=\"c-contact_form_header\">"
+    },
+    {
+     "target": ".c-contact_form_message",
+     "html": "<div class=\"c-contact_form_message\">\n\t\t\t\t\t\t<span class=\"c-contact_form_item_inner -full\">\n\t\t\t\t\t\t\t<textarea name=\"contactMessage\" id=\"contactMessage\" placeholder"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "count": 1,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"en-US\" class=\"pixel-ready has-contact-ready is-page-ready\" style=\"--tacTitleBanner: \"☝️ 🍪\";\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

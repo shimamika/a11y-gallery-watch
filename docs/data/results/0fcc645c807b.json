@@ -1,0 +1,475 @@
+{
+ "id": "0fcc645c807b",
+ "url": "https://withmidwife.jp/",
+ "domain": "withmidwife.jp",
+ "sources": [
+  "1guu"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-09",
+ "date": "2026-12-09",
+ "auditedAt": "2026-12-09T09:44:48.938Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://withmidwife.jp/",
+ "static": {
+  "title": "株式会社With Midwife - 助産師があなたの世界を明るくする。",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "助産師が あなたの世界を 明るくする。"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 18,
+  "imgNoAlt": 0,
+  "ogImage": "https://withmidwife.jp/2022wp/wp-content/uploads/2022/12/ogp.jpg",
+  "description": "私たちは助産師の価値を再び社会に取り戻すことで、「生れることのできなかった、たったひとつのいのちでさえも取り残されない未来」の実現をめざします。"
+ },
+ "axePC": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "wcag": [],
+   "count": 6,
+   "samples": [
+    {
+     "target": ".swiper-slide-active",
+     "html": "<article class=\"block swiper-slide swiper-slide-active\" role=\"group\" aria-label=\"1 / 6\" style=\"margin-right: 42.1667px;\">"
+    },
+    {
+     "target": ".swiper-slide-next",
+     "html": "<article class=\"block swiper-slide swiper-slide-next\" role=\"group\" aria-label=\"2 / 6\" style=\"margin-right: 42.1667px;\">"
+    },
+    {
+     "target": "article[aria-label=\"3 / 6\"]",
+     "html": "<article class=\"block swiper-slide\" role=\"group\" aria-label=\"3 / 6\" style=\"margin-right: 42.1667px;\">"
+    }
+   ]
+  },
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "help": "Heading levels should only increase by one",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".swiper-slide-active > .block__title",
+     "html": "<h3 class=\"block__title\"><a href=\"https://withmidwife.jp/press/staffbosyu_20260209/\" class=\"c-borderlink\">【スタッフ募集のお知らせ】産後ケア施設で夜勤を担当してくださる方を募集しています</a></h3>"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".cm-f__body > .cm-nav-inner.u-section > .cm-nav__body",
+     "html": "<nav class=\"cm-nav__body\">"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 9,
+   "samples": [
+    {
+     "target": ".swiper-slide-active > .block__target.c-target",
+     "html": "<a href=\"https://withmidwife.jp/press/staffbosyu_20260209/\" class=\"block__target c-target\">"
+    },
+    {
+     "target": ".swiper-slide-next > .block__target.c-target",
+     "html": "<a href=\"https://withmidwife.jp/press/list-of-past-media-coverage/\" class=\"block__target c-target\">"
+    },
+    {
+     "target": "article[aria-label=\"3 / 6\"] > .block__target.c-target",
+     "html": "<a href=\"https://withmidwife.jp/press/online_familyclass-oyawork/\" class=\"block__target c-target\">"
+    }
+   ]
+  },
+  {
+   "id": "svg-img-alt",
+   "impact": "serious",
+   "help": "<svg> elements with an img or image role must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/svg-img-alt?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ],
+   "count": 11,
+   "samples": [
+    {
+     "target": ".c-scrolldown__iconBody > svg[role=\"img\"]",
+     "html": "<svg role=\"img\" viewBox=\"0 0 18 18\"><use xlink:href=\"#i-arrow-d\"></use></svg>"
+    },
+    {
+     "target": "#js-relationshiplink > .c-link.u-linktarget > .c-link__arrow > .u-linktarget__arrow[role=\"img\"]",
+     "html": "<svg role=\"img\" viewBox=\"0 0 18 18\" class=\"u-linktarget__arrow\"><use xlink:href=\"#i-arrow-r\"></use></svg>"
+    },
+    {
+     "target": ".c-link.u-linktarget[href$=\"press/\"] > .c-link__arrow > .u-linktarget__arrow[role=\"img\"]",
+     "html": "<svg role=\"img\" viewBox=\"0 0 18 18\" class=\"u-linktarget__arrow\"><use xlink:href=\"#i-arrow-r\"></use></svg>"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "infiniteReduced": 2,
+  "infiniteNormal": 2,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 80,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 75,
+  "passAA": 74,
+  "passAAA": 62,
+  "min": 4,
+  "fails": [
+   {
+    "text": "株式会社赤ちゃん本舗",
+    "ratio": 4,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(255,0,0)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "wcag": [],
+   "count": 10,
+   "samples": [
+    {
+     "target": "article[aria-label=\"1 / 4\"]",
+     "html": "<article class=\"item swiper-slide js-relationlist__item swiper-slide-active\" role=\"group\" aria-label=\"1 / 4\" style=\"width: 292px; margin-right: 21.9px;\">"
+    },
+    {
+     "target": "article[aria-label=\"2 / 4\"]",
+     "html": "<article class=\"item swiper-slide js-relationlist__item swiper-slide-next\" role=\"group\" aria-label=\"2 / 4\" style=\"width: 292px; margin-right: 21.9px;\">"
+    },
+    {
+     "target": "article[aria-label=\"3 / 4\"]",
+     "html": "<article class=\"item swiper-slide js-relationlist__item\" role=\"group\" aria-label=\"3 / 4\" style=\"width: 292px; margin-right: 21.9px;\">"
+    }
+   ]
+  },
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "help": "Heading levels should only increase by one",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".txt__block.js-whatwedo__blockTxt[data-index=\"1\"] > .txt__block-body > .txt__blockTitle.is-semibold",
+     "html": "<h3 class=\"txt__blockTitle u-en is-semibold\">Service</h3>"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".cm-f__body > .cm-nav-inner.u-section > .cm-nav__body",
+     "html": "<nav class=\"cm-nav__body\">"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 9,
+   "samples": [
+    {
+     "target": "article[aria-label=\"1 / 6\"] > .block__target.c-target",
+     "html": "<a href=\"https://withmidwife.jp/press/staffbosyu_20260209/\" class=\"block__target c-target\">"
+    },
+    {
+     "target": "article[aria-label=\"2 / 6\"] > .block__target.c-target",
+     "html": "<a href=\"https://withmidwife.jp/press/list-of-past-media-coverage/\" class=\"block__target c-target\">"
+    },
+    {
+     "target": "article[aria-label=\"3 / 6\"] > .block__target.c-target",
+     "html": "<a href=\"https://withmidwife.jp/press/online_familyclass-oyawork/\" class=\"block__target c-target\">"
+    }
+   ]
+  },
+  {
+   "id": "svg-img-alt",
+   "impact": "serious",
+   "help": "<svg> elements with an img or image role must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/svg-img-alt?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ],
+   "count": 12,
+   "samples": [
+    {
+     "target": ".c-scrolldown__iconBody > svg[role=\"img\"]",
+     "html": "<svg role=\"img\" viewBox=\"0 0 18 18\"><use xlink:href=\"#i-arrow-d\"></use></svg>"
+    },
+    {
+     "target": "#js-relationshiplink > .c-link.u-linktarget > .c-link__arrow > .u-linktarget__arrow[role=\"img\"]",
+     "html": "<svg role=\"img\" viewBox=\"0 0 18 18\" class=\"u-linktarget__arrow\"><use xlink:href=\"#i-arrow-r\"></use></svg>"
+    },
+    {
+     "target": ".txt__block.js-whatwedo__blockTxt[data-index=\"1\"] > .txt__block-body > .txt__blockLink > .is-white.c-link.u-linktarget > .c-link__arrow > .u-linktarget__arrow[role=\"img\"]",
+     "html": "<svg role=\"img\" viewBox=\"0 0 18 18\" class=\"u-linktarget__arrow\"><use xlink:href=\"#i-arrow-r\"></use></svg>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "toggle nav",
+  "hasExpanded": false,
+  "expandedToggles": false,
+  "opened": true,
+  "focusStays": false,
+  "escCloses": false,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "durationSec": 37,
+ "score": 69,
+ "breakdown": {
+  "axe": 38,
+  "contrast": 99,
+  "keyboard": 63,
+  "structure": 85
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Links must have discernible text（link-name・9か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] <svg> elements with an img or image role must have alternative text（svg-img-alt・12か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Heading levels should only increase by one（heading-order・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Landmarks should have a unique role or role/label/title (i.e. accessible name) combination（landmark-unique・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[軽微] ARIA role should be appropriate for the element（aria-allowed-role・10か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 1/75 個のテキストがAA未満（例：「株式会社赤ちゃん本舗」4:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューボタンに aria-expanded がない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューを開いたままTabを押すと、背後のページにフォーカスが移る"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escキーでメニューが閉じない"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも無限ループのアニメーションが 2 個動いている（停止ボタンなし）"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 80 か所すべてでフォーカスが見える"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "count": 9,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".swiper-slide-active > .block__target.c-target",
+     "html": "<a href=\"https://withmidwife.jp/press/staffbosyu_20260209/\" class=\"block__target c-target\">"
+    },
+    {
+     "target": ".swiper-slide-next > .block__target.c-target",
+     "html": "<a href=\"https://withmidwife.jp/press/list-of-past-media-coverage/\" class=\"block__target c-target\">"
+    },
+    {
+     "target": "article[aria-label=\"3 / 6\"] > .block__target.c-target",
+     "html": "<a href=\"https://withmidwife.jp/press/online_familyclass-oyawork/\" class=\"block__target c-target\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "svg-img-alt",
+   "impact": "serious",
+   "help": "<svg> elements with an img or image role must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/svg-img-alt?application=axeAPI",
+   "count": 12,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".c-scrolldown__iconBody > svg[role=\"img\"]",
+     "html": "<svg role=\"img\" viewBox=\"0 0 18 18\"><use xlink:href=\"#i-arrow-d\"></use></svg>"
+    },
+    {
+     "target": "#js-relationshiplink > .c-link.u-linktarget > .c-link__arrow > .u-linktarget__arrow[role=\"img\"]",
+     "html": "<svg role=\"img\" viewBox=\"0 0 18 18\" class=\"u-linktarget__arrow\"><use xlink:href=\"#i-arrow-r\"></use></svg>"
+    },
+    {
+     "target": ".c-link.u-linktarget[href$=\"press/\"] > .c-link__arrow > .u-linktarget__arrow[role=\"img\"]",
+     "html": "<svg role=\"img\" viewBox=\"0 0 18 18\" class=\"u-linktarget__arrow\"><use xlink:href=\"#i-arrow-r\"></use></svg>"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ]
+  },
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "help": "Heading levels should only increase by one",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".swiper-slide-active > .block__title",
+     "html": "<h3 class=\"block__title\"><a href=\"https://withmidwife.jp/press/staffbosyu_20260209/\" class=\"c-borderlink\">【スタッフ募集のお知らせ】産後ケア施設で夜勤を担当してくださる方を募集しています</a></h3>"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".cm-f__body > .cm-nav-inner.u-section > .cm-nav__body",
+     "html": "<nav class=\"cm-nav__body\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "count": 10,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".swiper-slide-active",
+     "html": "<article class=\"block swiper-slide swiper-slide-active\" role=\"group\" aria-label=\"1 / 6\" style=\"margin-right: 42.1667px;\">"
+    },
+    {
+     "target": ".swiper-slide-next",
+     "html": "<article class=\"block swiper-slide swiper-slide-next\" role=\"group\" aria-label=\"2 / 6\" style=\"margin-right: 42.1667px;\">"
+    },
+    {
+     "target": "article[aria-label=\"3 / 6\"]",
+     "html": "<article class=\"block swiper-slide\" role=\"group\" aria-label=\"3 / 6\" style=\"margin-right: 42.1667px;\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

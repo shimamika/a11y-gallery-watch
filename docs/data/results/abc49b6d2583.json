@@ -1,0 +1,489 @@
+{
+ "id": "abc49b6d2583",
+ "url": "https://madeinevolve.com/",
+ "domain": "madeinevolve.com",
+ "sources": [
+  "muuuuu"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-09",
+ "date": "2026-12-09",
+ "auditedAt": "2026-12-09T09:49:43.178Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://madeinevolve.com/",
+ "static": {
+  "title": "eCommerce Innovation Agency · Shopify Plus | Made in Evolve",
+  "lang": "en",
+  "h1Count": 1,
+  "h1Text": [
+   "ALREADY TOMORROW.NOBODY NOTICES."
+  ],
+  "hasMain": false,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 10,
+  "imgNoAlt": 0,
+  "ogImage": "https://cdn.madeinevolve.com/v2/assets/media/case-autry.webp",
+  "description": "eCommerce Innovation Agency, born developers and raised designers: Shopify Plus ecosystems for fashion and lifestyle brands, from design to marketing."
+ },
+ "axePC": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "wcag": [],
+   "count": 4,
+   "samples": [
+    {
+     "target": "article:nth-child(1)",
+     "html": "<article class=\"bcol\" style=\"--k:0.05;--i:0\" tabindex=\"0\" role=\"button\" aria-label=\"Behind the Line, Alessandro Squarzi\">"
+    },
+    {
+     "target": "article:nth-child(2)",
+     "html": "<article class=\"bcol\" style=\"--k:0.075;--i:1\" tabindex=\"0\" role=\"button\" aria-label=\"Behind the Line, Maurizio Donadi\">"
+    },
+    {
+     "target": "article:nth-child(3)",
+     "html": "<article class=\"bcol\" style=\"--k:0.05;--i:2\" tabindex=\"0\" role=\"button\" aria-label=\"Behind the Line, Jacopo Pozzati\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 47,
+   "samples": [
+    {
+     "target": "#track",
+     "html": "<div id=\"track\" style=\"\">"
+    },
+    {
+     "target": "#veil",
+     "html": "<canvas id=\"veil\" width=\"1440\" height=\"900\"></canvas>"
+    },
+    {
+     "target": "#title",
+     "html": "<h1 id=\"title\" style=\"translate: 0px;\" class=\"rv\"><p class=\"lm\" style=\"--l:0\"><span class=\"li\">ALREADY TOMORROW.</span></p><p class=\"lm\" style=\"--l:1\"><span cla"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 9,
+   "samples": [
+    {
+     "target": ".fold.nav[href$=\"services\"]",
+     "html": "<a class=\"nav fold\" style=\"left:579px;top:8px;--i:2\" href=\"/services\">Services</a>"
+    },
+    {
+     "target": ".fold.nav[href$=\"shopify-plus-agency\"]",
+     "html": "<a class=\"nav fold\" style=\"left:579px;top:21px;--i:3\" href=\"/shopify-plus-agency\">Shopify Plus Agency</a>"
+    },
+    {
+     "target": ".fold.nav[href$=\"projects\"]",
+     "html": "<a class=\"nav fold\" style=\"left:860px;top:8px;--i:4\" href=\"/projects\">Case Studies</a>"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "infiniteReduced": 5,
+  "infiniteNormal": 5,
+  "autoplayVideosReduced": 2,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 36,
+  "trapped": false,
+  "indicatorRatio": 0.9655172413793104,
+  "noIndicator": [
+   "input「Email address」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [
+   "a「ABOUT US」",
+   "a「I.BUSINESS DEVELOPMENT」",
+   "a「II.CREATIVE TECHNOLOGY」",
+   "a「PERFORMANCE MARKETINGIII.」",
+   "a「IV.COMMERCE OPERATIONS」",
+   "a「AI UNITV.」",
+   "input「」"
+  ],
+  "hiddenFocusCount": 7,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 155,
+  "passAA": 135,
+  "passAAA": 12,
+  "min": 1.72,
+  "fails": [
+   {
+    "text": "Episode 4",
+    "ratio": 1.72,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(182,182,182)"
+   },
+   {
+    "text": "IT",
+    "ratio": 1.79,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(182,169,170)"
+   },
+   {
+    "text": "Performance Marketing",
+    "ratio": 1.92,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(129,23,28)"
+   },
+   {
+    "text": "Unified Commerce",
+    "ratio": 1.92,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(129,23,28)"
+   },
+   {
+    "text": "Unified Commerce",
+    "ratio": 1.92,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(129,23,28)"
+   },
+   {
+    "text": "About MiE©",
+    "ratio": 3.14,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(184,174,175)"
+   },
+   {
+    "text": "Nucleo™",
+    "ratio": 3.14,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(184,174,175)"
+   },
+   {
+    "text": "Contact Us",
+    "ratio": 3.18,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(182,169,170)"
+   },
+   {
+    "text": "The Paper",
+    "ratio": 3.18,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(184,174,175)"
+   },
+   {
+    "text": "Offporter™",
+    "ratio": 3.18,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(184,174,175)"
+   },
+   {
+    "text": "EN",
+    "ratio": 3.19,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(182,169,170)"
+   },
+   {
+    "text": "Watch Now",
+    "ratio": 3.52,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(182,182,182)"
+   },
+   {
+    "text": "Case Studies",
+    "ratio": 3.65,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(184,174,175)"
+   },
+   {
+    "text": "Behind the Line",
+    "ratio": 3.7,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(184,174,175)"
+   },
+   {
+    "text": "Commerce Operations",
+    "ratio": 3.71,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(182,182,182)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "wcag": [],
+   "count": 4,
+   "samples": [
+    {
+     "target": "article:nth-child(1)",
+     "html": "<article class=\"bcol\" style=\"--k:0.05;--i:0\" tabindex=\"0\" role=\"button\" aria-label=\"Behind the Line, Alessandro Squarzi\">"
+    },
+    {
+     "target": "article:nth-child(2)",
+     "html": "<article class=\"bcol\" style=\"--k:0.075;--i:1\" tabindex=\"0\" role=\"button\" aria-label=\"Behind the Line, Maurizio Donadi\">"
+    },
+    {
+     "target": "article:nth-child(3)",
+     "html": "<article class=\"bcol\" style=\"--k:0.05;--i:2\" tabindex=\"0\" role=\"button\" aria-label=\"Behind the Line, Jacopo Pozzati\">"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 6,
+   "samples": [
+    {
+     "target": ".on",
+     "html": "<a class=\"lgo on\" lang=\"en\" href=\"/\" aria-current=\"true\">EN</a>"
+    },
+    {
+     "target": "a[lang=\"it\"]",
+     "html": "<a class=\"lgo\" lang=\"it\" hreflang=\"it\" href=\"/it\" title=\"Italiano\">IT</a>"
+    },
+    {
+     "target": ".sfp > .sfk.sfx",
+     "html": "<p class=\"sfk sfx\" style=\"--d: 0;\">Index</p>"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 67,
+   "samples": [
+    {
+     "target": "#track",
+     "html": "<div id=\"track\" style=\"\">"
+    },
+    {
+     "target": "#title",
+     "html": "<h1 id=\"title\" style=\"translate: 0px;\" class=\"rv\"><p class=\"lm\" style=\"--l:0\"><span class=\"li\">ALREADY TOMORROW</span></p><p class=\"lm\" style=\"--l:1\"><span clas"
+    },
+    {
+     "target": "#cta",
+     "html": "<div id=\"cta\" role=\"group\" aria-label=\"Featured\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "durationSec": 36,
+ "score": 68,
+ "breakdown": {
+  "axe": 46,
+  "contrast": 87,
+  "keyboard": 69,
+  "structure": 75
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] All touch targets must be 24px large, or leave sufficient space（target-size・9か所・PC）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・6か所・スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 7か所（例：a「ABOUT US」、a「I.BUSINESS DEVELOPMENT」）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・67か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[軽微] ARIA role should be appropriate for the element（aria-allowed-role・4か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 20/155 個のテキストがAA未満（例：「Episode 4」1.72:1、「IT」1.79:1、「Performance Ma」1.92:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 3%（例：input「Email address」）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "main ランドマークがない"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも無限ループのアニメーションが 5 個動いている（停止ボタンなし）"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "count": 9,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": ".fold.nav[href$=\"services\"]",
+     "html": "<a class=\"nav fold\" style=\"left:579px;top:8px;--i:2\" href=\"/services\">Services</a>"
+    },
+    {
+     "target": ".fold.nav[href$=\"shopify-plus-agency\"]",
+     "html": "<a class=\"nav fold\" style=\"left:579px;top:21px;--i:3\" href=\"/shopify-plus-agency\">Shopify Plus Agency</a>"
+    },
+    {
+     "target": ".fold.nav[href$=\"projects\"]",
+     "html": "<a class=\"nav fold\" style=\"left:860px;top:8px;--i:4\" href=\"/projects\">Case Studies</a>"
+    }
+   ],
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 6,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".on",
+     "html": "<a class=\"lgo on\" lang=\"en\" href=\"/\" aria-current=\"true\">EN</a>"
+    },
+    {
+     "target": "a[lang=\"it\"]",
+     "html": "<a class=\"lgo\" lang=\"it\" hreflang=\"it\" href=\"/it\" title=\"Italiano\">IT</a>"
+    },
+    {
+     "target": ".sfp > .sfk.sfx",
+     "html": "<p class=\"sfk sfx\" style=\"--d: 0;\">Index</p>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 67,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#track",
+     "html": "<div id=\"track\" style=\"\">"
+    },
+    {
+     "target": "#veil",
+     "html": "<canvas id=\"veil\" width=\"1440\" height=\"900\"></canvas>"
+    },
+    {
+     "target": "#title",
+     "html": "<h1 id=\"title\" style=\"translate: 0px;\" class=\"rv\"><p class=\"lm\" style=\"--l:0\"><span class=\"li\">ALREADY TOMORROW.</span></p><p class=\"lm\" style=\"--l:1\"><span cla"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "count": 4,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "article:nth-child(1)",
+     "html": "<article class=\"bcol\" style=\"--k:0.05;--i:0\" tabindex=\"0\" role=\"button\" aria-label=\"Behind the Line, Alessandro Squarzi\">"
+    },
+    {
+     "target": "article:nth-child(2)",
+     "html": "<article class=\"bcol\" style=\"--k:0.075;--i:1\" tabindex=\"0\" role=\"button\" aria-label=\"Behind the Line, Maurizio Donadi\">"
+    },
+    {
+     "target": "article:nth-child(3)",
+     "html": "<article class=\"bcol\" style=\"--k:0.05;--i:2\" tabindex=\"0\" role=\"button\" aria-label=\"Behind the Line, Jacopo Pozzati\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}
