@@ -1,0 +1,51 @@
+name: 毎日の巡回と計測
+
+on:
+  schedule:
+    - cron: '17 19 * * *'   # 毎日 04:17（日本時間）
+  workflow_dispatch:
+    inputs:
+      max:
+        description: '今回計測する最大サイト数'
+        required: false
+        default: '40'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: a11y-data
+  cancel-in-progress: false
+
+jobs:
+  daily:
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - name: Playwright のブラウザをキャッシュ
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: pw-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
+      - run: npx playwright install --with-deps chromium
+      - name: ギャラリーを巡回
+        run: npm run collect
+      - name: 新着サイトを計測
+        run: node src/run-queue.js --max=${{ github.event.inputs.max || '40' }}
+      - name: ダッシュボードを更新
+        run: npm run build
+      - name: 結果を保存
+        run: |
+          git config user.name "a11y-gallery-watch"
+          git config user.email "actions@users.noreply.github.com"
+          git add data docs/data
+          git diff --cached --quiet && exit 0
+          git commit -m "daily: $(TZ=Asia/Tokyo date +%F)"
+          git pull --rebase --autostash
+          git push
