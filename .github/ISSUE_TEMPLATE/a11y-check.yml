@@ -1,0 +1,12 @@
+name: URLを計測
+description: 任意のサイトのアクセシビリティを計測します（リポジトリの持ち主のみ実行されます）
+title: "[計測] "
+labels: ["a11y-check"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: 計測するURL
+      placeholder: https://example.com/
+    validations:
+      required: true
