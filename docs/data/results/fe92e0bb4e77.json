@@ -1,0 +1,17 @@
+{
+ "id": "fe92e0bb4e77",
+ "url": "https://www.saitamaresona.co.jp/about/doutokuginko/",
+ "domain": "saitamaresona.co.jp",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-10",
+ "date": "2026-12-10",
+ "auditedAt": "2026-12-10T08:20:51.479Z",
+ "ok": false,
+ "status": 403,
+ "finalUrl": "https://www.saitamaresona.co.jp/about/doutokuginko/",
+ "error": "HTTP 403",
+ "durationSec": 2
+}

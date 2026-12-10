@@ -1,0 +1,115 @@
+{
+ "id": "b44b5582680b",
+ "url": "https://thefirstmove.heralbony.jp/",
+ "domain": "thefirstmove.heralbony.jp",
+ "sources": [
+  "s5-style"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-10",
+ "date": "2026-12-10",
+ "auditedAt": "2026-12-10T08:19:53.634Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://thefirstmove.heralbony.jp/",
+ "static": {
+  "title": "THE FIRST MOVE PROJECT｜一人の移動が、社会の前進に。",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "THE FIRST MOVE PROJECT"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 153,
+  "imgNoAlt": 0,
+  "ogImage": "https://thefirstmove.heralbony.jp/assets/img/meta/ogimage.jpg",
+  "description": "行ってみたい場所がある。会いたい人がいる。やってみたいことがある。でも、その道のりには、たくさんの障壁がある。THE FIRST MOVE PROJECTは、あらゆる人の移動の課題に目を向け、「行きたい」と「行ける」の距離を、街や企業と一緒に縮めていくプロジェクトです。"
+ },
+ "axePC": [],
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 26,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 3,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [
+   "button「Concept Movie（動画を開く）CONCEPTMOVIE」(2.46:1)",
+   "a「プロジェクトについて」(2.46:1)",
+   "button「MenuMENU」(2.46:1)"
+  ],
+  "weakOutlineCount": 3,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 42,
+  "passAA": 42,
+  "passAAA": 27,
+  "min": 5.74,
+  "fails": []
+ },
+ "axeSP": [],
+ "menu": {
+  "found": true,
+  "name": "Menu",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": true,
+  "focusReturns": true
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "durationSec": 20,
+ "score": 94,
+ "breakdown": {
+  "axe": 100,
+  "contrast": 100,
+  "keyboard": 75,
+  "structure": 100
+ },
+ "findings": [
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカス枠と背景のコントラストが3:1未満 3か所（例：button「Concept Movie（動画を開く）CONCEPTMOVIE」(2.46:1)、a「プロジェクトについて」(2.46:1)）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "good",
+   "area": "axe",
+   "text": "axe-core（WCAG 2.2 A/AA＋ベストプラクティス）の違反ゼロ"
+  },
+  {
+   "level": "good",
+   "area": "コントラスト",
+   "text": "実画面で測った 42 個のテキストがすべてAA合格（AAA合格 27個）"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 3 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "スマホメニュー",
+   "text": "メニューボタン「Menu」は開閉・フォーカス管理・Escまで正しく動く"
+  }
+ ],
+ "axeMerged": []
+}

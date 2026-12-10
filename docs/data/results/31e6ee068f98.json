@@ -1,0 +1,668 @@
+{
+ "id": "31e6ee068f98",
+ "url": "https://www.takenaka.co.jp/greenexpo2027/",
+ "domain": "takenaka.co.jp",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-09",
+ "date": "2026-12-10",
+ "auditedAt": "2026-12-10T08:22:09.847Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.takenaka.co.jp/greenexpo2027/",
+ "static": {
+  "title": "竹中グループ くるくるく GREEN×EXPO 2027",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "竹中グループ くるくるく GREEN×EXPO 2027"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 146,
+  "imgNoAlt": 0,
+  "ogImage": "https://www.takenaka.co.jp/greenexpo2027/_cmn/img/logo_1200.png",
+  "description": "竹中グループは、GREEN×EXPO 2027に出展します。こちらの公式サイトで体験型の展示施設「くるくるく」の取り組みを発信しています。"
+ },
+ "axePC": [
+  {
+   "id": "aria-prohibited-attr",
+   "impact": "serious",
+   "help": "Elements must only use permitted ARIA attributes",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#shop_link",
+     "html": "<span id=\"shop_link\" class=\"ratio\" aria-label=\"SHOP（ME-KURU）のご案内\" data-bg_src=\"./image/link_shop1_pc.jpg\"></span>"
+    }
+   ]
+  },
+  {
+   "id": "image-redundant-alt",
+   "impact": "minor",
+   "help": "Alternative text of images should not be repeated as text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=axeAPI",
+   "wcag": [],
+   "count": 17,
+   "samples": [
+    {
+     "target": "#ev01_00 > .ratio:nth-child(2) > img[src$=\"01.jpg\"]",
+     "html": "<img src=\"./event/img/01.jpg\" alt=\"ザーザー雨はどこへ行く！？ 〜つくって、まなぶ雨庭ワークショップ〜\" loading=\"lazy\">"
+    },
+    {
+     "target": "#ev04_00 > .ratio:nth-child(2) > img[src$=\"04.jpg\"][alt=\"ちゃいっぺ ～心とカラダを癒す茶葉との出会い～\"]",
+     "html": "<img src=\"./event/img/04.jpg\" alt=\"ちゃいっぺ ～心とカラダを癒す茶葉との出会い～\" loading=\"lazy\">"
+    },
+    {
+     "target": "#ev05_00 > .ratio:nth-child(2) > img[src$=\"05.jpg\"][alt=\"苔BONSAI\"]",
+     "html": "<img src=\"./event/img/05.jpg\" alt=\"苔BONSAI\" loading=\"lazy\">"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 6,
+   "samples": [
+    {
+     "target": "#header_kurukuruk",
+     "html": "<a id=\"header_kurukuruk\" href=\"/greenexpo2027\" tabindex=\"1\"></a>"
+    },
+    {
+     "target": "#header_expo2",
+     "html": "<a id=\"header_expo2\" class=\"hvr\" href=\"https://expo2027yokohama.or.jp\" target=\"_blank\"></a>"
+    },
+    {
+     "target": "#header_takenaka2",
+     "html": "<a id=\"header_takenaka2\" class=\"hvr\" href=\"https://www.takenaka.co.jp/index.html\" target=\"_self\"></a>"
+    }
+   ]
+  },
+  {
+   "id": "meta-viewport-large",
+   "impact": "minor",
+   "help": "Users should be able to zoom and scale the text up to 500%",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport-large?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "meta[name=\"viewport\"]",
+     "html": "<meta name=\"viewport\" content=\"width=device-width, minimum-scale=0.1, maximum-scale=3\">"
+    }
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja\" class=\"display_device wide_view pc_view wf-new-rubrik-edge-n6-active wf-mizolet-n4-active wf-active\" data-cnt=\"0\" style=\"font-size: 10px; --scro"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#side_menu",
+     "html": "<div id=\"side_menu\" style=\"right: -268px;\">"
+    }
+   ]
+  },
+  {
+   "id": "tabindex",
+   "impact": "serious",
+   "help": "Elements should not have tabindex greater than zero",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/tabindex?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#header_kurukuruk",
+     "html": "<a id=\"header_kurukuruk\" href=\"/greenexpo2027\" tabindex=\"1\"></a>"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "infiniteReduced": 20,
+  "infiniteNormal": 20,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 79,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [
+   "a「」(2.28:1)",
+   "a「」(2.28:1)",
+   "a「」(2.28:1)",
+   "button「4月」(2.28:1)",
+   "button「5月」(2.28:1)",
+   "button「6月」(2.28:1)",
+   "button「7月」(2.28:1)",
+   "button「8月」(2.28:1)",
+   "button「9月」(2.28:1)",
+   "button「事前予約制 ザーザー雨はどこへ行く！？ 〜つくって、まなぶ雨庭ワークショップ〜 」(2.28:1)"
+  ],
+  "weakOutlineCount": 48,
+  "hiddenFocus": [
+   "a「くるくるくについて」",
+   "a「常設展示サイトへ」",
+   "button「一覧」",
+   "button「3月」",
+   "a「2026.11.27 おしらせ 「竹中グループ くるくるく」 公式X、Insta」",
+   "a「2026.11.10 プレスリリース 金属3Dプリンター製接合部を建築物の構造部」",
+   "button「会場を詳しく見る」",
+   "button「詳しく見る」",
+   "a「会場への交通アクセス」",
+   "a「トップ」"
+  ],
+  "hiddenFocusCount": 19,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 33,
+  "passAA": 26,
+  "passAAA": 26,
+  "min": 1.67,
+  "fails": [
+   {
+    "text": "seconds",
+    "ratio": 1.67,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "days",
+    "ratio": 1.74,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "minutes",
+    "ratio": 1.74,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "hours",
+    "ratio": 1.8,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "2027.03.19 - 09.26",
+    "ratio": 1.81,
+    "fs": 43,
+    "large": true,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "こちらの公式サイトで",
+    "ratio": 1.94,
+    "fs": 19,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "竹中グループは、",
+    "ratio": 2.07,
+    "fs": 25,
+    "large": true,
+    "color": "rgb(255,255,255)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "aria-prohibited-attr",
+   "impact": "serious",
+   "help": "Elements must only use permitted ARIA attributes",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#shop_link",
+     "html": "<span id=\"shop_link\" class=\"ratio\" aria-label=\"SHOP（ME-KURU）のご案内\" data-bg_src=\"./image/link_shop1_pc.jpg\"></span>"
+    }
+   ]
+  },
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#smenu_btn",
+     "html": "<button type=\"button\" tabindex=\"1\" id=\"smenu_btn\" data-a11yw-menu=\"\"><div></div><div></div><div></div></button>"
+    }
+   ]
+  },
+  {
+   "id": "image-redundant-alt",
+   "impact": "minor",
+   "help": "Alternative text of images should not be repeated as text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=axeAPI",
+   "wcag": [],
+   "count": 18,
+   "samples": [
+    {
+     "target": "#ev01_00 > .ratio:nth-child(2) > img[src$=\"01.jpg\"]",
+     "html": "<img src=\"./event/img/01.jpg\" alt=\"ザーザー雨はどこへ行く！？ 〜つくって、まなぶ雨庭ワークショップ〜\" loading=\"lazy\">"
+    },
+    {
+     "target": "#ev04_00 > .ratio:nth-child(2) > img[src$=\"04.jpg\"][alt=\"ちゃいっぺ ～心とカラダを癒す茶葉との出会い～\"]",
+     "html": "<img src=\"./event/img/04.jpg\" alt=\"ちゃいっぺ ～心とカラダを癒す茶葉との出会い～\" loading=\"lazy\">"
+    },
+    {
+     "target": "#ev05_00 > .ratio:nth-child(2) > img[src$=\"05.jpg\"][alt=\"苔BONSAI\"]",
+     "html": "<img src=\"./event/img/05.jpg\" alt=\"苔BONSAI\" loading=\"lazy\">"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 6,
+   "samples": [
+    {
+     "target": "#header_kurukuruk",
+     "html": "<a id=\"header_kurukuruk\" href=\"/greenexpo2027\" tabindex=\"1\"></a>"
+    },
+    {
+     "target": "#header_expo2",
+     "html": "<a id=\"header_expo2\" class=\"hvr\" href=\"https://expo2027yokohama.or.jp\" target=\"_blank\"></a>"
+    },
+    {
+     "target": "#header_takenaka2",
+     "html": "<a id=\"header_takenaka2\" class=\"hvr\" href=\"https://www.takenaka.co.jp/index.html\" target=\"_self\"></a>"
+    }
+   ]
+  },
+  {
+   "id": "meta-viewport-large",
+   "impact": "minor",
+   "help": "Users should be able to zoom and scale the text up to 500%",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport-large?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "meta[name=\"viewport\"]",
+     "html": "<meta name=\"viewport\" content=\"width=device-width, minimum-scale=0.1, maximum-scale=3\">"
+    }
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja\" class=\"touch_device narrow_view sm_view wf-new-rubrik-edge-n6-active wf-mizolet-n4-active wf-active\" style=\"font-size: 2.25vw; --scrollbar_width"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#side_menu",
+     "html": "<div id=\"side_menu\" style=\"right: -50.6218vw;\">"
+    }
+   ]
+  },
+  {
+   "id": "tabindex",
+   "impact": "serious",
+   "help": "Elements should not have tabindex greater than zero",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/tabindex?application=axeAPI",
+   "wcag": [],
+   "count": 2,
+   "samples": [
+    {
+     "target": "#header_kurukuruk",
+     "html": "<a id=\"header_kurukuruk\" href=\"/greenexpo2027\" tabindex=\"1\"></a>"
+    },
+    {
+     "target": "#smenu_btn",
+     "html": "<button type=\"button\" tabindex=\"1\" id=\"smenu_btn\" data-a11yw-menu=\"\"><div></div><div></div><div></div></button>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "",
+  "hasExpanded": false,
+  "expandedToggles": false,
+  "opened": false,
+  "focusStays": null,
+  "escCloses": null,
+  "focusReturns": null
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "durationSec": 54,
+ "score": 46,
+ "breakdown": {
+  "axe": 0,
+  "contrast": 79,
+  "keyboard": 38,
+  "structure": 85
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[致命的] Buttons must have discernible text（button-name・1か所・スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must only use permitted ARIA attributes（aria-prohibited-attr・1か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Links must have discernible text（link-name・6か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements should not have tabindex greater than zero（tabindex・2か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 7/33 個のテキストがAA未満（例：「seconds」1.67:1、「days」1.74:1、「minutes」1.74:1）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 19か所（例：a「くるくるくについて」、a「常設展示サイトへ」）"
+  },
+  {
+   "level": "bad",
+   "area": "スマホメニュー",
+   "text": "メニューボタンに名前がない"
+  },
+  {
+   "level": "bad",
+   "area": "スマホメニュー",
+   "text": "Enterキーでメニューが開かない"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Page should contain a level-one heading（page-has-heading-one・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[軽微] Alternative text of images should not be repeated as text（image-redundant-alt・18か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[軽微] Users should be able to zoom and scale the text up to 500%（meta-viewport-large・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカス枠と背景のコントラストが3:1未満 48か所（例：a「」(2.28:1)、a「」(2.28:1)）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも無限ループのアニメーションが 20 個動いている（停止ボタンなし）"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 79 か所すべてでフォーカスが見える"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+   "count": 1,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#smenu_btn",
+     "html": "<button type=\"button\" tabindex=\"1\" id=\"smenu_btn\" data-a11yw-menu=\"\"><div></div><div></div><div></div></button>"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "aria-prohibited-attr",
+   "impact": "serious",
+   "help": "Elements must only use permitted ARIA attributes",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#shop_link",
+     "html": "<span id=\"shop_link\" class=\"ratio\" aria-label=\"SHOP（ME-KURU）のご案内\" data-bg_src=\"./image/link_shop1_pc.jpg\"></span>"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "count": 6,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#header_kurukuruk",
+     "html": "<a id=\"header_kurukuruk\" href=\"/greenexpo2027\" tabindex=\"1\"></a>"
+    },
+    {
+     "target": "#header_expo2",
+     "html": "<a id=\"header_expo2\" class=\"hvr\" href=\"https://expo2027yokohama.or.jp\" target=\"_blank\"></a>"
+    },
+    {
+     "target": "#header_takenaka2",
+     "html": "<a id=\"header_takenaka2\" class=\"hvr\" href=\"https://www.takenaka.co.jp/index.html\" target=\"_self\"></a>"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "tabindex",
+   "impact": "serious",
+   "help": "Elements should not have tabindex greater than zero",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/tabindex?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#header_kurukuruk",
+     "html": "<a id=\"header_kurukuruk\" href=\"/greenexpo2027\" tabindex=\"1\"></a>"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja\" class=\"display_device wide_view pc_view wf-new-rubrik-edge-n6-active wf-mizolet-n4-active wf-active\" data-cnt=\"0\" style=\"font-size: 10px; --scro"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#side_menu",
+     "html": "<div id=\"side_menu\" style=\"right: -268px;\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "image-redundant-alt",
+   "impact": "minor",
+   "help": "Alternative text of images should not be repeated as text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=axeAPI",
+   "count": 18,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#ev01_00 > .ratio:nth-child(2) > img[src$=\"01.jpg\"]",
+     "html": "<img src=\"./event/img/01.jpg\" alt=\"ザーザー雨はどこへ行く！？ 〜つくって、まなぶ雨庭ワークショップ〜\" loading=\"lazy\">"
+    },
+    {
+     "target": "#ev04_00 > .ratio:nth-child(2) > img[src$=\"04.jpg\"][alt=\"ちゃいっぺ ～心とカラダを癒す茶葉との出会い～\"]",
+     "html": "<img src=\"./event/img/04.jpg\" alt=\"ちゃいっぺ ～心とカラダを癒す茶葉との出会い～\" loading=\"lazy\">"
+    },
+    {
+     "target": "#ev05_00 > .ratio:nth-child(2) > img[src$=\"05.jpg\"][alt=\"苔BONSAI\"]",
+     "html": "<img src=\"./event/img/05.jpg\" alt=\"苔BONSAI\" loading=\"lazy\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "meta-viewport-large",
+   "impact": "minor",
+   "help": "Users should be able to zoom and scale the text up to 500%",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport-large?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "meta[name=\"viewport\"]",
+     "html": "<meta name=\"viewport\" content=\"width=device-width, minimum-scale=0.1, maximum-scale=3\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

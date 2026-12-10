@@ -1,0 +1,533 @@
+{
+ "id": "22650f9a5280",
+ "url": "https://ai-erp.jp/",
+ "domain": "ai-erp.jp",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-10",
+ "date": "2026-12-10",
+ "auditedAt": "2026-12-10T08:20:13.279Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://ai-erp.jp/",
+ "static": {
+  "title": "オールインワンERP開発なら「まるっと」シリーズ｜株式会社Emposy",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "御社の業務に合わせて、まるっとカスタマイズできるERP"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 49,
+  "imgNoAlt": 0,
+  "ogImage": "https://ai-erp.jp/og.png",
+  "description": "営業・マーケ・案件・勤怠・支払・経営を、御社の業務に合わせて1つのERPにまとめる「まるっと」シリーズ。最短1ヶ月で本稼働、使いながら2週間ごとに直せます。データが1つになるので、AIが会社全体を見て答えます。開発から運用まで株式会社Emposyが担当します。"
+ },
+ "axePC": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "wcag": [],
+   "count": 6,
+   "samples": [
+    {
+     "target": "article[data-series=\"eigyo\"]",
+     "html": "<article class=\"svc svc-big\" role=\"button\" tabindex=\"0\" data-series=\"eigyo\" style=\"--c:#2563d9\" aria-expanded=\"false\">"
+    },
+    {
+     "target": "article[data-series=\"marke\"]",
+     "html": "<article class=\"svc svc-big\" role=\"button\" tabindex=\"0\" data-series=\"marke\" style=\"--c:#d2456e\" aria-expanded=\"false\">"
+    },
+    {
+     "target": "article[data-series=\"anken\"]",
+     "html": "<article class=\"svc svc-big\" role=\"button\" tabindex=\"0\" data-series=\"anken\" style=\"--c:#0d8a7d\" aria-expanded=\"false\">"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 48,
+   "samples": [
+    {
+     "target": ".truncate",
+     "html": "<div class=\"truncate text-[11px] text-muted\">株式会社Emposy</div>"
+    },
+    {
+     "target": ".doc-xl > .text-left.leading-tight > small",
+     "html": "<small>まるっとERPがわかる資料</small>"
+    },
+    {
+     "target": ".series-bar > span:nth-child(1) > small",
+     "html": "<small>まるっと</small>"
+    }
+   ]
+  },
+  {
+   "id": "empty-table-header",
+   "impact": "minor",
+   "help": "Table header text should not be empty",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/empty-table-header?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "thead > tr > th:nth-child(1)",
+     "html": "<th></th>"
+    }
+   ]
+  },
+  {
+   "id": "nested-interactive",
+   "impact": "serious",
+   "help": "Interactive controls must not be nested",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/nested-interactive?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 6,
+   "samples": [
+    {
+     "target": "article[data-series=\"eigyo\"]",
+     "html": "<article class=\"svc svc-big\" role=\"button\" tabindex=\"0\" data-series=\"eigyo\" style=\"--c:#2563d9\" aria-expanded=\"false\">"
+    },
+    {
+     "target": "article[data-series=\"marke\"]",
+     "html": "<article class=\"svc svc-big\" role=\"button\" tabindex=\"0\" data-series=\"marke\" style=\"--c:#d2456e\" aria-expanded=\"false\">"
+    },
+    {
+     "target": "article[data-series=\"anken\"]",
+     "html": "<article class=\"svc svc-big\" role=\"button\" tabindex=\"0\" data-series=\"anken\" style=\"--c:#0d8a7d\" aria-expanded=\"false\">"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 58,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 301,
+  "passAA": 245,
+  "passAAA": 187,
+  "min": 2.46,
+  "fails": [
+   {
+    "text": "○",
+    "ratio": 2.46,
+    "fs": 22,
+    "large": true,
+    "color": "rgb(111,155,232)"
+   },
+   {
+    "text": "○",
+    "ratio": 2.46,
+    "fs": 22,
+    "large": true,
+    "color": "rgb(111,155,232)"
+   },
+   {
+    "text": "△",
+    "ratio": 2.55,
+    "fs": 22,
+    "large": true,
+    "color": "rgb(154,163,176)"
+   },
+   {
+    "text": "△",
+    "ratio": 2.55,
+    "fs": 22,
+    "large": true,
+    "color": "rgb(154,163,176)"
+   },
+   {
+    "text": "△",
+    "ratio": 2.55,
+    "fs": 22,
+    "large": true,
+    "color": "rgb(154,163,176)"
+   },
+   {
+    "text": "△",
+    "ratio": 2.55,
+    "fs": 22,
+    "large": true,
+    "color": "rgb(154,163,176)"
+   },
+   {
+    "text": "△",
+    "ratio": 2.55,
+    "fs": 22,
+    "large": true,
+    "color": "rgb(154,163,176)"
+   },
+   {
+    "text": "△",
+    "ratio": 2.55,
+    "fs": 22,
+    "large": true,
+    "color": "rgb(154,163,176)"
+   },
+   {
+    "text": "まるっと",
+    "ratio": 2.7,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(217,130,43)"
+   },
+   {
+    "text": "○",
+    "ratio": 2.79,
+    "fs": 22,
+    "large": true,
+    "color": "rgb(111,155,232)"
+   },
+   {
+    "text": "○",
+    "ratio": 2.79,
+    "fs": 22,
+    "large": true,
+    "color": "rgb(111,155,232)"
+   },
+   {
+    "text": "○",
+    "ratio": 2.79,
+    "fs": 22,
+    "large": true,
+    "color": "rgb(111,155,232)"
+   },
+   {
+    "text": "勤怠",
+    "ratio": 2.93,
+    "fs": 22,
+    "large": true,
+    "color": "rgb(217,130,43)"
+   },
+   {
+    "text": "勤怠管理",
+    "ratio": 2.93,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "勤怠",
+    "ratio": 2.93,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(217,130,43)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "wcag": [],
+   "count": 6,
+   "samples": [
+    {
+     "target": "article[data-series=\"eigyo\"]",
+     "html": "<article class=\"svc svc-big\" role=\"button\" tabindex=\"0\" data-series=\"eigyo\" style=\"--c:#2563d9\" aria-expanded=\"false\">"
+    },
+    {
+     "target": "article[data-series=\"marke\"]",
+     "html": "<article class=\"svc svc-big\" role=\"button\" tabindex=\"0\" data-series=\"marke\" style=\"--c:#d2456e\" aria-expanded=\"false\">"
+    },
+    {
+     "target": "article[data-series=\"anken\"]",
+     "html": "<article class=\"svc svc-big\" role=\"button\" tabindex=\"0\" data-series=\"anken\" style=\"--c:#0d8a7d\" aria-expanded=\"false\">"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 50,
+   "samples": [
+    {
+     "target": ".truncate",
+     "html": "<div class=\"truncate text-[11px] text-muted\">株式会社Emposy</div>"
+    },
+    {
+     "target": ".doc-xl > .text-left.leading-tight > small",
+     "html": "<small>まるっとERPがわかる資料</small>"
+    },
+    {
+     "target": ".series-bar > span:nth-child(1) > small",
+     "html": "<small>まるっと</small>"
+    }
+   ]
+  },
+  {
+   "id": "empty-table-header",
+   "impact": "minor",
+   "help": "Table header text should not be empty",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/empty-table-header?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "thead > tr > th:nth-child(1)",
+     "html": "<th></th>"
+    }
+   ]
+  },
+  {
+   "id": "nested-interactive",
+   "impact": "serious",
+   "help": "Interactive controls must not be nested",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/nested-interactive?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 6,
+   "samples": [
+    {
+     "target": "article[data-series=\"eigyo\"]",
+     "html": "<article class=\"svc svc-big\" role=\"button\" tabindex=\"0\" data-series=\"eigyo\" style=\"--c:#2563d9\" aria-expanded=\"false\">"
+    },
+    {
+     "target": "article[data-series=\"marke\"]",
+     "html": "<article class=\"svc svc-big\" role=\"button\" tabindex=\"0\" data-series=\"marke\" style=\"--c:#d2456e\" aria-expanded=\"false\">"
+    },
+    {
+     "target": "article[data-series=\"anken\"]",
+     "html": "<article class=\"svc svc-big\" role=\"button\" tabindex=\"0\" data-series=\"anken\" style=\"--c:#0d8a7d\" aria-expanded=\"false\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#sticky-cta",
+     "html": "<a href=\"#download\" data-cta=\"sticky\" class=\"btn-cta fixed inset-x-4 bottom-4 z-30 h-12 shadow-lg transition-opacity lg:hidden\" id=\"sticky-cta\">資料ダウンロード（無料）</a>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 332,
+  "overflow": 12
+ },
+ "durationSec": 34,
+ "score": 72,
+ "breakdown": {
+  "axe": 45,
+  "contrast": 81,
+  "keyboard": 78,
+  "structure": 93
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・50か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Interactive controls must not be nested（nested-interactive・6か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 56/301 個のテキストがAA未満（例：「○」2.46:1、「○」2.46:1、「△」2.55:1）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・1か所・スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[軽微] ARIA role should be appropriate for the element（aria-allowed-role・6か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[軽微] Table header text should not be empty（empty-table-header・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "幅320pxで横スクロールが発生（12pxはみ出し）"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 58 か所すべてでフォーカスが見える"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 50,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".truncate",
+     "html": "<div class=\"truncate text-[11px] text-muted\">株式会社Emposy</div>"
+    },
+    {
+     "target": ".doc-xl > .text-left.leading-tight > small",
+     "html": "<small>まるっとERPがわかる資料</small>"
+    },
+    {
+     "target": ".series-bar > span:nth-child(1) > small",
+     "html": "<small>まるっと</small>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "nested-interactive",
+   "impact": "serious",
+   "help": "Interactive controls must not be nested",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/nested-interactive?application=axeAPI",
+   "count": 6,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "article[data-series=\"eigyo\"]",
+     "html": "<article class=\"svc svc-big\" role=\"button\" tabindex=\"0\" data-series=\"eigyo\" style=\"--c:#2563d9\" aria-expanded=\"false\">"
+    },
+    {
+     "target": "article[data-series=\"marke\"]",
+     "html": "<article class=\"svc svc-big\" role=\"button\" tabindex=\"0\" data-series=\"marke\" style=\"--c:#d2456e\" aria-expanded=\"false\">"
+    },
+    {
+     "target": "article[data-series=\"anken\"]",
+     "html": "<article class=\"svc svc-big\" role=\"button\" tabindex=\"0\" data-series=\"anken\" style=\"--c:#0d8a7d\" aria-expanded=\"false\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 1,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#sticky-cta",
+     "html": "<a href=\"#download\" data-cta=\"sticky\" class=\"btn-cta fixed inset-x-4 bottom-4 z-30 h-12 shadow-lg transition-opacity lg:hidden\" id=\"sticky-cta\">資料ダウンロード（無料）</a>"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "count": 6,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "article[data-series=\"eigyo\"]",
+     "html": "<article class=\"svc svc-big\" role=\"button\" tabindex=\"0\" data-series=\"eigyo\" style=\"--c:#2563d9\" aria-expanded=\"false\">"
+    },
+    {
+     "target": "article[data-series=\"marke\"]",
+     "html": "<article class=\"svc svc-big\" role=\"button\" tabindex=\"0\" data-series=\"marke\" style=\"--c:#d2456e\" aria-expanded=\"false\">"
+    },
+    {
+     "target": "article[data-series=\"anken\"]",
+     "html": "<article class=\"svc svc-big\" role=\"button\" tabindex=\"0\" data-series=\"anken\" style=\"--c:#0d8a7d\" aria-expanded=\"false\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "empty-table-header",
+   "impact": "minor",
+   "help": "Table header text should not be empty",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/empty-table-header?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "thead > tr > th:nth-child(1)",
+     "html": "<th></th>"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

@@ -1,0 +1,421 @@
+{
+ "id": "f71203de542a",
+ "url": "https://j-phr.org/",
+ "domain": "j-phr.org",
+ "sources": [
+  "io3000"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-10",
+ "date": "2026-12-10",
+ "auditedAt": "2026-12-10T08:18:47.878Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://j-phr.org/",
+ "static": {
+  "title": "一般社団法人 プレシジョンヘルスケア研究機構｜ヘルスケア研究支援・被験者募集ならPHRO",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "PHRO 一般社団法人プレシジョンヘルスケア研究機構"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 64,
+  "imgNoAlt": 0,
+  "ogImage": "https://j-phr.org/cms_Zu7xDnsi/wp-content/uploads/2026/10/ogp.png",
+  "description": "一般社団法人 プレシジョンヘルスケア研究機構（PHRO）は、企業・大学等の研究支援・被験者募集から健康データ収集、実証実験、共同研究までをサポートする専門機関です。企画段階からのご相談も無料で承ります。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 14,
+   "samples": [
+    {
+     "target": ".u-text-primary-500:nth-child(2)",
+     "html": "<span class=\"u-text-primary-500\">人の想い</span>"
+    },
+    {
+     "target": ".u-text-primary-500:nth-child(4)",
+     "html": "<span class=\"u-text-primary-500\">家族の笑顔</span>"
+    },
+    {
+     "target": ".home-choose-card.is-layout-flow.wp-block-group-is-layout-flow:nth-child(1) > .home-choose-card__areaTxt.is-layout-flow.wp-block-group-is-layout-flow > .home-choose-card__en.wp-block-paragraph",
+     "html": "<p class=\"home-choose-card__en wp-block-paragraph\">Reason 01</p>"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#splide01",
+     "html": "<div class=\"js-voice-slider c-voice-slider splide splide--loop splide--ltr splide--draggable is-active is-initialized\" data-direction=\"right-to-left\" id=\"splide"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".l-main-img",
+     "html": "<div class=\"l-main-img\">"
+    },
+    {
+     "target": ".c-cookie__txt",
+     "html": "<p class=\"c-cookie__txt\">当サイトでは、利便性向上と利用状況の把握のためCookieを使用しています。詳細は<a href=\"/privacy/\" class=\"c-cookie__link\" target=\"_blank\" rel=\"noopener noreferrer\">クッキーポリシー<"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 34,
+  "trapped": false,
+  "indicatorRatio": 0.9411764705882353,
+  "noIndicator": [
+   "button「拒否する」",
+   "button「同意する」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 70,
+  "passAA": 51,
+  "passAAA": 42,
+  "min": 2.07,
+  "fails": [
+   {
+    "text": "Research & Surveys",
+    "ratio": 2.07,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(51,163,245)"
+   },
+   {
+    "text": "Health Promotion",
+    "ratio": 2.27,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(51,163,245)"
+   },
+   {
+    "text": "voice",
+    "ratio": 2.5,
+    "fs": 18,
+    "large": false,
+    "color": "rgb(51,163,245)"
+   },
+   {
+    "text": "service",
+    "ratio": 2.53,
+    "fs": 18,
+    "large": false,
+    "color": "rgb(51,163,245)"
+   },
+   {
+    "text": "人の想い",
+    "ratio": 2.73,
+    "fs": 70,
+    "large": true,
+    "color": "rgb(51,163,245)"
+   },
+   {
+    "text": "家族の笑顔",
+    "ratio": 2.73,
+    "fs": 70,
+    "large": true,
+    "color": "rgb(51,163,245)"
+   },
+   {
+    "text": "同意する",
+    "ratio": 2.73,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "news",
+    "ratio": 2.73,
+    "fs": 18,
+    "large": false,
+    "color": "rgb(51,163,245)"
+   },
+   {
+    "text": "お知らせ",
+    "ratio": 2.73,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(51,163,245)"
+   },
+   {
+    "text": "お知らせ",
+    "ratio": 2.73,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(51,163,245)"
+   },
+   {
+    "text": "お知らせ",
+    "ratio": 2.73,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(51,163,245)"
+   },
+   {
+    "text": "拒否する",
+    "ratio": 2.83,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "60代 女性",
+    "ratio": 2.83,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(129,157,182)"
+   },
+   {
+    "text": "60代 女性",
+    "ratio": 2.83,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(129,157,182)"
+   },
+   {
+    "text": "60代 男性",
+    "ratio": 2.83,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(129,157,182)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 14,
+   "samples": [
+    {
+     "target": ".u-text-primary-500:nth-child(2)",
+     "html": "<span class=\"u-text-primary-500\">人の想い</span>"
+    },
+    {
+     "target": ".u-text-primary-500:nth-child(4)",
+     "html": "<span class=\"u-text-primary-500\">家族の笑顔</span>"
+    },
+    {
+     "target": ".home-choose-card.is-layout-flow.wp-block-group-is-layout-flow:nth-child(1) > .home-choose-card__areaTxt.is-layout-flow.wp-block-group-is-layout-flow > .home-choose-card__en.wp-block-paragraph",
+     "html": "<p class=\"home-choose-card__en wp-block-paragraph\">Reason 01</p>"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#splide01",
+     "html": "<div class=\"js-voice-slider c-voice-slider splide splide--loop splide--ltr splide--draggable is-active is-initialized\" data-direction=\"right-to-left\" id=\"splide"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".l-main-img",
+     "html": "<div class=\"l-main-img\">"
+    },
+    {
+     "target": ".c-cookie__txt",
+     "html": "<p class=\"c-cookie__txt\">当サイトでは、利便性向上と利用状況の把握のためCookieを使用しています。詳細は<a href=\"/privacy/\" class=\"c-cookie__link\" target=\"_blank\" rel=\"noopener noreferrer\">クッキーポリシー<"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "メニュー開閉ボタン",
+  "hasExpanded": false,
+  "expandedToggles": false,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": false,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 375,
+  "overflow": 55
+ },
+ "durationSec": 26,
+ "score": 71,
+ "breakdown": {
+  "axe": 65,
+  "contrast": 73,
+  "keyboard": 65,
+  "structure": 85
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・14か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 19/70 個のテキストがAA未満（例：「Research & Sur」2.07:1、「Health Promoti」2.27:1、「voice」2.5:1）"
+  },
+  {
+   "level": "bad",
+   "area": "構造",
+   "text": "幅320pxで横スクロールが発生（55pxはみ出し）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Landmarks should have a unique role or role/label/title (i.e. accessible name) combination（landmark-unique・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・2か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 6%（例：button「拒否する」、button「同意する」）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューボタンに aria-expanded がない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escキーでメニューが閉じない"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 14,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".u-text-primary-500:nth-child(2)",
+     "html": "<span class=\"u-text-primary-500\">人の想い</span>"
+    },
+    {
+     "target": ".u-text-primary-500:nth-child(4)",
+     "html": "<span class=\"u-text-primary-500\">家族の笑顔</span>"
+    },
+    {
+     "target": ".home-choose-card.is-layout-flow.wp-block-group-is-layout-flow:nth-child(1) > .home-choose-card__areaTxt.is-layout-flow.wp-block-group-is-layout-flow > .home-choose-card__en.wp-block-paragraph",
+     "html": "<p class=\"home-choose-card__en wp-block-paragraph\">Reason 01</p>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#splide01",
+     "html": "<div class=\"js-voice-slider c-voice-slider splide splide--loop splide--ltr splide--draggable is-active is-initialized\" data-direction=\"right-to-left\" id=\"splide"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".l-main-img",
+     "html": "<div class=\"l-main-img\">"
+    },
+    {
+     "target": ".c-cookie__txt",
+     "html": "<p class=\"c-cookie__txt\">当サイトでは、利便性向上と利用状況の把握のためCookieを使用しています。詳細は<a href=\"/privacy/\" class=\"c-cookie__link\" target=\"_blank\" rel=\"noopener noreferrer\">クッキーポリシー<"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

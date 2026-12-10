@@ -1,0 +1,270 @@
+{
+ "id": "1f8deec53672",
+ "url": "https://odyssey.nerd-creation.com/",
+ "domain": "odyssey.nerd-creation.com",
+ "sources": [
+  "s5-style"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-10",
+ "date": "2026-12-10",
+ "auditedAt": "2026-12-10T08:19:19.243Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://odyssey.nerd-creation.com/",
+ "static": {
+  "title": "NERD ODYSSEY '27 公式サイト",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "NERD ODYSSEY"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 59,
+  "imgNoAlt": 0,
+  "ogImage": "https://odyssey.nerd-creation.com/assets/images/ogp.png",
+  "description": "2027年5月15日（土）・16日（日）の2日間、東京・有明アリーナで開催される音楽フェス「NERD ODYSSEY '27」の公式サイト。"
+ },
+ "axePC": [
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".ticker__text[data-astro-cid-u6vsyxkm=\"\"]:nth-child(1)",
+     "html": "<span class=\"ticker__text\" data-astro-cid-u6vsyxkm=\"\"> NERD ODYSSEY @TOKYO ARIAKE ARENA/2027.5.15(SAT)-5.16(SUN) </span>"
+    },
+    {
+     "target": ".menu-trigger__ticket",
+     "html": "<a class=\"menu-trigger__ticket\" href=\"/ticket/\" data-astro-cid-klpjmpac=\"\"> <span class=\"menu-trigger__label\" data-astro-cid-klpjmpac=\"\">&gt;TICKET</span> </a>"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 6,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 16,
+  "trapped": true,
+  "indicatorRatio": 0.8125,
+  "noIndicator": [
+   "iframe「Spotify プレイリスト」",
+   "iframe「Spotify プレイリスト」",
+   "iframe「Spotify プレイリスト」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 32,
+  "passAA": 14,
+  "passAAA": 3,
+  "min": 2.16,
+  "fails": [
+   {
+    "text": "and more...",
+    "ratio": 2.16,
+    "fs": 59,
+    "large": true,
+    "color": "rgb(222,212,198)"
+   },
+   {
+    "text": "Dos Monos",
+    "ratio": 2.3,
+    "fs": 59,
+    "large": true,
+    "color": "rgb(222,212,198)"
+   },
+   {
+    "text": "Paledusk",
+    "ratio": 2.3,
+    "fs": 59,
+    "large": true,
+    "color": "rgb(222,212,198)"
+   },
+   {
+    "text": "Hoshimachi Suisei",
+    "ratio": 2.3,
+    "fs": 98,
+    "large": true,
+    "color": "rgb(222,212,198)"
+   },
+   {
+    "text": "SPOTIFY",
+    "ratio": 2.36,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(89,140,165)"
+   },
+   {
+    "text": "[Sun]",
+    "ratio": 2.71,
+    "fs": 29,
+    "large": true,
+    "color": "rgb(222,212,198)"
+   },
+   {
+    "text": "チケット購入はこちら",
+    "ratio": 3.07,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(222,212,198)"
+   },
+   {
+    "text": "主催",
+    "ratio": 3.43,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(222,212,198)"
+   },
+   {
+    "text": "制作",
+    "ratio": 3.43,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(222,212,198)"
+   },
+   {
+    "text": "NEWS ALL",
+    "ratio": 3.54,
+    "fs": 20,
+    "large": false,
+    "color": "rgb(34,121,114)"
+   },
+   {
+    "text": "2026.12.05",
+    "ratio": 4.24,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(243,231,209)"
+   },
+   {
+    "text": "オフィシャル最速先行販売（抽選）受付スタート！",
+    "ratio": 4.24,
+    "fs": 18,
+    "large": false,
+    "color": "rgb(243,231,209)"
+   },
+   {
+    "text": "TICKET",
+    "ratio": 4.24,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(243,231,209)"
+   },
+   {
+    "text": "2026.12.05",
+    "ratio": 4.24,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(243,231,209)"
+   },
+   {
+    "text": "NERD ODYSSEY開催決定！",
+    "ratio": 4.24,
+    "fs": 18,
+    "large": false,
+    "color": "rgb(243,231,209)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".ticker__text[data-astro-cid-u6vsyxkm=\"\"]:nth-child(1)",
+     "html": "<span class=\"ticker__text\" data-astro-cid-u6vsyxkm=\"\"> NERD ODYSSEY @TOKYO ARIAKE ARENA/2027.5.15(SAT)-5.16(SUN) </span>"
+    },
+    {
+     "target": ".menu-trigger__ticket",
+     "html": "<a class=\"menu-trigger__ticket\" href=\"/ticket/\" data-astro-cid-klpjmpac=\"\"> <span class=\"menu-trigger__label\" data-astro-cid-klpjmpac=\"\">&gt;TICKET</span> </a>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "durationSec": 34,
+ "score": 75,
+ "breakdown": {
+  "axe": 92,
+  "contrast": 44,
+  "keyboard": 67,
+  "structure": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 18/32 個のテキストがAA未満（例：「and more...」2.16:1、「Dos Monos」2.3:1、「Paledusk」2.3:1）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 19%（例：iframe「Spotify プレイリスト」、iframe「Spotify プレイリスト」、iframe「Spotify プレイリスト」）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスが同じ要素から抜け出せない（キーボードトラップ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・2か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".ticker__text[data-astro-cid-u6vsyxkm=\"\"]:nth-child(1)",
+     "html": "<span class=\"ticker__text\" data-astro-cid-u6vsyxkm=\"\"> NERD ODYSSEY @TOKYO ARIAKE ARENA/2027.5.15(SAT)-5.16(SUN) </span>"
+    },
+    {
+     "target": ".menu-trigger__ticket",
+     "html": "<a class=\"menu-trigger__ticket\" href=\"/ticket/\" data-astro-cid-klpjmpac=\"\"> <span class=\"menu-trigger__label\" data-astro-cid-klpjmpac=\"\">&gt;TICKET</span> </a>"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

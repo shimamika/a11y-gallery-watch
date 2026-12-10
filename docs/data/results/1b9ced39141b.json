@@ -1,0 +1,440 @@
+{
+ "id": "1b9ced39141b",
+ "url": "https://www.arimino.co.jp/special/80th/",
+ "domain": "arimino.co.jp",
+ "sources": [
+  "webdesigngarden"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-10",
+ "date": "2026-12-10",
+ "auditedAt": "2026-12-10T08:18:48.575Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.arimino.co.jp/special/80th/",
+ "static": {
+  "title": "ARIMINO 80th Anniversary｜美容師とともに、ヘアファッションの未来へ。",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "BeautyLives On"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 72,
+  "imgNoAlt": 0,
+  "ogImage": "https://www.arimino.co.jp/special/80th/assets/img/ogp.jpg",
+  "description": "アリミノ80周年記念サイト「Beauty Lives On」。時代を彩ったヘアスタイルやプロダクツ、80周年を記念したビジュアルや映像を紹介。美容師とともに歩んできた80年の歴史を振り返り、これからのヘアファッションの可能性を見つめます。"
+ },
+ "axePC": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "wcag": [],
+   "count": 14,
+   "samples": [
+    {
+     "target": "#swiper-wrapper-2fc051012b541b18e > .swiper-slide-active.history-carousel__img[aria-label=\"1 / 8\"]",
+     "html": "<figure class=\"swiper-slide history-carousel__img swiper-slide-active\" role=\"group\" aria-label=\"1 / 8\" style=\"width: 380px;\">"
+    },
+    {
+     "target": "#swiper-wrapper-2fc051012b541b18e > .history-carousel__img[aria-label=\"3 / 8\"]",
+     "html": "<figure class=\"swiper-slide history-carousel__img\" role=\"group\" aria-label=\"3 / 8\" style=\"width: 380px;\">"
+    },
+    {
+     "target": "#swiper-wrapper-2fc051012b541b18e > .history-carousel__img[aria-label=\"5 / 8\"]",
+     "html": "<figure class=\"swiper-slide history-carousel__img\" role=\"group\" aria-label=\"5 / 8\" style=\"width: 380px;\">"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 44,
+   "samples": [
+    {
+     "target": "#swiper-wrapper-093eac19f47aaa1e > .swiper-slide-visible.swiper-slide-fully-visible[aria-label=\"1 / 8\"] > .history-carousel__meta > .history-carousel__tags > li:nth-child(1)",
+     "html": "<li>ヘアケア</li>"
+    },
+    {
+     "target": "#swiper-wrapper-093eac19f47aaa1e > .swiper-slide-visible.swiper-slide-fully-visible[aria-label=\"1 / 8\"] > .history-carousel__meta > .history-carousel__tags > li:nth-child(2)",
+     "html": "<li>スタイリング</li>"
+    },
+    {
+     "target": "#swiper-wrapper-92d55c3f91b5148b > .swiper-slide-visible.swiper-slide-fully-visible[aria-label=\"1 / 8\"] > .history-carousel__meta > .history-carousel__tags > li:nth-child(1)",
+     "html": "<li>ヘアケア</li>"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 34,
+   "samples": [
+    {
+     "target": "#history1-style > .history__style > .history-style.js-history-style > .history-style__inner > .history-style__side > .history-style__nav > .history-style__pagination.js-history-style-pagination > .history-style__bullet[aria-label=\"1枚目のスタイルへ\"][aria-current=\"true\"]",
+     "html": "<button type=\"button\" class=\"history-style__bullet is-active\" aria-label=\"1枚目のスタイルへ\" aria-current=\"true\"></button>"
+    },
+    {
+     "target": "#history1-style > .history__style > .history-style.js-history-style > .history-style__inner > .history-style__side > .history-style__nav > .history-style__pagination.js-history-style-pagination > .history-style__bullet[aria-label=\"2枚目のスタイルへ\"]",
+     "html": "<button type=\"button\" class=\"history-style__bullet\" aria-label=\"2枚目のスタイルへ\"></button>"
+    },
+    {
+     "target": "#history1-style > .history__style > .history-style.js-history-style > .history-style__inner > .history-style__side > .history-style__nav > .history-style__pagination.js-history-style-pagination > .history-style__bullet[aria-label=\"3枚目のスタイルへ\"]",
+     "html": "<button type=\"button\" class=\"history-style__bullet\" aria-label=\"3枚目のスタイルへ\"></button>"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "infiniteReduced": 2,
+  "infiniteNormal": 2,
+  "autoplayVideosReduced": 1,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 63,
+  "trapped": false,
+  "indicatorRatio": 0,
+  "noIndicator": [
+   "a「Full Movie」",
+   "a「70s-80s」",
+   "a「90s-00s」",
+   "a「10s-20s」",
+   "a「80thAnniversaryCreative」",
+   "a「Full Movie」",
+   "button「1枚目のスタイルへ」",
+   "button「2枚目のスタイルへ」",
+   "button「3枚目のスタイルへ」",
+   "button「4枚目のスタイルへ」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 62,
+  "passAA": 56,
+  "passAAA": 40,
+  "min": 1.39,
+  "fails": [
+   {
+    "text": "人と人から、",
+    "ratio": 1.39,
+    "fs": 56,
+    "large": true,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "ヘアケア",
+    "ratio": 3.36,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(116,116,116)"
+   },
+   {
+    "text": "スタイリング",
+    "ratio": 3.36,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(116,116,116)"
+   },
+   {
+    "text": "ヘアケア",
+    "ratio": 3.36,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(116,116,116)"
+   },
+   {
+    "text": "スタイリング",
+    "ratio": 3.36,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(116,116,116)"
+   },
+   {
+    "text": "パーマ",
+    "ratio": 3.36,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(116,116,116)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 43,
+   "samples": [
+    {
+     "target": ".intro__lead > p:nth-child(1)",
+     "html": "<p>時代とともに変わっていく、ヘアファッション。</p>"
+    },
+    {
+     "target": ".intro__lead > p:nth-child(2)",
+     "html": "<p>アリミノはこれまで、<br>髪と向き合い、美容師の皆さんの声に耳を傾けながら、<br>新しいスタイルを支える製品をつくってきました。</p>"
+    },
+    {
+     "target": ".intro__lead > p:nth-child(3)",
+     "html": "<p>私たちが届けたいのは、<br>その先にいる一人ひとりの<br>「美しくありたい」という想いに応えること。</p>"
+    }
+   ]
+  },
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "help": "Heading levels should only increase by one",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axeAPI",
+   "wcag": [],
+   "count": 3,
+   "samples": [
+    {
+     "target": "#swiper-wrapper-8e2f529ce48d4da2 > .swiper-slide-visible.swiper-slide-fully-visible[aria-label=\"1 / 4\"] > .history-style__title",
+     "html": "<h4 class=\"history-style__title\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"history-style__tag\">Hair</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"history-style__name\">サーファーカット</span>"
+    },
+    {
+     "target": "#swiper-wrapper-7109e3e051310b76 > .swiper-slide-visible.swiper-slide-fully-visible[aria-label=\"1 / 4\"] > .history-style__title",
+     "html": "<h4 class=\"history-style__title\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"history-style__tag\">Hair</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"history-style__name\">ワッフルパーマ</span>\n"
+    },
+    {
+     "target": ".swiper-slide-visible.swiper-slide-fully-visible[aria-label=\"1 / 2\"] > .history-style__title",
+     "html": "<h4 class=\"history-style__title\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"history-style__tag\">Hair</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"history-style__name\">ゆるふわパーマ</span>\n"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 6,
+   "samples": [
+    {
+     "target": "#history2-style > .history__style > .history-style.js-history-style > .history-style__inner > .history-style__side > .history-style__nav > .history-style__pagination.js-history-style-pagination > .history-style__bullet[aria-label=\"1枚目のスタイルへ\"][aria-current=\"true\"]",
+     "html": "<button type=\"button\" class=\"history-style__bullet is-active\" aria-label=\"1枚目のスタイルへ\" aria-current=\"true\"></button>"
+    },
+    {
+     "target": "#history2-style > .history__style > .history-style.js-history-style > .history-style__inner > .history-style__side > .history-style__nav > .history-style__pagination.js-history-style-pagination > .history-style__bullet[aria-label=\"2枚目のスタイルへ\"]",
+     "html": "<button type=\"button\" class=\"history-style__bullet\" aria-label=\"2枚目のスタイルへ\"></button>"
+    },
+    {
+     "target": "#history2-style > .history__style > .history-style.js-history-style > .history-style__inner > .history-style__side > .history-style__nav > .history-style__pagination.js-history-style-pagination > .history-style__bullet[aria-label=\"3枚目のスタイルへ\"]",
+     "html": "<button type=\"button\" class=\"history-style__bullet\" aria-label=\"3枚目のスタイルへ\"></button>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "メニュー",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": false,
+  "escCloses": false,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "durationSec": 31,
+ "score": 61,
+ "breakdown": {
+  "axe": 44,
+  "contrast": 90,
+  "keyboard": 32,
+  "structure": 85
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・44か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] All touch targets must be 24px large, or leave sufficient space（target-size・34か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 100%（例：a「Full Movie」、a「70s-80s」、a「90s-00s」）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Heading levels should only increase by one（heading-order・3か所・スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[軽微] ARIA role should be appropriate for the element（aria-allowed-role・14か所・PC）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 6/62 個のテキストがAA未満（例：「人と人から、」1.39:1、「ヘアケア」3.36:1、「スタイリング」3.36:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューを開いたままTabを押すと、背後のページにフォーカスが移る"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escキーでメニューが閉じない"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも無限ループのアニメーションが 2 個動いている（停止ボタンなし）"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 44,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#swiper-wrapper-093eac19f47aaa1e > .swiper-slide-visible.swiper-slide-fully-visible[aria-label=\"1 / 8\"] > .history-carousel__meta > .history-carousel__tags > li:nth-child(1)",
+     "html": "<li>ヘアケア</li>"
+    },
+    {
+     "target": "#swiper-wrapper-093eac19f47aaa1e > .swiper-slide-visible.swiper-slide-fully-visible[aria-label=\"1 / 8\"] > .history-carousel__meta > .history-carousel__tags > li:nth-child(2)",
+     "html": "<li>スタイリング</li>"
+    },
+    {
+     "target": "#swiper-wrapper-92d55c3f91b5148b > .swiper-slide-visible.swiper-slide-fully-visible[aria-label=\"1 / 8\"] > .history-carousel__meta > .history-carousel__tags > li:nth-child(1)",
+     "html": "<li>ヘアケア</li>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "count": 34,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#history1-style > .history__style > .history-style.js-history-style > .history-style__inner > .history-style__side > .history-style__nav > .history-style__pagination.js-history-style-pagination > .history-style__bullet[aria-label=\"1枚目のスタイルへ\"][aria-current=\"true\"]",
+     "html": "<button type=\"button\" class=\"history-style__bullet is-active\" aria-label=\"1枚目のスタイルへ\" aria-current=\"true\"></button>"
+    },
+    {
+     "target": "#history1-style > .history__style > .history-style.js-history-style > .history-style__inner > .history-style__side > .history-style__nav > .history-style__pagination.js-history-style-pagination > .history-style__bullet[aria-label=\"2枚目のスタイルへ\"]",
+     "html": "<button type=\"button\" class=\"history-style__bullet\" aria-label=\"2枚目のスタイルへ\"></button>"
+    },
+    {
+     "target": "#history1-style > .history__style > .history-style.js-history-style > .history-style__inner > .history-style__side > .history-style__nav > .history-style__pagination.js-history-style-pagination > .history-style__bullet[aria-label=\"3枚目のスタイルへ\"]",
+     "html": "<button type=\"button\" class=\"history-style__bullet\" aria-label=\"3枚目のスタイルへ\"></button>"
+    }
+   ],
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ]
+  },
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "help": "Heading levels should only increase by one",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axeAPI",
+   "count": 3,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#swiper-wrapper-8e2f529ce48d4da2 > .swiper-slide-visible.swiper-slide-fully-visible[aria-label=\"1 / 4\"] > .history-style__title",
+     "html": "<h4 class=\"history-style__title\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"history-style__tag\">Hair</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"history-style__name\">サーファーカット</span>"
+    },
+    {
+     "target": "#swiper-wrapper-7109e3e051310b76 > .swiper-slide-visible.swiper-slide-fully-visible[aria-label=\"1 / 4\"] > .history-style__title",
+     "html": "<h4 class=\"history-style__title\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"history-style__tag\">Hair</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"history-style__name\">ワッフルパーマ</span>\n"
+    },
+    {
+     "target": ".swiper-slide-visible.swiper-slide-fully-visible[aria-label=\"1 / 2\"] > .history-style__title",
+     "html": "<h4 class=\"history-style__title\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"history-style__tag\">Hair</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"history-style__name\">ゆるふわパーマ</span>\n"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "count": 14,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": "#swiper-wrapper-2fc051012b541b18e > .swiper-slide-active.history-carousel__img[aria-label=\"1 / 8\"]",
+     "html": "<figure class=\"swiper-slide history-carousel__img swiper-slide-active\" role=\"group\" aria-label=\"1 / 8\" style=\"width: 380px;\">"
+    },
+    {
+     "target": "#swiper-wrapper-2fc051012b541b18e > .history-carousel__img[aria-label=\"3 / 8\"]",
+     "html": "<figure class=\"swiper-slide history-carousel__img\" role=\"group\" aria-label=\"3 / 8\" style=\"width: 380px;\">"
+    },
+    {
+     "target": "#swiper-wrapper-2fc051012b541b18e > .history-carousel__img[aria-label=\"5 / 8\"]",
+     "html": "<figure class=\"swiper-slide history-carousel__img\" role=\"group\" aria-label=\"5 / 8\" style=\"width: 380px;\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

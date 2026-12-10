@@ -1,0 +1,177 @@
+{
+ "id": "5a235bd02446",
+ "url": "https://midnight-grand-orchestra.jp/",
+ "domain": "midnight-grand-orchestra.jp",
+ "sources": [
+  "s5-style"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-10",
+ "date": "2026-12-10",
+ "auditedAt": "2026-12-10T08:19:53.075Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://midnight-grand-orchestra.jp/",
+ "static": {
+  "title": "Midnight Grand Orchestra",
+  "lang": "ja",
+  "h1Count": 0,
+  "h1Text": [],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 15,
+  "imgNoAlt": 0,
+  "ogImage": "",
+  "description": "Midnight Grand Orchestra – Official Website"
+ },
+ "axePC": [
+  {
+   "id": "role-img-alt",
+   "impact": "serious",
+   "help": "[role=\"img\"] and [role=\"image\"] elements must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/role-img-alt?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "canvas",
+     "html": "<canvas class=\"top_symbolCanvas\" data-ascii-symbol=\"\" data-src=\"/asset/image/symbol.png\" role=\"img\" width=\"1440\" height=\"804\"></canvas>"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 7,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 7,
+  "passAA": 7,
+  "passAAA": 7,
+  "min": 9.34,
+  "fails": []
+ },
+ "axeSP": [
+  {
+   "id": "role-img-alt",
+   "impact": "serious",
+   "help": "[role=\"img\"] and [role=\"image\"] elements must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/role-img-alt?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "canvas",
+     "html": "<canvas class=\"top_symbolCanvas\" data-ascii-symbol=\"\" data-src=\"/asset/image/symbol.png\" role=\"img\" width=\"390\" height=\"748\"></canvas>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": ":MENU",
+  "hasExpanded": false,
+  "expandedToggles": false,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": false,
+  "focusReturns": true
+ },
+ "reflow": {
+  "width320": 375,
+  "overflow": 55
+ },
+ "durationSec": 16,
+ "score": 82,
+ "breakdown": {
+  "axe": 85,
+  "contrast": 100,
+  "keyboard": 71,
+  "structure": 70
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] [role=\"img\"] and [role=\"image\"] elements must have alternative text（role-img-alt・1か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "構造",
+   "text": "幅320pxで横スクロールが発生（55pxはみ出し）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューボタンに aria-expanded がない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escキーでメニューが閉じない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "h1 がない"
+  },
+  {
+   "level": "good",
+   "area": "コントラスト",
+   "text": "実画面で測った 7 個のテキストがすべてAA合格（AAA合格 7個）"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 7 か所すべてでフォーカスが見える"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "role-img-alt",
+   "impact": "serious",
+   "help": "[role=\"img\"] and [role=\"image\"] elements must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/role-img-alt?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "canvas",
+     "html": "<canvas class=\"top_symbolCanvas\" data-ascii-symbol=\"\" data-src=\"/asset/image/symbol.png\" role=\"img\" width=\"1440\" height=\"804\"></canvas>"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ]
+  }
+ ]
+}

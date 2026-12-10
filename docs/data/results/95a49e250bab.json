@@ -1,0 +1,332 @@
+{
+ "id": "95a49e250bab",
+ "url": "https://www.hatobus.tokyo/saiyo/kankobus/",
+ "domain": "hatobus.tokyo",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-09",
+ "date": "2026-12-10",
+ "auditedAt": "2026-12-10T08:21:27.281Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.hatobus.tokyo/saiyo/kankobus/",
+ "static": {
+  "title": "観光バス運転士採用サイト｜はとバス",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "観光バス運転士採用サイト"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 64,
+  "imgNoAlt": 0,
+  "ogImage": "https://www.hatobus.tokyo/saiyo/kankobus/images/common/ogp.jpg?20261208",
+  "description": "はとバスでは観光バス運転士を募集しています。東京発の観光ツアーから地方へのバスツアーまで、幅広い運行を担当。未経験の方も安心して挑戦できるよう、充実したサポート体制をご用意しています。仕事内容や働く魅力、募集要項をご紹介します。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 4,
+   "samples": [
+    {
+     "target": "li:nth-child(1) > a[target=\"_blank\"] > .date",
+     "html": "<div class=\"date\">2026/12/08</div>"
+    },
+    {
+     "target": "li:nth-child(2) > a[href$=\"recruiting/\"] > .date",
+     "html": "<div class=\"date\">2026/03/09</div>"
+    },
+    {
+     "target": "li:nth-child(3) > a[href$=\"recruiting/\"] > .date",
+     "html": "<div class=\"date\">2026/01/01</div>"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".footer_entry-sec",
+     "html": "<section class=\"footer_entry-sec\">"
+    },
+    {
+     "target": ".footer_news-sec",
+     "html": "<section class=\"footer_news-sec\">"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "infiniteReduced": 2,
+  "infiniteNormal": 2,
+  "autoplayVideosReduced": 1,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 28,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 44,
+  "passAA": 40,
+  "passAAA": 21,
+  "min": 2.52,
+  "fails": [
+   {
+    "text": "Copyright © HATO BUS CO.,LTD. All Rights",
+    "ratio": 2.52,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(153,153,153)"
+   },
+   {
+    "text": "2026/12/8",
+    "ratio": 2.85,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(153,153,153)"
+   },
+   {
+    "text": "2026/03/09",
+    "ratio": 2.85,
+    "fs": 20,
+    "large": false,
+    "color": "rgb(153,153,153)"
+   },
+   {
+    "text": "2026/01/01",
+    "ratio": 2.85,
+    "fs": 20,
+    "large": false,
+    "color": "rgb(153,153,153)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "button",
+     "html": "<button class=\"menu d1200-sp\" data-a11yw-menu=\"\">\n\t\t\t<span class=\"menu-inner\"><span></span><span></span><span></span></span>\n\t\t</button>"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 5,
+   "samples": [
+    {
+     "target": ".main-news > a[target=\"_blank\"] > .date",
+     "html": "<div class=\"date\">2026/12/8</div>"
+    },
+    {
+     "target": "li:nth-child(1) > a[target=\"_blank\"] > .date",
+     "html": "<div class=\"date\">2026/12/08</div>"
+    },
+    {
+     "target": "li:nth-child(2) > a[href$=\"recruiting/\"] > .date",
+     "html": "<div class=\"date\">2026/03/09</div>"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".footer_entry-sec",
+     "html": "<section class=\"footer_entry-sec\">"
+    },
+    {
+     "target": ".footer_news-sec",
+     "html": "<section class=\"footer_news-sec\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "",
+  "hasExpanded": false,
+  "expandedToggles": false,
+  "opened": false,
+  "focusStays": null,
+  "escCloses": null,
+  "focusReturns": null
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "durationSec": 78,
+ "score": 68,
+ "breakdown": {
+  "axe": 49,
+  "contrast": 91,
+  "keyboard": 53,
+  "structure": 85
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[致命的] Buttons must have discernible text（button-name・1か所・スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・5か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "スマホメニュー",
+   "text": "メニューボタンに名前がない"
+  },
+  {
+   "level": "bad",
+   "area": "スマホメニュー",
+   "text": "Enterキーでメニューが開かない"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・2か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 4/44 個のテキストがAA未満（例：「Copyright © HA」2.52:1、「2026/12/8」2.85:1、「2026/03/09」2.85:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも無限ループのアニメーションが 2 個動いている（停止ボタンなし）"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 28 か所すべてでフォーカスが見える"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+   "count": 1,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "button",
+     "html": "<button class=\"menu d1200-sp\" data-a11yw-menu=\"\">\n\t\t\t<span class=\"menu-inner\"><span></span><span></span><span></span></span>\n\t\t</button>"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 5,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "li:nth-child(1) > a[target=\"_blank\"] > .date",
+     "html": "<div class=\"date\">2026/12/08</div>"
+    },
+    {
+     "target": "li:nth-child(2) > a[href$=\"recruiting/\"] > .date",
+     "html": "<div class=\"date\">2026/03/09</div>"
+    },
+    {
+     "target": "li:nth-child(3) > a[href$=\"recruiting/\"] > .date",
+     "html": "<div class=\"date\">2026/01/01</div>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".footer_entry-sec",
+     "html": "<section class=\"footer_entry-sec\">"
+    },
+    {
+     "target": ".footer_news-sec",
+     "html": "<section class=\"footer_news-sec\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

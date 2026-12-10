@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-09T09:53:14.769Z",
- "today": "2026-12-09",
+ "generatedAt": "2026-12-10T08:23:23.891Z",
+ "today": "2026-12-10",
  "nextThursday": "2026-12-10",
  "weekRange": {
   "from": "2026-12-04",
@@ -8,70 +8,70 @@
  },
  "thisWeek": [
   "91cb75326e8a",
-  "aab09bc1842d",
-  "73303d3055be",
-  "a67f2b6009ae",
-  "6915d76de4a8"
+  "b44b5582680b",
+  "0fdfe88e9873",
+  "521d106ec1bc",
+  "aab09bc1842d"
  ],
- "queueLength": 4,
+ "queueLength": 0,
  "lastCollect": {
-  "date": "2026-12-09",
-  "at": "2026-12-09T09:38:25.671Z",
+  "date": "2026-12-10",
+  "at": "2026-12-10T08:17:26.817Z",
   "sources": [
    {
     "id": "good-web-design",
     "found": 24,
-    "added": 5
+    "added": 0
    },
    {
     "id": "minimal-gallery",
     "found": 23,
-    "added": 5
+    "added": 2
    },
    {
     "id": "io3000",
     "found": 12,
-    "added": 5
+    "added": 1
    },
    {
     "id": "webdesigngarden",
     "found": 10,
-    "added": 5
+    "added": 1
    },
    {
     "id": "1guu",
     "found": 20,
-    "added": 5
+    "added": 0
    },
    {
     "id": "sankoudesign",
     "found": 81,
-    "added": 3
+    "added": 0
    },
    {
     "id": "brilliantdesign",
     "found": 84,
-    "added": 4
+    "added": 1
    },
    {
     "id": "s5-style",
     "found": 120,
-    "added": 2
+    "added": 3
    },
    {
     "id": "muuuuu",
     "found": 96,
-    "added": 4
+    "added": 0
    },
    {
     "id": "901-design",
     "found": 12,
-    "added": 1
+    "added": 0
    },
    {
     "id": "prtimes",
-    "found": 14,
-    "added": 5,
+    "found": 15,
+    "added": 6,
     "note": "タイトル条件に合うリリース 15件 "
    }
   ]
@@ -123,6 +123,426 @@
   }
  ],
  "sites": [
+  {
+   "id": "b44b5582680b",
+   "url": "https://thefirstmove.heralbony.jp/",
+   "domain": "thefirstmove.heralbony.jp",
+   "title": "THE FIRST MOVE PROJECT｜一人の移動が、社会の前進に。",
+   "ogImage": "https://thefirstmove.heralbony.jp/assets/img/meta/ogimage.jpg",
+   "sources": [
+    "s5-style"
+   ],
+   "manual": false,
+   "date": "2026-12-10",
+   "discoveredAt": "2026-12-10",
+   "ok": true,
+   "score": 94,
+   "breakdown": {
+    "axe": 100,
+    "contrast": 100,
+    "keyboard": 75,
+    "structure": 100
+   },
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 2
+  },
+  {
+   "id": "0fdfe88e9873",
+   "url": "https://mirapro.miraillu.co.jp/",
+   "domain": "mirapro.miraillu.co.jp",
+   "title": "みらプロ | みらいをつくる、プロがいる。",
+   "ogImage": "http://mirapro.miraillu.co.jp/wp-content/uploads/2026/11/ogp-default.jpg",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-10",
+   "discoveredAt": "2026-12-10",
+   "ok": true,
+   "score": 87,
+   "breakdown": {
+    "axe": 85,
+    "contrast": 99,
+    "keyboard": 78,
+    "structure": 85
+   },
+   "axeSevere": 1,
+   "bad": 1,
+   "warn": 3
+  },
+  {
+   "id": "521d106ec1bc",
+   "url": "https://gaspardcourrier.com/",
+   "domain": "gaspardcourrier.com",
+   "title": "Gaspard Courrier - Motion Designer",
+   "ogImage": "https://gaspardcourrier.com/og-image-3.png",
+   "sources": [
+    "minimal-gallery"
+   ],
+   "manual": false,
+   "date": "2026-12-10",
+   "discoveredAt": "2026-12-10",
+   "ok": true,
+   "score": 86,
+   "breakdown": {
+    "axe": 81,
+    "contrast": 100,
+    "keyboard": 75,
+    "structure": 90
+   },
+   "axeSevere": 0,
+   "bad": 1,
+   "warn": 4
+  },
+  {
+   "id": "5a235bd02446",
+   "url": "https://midnight-grand-orchestra.jp/",
+   "domain": "midnight-grand-orchestra.jp",
+   "title": "Midnight Grand Orchestra",
+   "ogImage": "",
+   "sources": [
+    "s5-style"
+   ],
+   "manual": false,
+   "date": "2026-12-10",
+   "discoveredAt": "2026-12-10",
+   "ok": true,
+   "score": 82,
+   "breakdown": {
+    "axe": 85,
+    "contrast": 100,
+    "keyboard": 71,
+    "structure": 70
+   },
+   "axeSevere": 1,
+   "bad": 2,
+   "warn": 4
+  },
+  {
+   "id": "30279cdc29ab",
+   "url": "https://buddica.co.jp/",
+   "domain": "buddica.co.jp",
+   "title": "株式会社BUDDICA｜新車を作らず、愛車を作ろう。",
+   "ogImage": "https://buddica.co.jp/wp-content/plugins/buddica-core/assets/images/site/ogp.jpg?ver=1796204587",
+   "sources": [
+    "brilliantdesign"
+   ],
+   "manual": false,
+   "date": "2026-12-10",
+   "discoveredAt": "2026-12-10",
+   "ok": true,
+   "score": 76,
+   "breakdown": {
+    "axe": 64,
+    "contrast": 77,
+    "keyboard": 71,
+    "structure": 100
+   },
+   "axeSevere": 2,
+   "bad": 3,
+   "warn": 2
+  },
+  {
+   "id": "1f8deec53672",
+   "url": "https://odyssey.nerd-creation.com/",
+   "domain": "odyssey.nerd-creation.com",
+   "title": "NERD ODYSSEY '27 公式サイト",
+   "ogImage": "https://odyssey.nerd-creation.com/assets/images/ogp.png",
+   "sources": [
+    "s5-style"
+   ],
+   "manual": false,
+   "date": "2026-12-10",
+   "discoveredAt": "2026-12-10",
+   "ok": true,
+   "score": 75,
+   "breakdown": {
+    "axe": 92,
+    "contrast": 44,
+    "keyboard": 67,
+    "structure": 100
+   },
+   "axeSevere": 0,
+   "bad": 3,
+   "warn": 2
+  },
+  {
+   "id": "4efc5547f941",
+   "url": "https://landit.co.jp/",
+   "domain": "landit.co.jp",
+   "title": "ランディット株式会社｜都市空間のデータインフラ「Urban OS」",
+   "ogImage": "https://landit.co.jp/ogimage.png",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-10",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 75,
+   "breakdown": {
+    "axe": 77,
+    "contrast": 96,
+    "keyboard": 33,
+    "structure": 100
+   },
+   "axeSevere": 1,
+   "bad": 2,
+   "warn": 5
+  },
+  {
+   "id": "22650f9a5280",
+   "url": "https://ai-erp.jp/",
+   "domain": "ai-erp.jp",
+   "title": "オールインワンERP開発なら「まるっと」シリーズ｜株式会社Emposy",
+   "ogImage": "https://ai-erp.jp/og.png",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-10",
+   "discoveredAt": "2026-12-10",
+   "ok": true,
+   "score": 72,
+   "breakdown": {
+    "axe": 45,
+    "contrast": 81,
+    "keyboard": 78,
+    "structure": 93
+   },
+   "axeSevere": 2,
+   "bad": 3,
+   "warn": 5
+  },
+  {
+   "id": "270cd929f66f",
+   "url": "https://akarumi.jp/",
+   "domain": "akarumi.jp",
+   "title": "AKARUMI(アカルミ) | AIO/LLMO分析・対策ツール",
+   "ogImage": "https://akarumi.jp/wp-content/themes/akarumi3/assets/img/ogp/OGP.png",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-10",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 72,
+   "breakdown": {
+    "axe": 80,
+    "contrast": 80,
+    "keyboard": 33,
+    "structure": 100
+   },
+   "axeSevere": 1,
+   "bad": 3,
+   "warn": 3
+  },
+  {
+   "id": "8cd2786f0dbf",
+   "url": "https://www.tescom-japan.co.jp/",
+   "domain": "tescom-japan.co.jp",
+   "title": "TESCOM公式サイト｜ヘアドライヤー、ヘアアイロン、キッチン家電ならテスコム",
+   "ogImage": "https://www.tescom-japan.co.jp/wp-content/uploads/2026/11/ogp.png",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-10",
+   "discoveredAt": "2026-12-10",
+   "ok": true,
+   "score": 72,
+   "breakdown": {
+    "axe": 49,
+    "contrast": 98,
+    "keyboard": 69,
+    "structure": 77
+   },
+   "axeSevere": 2,
+   "bad": 2,
+   "warn": 8
+  },
+  {
+   "id": "f71203de542a",
+   "url": "https://j-phr.org/",
+   "domain": "j-phr.org",
+   "title": "一般社団法人 プレシジョンヘルスケア研究機構｜ヘルスケア研究支援・被験者募集ならPHRO",
+   "ogImage": "https://j-phr.org/cms_Zu7xDnsi/wp-content/uploads/2026/10/ogp.png",
+   "sources": [
+    "io3000"
+   ],
+   "manual": false,
+   "date": "2026-12-10",
+   "discoveredAt": "2026-12-10",
+   "ok": true,
+   "score": 71,
+   "breakdown": {
+    "axe": 65,
+    "contrast": 73,
+    "keyboard": 65,
+    "structure": 85
+   },
+   "axeSevere": 1,
+   "bad": 3,
+   "warn": 6
+  },
+  {
+   "id": "95a49e250bab",
+   "url": "https://www.hatobus.tokyo/saiyo/kankobus/",
+   "domain": "hatobus.tokyo",
+   "title": "観光バス運転士採用サイト｜はとバス",
+   "ogImage": "https://www.hatobus.tokyo/saiyo/kankobus/images/common/ogp.jpg?20261208",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-10",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 68,
+   "breakdown": {
+    "axe": 49,
+    "contrast": 91,
+    "keyboard": 53,
+    "structure": 85
+   },
+   "axeSevere": 2,
+   "bad": 4,
+   "warn": 4
+  },
+  {
+   "id": "1b9ced39141b",
+   "url": "https://www.arimino.co.jp/special/80th/",
+   "domain": "arimino.co.jp",
+   "title": "ARIMINO 80th Anniversary｜美容師とともに、ヘアファッションの未来へ。",
+   "ogImage": "https://www.arimino.co.jp/special/80th/assets/img/ogp.jpg",
+   "sources": [
+    "webdesigngarden"
+   ],
+   "manual": false,
+   "date": "2026-12-10",
+   "discoveredAt": "2026-12-10",
+   "ok": true,
+   "score": 61,
+   "breakdown": {
+    "axe": 44,
+    "contrast": 90,
+    "keyboard": 32,
+    "structure": 85
+   },
+   "axeSevere": 2,
+   "bad": 3,
+   "warn": 7
+  },
+  {
+   "id": "7d220b901bc2",
+   "url": "https://niallhodsonphotography.com/",
+   "domain": "niallhodsonphotography.com",
+   "title": "Niall Hodson Photography | London",
+   "ogImage": "",
+   "sources": [
+    "minimal-gallery"
+   ],
+   "manual": false,
+   "date": "2026-12-10",
+   "discoveredAt": "2026-12-10",
+   "ok": true,
+   "score": 56,
+   "breakdown": {
+    "axe": 29,
+    "contrast": 50,
+    "keyboard": 78,
+    "structure": 75
+   },
+   "axeSevere": 3,
+   "bad": 3,
+   "warn": 7
+  },
+  {
+   "id": "31e6ee068f98",
+   "url": "https://www.takenaka.co.jp/greenexpo2027/",
+   "domain": "takenaka.co.jp",
+   "title": "竹中グループ くるくるく GREEN×EXPO 2027",
+   "ogImage": "https://www.takenaka.co.jp/greenexpo2027/_cmn/img/logo_1200.png",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-10",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 46,
+   "breakdown": {
+    "axe": 0,
+    "contrast": 79,
+    "keyboard": 38,
+    "structure": 85
+   },
+   "axeSevere": 4,
+   "bad": 8,
+   "warn": 7
+  },
+  {
+   "id": "179f98081870",
+   "url": "https://toushi-athome.jp/",
+   "domain": "toushi-athome.jp",
+   "title": "",
+   "ogImage": "",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-10",
+   "discoveredAt": "2026-12-10",
+   "ok": false,
+   "error": "HTTP 405",
+   "score": null,
+   "breakdown": null,
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 0
+  },
+  {
+   "id": "696d44e3bee8",
+   "url": "https://ysfree.co.jp/fukubukuro/",
+   "domain": "ysfree.co.jp",
+   "title": "エコロコ別注 08Mab 冬のコーディネート福袋｜ecoloco（エコロコ）株式会社ワイズフリー",
+   "ogImage": "https://ysfree.co.jp/fukubukuro/img/hero.jpg",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-10",
+   "discoveredAt": "2026-12-10",
+   "ok": false,
+   "error": "page.addScriptTag: Executing inline script violates the following Content Security Policy directive 'script-src 'self''. Either the 'unsafe-inline' keyword, a hash ('sha256-KTSJmUUM3yhJqOcLeRL8LahahJ2jnA0NU5T1HUqe2Vw='), or a nonce ('nonce-...') is required to enable inline execution. The action has",
+   "score": null,
+   "breakdown": null,
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 0
+  },
+  {
+   "id": "fe92e0bb4e77",
+   "url": "https://www.saitamaresona.co.jp/about/doutokuginko/",
+   "domain": "saitamaresona.co.jp",
+   "title": "",
+   "ogImage": "",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-10",
+   "discoveredAt": "2026-12-10",
+   "ok": false,
+   "error": "HTTP 403",
+   "score": null,
+   "breakdown": null,
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 0
+  },
   {
    "id": "91cb75326e8a",
    "url": "https://mannadesign.net/",

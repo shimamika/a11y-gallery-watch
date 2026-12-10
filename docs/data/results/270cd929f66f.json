@@ -1,0 +1,310 @@
+{
+ "id": "270cd929f66f",
+ "url": "https://akarumi.jp/",
+ "domain": "akarumi.jp",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-09",
+ "date": "2026-12-10",
+ "auditedAt": "2026-12-10T08:22:45.613Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://akarumi.jp/",
+ "static": {
+  "title": "AKARUMI(アカルミ) | AIO/LLMO分析・対策ツール",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "分析から施策立案・実行まで、AIO/LLMO対策はこれひとつで完結。"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 126,
+  "imgNoAlt": 0,
+  "ogImage": "https://akarumi.jp/wp-content/themes/akarumi3/assets/img/ogp/OGP.png",
+  "description": "AKARUMIは、ChatGPT・Gemini・AI Overviewsなどの回答で自社がどう紹介されているかを独自指標「AIプレゼンス」で計測し、優先度付きの改善施策まで提案するAIO/LLMO分析・対策ツールです。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 31,
+   "samples": [
+    {
+     "target": "div:nth-child(1) > dt",
+     "html": "<dt>導入企業</dt>"
+    },
+    {
+     "target": "div:nth-child(2) > dt",
+     "html": "<dt>利用継続率</dt>"
+    },
+    {
+     "target": "div:nth-child(3) > dt",
+     "html": "<dt>使いやすさ</dt>"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 6,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 80,
+  "trapped": false,
+  "indicatorRatio": 0.0125,
+  "noIndicator": [
+   "a「」",
+   "a「販売代理店・パートナー募集」",
+   "a「AIプレゼンスとは」",
+   "a「ログイン」",
+   "button「機能」",
+   "a「すべての機能を見る」",
+   "a「ビジビリティ分析」",
+   "a「ポジショニング分析」",
+   "a「AIOレポート」",
+   "a「引用元分析」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 259,
+  "passAA": 208,
+  "passAAA": 195,
+  "min": 2.34,
+  "fails": [
+   {
+    "text": "REASON",
+    "ratio": 2.34,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(184,151,0)"
+   },
+   {
+    "text": "REASON",
+    "ratio": 2.34,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(184,151,0)"
+   },
+   {
+    "text": "REASON",
+    "ratio": 2.34,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(184,151,0)"
+   },
+   {
+    "text": "REASON",
+    "ratio": 2.34,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(184,151,0)"
+   },
+   {
+    "text": "※アワード受賞歴",
+    "ratio": 2.56,
+    "fs": 9,
+    "large": false,
+    "color": "rgb(153,153,153)"
+   },
+   {
+    "text": "CASE 01",
+    "ratio": 2.63,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(184,151,0)"
+   },
+   {
+    "text": "CASE 02",
+    "ratio": 2.63,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(184,151,0)"
+   },
+   {
+    "text": "STEP 01",
+    "ratio": 2.81,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(184,151,0)"
+   },
+   {
+    "text": "STEP 02",
+    "ratio": 2.81,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(184,151,0)"
+   },
+   {
+    "text": "STEP 03",
+    "ratio": 2.81,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(184,151,0)"
+   },
+   {
+    "text": "STEP 04",
+    "ratio": 2.81,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(184,151,0)"
+   },
+   {
+    "text": "IMPROVE  /  施策の提案から実行まで",
+    "ratio": 2.81,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(184,151,0)"
+   },
+   {
+    "text": "VISIBILITY",
+    "ratio": 2.81,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(184,151,0)"
+   },
+   {
+    "text": "POSITIONING",
+    "ratio": 2.81,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(184,151,0)"
+   },
+   {
+    "text": "STRATEGY",
+    "ratio": 2.81,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(184,151,0)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 32,
+   "samples": [
+    {
+     "target": "div:nth-child(1) > dt",
+     "html": "<dt>導入企業</dt>"
+    },
+    {
+     "target": "div:nth-child(2) > dt",
+     "html": "<dt>利用継続率</dt>"
+    },
+    {
+     "target": "div:nth-child(3) > dt",
+     "html": "<dt>使いやすさ</dt>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "メニューを開く",
+  "hasExpanded": false,
+  "expandedToggles": false,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": false,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "durationSec": 38,
+ "score": 72,
+ "breakdown": {
+  "axe": 80,
+  "contrast": 80,
+  "keyboard": 33,
+  "structure": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・32か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 51/259 個のテキストがAA未満（例：「REASON」2.34:1、「REASON」2.34:1、「REASON」2.34:1）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 99%（例：a「」、a「販売代理店・パートナー募集」、a「AIプレゼンスとは」）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューボタンに aria-expanded がない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escキーでメニューが閉じない"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 32,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "div:nth-child(1) > dt",
+     "html": "<dt>導入企業</dt>"
+    },
+    {
+     "target": "div:nth-child(2) > dt",
+     "html": "<dt>利用継続率</dt>"
+    },
+    {
+     "target": "div:nth-child(3) > dt",
+     "html": "<dt>使いやすさ</dt>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  }
+ ]
+}

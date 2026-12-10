@@ -1,0 +1,32 @@
+{
+ "id": "696d44e3bee8",
+ "url": "https://ysfree.co.jp/fukubukuro/",
+ "domain": "ysfree.co.jp",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-10",
+ "date": "2026-12-10",
+ "auditedAt": "2026-12-10T08:20:47.662Z",
+ "ok": false,
+ "status": 200,
+ "finalUrl": "https://ysfree.co.jp/fukubukuro/",
+ "static": {
+  "title": "エコロコ別注 08Mab 冬のコーディネート福袋｜ecoloco（エコロコ）株式会社ワイズフリー",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "今年もやってきました！人気のエコロコ福袋の季節です！"
+  ],
+  "hasMain": true,
+  "skipLink": "本文へスキップ",
+  "zoomBlocked": false,
+  "imgTotal": 11,
+  "imgNoAlt": 0,
+  "ogImage": "https://ysfree.co.jp/fukubukuro/img/hero.jpg",
+  "description": "毎年人気のecoloco限定08Mab福袋。軽くて暖かいウール混ショートコート・コットンピンタックワンピース・前後2WAYニットベストの3点セット。M-L／LL／3Lからサイズが選べて12,980円（税込）送料無料。ご購入は楽天市場で。"
+ },
+ "error": "page.addScriptTag: Executing inline script violates the following Content Security Policy directive 'script-src 'self''. Either the 'unsafe-inline' keyword, a hash ('sha256-KTSJmUUM3yhJqOcLeRL8LahahJ2jnA0NU5T1HUqe2Vw='), or a nonce ('nonce-...') is required to enable inline execution. The action has",
+ "durationSec": 4
+}

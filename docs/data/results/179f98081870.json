@@ -1,0 +1,17 @@
+{
+ "id": "179f98081870",
+ "url": "https://toushi-athome.jp/",
+ "domain": "toushi-athome.jp",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-10",
+ "date": "2026-12-10",
+ "auditedAt": "2026-12-10T08:20:37.833Z",
+ "ok": false,
+ "status": 405,
+ "finalUrl": "https://toushi-athome.jp/",
+ "error": "HTTP 405",
+ "durationSec": 4
+}

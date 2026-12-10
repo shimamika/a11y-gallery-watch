@@ -1,0 +1,381 @@
+{
+ "id": "8cd2786f0dbf",
+ "url": "https://www.tescom-japan.co.jp/",
+ "domain": "tescom-japan.co.jp",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-10",
+ "date": "2026-12-10",
+ "auditedAt": "2026-12-10T08:20:42.220Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.tescom-japan.co.jp/",
+ "static": {
+  "title": "TESCOM公式サイト｜ヘアドライヤー、ヘアアイロン、キッチン家電ならテスコム",
+  "lang": "ja",
+  "h1Count": 0,
+  "h1Text": [],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 49,
+  "imgNoAlt": 8,
+  "ogImage": "https://www.tescom-japan.co.jp/wp-content/uploads/2026/11/ogp.png",
+  "description": "美容＆キッチン家電メーカー、テスコム公式のウェブサイトです。ヘアドライヤー・ヘアアイロンなどのビューティー家電やフードプロセッサー・ジュースミキサーなどのキッチン家電を通して、総合的なキレイをつくります。"
+ },
+ "axePC": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "wcag": [],
+   "count": 18,
+   "samples": [
+    {
+     "target": "a[aria-label=\"1 / 3\"]",
+     "html": "<a class=\"swiper-slide p-news__link swiper-slide-next\" href=\"https://www.tescom-japan.co.jp/news/100644/\" style=\"height: 110px;\" role=\"group\" aria-label=\"1 / 3\""
+    },
+    {
+     "target": ".swiper-slide-prev",
+     "html": "<a class=\"swiper-slide p-news__link swiper-slide-prev\" href=\"https://www.tescom-japan.co.jp/news/32052/\" style=\"height: 110px;\" role=\"group\" aria-label=\"2 / 3\" "
+    },
+    {
+     "target": "a[aria-label=\"3 / 3\"]",
+     "html": "<a class=\"swiper-slide p-news__link swiper-slide-active\" href=\"https://www.tescom-japan.co.jp/news/32041/\" style=\"height: 110px;\" role=\"group\" aria-label=\"3 / 3"
+    }
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja\">"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 10,
+   "samples": [
+    {
+     "target": ".swiper-pagination-bullet-active",
+     "html": "<span class=\"swiper-pagination-bullet swiper-pagination-bullet-active\" tabindex=\"0\" role=\"button\" aria-label=\"Go to slide 1\" aria-current=\"true\"></span>"
+    },
+    {
+     "target": "span[aria-label=\"Go to slide 2\"]",
+     "html": "<span class=\"swiper-pagination-bullet\" tabindex=\"0\" role=\"button\" aria-label=\"Go to slide 2\"></span>"
+    },
+    {
+     "target": "span[aria-label=\"Go to slide 3\"]",
+     "html": "<span class=\"swiper-pagination-bullet\" tabindex=\"0\" role=\"button\" aria-label=\"Go to slide 3\"></span>"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 65,
+  "trapped": false,
+  "indicatorRatio": 0.9846153846153847,
+  "noIndicator": [
+   "input「」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 122,
+  "passAA": 120,
+  "passAAA": 92,
+  "min": 4.08,
+  "fails": [
+   {
+    "text": "© 2026 TESCOM Co., Ltd. All Rights Reser",
+    "ratio": 4.22,
+    "fs": 10,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "ビューティー",
+    "ratio": 4.23,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "wcag": [],
+   "count": 18,
+   "samples": [
+    {
+     "target": "a[aria-label=\"3 / 3\"]",
+     "html": "<a class=\"swiper-slide p-news__link swiper-slide-next\" href=\"https://www.tescom-japan.co.jp/news/32041/\" style=\"height: 117px;\" role=\"group\" aria-label=\"3 / 3\" "
+    },
+    {
+     "target": ".swiper-slide-prev",
+     "html": "<a class=\"swiper-slide p-news__link swiper-slide-prev\" href=\"https://www.tescom-japan.co.jp/news/100644/\" style=\"height: 117px;\" role=\"group\" aria-label=\"1 / 3\""
+    },
+    {
+     "target": "a[aria-label=\"2 / 3\"]",
+     "html": "<a class=\"swiper-slide p-news__link swiper-slide-active\" href=\"https://www.tescom-japan.co.jp/news/32052/\" style=\"height: 117px;\" role=\"group\" aria-label=\"2 / 3"
+    }
+   ]
+  },
+  {
+   "id": "aria-hidden-focus",
+   "impact": "serious",
+   "help": "ARIA hidden element must not be focusable or contain focusable elements",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-hidden-focus?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#js-drawer",
+     "html": "<div class=\"l-drawer\" id=\"js-drawer\" aria-hidden=\"true\">"
+    }
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja\">"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 10,
+   "samples": [
+    {
+     "target": ".swiper-pagination-bullet-active",
+     "html": "<span class=\"swiper-pagination-bullet swiper-pagination-bullet-active\" tabindex=\"0\" role=\"button\" aria-label=\"Go to slide 1\" aria-current=\"true\"></span>"
+    },
+    {
+     "target": "span[aria-label=\"Go to slide 2\"]",
+     "html": "<span class=\"swiper-pagination-bullet\" tabindex=\"0\" role=\"button\" aria-label=\"Go to slide 2\"></span>"
+    },
+    {
+     "target": "span[aria-label=\"Go to slide 3\"]",
+     "html": "<span class=\"swiper-pagination-bullet\" tabindex=\"0\" role=\"button\" aria-label=\"Go to slide 3\"></span>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "検索",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": false,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "durationSec": 88,
+ "score": 72,
+ "breakdown": {
+  "axe": 49,
+  "contrast": 98,
+  "keyboard": 69,
+  "structure": 77
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] All touch targets must be 24px large, or leave sufficient space（target-size・10か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] ARIA hidden element must not be focusable or contain focusable elements（aria-hidden-focus・1か所・スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Page should contain a level-one heading（page-has-heading-one・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[軽微] ARIA role should be appropriate for the element（aria-allowed-role・18か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 2/122 個のテキストがAA未満（例：「© 2026 TESCOM 」4.22:1、「ビューティー」4.23:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 2%（例：input「」）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escキーでメニューが閉じない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "h1 がない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "alt 属性がない画像 8個"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "count": 10,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".swiper-pagination-bullet-active",
+     "html": "<span class=\"swiper-pagination-bullet swiper-pagination-bullet-active\" tabindex=\"0\" role=\"button\" aria-label=\"Go to slide 1\" aria-current=\"true\"></span>"
+    },
+    {
+     "target": "span[aria-label=\"Go to slide 2\"]",
+     "html": "<span class=\"swiper-pagination-bullet\" tabindex=\"0\" role=\"button\" aria-label=\"Go to slide 2\"></span>"
+    },
+    {
+     "target": "span[aria-label=\"Go to slide 3\"]",
+     "html": "<span class=\"swiper-pagination-bullet\" tabindex=\"0\" role=\"button\" aria-label=\"Go to slide 3\"></span>"
+    }
+   ],
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ]
+  },
+  {
+   "id": "aria-hidden-focus",
+   "impact": "serious",
+   "help": "ARIA hidden element must not be focusable or contain focusable elements",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-hidden-focus?application=axeAPI",
+   "count": 1,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#js-drawer",
+     "html": "<div class=\"l-drawer\" id=\"js-drawer\" aria-hidden=\"true\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "count": 18,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "a[aria-label=\"1 / 3\"]",
+     "html": "<a class=\"swiper-slide p-news__link swiper-slide-next\" href=\"https://www.tescom-japan.co.jp/news/100644/\" style=\"height: 110px;\" role=\"group\" aria-label=\"1 / 3\""
+    },
+    {
+     "target": ".swiper-slide-prev",
+     "html": "<a class=\"swiper-slide p-news__link swiper-slide-prev\" href=\"https://www.tescom-japan.co.jp/news/32052/\" style=\"height: 110px;\" role=\"group\" aria-label=\"2 / 3\" "
+    },
+    {
+     "target": "a[aria-label=\"3 / 3\"]",
+     "html": "<a class=\"swiper-slide p-news__link swiper-slide-active\" href=\"https://www.tescom-japan.co.jp/news/32041/\" style=\"height: 110px;\" role=\"group\" aria-label=\"3 / 3"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

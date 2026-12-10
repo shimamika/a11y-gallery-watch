@@ -1,0 +1,458 @@
+{
+ "id": "7d220b901bc2",
+ "url": "https://niallhodsonphotography.com/",
+ "domain": "niallhodsonphotography.com",
+ "sources": [
+  "minimal-gallery"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-10",
+ "date": "2026-12-10",
+ "auditedAt": "2026-12-10T08:18:27.159Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://niallhodsonphotography.com/",
+ "static": {
+  "title": "Niall Hodson Photography | London",
+  "lang": "en",
+  "h1Count": 0,
+  "h1Text": [],
+  "hasMain": false,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 21,
+  "imgNoAlt": 0,
+  "ogImage": "",
+  "description": "Niall Hodson is a London-based photographer specialising in fashion, editorial and personal work. Clients include Adidas, CHANEL, GQ and British Vogue."
+ },
+ "axePC": [
+  {
+   "id": "aria-prohibited-attr",
+   "impact": "serious",
+   "help": "Elements must only use permitted ARIA attributes",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": "#\\38 46",
+     "html": "<g id=\"846\" transform=\"matrix(1,0,0,1,243.20399475097656,68.70999908447266)\" opacity=\"1\" fill=\"rgb(0,0,0)\" font-size=\"51\" font-family=\"Georgia\" font-style=\"norm"
+    },
+    {
+     "target": "#\\38 47",
+     "html": "<g id=\"847\" transform=\"matrix(1,0,0,1,149.1529998779297,70.0770034790039)\" opacity=\"1\" fill=\"rgb(0,0,0)\" font-size=\"51\" font-family=\"Georgia\" font-style=\"normal"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".link > .ua-measure",
+     "html": "<span class=\"ua-measure\">Contact</span>"
+    }
+   ]
+  },
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "help": "Document should have one main landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html data-wf-domain=\"niallhodsonphotography.com\" data-wf-page=\"699323ca3c551dbab869096f\" data-wf-site=\"693a9524caa2379a19ce4d46\" lang=\"en\" class=\"w-mod-js w-mo"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".logo-img-wrap",
+     "html": "<a href=\"/\" aria-current=\"page\" class=\"logo-img-wrap w-inline-block w--current\">"
+    },
+    {
+     "target": "a[target=\"_blank\"]",
+     "html": "<a href=\"https://www.instagram.com/niallhodsonphotography/?hl=en\" target=\"_blank\" class=\"footer-text variant-4 w-inline-block\">"
+    }
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html data-wf-domain=\"niallhodsonphotography.com\" data-wf-page=\"699323ca3c551dbab869096f\" data-wf-site=\"693a9524caa2379a19ce4d46\" lang=\"en\" class=\"w-mod-js w-mo"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".menu-wrapper > .topright.menu-bloc",
+     "html": "<div class=\"menu-bloc topright\"><a data-menu-open=\"true\" href=\"#\" class=\"text-slide menu link-underline-anim menu-open\"><span class=\"ua-measure\">Menu</span><spa"
+    },
+    {
+     "target": ".hero-home",
+     "html": "<div class=\"hero-home\">"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 5,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 4,
+  "passAA": 3,
+  "passAAA": 3,
+  "min": 2.32,
+  "fails": [
+   {
+    "text": "Contact",
+    "ratio": 2.32,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(170,170,170)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".link",
+     "html": "<a href=\"mailto:niall@niallhodsonphotography.com\" class=\"footer-text variant-4 link link-underline-anim variant-6\">Contact</a>"
+    }
+   ]
+  },
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "help": "Document should have one main landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html data-wf-domain=\"niallhodsonphotography.com\" data-wf-page=\"699323ca3c551dbab869096f\" data-wf-site=\"693a9524caa2379a19ce4d46\" lang=\"en\" class=\"w-mod-js w-mo"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "a[target=\"_blank\"]",
+     "html": "<a href=\"https://www.instagram.com/niallhodsonphotography/?hl=en\" target=\"_blank\" class=\"footer-text variant-4 w-inline-block\">"
+    }
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html data-wf-domain=\"niallhodsonphotography.com\" data-wf-page=\"699323ca3c551dbab869096f\" data-wf-site=\"693a9524caa2379a19ce4d46\" lang=\"en\" class=\"w-mod-js w-mo"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 3,
+   "samples": [
+    {
+     "target": ".menu-wrapper > .topright.menu-bloc",
+     "html": "<div class=\"menu-bloc topright\"><a data-menu-open=\"true\" href=\"#\" class=\"text-slide menu link-underline-anim menu-open\">Menu</a></div>"
+    },
+    {
+     "target": ".nh",
+     "html": "<a href=\"/\" aria-current=\"page\" class=\"text-slide nh link-underline-anim w--current\">Niall Hodson</a>"
+    },
+    {
+     "target": ".hero-home",
+     "html": "<div class=\"hero-home\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "durationSec": 21,
+ "score": 56,
+ "breakdown": {
+  "axe": 29,
+  "contrast": 50,
+  "keyboard": 78,
+  "structure": 75
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must only use permitted ARIA attributes（aria-prohibited-attr・2か所・PC）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・1か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Links must have discernible text（link-name・2か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Document should have one main landmark（landmark-one-main・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Page should contain a level-one heading（page-has-heading-one・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・3か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "測定できたテキストが 4 個だけでした（canvas・画像中心のサイトの可能性）。目視での確認を推奨"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "h1 がない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "main ランドマークがない"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 5 か所すべてでフォーカスが見える"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "aria-prohibited-attr",
+   "impact": "serious",
+   "help": "Elements must only use permitted ARIA attributes",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": "#\\38 46",
+     "html": "<g id=\"846\" transform=\"matrix(1,0,0,1,243.20399475097656,68.70999908447266)\" opacity=\"1\" fill=\"rgb(0,0,0)\" font-size=\"51\" font-family=\"Georgia\" font-style=\"norm"
+    },
+    {
+     "target": "#\\38 47",
+     "html": "<g id=\"847\" transform=\"matrix(1,0,0,1,149.1529998779297,70.0770034790039)\" opacity=\"1\" fill=\"rgb(0,0,0)\" font-size=\"51\" font-family=\"Georgia\" font-style=\"normal"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".link > .ua-measure",
+     "html": "<span class=\"ua-measure\">Contact</span>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".logo-img-wrap",
+     "html": "<a href=\"/\" aria-current=\"page\" class=\"logo-img-wrap w-inline-block w--current\">"
+    },
+    {
+     "target": "a[target=\"_blank\"]",
+     "html": "<a href=\"https://www.instagram.com/niallhodsonphotography/?hl=en\" target=\"_blank\" class=\"footer-text variant-4 w-inline-block\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "help": "Document should have one main landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html data-wf-domain=\"niallhodsonphotography.com\" data-wf-page=\"699323ca3c551dbab869096f\" data-wf-site=\"693a9524caa2379a19ce4d46\" lang=\"en\" class=\"w-mod-js w-mo"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html data-wf-domain=\"niallhodsonphotography.com\" data-wf-page=\"699323ca3c551dbab869096f\" data-wf-site=\"693a9524caa2379a19ce4d46\" lang=\"en\" class=\"w-mod-js w-mo"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 3,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".menu-wrapper > .topright.menu-bloc",
+     "html": "<div class=\"menu-bloc topright\"><a data-menu-open=\"true\" href=\"#\" class=\"text-slide menu link-underline-anim menu-open\"><span class=\"ua-measure\">Menu</span><spa"
+    },
+    {
+     "target": ".hero-home",
+     "html": "<div class=\"hero-home\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

@@ -1,0 +1,221 @@
+{
+ "id": "4efc5547f941",
+ "url": "https://landit.co.jp/",
+ "domain": "landit.co.jp",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-09",
+ "date": "2026-12-10",
+ "auditedAt": "2026-12-10T08:20:53.658Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://landit.co.jp/",
+ "static": {
+  "title": "ランディット株式会社｜都市空間のデータインフラ「Urban OS」",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "最先端にして、最適化。"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 59,
+  "imgNoAlt": 0,
+  "ogImage": "https://landit.co.jp/ogimage.png",
+  "description": "ランディット株式会社は、フィジカルAIで都市の需給や移動データを蓄積・解析し、建設・不動産・モビリティ・物流の非効率を解く「Urban OS」を社会実装します。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "._88Qsba_large > ._88Qsba_pc.only-pc > ._88Qsba_pcBar > nav > ._88Qsba_tools > ._88Qsba_lang[role=\"group\"][aria-label=\"言語を切り替える\"] > button[data-track=\"language_switch\"][data-track-switch-to=\"en\"]",
+     "html": "<button type=\"button\" data-track=\"language_switch\" data-track-switch-to=\"en\">En</button>"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "._60fA_a_contact",
+     "html": "<section class=\"_60fA_a_contact contact\">"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 46,
+  "trapped": false,
+  "indicatorRatio": 0.043478260869565216,
+  "noIndicator": [
+   "a「」",
+   "a「About Us」",
+   "a「Our Service」",
+   "a「News」",
+   "a「Recruit」",
+   "a「Contact」",
+   "a「About Us」",
+   "a「Our Business」",
+   "a「Our Service」",
+   "a「View All」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 27,
+  "passAA": 26,
+  "passAAA": 25,
+  "min": 2.14,
+  "fails": [
+   {
+    "text": "En",
+    "ratio": 2.14,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(176,176,189)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "._60fA_a_contact",
+     "html": "<section class=\"_60fA_a_contact contact\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "メニューを開く",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": false,
+  "escCloses": false,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "durationSec": 34,
+ "score": 75,
+ "breakdown": {
+  "axe": 77,
+  "contrast": 96,
+  "keyboard": 33,
+  "structure": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・1か所・PC）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 96%（例：a「」、a「About Us」、a「Our Service」）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 1/27 個のテキストがAA未満（例：「En」2.14:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューを開いたままTabを押すと、背後のページにフォーカスが移る"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escキーでメニューが閉じない"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": "._88Qsba_large > ._88Qsba_pc.only-pc > ._88Qsba_pcBar > nav > ._88Qsba_tools > ._88Qsba_lang[role=\"group\"][aria-label=\"言語を切り替える\"] > button[data-track=\"language_switch\"][data-track-switch-to=\"en\"]",
+     "html": "<button type=\"button\" data-track=\"language_switch\" data-track-switch-to=\"en\">En</button>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "._60fA_a_contact",
+     "html": "<section class=\"_60fA_a_contact contact\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

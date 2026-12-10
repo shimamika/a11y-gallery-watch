@@ -840,7 +840,8 @@
  "https://www.kawamoto5610.com/": {
   "firstSeen": "2026-12-09",
   "sources": [
-   "sankoudesign"
+   "sankoudesign",
+   "s5-style"
   ]
  },
  "https://iwatsuki-yasuo-office.com/": {
@@ -1487,7 +1488,8 @@
  "https://aohitsuji-fan.org/": {
   "firstSeen": "2026-12-09",
   "sources": [
-   "s5-style"
+   "s5-style",
+   "901-design"
   ]
  },
  "https://sandrabamboo.com/": {
@@ -1904,7 +1906,8 @@
  "https://giftee-biz-10th.com/": {
   "firstSeen": "2026-12-09",
   "sources": [
-   "muuuuu"
+   "muuuuu",
+   "good-web-design"
   ]
  },
  "https://madeinevolve.com/": {
@@ -2306,6 +2309,90 @@
  },
  "https://artime.jp/": {
   "firstSeen": "2026-12-09",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://niallhodsonphotography.com/": {
+  "firstSeen": "2026-12-10",
+  "sources": [
+   "minimal-gallery"
+  ]
+ },
+ "https://gaspardcourrier.com/": {
+  "firstSeen": "2026-12-10",
+  "sources": [
+   "minimal-gallery"
+  ]
+ },
+ "https://j-phr.org/": {
+  "firstSeen": "2026-12-10",
+  "sources": [
+   "io3000"
+  ]
+ },
+ "https://www.arimino.co.jp/special/80th/": {
+  "firstSeen": "2026-12-10",
+  "sources": [
+   "webdesigngarden"
+  ]
+ },
+ "https://buddica.co.jp/": {
+  "firstSeen": "2026-12-10",
+  "sources": [
+   "brilliantdesign"
+  ]
+ },
+ "https://odyssey.nerd-creation.com/": {
+  "firstSeen": "2026-12-10",
+  "sources": [
+   "s5-style"
+  ]
+ },
+ "https://midnight-grand-orchestra.jp/": {
+  "firstSeen": "2026-12-10",
+  "sources": [
+   "s5-style"
+  ]
+ },
+ "https://thefirstmove.heralbony.jp/": {
+  "firstSeen": "2026-12-10",
+  "sources": [
+   "s5-style"
+  ]
+ },
+ "https://mirapro.miraillu.co.jp/": {
+  "firstSeen": "2026-12-10",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://ai-erp.jp/": {
+  "firstSeen": "2026-12-10",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://toushi-athome.jp/": {
+  "firstSeen": "2026-12-10",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://www.tescom-japan.co.jp/": {
+  "firstSeen": "2026-12-10",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://ysfree.co.jp/fukubukuro/": {
+  "firstSeen": "2026-12-10",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://www.saitamaresona.co.jp/about/doutokuginko/": {
+  "firstSeen": "2026-12-10",
   "sources": [
    "prtimes"
   ]

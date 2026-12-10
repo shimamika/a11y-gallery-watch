@@ -1,0 +1,231 @@
+{
+ "id": "521d106ec1bc",
+ "url": "https://gaspardcourrier.com/",
+ "domain": "gaspardcourrier.com",
+ "sources": [
+  "minimal-gallery"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-10",
+ "date": "2026-12-10",
+ "auditedAt": "2026-12-10T08:18:27.159Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://gaspardcourrier.com/",
+ "static": {
+  "title": "Gaspard Courrier - Motion Designer",
+  "lang": "en",
+  "h1Count": 1,
+  "h1Text": [
+   "Gaspard Courrier - Motion Designer"
+  ],
+  "hasMain": false,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 0,
+  "imgNoAlt": 0,
+  "ogImage": "https://gaspardcourrier.com/og-image-3.png",
+  "description": "Paris-based 2D/3D motion designer."
+ },
+ "axePC": [
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "help": "Document should have one main landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"en\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 14,
+   "samples": [
+    {
+     "target": "h1",
+     "html": "<h1 style=\"position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0\">Gaspard Courrier - Motio"
+    },
+    {
+     "target": "div[data-dc-tpl=\"28\"]",
+     "html": "<div data-dc-tpl=\"28\" data-act=\"close\" style=\"position: absolute; inset: 0px; display: flex; align-items: center; justify-content: center; font-size: min(1.05cq"
+    },
+    {
+     "target": "div[data-dc-tpl=\"89\"]",
+     "html": "<div data-dc-tpl=\"89\" data-act=\"close\" style=\"position: absolute; inset: 0px; display: flex; align-items: center; justify-content: center; font-size: min(1.05cq"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 7,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 4,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [
+   "div「MORE ABOUT ME I also have a real program」",
+   "div「MORE ABOUT ME I also have a real program」"
+  ],
+  "hiddenFocusCount": 2,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 14,
+  "passAA": 14,
+  "passAAA": 9,
+  "min": 5.25,
+  "fails": []
+ },
+ "axeSP": [
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "help": "Document should have one main landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"en\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 14,
+   "samples": [
+    {
+     "target": "h1",
+     "html": "<h1 style=\"position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0\">Gaspard Courrier - Motio"
+    },
+    {
+     "target": "div[data-dc-tpl=\"28\"]",
+     "html": "<div data-dc-tpl=\"28\" data-act=\"close\" style=\"position: absolute; inset: 0px; display: flex; align-items: center; justify-content: center; font-size: min(1.05cq"
+    },
+    {
+     "target": "div[data-dc-tpl=\"89\"]",
+     "html": "<div data-dc-tpl=\"89\" data-act=\"close\" style=\"position: absolute; inset: 0px; display: flex; align-items: center; justify-content: center; font-size: min(1.05cq"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "durationSec": 21,
+ "score": 86,
+ "breakdown": {
+  "axe": 81,
+  "contrast": 100,
+  "keyboard": 75,
+  "structure": 90
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 2か所（例：div「MORE ABOUT ME I also have a real program」、div「MORE ABOUT ME I also have a real program」）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Document should have one main landmark（landmark-one-main・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・14か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "main ランドマークがない"
+  },
+  {
+   "level": "good",
+   "area": "コントラスト",
+   "text": "実画面で測った 14 個のテキストがすべてAA合格（AAA合格 9個）"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 4 か所すべてでフォーカスが見える"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "help": "Document should have one main landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"en\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 14,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "h1",
+     "html": "<h1 style=\"position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0\">Gaspard Courrier - Motio"
+    },
+    {
+     "target": "div[data-dc-tpl=\"28\"]",
+     "html": "<div data-dc-tpl=\"28\" data-act=\"close\" style=\"position: absolute; inset: 0px; display: flex; align-items: center; justify-content: center; font-size: min(1.05cq"
+    },
+    {
+     "target": "div[data-dc-tpl=\"89\"]",
+     "html": "<div data-dc-tpl=\"89\" data-act=\"close\" style=\"position: absolute; inset: 0px; display: flex; align-items: center; justify-content: center; font-size: min(1.05cq"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

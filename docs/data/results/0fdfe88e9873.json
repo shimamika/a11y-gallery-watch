@@ -1,0 +1,163 @@
+{
+ "id": "0fdfe88e9873",
+ "url": "https://mirapro.miraillu.co.jp/",
+ "domain": "mirapro.miraillu.co.jp",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-10",
+ "date": "2026-12-10",
+ "auditedAt": "2026-12-10T08:20:08.994Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://mirapro.miraillu.co.jp/",
+ "static": {
+  "title": "みらプロ | みらいをつくる、プロがいる。",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "みらいをつくる、プロがいる。"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 50,
+  "imgNoAlt": 0,
+  "ogImage": "http://mirapro.miraillu.co.jp/wp-content/uploads/2026/11/ogp-default.jpg",
+  "description": "確かな技術と、誠実に向き合う姿勢を。みらプロでは、厳選採用と育成・フォロー体制のもと、長く安心して任せられるエンジニアがお客さまのシステム開発を支えます。技術支援(SES)・受託開発のご相談はお気軽に。"
+ },
+ "axePC": [
+  {
+   "id": "tabindex",
+   "impact": "serious",
+   "help": "Elements should not have tabindex greater than zero",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/tabindex?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#wpcf7-6b1a60b9a5d9b-field",
+     "html": "<input id=\"wpcf7-6b1a60b9a5d9b-field\" class=\"wpcf7-form-control wpcf7-text\" type=\"text\" name=\"honeypot-contact\" value=\"\" autocomplete=\"new-password\" tabindex=\"1"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "infiniteReduced": 1,
+  "infiniteNormal": 1,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 27,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 173,
+  "passAA": 171,
+  "passAAA": 140,
+  "min": 2.21,
+  "fails": [
+   {
+    "text": "MERIT 03",
+    "ratio": 2.21,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(25,191,216)"
+   },
+   {
+    "text": "MERIT 02",
+    "ratio": 4.07,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(14,138,160)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "tabindex",
+   "impact": "serious",
+   "help": "Elements should not have tabindex greater than zero",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/tabindex?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#wpcf7-6b1a60b9a5d9b-field",
+     "html": "<input id=\"wpcf7-6b1a60b9a5d9b-field\" class=\"wpcf7-form-control wpcf7-text\" type=\"text\" name=\"honeypot-contact\" value=\"\" autocomplete=\"new-password\" tabindex=\"1"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "durationSec": 29,
+ "score": 87,
+ "breakdown": {
+  "axe": 85,
+  "contrast": 99,
+  "keyboard": 78,
+  "structure": 85
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements should not have tabindex greater than zero（tabindex・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 2/173 個のテキストがAA未満（例：「MERIT 03」2.21:1、「MERIT 02」4.07:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも無限ループのアニメーションが 1 個動いている（停止ボタンなし）"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 27 か所すべてでフォーカスが見える"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "tabindex",
+   "impact": "serious",
+   "help": "Elements should not have tabindex greater than zero",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/tabindex?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#wpcf7-6b1a60b9a5d9b-field",
+     "html": "<input id=\"wpcf7-6b1a60b9a5d9b-field\" class=\"wpcf7-form-control wpcf7-text\" type=\"text\" name=\"honeypot-contact\" value=\"\" autocomplete=\"new-password\" tabindex=\"1"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

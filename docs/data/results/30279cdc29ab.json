@@ -1,0 +1,359 @@
+{
+ "id": "30279cdc29ab",
+ "url": "https://buddica.co.jp/",
+ "domain": "buddica.co.jp",
+ "sources": [
+  "brilliantdesign"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-10",
+ "date": "2026-12-10",
+ "auditedAt": "2026-12-10T08:19:13.777Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://buddica.co.jp/",
+ "static": {
+  "title": "株式会社BUDDICA｜新車を作らず、愛車を作ろう。",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "BUDDICA トップページ"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 71,
+  "imgNoAlt": 0,
+  "ogImage": "https://buddica.co.jp/wp-content/plugins/buddica-core/assets/images/site/ogp.jpg?ver=1796204587",
+  "description": "自動車の販売・買取からアフターサポートまで、カーライフを総合的にサポートする株式会社BUDDICA（バディカ）の公式コーポレートサイト。「新車を作らず、愛車を作ろう。」をミッションに掲げ、お客様の人生に寄り添う最高のカーライフをご提案します。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 15,
+   "samples": [
+    {
+     "target": "._other-link-inner[data-animate-label=\"お問合せ\"] > ._other-link-label",
+     "html": "<span class=\"_other-link-label\">お問合せ</span>"
+    },
+    {
+     "target": ".wp-block-button__link.wp-element-button[href$=\"philosophy/\"] > .label-wrap",
+     "html": "<span class=\"label-wrap\">私たちの理念を見る</span>"
+    },
+    {
+     "target": ".wp-block-button__link.wp-element-button[href$=\"philosophy/#anc4\"] > .label-wrap",
+     "html": "<span class=\"label-wrap\">代表メッセージを見る</span>"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 12,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 56,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [
+   "a「BUDDICA、ジムニー専門カスタムショップ「C.L.LINK」と業務提携」(1.02:1)",
+   "a「私たちの理念を見る」(2.89:1)",
+   "a「代表メッセージを見る」(2.89:1)",
+   "a「事業・サービスを見る」(2.89:1)",
+   "a「成長と軌跡を見る」(2.89:1)",
+   "a「会社概要を見る」(2.89:1)",
+   "a「役員紹介を見る」(2.89:1)",
+   "a「お知らせ一覧を見る」(2.89:1)",
+   "a「店舗・拠点を見る」(2.89:1)"
+  ],
+  "weakOutlineCount": 9,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 94,
+  "passAA": 72,
+  "passAAA": 59,
+  "min": 1.28,
+  "fails": [
+   {
+    "text": "Who We Are",
+    "ratio": 1.28,
+    "fs": 65,
+    "large": true,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "私たちの想い",
+    "ratio": 1.29,
+    "fs": 20,
+    "large": true,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "クルマの先に、",
+    "ratio": 1.79,
+    "fs": 45,
+    "large": true,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "※FC・グループ会社・各事業拠点を含む。",
+    "ratio": 2.85,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(160,160,160)"
+   },
+   {
+    "text": "※2021～2024年度／オートサーバー調べ。",
+    "ratio": 2.85,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(160,160,160)"
+   },
+   {
+    "text": "※2022年7月 東京商工リサーチ調べ。",
+    "ratio": 2.85,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(160,160,160)"
+   },
+   {
+    "text": "お問合せ",
+    "ratio": 2.89,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "私たちの理念を見る",
+    "ratio": 2.89,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "代表メッセージを見る",
+    "ratio": 2.89,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "事業・サービスを見る",
+    "ratio": 2.89,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "成長と軌跡を見る",
+    "ratio": 2.89,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "会社概要を見る",
+    "ratio": 2.89,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "役員紹介を見る",
+    "ratio": 2.89,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "店舗・拠点を見る",
+    "ratio": 2.89,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "採用情報を見る",
+    "ratio": 2.89,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 15,
+   "samples": [
+    {
+     "target": ".wp-block-button__link.wp-element-button[href$=\"philosophy/\"] > .label-wrap",
+     "html": "<span class=\"label-wrap\">私たちの理念を見る</span>"
+    },
+    {
+     "target": ".wp-block-button__link.wp-element-button[href$=\"philosophy/#anc4\"] > .label-wrap",
+     "html": "<span class=\"label-wrap\">代表メッセージを見る</span>"
+    },
+    {
+     "target": ".wp-block-button__link.wp-element-button[href$=\"business/\"] > .label-wrap",
+     "html": "<span class=\"label-wrap\">事業・サービスを見る</span>"
+    }
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": "._prev",
+     "html": "<button type=\"button\" class=\"_prev\" aria-label=\"前のブランド\" aria-controls=\"our-brands-track-2\" disabled=\"\">\n\t\t\t\t\t\tPrev\t\t\t\t\t</button>"
+    },
+    {
+     "target": "._next",
+     "html": "<button type=\"button\" class=\"_next\" aria-label=\"次のブランド\" aria-controls=\"our-brands-track-2\">\n\t\t\t\t\t\tNext\t\t\t\t\t</button>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "メニュー",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": true,
+  "focusReturns": true
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "durationSec": 39,
+ "score": 76,
+ "breakdown": {
+  "axe": 64,
+  "contrast": 77,
+  "keyboard": 71,
+  "structure": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・15か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must have their visible text as part of their accessible name（label-content-name-mismatch・2か所・スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 22/94 個のテキストがAA未満（例：「Who We Are」1.28:1、「私たちの想い」1.29:1、「クルマの先に、」1.79:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカス枠と背景のコントラストが3:1未満 9か所（例：a「BUDDICA、ジムニー専門カスタムショップ「C.L.LINK」と業務提携」(1.02:1)、a「私たちの理念を見る」(2.89:1)）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 56 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "スマホメニュー",
+   "text": "メニューボタン「メニュー」は開閉・フォーカス管理・Escまで正しく動く"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 15,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "._other-link-inner[data-animate-label=\"お問合せ\"] > ._other-link-label",
+     "html": "<span class=\"_other-link-label\">お問合せ</span>"
+    },
+    {
+     "target": ".wp-block-button__link.wp-element-button[href$=\"philosophy/\"] > .label-wrap",
+     "html": "<span class=\"label-wrap\">私たちの理念を見る</span>"
+    },
+    {
+     "target": ".wp-block-button__link.wp-element-button[href$=\"philosophy/#anc4\"] > .label-wrap",
+     "html": "<span class=\"label-wrap\">代表メッセージを見る</span>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "count": 2,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "._prev",
+     "html": "<button type=\"button\" class=\"_prev\" aria-label=\"前のブランド\" aria-controls=\"our-brands-track-2\" disabled=\"\">\n\t\t\t\t\t\tPrev\t\t\t\t\t</button>"
+    },
+    {
+     "target": "._next",
+     "html": "<button type=\"button\" class=\"_next\" aria-label=\"次のブランド\" aria-controls=\"our-brands-track-2\">\n\t\t\t\t\t\tNext\t\t\t\t\t</button>"
+    }
+   ],
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ]
+  }
+ ]
+}
