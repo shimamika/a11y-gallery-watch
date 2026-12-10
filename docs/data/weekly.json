@@ -1,1 +1,87 @@
-[]
+[
+ {
+  "week": "2026-12-10",
+  "range": {
+   "from": "2026-12-04",
+   "to": "2026-12-10"
+  },
+  "measured": 53,
+  "pick": {
+   "id": "91cb75326e8a",
+   "url": "https://mannadesign.net/",
+   "title": "Manna | Branding & Web Design Agency, Donegal, Ireland",
+   "score": 96,
+   "breakdown": {
+    "axe": 100,
+    "contrast": 100,
+    "keyboard": 84,
+    "structure": 100
+   },
+   "sources": [
+    "minimal-gallery"
+   ]
+  },
+  "runnersUp": [
+   {
+    "id": "b44b5582680b",
+    "url": "https://thefirstmove.heralbony.jp/",
+    "title": "THE FIRST MOVE PROJECT｜一人の移動が、社会の前進に。",
+    "score": 94,
+    "breakdown": {
+     "axe": 100,
+     "contrast": 100,
+     "keyboard": 75,
+     "structure": 100
+    },
+    "sources": [
+     "s5-style"
+    ]
+   },
+   {
+    "id": "0fdfe88e9873",
+    "url": "https://mirapro.miraillu.co.jp/",
+    "title": "みらプロ | みらいをつくる、プロがいる。",
+    "score": 87,
+    "breakdown": {
+     "axe": 85,
+     "contrast": 99,
+     "keyboard": 78,
+     "structure": 85
+    },
+    "sources": [
+     "prtimes"
+    ]
+   },
+   {
+    "id": "521d106ec1bc",
+    "url": "https://gaspardcourrier.com/",
+    "title": "Gaspard Courrier - Motion Designer",
+    "score": 86,
+    "breakdown": {
+     "axe": 81,
+     "contrast": 100,
+     "keyboard": 75,
+     "structure": 90
+    },
+    "sources": [
+     "minimal-gallery"
+    ]
+   },
+   {
+    "id": "aab09bc1842d",
+    "url": "https://www.ohtake.ac.jp/bbs/",
+    "title": "在校生に質問できる「はてなポスト」 | 大竹高等専修学校 | 東京で高校から調理師・美容師を目指す",
+    "score": 83,
+    "breakdown": {
+     "axe": 100,
+     "contrast": 72,
+     "keyboard": 58,
+     "structure": 100
+    },
+    "sources": [
+     "io3000"
+    ]
+   }
+  ]
+ }
+]
