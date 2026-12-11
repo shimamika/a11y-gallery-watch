@@ -1,18 +1,12 @@
 {
- "generatedAt": "2026-12-10T10:51:34.121Z",
- "today": "2026-12-10",
- "nextThursday": "2026-12-10",
+ "generatedAt": "2026-12-11T02:40:01.249Z",
+ "today": "2026-12-11",
+ "nextThursday": "2026-12-17",
  "weekRange": {
-  "from": "2026-12-04",
-  "to": "2026-12-10"
+  "from": "2026-12-11",
+  "to": "2026-12-17"
  },
- "thisWeek": [
-  "91cb75326e8a",
-  "b44b5582680b",
-  "0fdfe88e9873",
-  "521d106ec1bc",
-  "aab09bc1842d"
- ],
+ "thisWeek": [],
  "queueLength": 0,
  "lastCollect": {
   "date": "2026-12-10",
@@ -123,6 +117,31 @@
   }
  ],
  "sites": [
+  {
+   "id": "0191b8d80d81",
+   "url": "https://www.ntt-west.co.jp/challenged/",
+   "domain": "ntt-west.co.jp",
+   "title": "障がいのある方へ | NTT 西日本 採用WEBサイト",
+   "ogImage": "https://www.ntt-west.co.jp/challenged/ogp.jpg",
+   "sources": [
+    "webdesigngarden",
+    "manual"
+   ],
+   "manual": true,
+   "date": "2026-12-11",
+   "discoveredAt": "2026-12-11",
+   "ok": true,
+   "score": 89,
+   "breakdown": {
+    "axe": 92,
+    "contrast": 89,
+    "keyboard": 78,
+    "structure": 100
+   },
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 3
+  },
   {
    "id": "b44b5582680b",
    "url": "https://thefirstmove.heralbony.jp/",
