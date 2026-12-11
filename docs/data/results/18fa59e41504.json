@@ -366,12 +366,13 @@
   "overflow": 38
  },
  "durationSec": 48,
- "score": 62,
+ "score": 66,
  "breakdown": {
   "axe": 9,
   "contrast": 89,
-  "keyboard": 75,
-  "structure": 93
+  "keyboard": 87,
+  "structure": 92,
+  "motion": null
  },
  "findings": [
   {

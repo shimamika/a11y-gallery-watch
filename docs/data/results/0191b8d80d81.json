@@ -179,12 +179,13 @@
   "overflow": 0
  },
  "durationSec": 41,
- "score": 89,
+ "score": 92,
  "breakdown": {
   "axe": 92,
   "contrast": 89,
-  "keyboard": 78,
-  "structure": 100
+  "keyboard": 91,
+  "structure": 100,
+  "motion": null
  },
  "findings": [
   {

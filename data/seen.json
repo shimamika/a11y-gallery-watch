@@ -2397,5 +2397,11 @@
   "sources": [
    "prtimes"
   ]
+ },
+ "https://www.oki.com/global/ja/": {
+  "firstSeen": "2026-12-11",
+  "sources": [
+   "manual"
+  ]
  }
 }

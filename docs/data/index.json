@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T02:40:01.249Z",
+ "generatedAt": "2026-12-11T07:13:01.407Z",
  "today": "2026-12-11",
  "nextThursday": "2026-12-17",
  "weekRange": {
@@ -131,16 +131,37 @@
    "date": "2026-12-11",
    "discoveredAt": "2026-12-11",
    "ok": true,
-   "score": 89,
+   "score": 92,
    "breakdown": {
     "axe": 92,
     "contrast": 89,
-    "keyboard": 78,
-    "structure": 100
+    "keyboard": 91,
+    "structure": 100,
+    "motion": null
    },
    "axeSevere": 0,
    "bad": 0,
    "warn": 3
+  },
+  {
+   "id": "352b580740b4",
+   "url": "https://www.oki.com/global/ja/",
+   "domain": "oki.com",
+   "title": "",
+   "ogImage": "",
+   "sources": [
+    "manual"
+   ],
+   "manual": true,
+   "date": "2026-12-11",
+   "discoveredAt": "2026-12-11",
+   "ok": false,
+   "error": "HTTP 403",
+   "score": null,
+   "breakdown": null,
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 0
   },
   {
    "id": "b44b5582680b",
@@ -155,12 +176,13 @@
    "date": "2026-12-10",
    "discoveredAt": "2026-12-10",
    "ok": true,
-   "score": 94,
+   "score": 97,
    "breakdown": {
     "axe": 100,
     "contrast": 100,
-    "keyboard": 75,
-    "structure": 100
+    "keyboard": 88,
+    "structure": 100,
+    "motion": null
    },
    "axeSevere": 0,
    "bad": 0,
@@ -179,16 +201,17 @@
    "date": "2026-12-10",
    "discoveredAt": "2026-12-10",
    "ok": true,
-   "score": 87,
+   "score": 93,
    "breakdown": {
     "axe": 85,
     "contrast": 99,
-    "keyboard": 78,
-    "structure": 85
+    "keyboard": 91,
+    "structure": 100,
+    "motion": null
    },
    "axeSevere": 1,
    "bad": 1,
-   "warn": 3
+   "warn": 2
   },
   {
    "id": "521d106ec1bc",
@@ -203,12 +226,13 @@
    "date": "2026-12-10",
    "discoveredAt": "2026-12-10",
    "ok": true,
-   "score": 86,
+   "score": 89,
    "breakdown": {
     "axe": 81,
     "contrast": 100,
-    "keyboard": 75,
-    "structure": 90
+    "keyboard": 87,
+    "structure": 88,
+    "motion": null
    },
    "axeSevere": 0,
    "bad": 1,
@@ -227,12 +251,13 @@
    "date": "2026-12-10",
    "discoveredAt": "2026-12-10",
    "ok": true,
-   "score": 82,
+   "score": 86,
    "breakdown": {
     "axe": 85,
     "contrast": 100,
-    "keyboard": 71,
-    "structure": 70
+    "keyboard": 84,
+    "structure": 65,
+    "motion": null
    },
    "axeSevere": 1,
    "bad": 2,
@@ -251,38 +276,15 @@
    "date": "2026-12-10",
    "discoveredAt": "2026-12-10",
    "ok": true,
-   "score": 76,
+   "score": 78,
    "breakdown": {
     "axe": 64,
     "contrast": 77,
-    "keyboard": 71,
-    "structure": 100
+    "keyboard": 82,
+    "structure": 100,
+    "motion": null
    },
    "axeSevere": 2,
-   "bad": 3,
-   "warn": 2
-  },
-  {
-   "id": "1f8deec53672",
-   "url": "https://odyssey.nerd-creation.com/",
-   "domain": "odyssey.nerd-creation.com",
-   "title": "NERD ODYSSEY '27 公式サイト",
-   "ogImage": "https://odyssey.nerd-creation.com/assets/images/ogp.png",
-   "sources": [
-    "s5-style"
-   ],
-   "manual": false,
-   "date": "2026-12-10",
-   "discoveredAt": "2026-12-10",
-   "ok": true,
-   "score": 75,
-   "breakdown": {
-    "axe": 92,
-    "contrast": 44,
-    "keyboard": 67,
-    "structure": 100
-   },
-   "axeSevere": 0,
    "bad": 3,
    "warn": 2
   },
@@ -299,16 +301,42 @@
    "date": "2026-12-10",
    "discoveredAt": "2026-12-09",
    "ok": true,
-   "score": 75,
+   "score": 77,
    "breakdown": {
     "axe": 77,
     "contrast": 96,
-    "keyboard": 33,
-    "structure": 100
+    "keyboard": 38,
+    "structure": 100,
+    "motion": null
    },
    "axeSevere": 1,
    "bad": 2,
    "warn": 5
+  },
+  {
+   "id": "1f8deec53672",
+   "url": "https://odyssey.nerd-creation.com/",
+   "domain": "odyssey.nerd-creation.com",
+   "title": "NERD ODYSSEY '27 公式サイト",
+   "ogImage": "https://odyssey.nerd-creation.com/assets/images/ogp.png",
+   "sources": [
+    "s5-style"
+   ],
+   "manual": false,
+   "date": "2026-12-10",
+   "discoveredAt": "2026-12-10",
+   "ok": true,
+   "score": 76,
+   "breakdown": {
+    "axe": 92,
+    "contrast": 44,
+    "keyboard": 78,
+    "structure": 100,
+    "motion": null
+   },
+   "axeSevere": 0,
+   "bad": 3,
+   "warn": 2
   },
   {
    "id": "22650f9a5280",
@@ -323,40 +351,17 @@
    "date": "2026-12-10",
    "discoveredAt": "2026-12-10",
    "ok": true,
-   "score": 72,
+   "score": 75,
    "breakdown": {
     "axe": 45,
     "contrast": 81,
-    "keyboard": 78,
-    "structure": 93
+    "keyboard": 91,
+    "structure": 92,
+    "motion": null
    },
    "axeSevere": 2,
    "bad": 3,
    "warn": 5
-  },
-  {
-   "id": "270cd929f66f",
-   "url": "https://akarumi.jp/",
-   "domain": "akarumi.jp",
-   "title": "AKARUMI(アカルミ) | AIO/LLMO分析・対策ツール",
-   "ogImage": "https://akarumi.jp/wp-content/themes/akarumi3/assets/img/ogp/OGP.png",
-   "sources": [
-    "prtimes"
-   ],
-   "manual": false,
-   "date": "2026-12-10",
-   "discoveredAt": "2026-12-09",
-   "ok": true,
-   "score": 72,
-   "breakdown": {
-    "axe": 80,
-    "contrast": 80,
-    "keyboard": 33,
-    "structure": 100
-   },
-   "axeSevere": 1,
-   "bad": 3,
-   "warn": 3
   },
   {
    "id": "8cd2786f0dbf",
@@ -371,40 +376,42 @@
    "date": "2026-12-10",
    "discoveredAt": "2026-12-10",
    "ok": true,
-   "score": 72,
+   "score": 75,
    "breakdown": {
     "axe": 49,
     "contrast": 98,
-    "keyboard": 69,
-    "structure": 77
+    "keyboard": 82,
+    "structure": 73,
+    "motion": null
    },
    "axeSevere": 2,
    "bad": 2,
    "warn": 8
   },
   {
-   "id": "f71203de542a",
-   "url": "https://j-phr.org/",
-   "domain": "j-phr.org",
-   "title": "一般社団法人 プレシジョンヘルスケア研究機構｜ヘルスケア研究支援・被験者募集ならPHRO",
-   "ogImage": "https://j-phr.org/cms_Zu7xDnsi/wp-content/uploads/2026/10/ogp.png",
+   "id": "270cd929f66f",
+   "url": "https://akarumi.jp/",
+   "domain": "akarumi.jp",
+   "title": "AKARUMI(アカルミ) | AIO/LLMO分析・対策ツール",
+   "ogImage": "https://akarumi.jp/wp-content/themes/akarumi3/assets/img/ogp/OGP.png",
    "sources": [
-    "io3000"
+    "prtimes"
    ],
    "manual": false,
    "date": "2026-12-10",
-   "discoveredAt": "2026-12-10",
+   "discoveredAt": "2026-12-09",
    "ok": true,
-   "score": 71,
+   "score": 74,
    "breakdown": {
-    "axe": 65,
-    "contrast": 73,
-    "keyboard": 65,
-    "structure": 85
+    "axe": 80,
+    "contrast": 80,
+    "keyboard": 38,
+    "structure": 100,
+    "motion": null
    },
    "axeSevere": 1,
    "bad": 3,
-   "warn": 6
+   "warn": 3
   },
   {
    "id": "95a49e250bab",
@@ -419,16 +426,42 @@
    "date": "2026-12-10",
    "discoveredAt": "2026-12-09",
    "ok": true,
-   "score": 68,
+   "score": 74,
    "breakdown": {
     "axe": 49,
     "contrast": 91,
-    "keyboard": 53,
-    "structure": 85
+    "keyboard": 66,
+    "structure": 100,
+    "motion": null
    },
    "axeSevere": 2,
    "bad": 4,
-   "warn": 4
+   "warn": 3
+  },
+  {
+   "id": "f71203de542a",
+   "url": "https://j-phr.org/",
+   "domain": "j-phr.org",
+   "title": "一般社団法人 プレシジョンヘルスケア研究機構｜ヘルスケア研究支援・被験者募集ならPHRO",
+   "ogImage": "https://j-phr.org/cms_Zu7xDnsi/wp-content/uploads/2026/10/ogp.png",
+   "sources": [
+    "io3000"
+   ],
+   "manual": false,
+   "date": "2026-12-10",
+   "discoveredAt": "2026-12-10",
+   "ok": true,
+   "score": 73,
+   "breakdown": {
+    "axe": 65,
+    "contrast": 73,
+    "keyboard": 77,
+    "structure": 82,
+    "motion": null
+   },
+   "axeSevere": 1,
+   "bad": 3,
+   "warn": 6
   },
   {
    "id": "1b9ced39141b",
@@ -443,16 +476,17 @@
    "date": "2026-12-10",
    "discoveredAt": "2026-12-10",
    "ok": true,
-   "score": 61,
+   "score": 66,
    "breakdown": {
     "axe": 44,
     "contrast": 90,
-    "keyboard": 32,
-    "structure": 85
+    "keyboard": 36,
+    "structure": 100,
+    "motion": null
    },
    "axeSevere": 2,
    "bad": 3,
-   "warn": 7
+   "warn": 6
   },
   {
    "id": "7d220b901bc2",
@@ -467,12 +501,13 @@
    "date": "2026-12-10",
    "discoveredAt": "2026-12-10",
    "ok": true,
-   "score": 56,
+   "score": 57,
    "breakdown": {
     "axe": 29,
     "contrast": 50,
-    "keyboard": 78,
-    "structure": 75
+    "keyboard": 91,
+    "structure": 71,
+    "motion": null
    },
    "axeSevere": 3,
    "bad": 3,
@@ -491,16 +526,17 @@
    "date": "2026-12-10",
    "discoveredAt": "2026-12-09",
    "ok": true,
-   "score": 46,
+   "score": 52,
    "breakdown": {
     "axe": 0,
     "contrast": 79,
-    "keyboard": 38,
-    "structure": 85
+    "keyboard": 47,
+    "structure": 100,
+    "motion": null
    },
    "axeSevere": 4,
    "bad": 8,
-   "warn": 7
+   "warn": 6
   },
   {
    "id": "179f98081870",
@@ -575,16 +611,43 @@
    "date": "2026-12-09",
    "discoveredAt": "2026-12-09",
    "ok": true,
-   "score": 96,
+   "score": 100,
    "breakdown": {
     "axe": 100,
     "contrast": 100,
-    "keyboard": 84,
-    "structure": 100
+    "keyboard": 99,
+    "structure": 100,
+    "motion": null
    },
    "axeSevere": 0,
    "bad": 0,
    "warn": 1
+  },
+  {
+   "id": "a67f2b6009ae",
+   "url": "https://fucura.com/",
+   "domain": "fucura.com",
+   "title": "FUCURA | つづく縁起の、かたち。",
+   "ogImage": "https://fucura.com/img/ogp.png",
+   "sources": [
+    "1guu",
+    "sankoudesign"
+   ],
+   "manual": false,
+   "date": "2026-12-09",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 86,
+   "breakdown": {
+    "axe": 85,
+    "contrast": 93,
+    "keyboard": 70,
+    "structure": 100,
+    "motion": null
+   },
+   "axeSevere": 1,
+   "bad": 2,
+   "warn": 4
   },
   {
    "id": "aab09bc1842d",
@@ -599,16 +662,42 @@
    "date": "2026-12-09",
    "discoveredAt": "2026-12-09",
    "ok": true,
-   "score": 83,
+   "score": 85,
    "breakdown": {
     "axe": 100,
     "contrast": 72,
-    "keyboard": 58,
-    "structure": 100
+    "keyboard": 71,
+    "structure": 100,
+    "motion": null
    },
    "axeSevere": 0,
    "bad": 3,
    "warn": 1
+  },
+  {
+   "id": "6915d76de4a8",
+   "url": "https://aitormurillo.com/",
+   "domain": "aitormurillo.com",
+   "title": "Aitor Murillo – Front-end developer in Barcelona",
+   "ogImage": "https://cdn.sanity.io/images/akyj99kb/production/11d7daa0037ce2e17a2d678653f14789575cf73c-1512x982.webp?rect=0,94,1512,794&w=1200&h=630&fm=jpg&q=85&fit=crop",
+   "sources": [
+    "minimal-gallery"
+   ],
+   "manual": false,
+   "date": "2026-12-09",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 84,
+   "breakdown": {
+    "axe": 75,
+    "contrast": 88,
+    "keyboard": 78,
+    "structure": 100,
+    "motion": null
+   },
+   "axeSevere": 1,
+   "bad": 1,
+   "warn": 5
   },
   {
    "id": "73303d3055be",
@@ -625,65 +714,17 @@
    "date": "2026-12-09",
    "discoveredAt": "2026-12-09",
    "ok": true,
-   "score": 82,
+   "score": 84,
    "breakdown": {
     "axe": 80,
     "contrast": 80,
-    "keyboard": 70,
-    "structure": 100
+    "keyboard": 81,
+    "structure": 100,
+    "motion": null
    },
    "axeSevere": 1,
    "bad": 2,
    "warn": 2
-  },
-  {
-   "id": "6915d76de4a8",
-   "url": "https://aitormurillo.com/",
-   "domain": "aitormurillo.com",
-   "title": "Aitor Murillo – Front-end developer in Barcelona",
-   "ogImage": "https://cdn.sanity.io/images/akyj99kb/production/11d7daa0037ce2e17a2d678653f14789575cf73c-1512x982.webp?rect=0,94,1512,794&w=1200&h=630&fm=jpg&q=85&fit=crop",
-   "sources": [
-    "minimal-gallery"
-   ],
-   "manual": false,
-   "date": "2026-12-09",
-   "discoveredAt": "2026-12-09",
-   "ok": true,
-   "score": 81,
-   "breakdown": {
-    "axe": 75,
-    "contrast": 88,
-    "keyboard": 67,
-    "structure": 100
-   },
-   "axeSevere": 1,
-   "bad": 1,
-   "warn": 5
-  },
-  {
-   "id": "a67f2b6009ae",
-   "url": "https://fucura.com/",
-   "domain": "fucura.com",
-   "title": "FUCURA | つづく縁起の、かたち。",
-   "ogImage": "https://fucura.com/img/ogp.png",
-   "sources": [
-    "1guu",
-    "sankoudesign"
-   ],
-   "manual": false,
-   "date": "2026-12-09",
-   "discoveredAt": "2026-12-09",
-   "ok": true,
-   "score": 81,
-   "breakdown": {
-    "axe": 85,
-    "contrast": 93,
-    "keyboard": 59,
-    "structure": 85
-   },
-   "axeSevere": 1,
-   "bad": 2,
-   "warn": 5
   },
   {
    "id": "46746254e9fe",
@@ -698,12 +739,13 @@
    "date": "2026-12-09",
    "discoveredAt": "2026-12-09",
    "ok": true,
-   "score": 80,
+   "score": 82,
    "breakdown": {
     "axe": 77,
     "contrast": 76,
-    "keyboard": 70,
-    "structure": 100
+    "keyboard": 83,
+    "structure": 100,
+    "motion": null
    },
    "axeSevere": 1,
    "bad": 2,
@@ -722,40 +764,17 @@
    "date": "2026-12-09",
    "discoveredAt": "2026-12-09",
    "ok": true,
-   "score": 78,
+   "score": 80,
    "breakdown": {
     "axe": 72,
     "contrast": 76,
-    "keyboard": 70,
-    "structure": 100
+    "keyboard": 81,
+    "structure": 100,
+    "motion": null
    },
    "axeSevere": 1,
    "bad": 3,
    "warn": 2
-  },
-  {
-   "id": "476ed3050412",
-   "url": "https://www.inaba-box.jp/",
-   "domain": "inaba-box.jp",
-   "title": "トランクルーム・レンタル倉庫ならイナバボックス",
-   "ogImage": "https://www.inaba-box.jp/ogp.jpg",
-   "sources": [
-    "io3000"
-   ],
-   "manual": false,
-   "date": "2026-12-09",
-   "discoveredAt": "2026-12-09",
-   "ok": true,
-   "score": 76,
-   "breakdown": {
-    "axe": 81,
-    "contrast": 50,
-    "keyboard": 78,
-    "structure": 100
-   },
-   "axeSevere": 1,
-   "bad": 1,
-   "warn": 3
   },
   {
    "id": "5fea297c6b61",
@@ -770,12 +789,13 @@
    "date": "2026-12-09",
    "discoveredAt": "2026-12-09",
    "ok": true,
-   "score": 76,
+   "score": 79,
    "breakdown": {
     "axe": 60,
     "contrast": 98,
-    "keyboard": 55,
-    "structure": 100
+    "keyboard": 64,
+    "structure": 100,
+    "motion": null
    },
    "axeSevere": 2,
    "bad": 3,
@@ -794,40 +814,42 @@
    "date": "2026-12-09",
    "discoveredAt": "2026-12-09",
    "ok": true,
-   "score": 75,
+   "score": 78,
    "breakdown": {
     "axe": 53,
     "contrast": 91,
-    "keyboard": 78,
-    "structure": 85
+    "keyboard": 91,
+    "structure": 82,
+    "motion": null
    },
    "axeSevere": 2,
    "bad": 2,
    "warn": 4
   },
   {
-   "id": "5c94bd704a18",
-   "url": "https://pdgorille.com/",
-   "domain": "pdgorille.com",
-   "title": "エッセンシャルウェディング | pensée de gorille",
-   "ogImage": "https://pdgorille.com/assets/config/ogp.jpg",
+   "id": "476ed3050412",
+   "url": "https://www.inaba-box.jp/",
+   "domain": "inaba-box.jp",
+   "title": "トランクルーム・レンタル倉庫ならイナバボックス",
+   "ogImage": "https://www.inaba-box.jp/ogp.jpg",
    "sources": [
-    "sankoudesign"
+    "io3000"
    ],
    "manual": false,
    "date": "2026-12-09",
    "discoveredAt": "2026-12-09",
    "ok": true,
-   "score": 72,
+   "score": 78,
    "breakdown": {
-    "axe": 73,
-    "contrast": 80,
-    "keyboard": 54,
-    "structure": 85
+    "axe": 81,
+    "contrast": 50,
+    "keyboard": 91,
+    "structure": 100,
+    "motion": null
    },
    "axeSevere": 1,
-   "bad": 3,
-   "warn": 7
+   "bad": 1,
+   "warn": 3
   },
   {
    "id": "f77370a3f544",
@@ -842,16 +864,94 @@
    "date": "2026-12-09",
    "discoveredAt": "2026-12-09",
    "ok": true,
-   "score": 72,
+   "score": 78,
    "breakdown": {
     "axe": 56,
     "contrast": 98,
-    "keyboard": 57,
-    "structure": 81
+    "keyboard": 68,
+    "structure": 95,
+    "motion": null
    },
    "axeSevere": 2,
    "bad": 3,
-   "warn": 9
+   "warn": 8
+  },
+  {
+   "id": "0fcc645c807b",
+   "url": "https://withmidwife.jp/",
+   "domain": "withmidwife.jp",
+   "title": "株式会社With Midwife - 助産師があなたの世界を明るくする。",
+   "ogImage": "https://withmidwife.jp/2022wp/wp-content/uploads/2022/12/ogp.jpg",
+   "sources": [
+    "1guu"
+   ],
+   "manual": false,
+   "date": "2026-12-09",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 76,
+   "breakdown": {
+    "axe": 38,
+    "contrast": 99,
+    "keyboard": 76,
+    "structure": 100,
+    "motion": null
+   },
+   "axeSevere": 2,
+   "bad": 2,
+   "warn": 8
+  },
+  {
+   "id": "5c94bd704a18",
+   "url": "https://pdgorille.com/",
+   "domain": "pdgorille.com",
+   "title": "エッセンシャルウェディング | pensée de gorille",
+   "ogImage": "https://pdgorille.com/assets/config/ogp.jpg",
+   "sources": [
+    "sankoudesign"
+   ],
+   "manual": false,
+   "date": "2026-12-09",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 75,
+   "breakdown": {
+    "axe": 73,
+    "contrast": 80,
+    "keyboard": 65,
+    "structure": 82,
+    "motion": null
+   },
+   "axeSevere": 1,
+   "bad": 3,
+   "warn": 7
+  },
+  {
+   "id": "b1bb9a5e40eb",
+   "url": "https://atami-sanga.jp/",
+   "domain": "atami-sanga.jp",
+   "title": "山龢（さんが）【公式】",
+   "ogImage": "https://storage.googleapis.com/production-os-assets/assets/1522a449-b7fb-457b-b556-f7e8841ef6ec",
+   "sources": [
+    "brilliantdesign",
+    "s5-style",
+    "muuuuu"
+   ],
+   "manual": false,
+   "date": "2026-12-09",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 75,
+   "breakdown": {
+    "axe": 53,
+    "contrast": 79,
+    "keyboard": 88,
+    "structure": 88,
+    "motion": null
+   },
+   "axeSevere": 2,
+   "bad": 3,
+   "warn": 4
   },
   {
    "id": "733e3ba9c431",
@@ -866,12 +966,13 @@
    "date": "2026-12-09",
    "discoveredAt": "2026-12-09",
    "ok": true,
-   "score": 71,
+   "score": 74,
    "breakdown": {
     "axe": 38,
     "contrast": 86,
-    "keyboard": 78,
-    "structure": 95
+    "keyboard": 91,
+    "structure": 94,
+    "motion": null
    },
    "axeSevere": 3,
    "bad": 3,
@@ -890,66 +991,17 @@
    "date": "2026-12-09",
    "discoveredAt": "2026-12-09",
    "ok": true,
-   "score": 71,
+   "score": 74,
    "breakdown": {
     "axe": 49,
     "contrast": 91,
-    "keyboard": 68,
-    "structure": 85
+    "keyboard": 79,
+    "structure": 82,
+    "motion": null
    },
    "axeSevere": 3,
    "bad": 6,
    "warn": 2
-  },
-  {
-   "id": "0fcc645c807b",
-   "url": "https://withmidwife.jp/",
-   "domain": "withmidwife.jp",
-   "title": "株式会社With Midwife - 助産師があなたの世界を明るくする。",
-   "ogImage": "https://withmidwife.jp/2022wp/wp-content/uploads/2022/12/ogp.jpg",
-   "sources": [
-    "1guu"
-   ],
-   "manual": false,
-   "date": "2026-12-09",
-   "discoveredAt": "2026-12-09",
-   "ok": true,
-   "score": 69,
-   "breakdown": {
-    "axe": 38,
-    "contrast": 99,
-    "keyboard": 63,
-    "structure": 85
-   },
-   "axeSevere": 2,
-   "bad": 2,
-   "warn": 9
-  },
-  {
-   "id": "b1bb9a5e40eb",
-   "url": "https://atami-sanga.jp/",
-   "domain": "atami-sanga.jp",
-   "title": "山龢（さんが）【公式】",
-   "ogImage": "https://storage.googleapis.com/production-os-assets/assets/1522a449-b7fb-457b-b556-f7e8841ef6ec",
-   "sources": [
-    "brilliantdesign",
-    "s5-style",
-    "muuuuu"
-   ],
-   "manual": false,
-   "date": "2026-12-09",
-   "discoveredAt": "2026-12-09",
-   "ok": true,
-   "score": 69,
-   "breakdown": {
-    "axe": 53,
-    "contrast": 79,
-    "keyboard": 75,
-    "structure": 75
-   },
-   "axeSevere": 2,
-   "bad": 3,
-   "warn": 5
   },
   {
    "id": "abc49b6d2583",
@@ -964,16 +1016,17 @@
    "date": "2026-12-09",
    "discoveredAt": "2026-12-09",
    "ok": true,
-   "score": 68,
+   "score": 73,
    "breakdown": {
     "axe": 46,
     "contrast": 87,
-    "keyboard": 69,
-    "structure": 75
+    "keyboard": 80,
+    "structure": 88,
+    "motion": null
    },
    "axeSevere": 2,
    "bad": 3,
-   "warn": 7
+   "warn": 6
   },
   {
    "id": "bc0da3305475",
@@ -989,40 +1042,17 @@
    "date": "2026-12-09",
    "discoveredAt": "2026-12-09",
    "ok": true,
-   "score": 67,
+   "score": 72,
    "breakdown": {
     "axe": 45,
     "contrast": 77,
-    "keyboard": 67,
-    "structure": 85
+    "keyboard": 80,
+    "structure": 100,
+    "motion": null
    },
    "axeSevere": 3,
    "bad": 4,
-   "warn": 4
-  },
-  {
-   "id": "9fd196ec2e84",
-   "url": "https://ysmgroup-inc.com/",
-   "domain": "ysmgroup-inc.com",
-   "title": "トキメキと感動、幸せの1ピースを。 | YSM Group",
-   "ogImage": "https://www.ysmgroup-inc.com/_wp/wp-content/uploads/2026/09/OGP.png",
-   "sources": [
-    "webdesigngarden"
-   ],
-   "manual": false,
-   "date": "2026-12-09",
-   "discoveredAt": "2026-12-09",
-   "ok": true,
-   "score": 64,
-   "breakdown": {
-    "axe": 52,
-    "contrast": 50,
-    "keyboard": 62,
-    "structure": 100
-   },
-   "axeSevere": 2,
-   "bad": 3,
-   "warn": 5
+   "warn": 3
   },
   {
    "id": "e0c394e7988a",
@@ -1037,15 +1067,166 @@
    "date": "2026-12-09",
    "discoveredAt": "2026-12-09",
    "ok": true,
-   "score": 64,
+   "score": 69,
    "breakdown": {
     "axe": 46,
     "contrast": 89,
-    "keyboard": 54,
-    "structure": 73
+    "keyboard": 61,
+    "structure": 86,
+    "motion": null
    },
    "axeSevere": 2,
    "bad": 5,
+   "warn": 5
+  },
+  {
+   "id": "c5d9ca77bea5",
+   "url": "https://oddk.in/",
+   "domain": "oddk.in",
+   "title": "Oddkin | Food Shop & Delivery in Berlin Prenzlauer Berg",
+   "ogImage": "https://oddk.in/cdn/shop/files/tike.png?v=1742504480",
+   "sources": [
+    "1guu"
+   ],
+   "manual": false,
+   "date": "2026-12-09",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 67,
+   "breakdown": {
+    "axe": 6,
+    "contrast": 96,
+    "keyboard": 92,
+    "structure": 88,
+    "motion": null
+   },
+   "axeSevere": 5,
+   "bad": 7,
+   "warn": 2
+  },
+  {
+   "id": "18fa59e41504",
+   "url": "https://www.ntds.co.jp/recruit/",
+   "domain": "ntds.co.jp",
+   "title": "採用 | 日本鉄道電気設計株式会社",
+   "ogImage": "http://www.ntds.co.jp/recruit/wp-content/uploads/2023/10/ogp.png",
+   "sources": [
+    "901-design"
+   ],
+   "manual": false,
+   "date": "2026-12-09",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 66,
+   "breakdown": {
+    "axe": 9,
+    "contrast": 89,
+    "keyboard": 87,
+    "structure": 92,
+    "motion": null
+   },
+   "axeSevere": 3,
+   "bad": 4,
+   "warn": 8
+  },
+  {
+   "id": "2ae1f3526a10",
+   "url": "https://www.lovably.com/",
+   "domain": "lovably.com",
+   "title": "Lovably: Brand Strategy & Design, New York",
+   "ogImage": "https://cdn.prod.website-files.com/67742d9da4c6f5e5f3fb829d/6899361eabfa9b08137c088b_59eab3413f806a4e996139c6b677145c_opengraph.jpg",
+   "sources": [
+    "minimal-gallery"
+   ],
+   "manual": false,
+   "date": "2026-12-09",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 65,
+   "breakdown": {
+    "axe": 44,
+    "contrast": 43,
+    "keyboard": 91,
+    "structure": 100,
+    "motion": null
+   },
+   "axeSevere": 3,
+   "bad": 4,
+   "warn": 1
+  },
+  {
+   "id": "9fd196ec2e84",
+   "url": "https://ysmgroup-inc.com/",
+   "domain": "ysmgroup-inc.com",
+   "title": "トキメキと感動、幸せの1ピースを。 | YSM Group",
+   "ogImage": "https://www.ysmgroup-inc.com/_wp/wp-content/uploads/2026/09/OGP.png",
+   "sources": [
+    "webdesigngarden"
+   ],
+   "manual": false,
+   "date": "2026-12-09",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 65,
+   "breakdown": {
+    "axe": 52,
+    "contrast": 50,
+    "keyboard": 73,
+    "structure": 100,
+    "motion": null
+   },
+   "axeSevere": 2,
+   "bad": 3,
+   "warn": 5
+  },
+  {
+   "id": "08c4a4102fd3",
+   "url": "https://giftee-biz-10th.com/",
+   "domain": "giftee-biz-10th.com",
+   "title": "「関係性」の引力と効力を考え続ける｜giftee for Business 10周年",
+   "ogImage": "https://storage.googleapis.com/production-os-assets/assets/c7a35617-4d3f-4677-9db2-f6ea32d0f1f3",
+   "sources": [
+    "muuuuu"
+   ],
+   "manual": false,
+   "date": "2026-12-09",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 64,
+   "breakdown": {
+    "axe": 37,
+    "contrast": 83,
+    "keyboard": 63,
+    "structure": 80,
+    "motion": null
+   },
+   "axeSevere": 2,
+   "bad": 6,
+   "warn": 5
+  },
+  {
+   "id": "9c6cdb2587ac",
+   "url": "https://leslie.world/",
+   "domain": "leslie.world",
+   "title": "LESLIE.WORLD",
+   "ogImage": "",
+   "sources": [
+    "minimal-gallery"
+   ],
+   "manual": false,
+   "date": "2026-12-09",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 64,
+   "breakdown": {
+    "axe": 52,
+    "contrast": 50,
+    "keyboard": 83,
+    "structure": 80,
+    "motion": null
+   },
+   "axeSevere": 1,
+   "bad": 2,
    "warn": 6
   },
   {
@@ -1065,21 +1246,22 @@
    "breakdown": {
     "axe": 69,
     "contrast": 50,
-    "keyboard": 78,
-    "structure": 49
+    "keyboard": 91,
+    "structure": 40,
+    "motion": null
    },
    "axeSevere": 1,
    "bad": 3,
    "warn": 7
   },
   {
-   "id": "2ae1f3526a10",
-   "url": "https://www.lovably.com/",
-   "domain": "lovably.com",
-   "title": "Lovably: Brand Strategy & Design, New York",
-   "ogImage": "https://cdn.prod.website-files.com/67742d9da4c6f5e5f3fb829d/6899361eabfa9b08137c088b_59eab3413f806a4e996139c6b677145c_opengraph.jpg",
+   "id": "68c7c567b1c7",
+   "url": "https://brulo.jp/",
+   "domain": "brulo.jp",
+   "title": "BRULO(ブルーロ) - 0.5%の本格派 - 上質なノンアル体験をどんなシーンでも",
+   "ogImage": "https://framerusercontent.com/images/nnEMGPYBvVYSOmiymlqKfhLFOnM.png",
    "sources": [
-    "minimal-gallery"
+    "io3000"
    ],
    "manual": false,
    "date": "2026-12-09",
@@ -1087,86 +1269,15 @@
    "ok": true,
    "score": 63,
    "breakdown": {
-    "axe": 44,
-    "contrast": 43,
-    "keyboard": 78,
-    "structure": 100
-   },
-   "axeSevere": 3,
-   "bad": 4,
-   "warn": 1
-  },
-  {
-   "id": "9c6cdb2587ac",
-   "url": "https://leslie.world/",
-   "domain": "leslie.world",
-   "title": "LESLIE.WORLD",
-   "ogImage": "",
-   "sources": [
-    "minimal-gallery"
-   ],
-   "manual": false,
-   "date": "2026-12-09",
-   "discoveredAt": "2026-12-09",
-   "ok": true,
-   "score": 63,
-   "breakdown": {
-    "axe": 52,
-    "contrast": 50,
-    "keyboard": 72,
-    "structure": 83
-   },
-   "axeSevere": 1,
-   "bad": 2,
-   "warn": 6
-  },
-  {
-   "id": "c5d9ca77bea5",
-   "url": "https://oddk.in/",
-   "domain": "oddk.in",
-   "title": "Oddkin | Food Shop & Delivery in Berlin Prenzlauer Berg",
-   "ogImage": "https://oddk.in/cdn/shop/files/tike.png?v=1742504480",
-   "sources": [
-    "1guu"
-   ],
-   "manual": false,
-   "date": "2026-12-09",
-   "discoveredAt": "2026-12-09",
-   "ok": true,
-   "score": 63,
-   "breakdown": {
-    "axe": 6,
-    "contrast": 96,
-    "keyboard": 78,
-    "structure": 90
+    "axe": 0,
+    "contrast": 87,
+    "keyboard": 91,
+    "structure": 88,
+    "motion": null
    },
    "axeSevere": 5,
-   "bad": 7,
-   "warn": 2
-  },
-  {
-   "id": "18fa59e41504",
-   "url": "https://www.ntds.co.jp/recruit/",
-   "domain": "ntds.co.jp",
-   "title": "採用 | 日本鉄道電気設計株式会社",
-   "ogImage": "http://www.ntds.co.jp/recruit/wp-content/uploads/2023/10/ogp.png",
-   "sources": [
-    "901-design"
-   ],
-   "manual": false,
-   "date": "2026-12-09",
-   "discoveredAt": "2026-12-09",
-   "ok": true,
-   "score": 62,
-   "breakdown": {
-    "axe": 9,
-    "contrast": 89,
-    "keyboard": 75,
-    "structure": 93
-   },
-   "axeSevere": 3,
-   "bad": 4,
-   "warn": 8
+   "bad": 5,
+   "warn": 6
   },
   {
    "id": "78394c32d298",
@@ -1181,16 +1292,43 @@
    "date": "2026-12-09",
    "discoveredAt": "2026-12-09",
    "ok": true,
-   "score": 62,
+   "score": 63,
    "breakdown": {
     "axe": 50,
     "contrast": 32,
-    "keyboard": 76,
-    "structure": 100
+    "keyboard": 90,
+    "structure": 100,
+    "motion": null
    },
    "axeSevere": 2,
    "bad": 4,
    "warn": 4
+  },
+  {
+   "id": "d7c19b3adb5a",
+   "url": "https://record.monakadesign.com/",
+   "domain": "record.monakadesign.com",
+   "title": "monaka design. — Web & Brand Design Studio",
+   "ogImage": "https://framerusercontent.com/assets/jZkagUS9xZZGc6Bvn2NZKMWTvYE.png",
+   "sources": [
+    "webdesigngarden",
+    "s5-style"
+   ],
+   "manual": false,
+   "date": "2026-12-09",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 63,
+   "breakdown": {
+    "axe": 45,
+    "contrast": 50,
+    "keyboard": 85,
+    "structure": 88,
+    "motion": null
+   },
+   "axeSevere": 2,
+   "bad": 3,
+   "warn": 5
   },
   {
    "id": "369b017a635e",
@@ -1209,12 +1347,38 @@
    "breakdown": {
     "axe": 62,
     "contrast": 63,
-    "keyboard": 37,
-    "structure": 85
+    "keyboard": 41,
+    "structure": 82,
+    "motion": null
    },
    "axeSevere": 1,
    "bad": 3,
    "warn": 6
+  },
+  {
+   "id": "89a82d703df3",
+   "url": "https://butai.link/",
+   "domain": "butai.link",
+   "title": "株式会社BUTAI",
+   "ogImage": "https://butai.link/dev/wp-content/uploads/2026/11/ogp-butai.png",
+   "sources": [
+    "s5-style"
+   ],
+   "manual": false,
+   "date": "2026-12-09",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 61,
+   "breakdown": {
+    "axe": 89,
+    "contrast": 50,
+    "keyboard": 23,
+    "structure": 82,
+    "motion": null
+   },
+   "axeSevere": 0,
+   "bad": 3,
+   "warn": 5
   },
   {
    "id": "030b9ef7e1d5",
@@ -1234,109 +1398,13 @@
    "breakdown": {
     "axe": 77,
     "contrast": 50,
-    "keyboard": 29,
-    "structure": 85
+    "keyboard": 33,
+    "structure": 82,
+    "motion": null
    },
    "axeSevere": 1,
    "bad": 2,
    "warn": 7
-  },
-  {
-   "id": "08c4a4102fd3",
-   "url": "https://giftee-biz-10th.com/",
-   "domain": "giftee-biz-10th.com",
-   "title": "「関係性」の引力と効力を考え続ける｜giftee for Business 10周年",
-   "ogImage": "https://storage.googleapis.com/production-os-assets/assets/c7a35617-4d3f-4677-9db2-f6ea32d0f1f3",
-   "sources": [
-    "muuuuu"
-   ],
-   "manual": false,
-   "date": "2026-12-09",
-   "discoveredAt": "2026-12-09",
-   "ok": true,
-   "score": 59,
-   "breakdown": {
-    "axe": 37,
-    "contrast": 83,
-    "keyboard": 55,
-    "structure": 68
-   },
-   "axeSevere": 2,
-   "bad": 6,
-   "warn": 6
-  },
-  {
-   "id": "68c7c567b1c7",
-   "url": "https://brulo.jp/",
-   "domain": "brulo.jp",
-   "title": "BRULO(ブルーロ) - 0.5%の本格派 - 上質なノンアル体験をどんなシーンでも",
-   "ogImage": "https://framerusercontent.com/images/nnEMGPYBvVYSOmiymlqKfhLFOnM.png",
-   "sources": [
-    "io3000"
-   ],
-   "manual": false,
-   "date": "2026-12-09",
-   "discoveredAt": "2026-12-09",
-   "ok": true,
-   "score": 59,
-   "breakdown": {
-    "axe": 0,
-    "contrast": 87,
-    "keyboard": 78,
-    "structure": 90
-   },
-   "axeSevere": 5,
-   "bad": 5,
-   "warn": 6
-  },
-  {
-   "id": "d7c19b3adb5a",
-   "url": "https://record.monakadesign.com/",
-   "domain": "record.monakadesign.com",
-   "title": "monaka design. — Web & Brand Design Studio",
-   "ogImage": "https://framerusercontent.com/assets/jZkagUS9xZZGc6Bvn2NZKMWTvYE.png",
-   "sources": [
-    "webdesigngarden",
-    "s5-style"
-   ],
-   "manual": false,
-   "date": "2026-12-09",
-   "discoveredAt": "2026-12-09",
-   "ok": true,
-   "score": 59,
-   "breakdown": {
-    "axe": 45,
-    "contrast": 50,
-    "keyboard": 73,
-    "structure": 75
-   },
-   "axeSevere": 2,
-   "bad": 3,
-   "warn": 6
-  },
-  {
-   "id": "89a82d703df3",
-   "url": "https://butai.link/",
-   "domain": "butai.link",
-   "title": "株式会社BUTAI",
-   "ogImage": "https://butai.link/dev/wp-content/uploads/2026/11/ogp-butai.png",
-   "sources": [
-    "s5-style"
-   ],
-   "manual": false,
-   "date": "2026-12-09",
-   "discoveredAt": "2026-12-09",
-   "ok": true,
-   "score": 58,
-   "breakdown": {
-    "axe": 89,
-    "contrast": 50,
-    "keyboard": 20,
-    "structure": 70
-   },
-   "axeSevere": 0,
-   "bad": 3,
-   "warn": 6
   },
   {
    "id": "4c1fdfbff245",
@@ -1351,12 +1419,13 @@
    "date": "2026-12-09",
    "discoveredAt": "2026-12-09",
    "ok": true,
-   "score": 53,
+   "score": 57,
    "breakdown": {
     "axe": 0,
     "contrast": 100,
-    "keyboard": 52,
-    "structure": 75
+    "keyboard": 63,
+    "structure": 71,
+    "motion": null
    },
    "axeSevere": 4,
    "bad": 7,
@@ -1375,40 +1444,17 @@
    "date": "2026-12-09",
    "discoveredAt": "2026-12-09",
    "ok": true,
-   "score": 50,
+   "score": 55,
    "breakdown": {
     "axe": 24,
     "contrast": 50,
-    "keyboard": 54,
-    "structure": 85
+    "keyboard": 65,
+    "structure": 100,
+    "motion": null
    },
    "axeSevere": 3,
    "bad": 5,
-   "warn": 7
-  },
-  {
-   "id": "97475ef46568",
-   "url": "https://burbia.studio/",
-   "domain": "burbia.studio",
-   "title": "Burbia",
-   "ogImage": "",
-   "sources": [
-    "minimal-gallery"
-   ],
-   "manual": false,
-   "date": "2026-12-09",
-   "discoveredAt": "2026-12-09",
-   "ok": true,
-   "score": 48,
-   "breakdown": {
-    "axe": 52,
-    "contrast": 33,
-    "keyboard": 36,
-    "structure": 75
-   },
-   "axeSevere": 1,
-   "bad": 3,
-   "warn": 8
+   "warn": 6
   },
   {
    "id": "65c60e1280d9",
@@ -1424,16 +1470,42 @@
    "date": "2026-12-09",
    "discoveredAt": "2026-12-09",
    "ok": true,
-   "score": 46,
+   "score": 52,
    "breakdown": {
     "axe": 0,
     "contrast": 80,
-    "keyboard": 53,
-    "structure": 65
+    "keyboard": 66,
+    "structure": 76,
+    "motion": null
    },
    "axeSevere": 5,
    "bad": 9,
-   "warn": 5
+   "warn": 4
+  },
+  {
+   "id": "97475ef46568",
+   "url": "https://burbia.studio/",
+   "domain": "burbia.studio",
+   "title": "Burbia",
+   "ogImage": "",
+   "sources": [
+    "minimal-gallery"
+   ],
+   "manual": false,
+   "date": "2026-12-09",
+   "discoveredAt": "2026-12-09",
+   "ok": true,
+   "score": 47,
+   "breakdown": {
+    "axe": 52,
+    "contrast": 33,
+    "keyboard": 40,
+    "structure": 71,
+    "motion": null
+   },
+   "axeSevere": 1,
+   "bad": 3,
+   "warn": 8
   },
   {
    "id": "d9a1555c6bbd",
@@ -1448,16 +1520,17 @@
    "date": "2026-12-09",
    "discoveredAt": "2026-12-09",
    "ok": true,
-   "score": 34,
+   "score": 37,
    "breakdown": {
     "axe": 0,
     "contrast": 50,
-    "keyboard": 24,
-    "structure": 75
+    "keyboard": 27,
+    "structure": 88,
+    "motion": null
    },
    "axeSevere": 5,
    "bad": 9,
-   "warn": 6
+   "warn": 5
   },
   {
    "id": "18673581f9df",
@@ -1475,16 +1548,17 @@
    "date": "2026-12-09",
    "discoveredAt": "2026-12-09",
    "ok": true,
-   "score": 30,
+   "score": 33,
    "breakdown": {
     "axe": 0,
     "contrast": 45,
-    "keyboard": 18,
-    "structure": 70
+    "keyboard": 21,
+    "structure": 82,
+    "motion": null
    },
    "axeSevere": 4,
    "bad": 8,
-   "warn": 6
+   "warn": 5
   },
   {
    "id": "3e001e426a84",

@@ -137,12 +137,13 @@
   "overflow": 0
  },
  "durationSec": 17,
- "score": 81,
+ "score": 84,
  "breakdown": {
   "axe": 75,
   "contrast": 88,
-  "keyboard": 67,
-  "structure": 100
+  "keyboard": 78,
+  "structure": 100,
+  "motion": null
  },
  "findings": [
   {

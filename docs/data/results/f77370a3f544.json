@@ -247,12 +247,13 @@
   "overflow": 0
  },
  "durationSec": 50,
- "score": 72,
+ "score": 78,
  "breakdown": {
   "axe": 56,
   "contrast": 98,
-  "keyboard": 57,
-  "structure": 81
+  "keyboard": 68,
+  "structure": 95,
+  "motion": null
  },
  "findings": [
   {
@@ -309,11 +310,6 @@
    "level": "warn",
    "area": "構造",
    "text": "alt 属性がない画像 4個"
-  },
-  {
-   "level": "warn",
-   "area": "動き",
-   "text": "「動きを減らす」設定でも無限ループのアニメーションが 1 個動いている（停止ボタンなし）"
   },
   {
    "level": "good",

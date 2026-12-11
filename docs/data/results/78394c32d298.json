@@ -306,12 +306,13 @@
   "overflow": 0
  },
  "durationSec": 179,
- "score": 62,
+ "score": 63,
  "breakdown": {
   "axe": 50,
   "contrast": 32,
-  "keyboard": 76,
-  "structure": 100
+  "keyboard": 90,
+  "structure": 100,
+  "motion": null
  },
  "findings": [
   {
@@ -358,11 +359,6 @@
    "level": "good",
    "area": "キーボード",
    "text": "Tabで止まる 21 か所すべてでフォーカスが見える"
-  },
-  {
-   "level": "good",
-   "area": "動き",
-   "text": "アニメーションを止めるボタンがある"
   }
  ],
  "axeMerged": [

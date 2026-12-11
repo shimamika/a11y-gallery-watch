@@ -389,12 +389,13 @@
   "overflow": 0
  },
  "durationSec": 31,
- "score": 59,
+ "score": 63,
  "breakdown": {
   "axe": 0,
   "contrast": 87,
-  "keyboard": 78,
-  "structure": 90
+  "keyboard": 91,
+  "structure": 88,
+  "motion": null
  },
  "findings": [
   {

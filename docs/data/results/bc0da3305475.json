@@ -292,12 +292,13 @@
   "overflow": 0
  },
  "durationSec": 34,
- "score": 67,
+ "score": 72,
  "breakdown": {
   "axe": 45,
   "contrast": 77,
-  "keyboard": 67,
-  "structure": 85
+  "keyboard": 80,
+  "structure": 100,
+  "motion": null
  },
  "findings": [
   {
@@ -334,11 +335,6 @@
    "level": "warn",
    "area": "スマホメニュー",
    "text": "Escキーでメニューが閉じない"
-  },
-  {
-   "level": "warn",
-   "area": "動き",
-   "text": "「動きを減らす」設定でも無限ループのアニメーションが 6 個動いている（停止ボタンなし）"
   },
   {
    "level": "good",

@@ -202,12 +202,13 @@
   "overflow": 0
  },
  "durationSec": 78,
- "score": 68,
+ "score": 74,
  "breakdown": {
   "axe": 49,
   "contrast": 91,
-  "keyboard": 53,
-  "structure": 85
+  "keyboard": 66,
+  "structure": 100,
+  "motion": null
  },
  "findings": [
   {
@@ -244,11 +245,6 @@
    "level": "warn",
    "area": "キーボード",
    "text": "スキップリンクがない"
-  },
-  {
-   "level": "warn",
-   "area": "動き",
-   "text": "「動きを減らす」設定でも無限ループのアニメーションが 2 個動いている（停止ボタンなし）"
   },
   {
    "level": "good",

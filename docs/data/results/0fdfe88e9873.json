@@ -106,12 +106,13 @@
   "overflow": 0
  },
  "durationSec": 29,
- "score": 87,
+ "score": 93,
  "breakdown": {
   "axe": 85,
   "contrast": 99,
-  "keyboard": 78,
-  "structure": 85
+  "keyboard": 91,
+  "structure": 100,
+  "motion": null
  },
  "findings": [
   {
@@ -128,11 +129,6 @@
    "level": "warn",
    "area": "キーボード",
    "text": "スキップリンクがない"
-  },
-  {
-   "level": "warn",
-   "area": "動き",
-   "text": "「動きを減らす」設定でも無限ループのアニメーションが 1 個動いている（停止ボタンなし）"
   },
   {
    "level": "good",

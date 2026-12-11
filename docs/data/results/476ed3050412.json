@@ -116,12 +116,13 @@
   "overflow": 0
  },
  "durationSec": 31,
- "score": 76,
+ "score": 78,
  "breakdown": {
   "axe": 81,
   "contrast": 50,
-  "keyboard": 78,
-  "structure": 100
+  "keyboard": 91,
+  "structure": 100,
+  "motion": null
  },
  "findings": [
   {

@@ -225,12 +225,13 @@
   "overflow": 0
  },
  "durationSec": 40,
- "score": 59,
+ "score": 63,
  "breakdown": {
   "axe": 45,
   "contrast": 50,
-  "keyboard": 73,
-  "structure": 75
+  "keyboard": 85,
+  "structure": 88,
+  "motion": null
  },
  "findings": [
   {
@@ -272,11 +273,6 @@
    "level": "warn",
    "area": "構造",
    "text": "main ランドマークがない"
-  },
-  {
-   "level": "warn",
-   "area": "動き",
-   "text": "「動きを減らす」設定でも無限ループのアニメーションが 1 個動いている（停止ボタンなし）"
   }
  ],
  "axeMerged": [

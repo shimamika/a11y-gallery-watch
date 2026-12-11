@@ -316,12 +316,13 @@
   "overflow": 0
  },
  "durationSec": 42,
- "score": 63,
+ "score": 67,
  "breakdown": {
   "axe": 6,
   "contrast": 96,
-  "keyboard": 78,
-  "structure": 90
+  "keyboard": 92,
+  "structure": 88,
+  "motion": null
  },
  "findings": [
   {
@@ -373,11 +374,6 @@
    "level": "good",
    "area": "スマホメニュー",
    "text": "メニューボタン「Show menu」は開閉・フォーカス管理・Escまで正しく動く"
-  },
-  {
-   "level": "good",
-   "area": "動き",
-   "text": "アニメーションを止めるボタンがある"
   }
  ],
  "axeMerged": [

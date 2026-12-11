@@ -145,12 +145,13 @@
   "overflow": 0
  },
  "durationSec": 136,
- "score": 58,
+ "score": 61,
  "breakdown": {
   "axe": 89,
   "contrast": 50,
-  "keyboard": 20,
-  "structure": 70
+  "keyboard": 23,
+  "structure": 82,
+  "motion": null
  },
  "findings": [
   {
@@ -192,11 +193,6 @@
    "level": "warn",
    "area": "構造",
    "text": "h1 がない"
-  },
-  {
-   "level": "warn",
-   "area": "動き",
-   "text": "「動きを減らす」設定でも無限ループのアニメーションが 145 個動いている（停止ボタンなし）"
   }
  ],
  "axeMerged": [

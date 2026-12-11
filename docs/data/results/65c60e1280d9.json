@@ -436,12 +436,13 @@
   "overflow": 0
  },
  "durationSec": 36,
- "score": 46,
+ "score": 52,
  "breakdown": {
   "axe": 0,
   "contrast": 80,
-  "keyboard": 53,
-  "structure": 65
+  "keyboard": 66,
+  "structure": 76,
+  "motion": null
  },
  "findings": [
   {
@@ -508,11 +509,6 @@
    "level": "warn",
    "area": "構造",
    "text": "alt 属性がない画像 90個"
-  },
-  {
-   "level": "warn",
-   "area": "動き",
-   "text": "「動きを減らす」設定でも無限ループのアニメーションが 27 個動いている（停止ボタンなし）"
   },
   {
    "level": "good",

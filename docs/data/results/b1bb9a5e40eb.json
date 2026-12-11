@@ -250,12 +250,13 @@
   "overflow": 0
  },
  "durationSec": 49,
- "score": 69,
+ "score": 75,
  "breakdown": {
   "axe": 53,
   "contrast": 79,
-  "keyboard": 75,
-  "structure": 75
+  "keyboard": 88,
+  "structure": 88,
+  "motion": null
  },
  "findings": [
   {
@@ -292,11 +293,6 @@
    "level": "warn",
    "area": "構造",
    "text": "main ランドマークがない"
-  },
-  {
-   "level": "warn",
-   "area": "動き",
-   "text": "「動きを減らす」設定でも無限ループのアニメーションが 7 個動いている（停止ボタンなし）"
   },
   {
    "level": "good",

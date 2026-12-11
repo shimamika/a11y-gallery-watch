@@ -1,0 +1,17 @@
+{
+ "id": "352b580740b4",
+ "url": "https://www.oki.com/global/ja/",
+ "domain": "oki.com",
+ "sources": [
+  "manual"
+ ],
+ "manual": true,
+ "discoveredAt": "2026-12-11",
+ "date": "2026-12-11",
+ "auditedAt": "2026-12-11T07:12:58.936Z",
+ "ok": false,
+ "status": 403,
+ "finalUrl": "https://www.oki.com/global/ja/",
+ "error": "HTTP 403",
+ "durationSec": 2
+}

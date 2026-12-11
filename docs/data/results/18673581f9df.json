@@ -426,12 +426,13 @@
   "overflow": 0
  },
  "durationSec": 30,
- "score": 30,
+ "score": 33,
  "breakdown": {
   "axe": 0,
   "contrast": 45,
-  "keyboard": 18,
-  "structure": 70
+  "keyboard": 21,
+  "structure": 82,
+  "motion": null
  },
  "findings": [
   {
@@ -498,11 +499,6 @@
    "level": "warn",
    "area": "構造",
    "text": "h1 がない"
-  },
-  {
-   "level": "warn",
-   "area": "動き",
-   "text": "「動きを減らす」設定でも無限ループのアニメーションが 2 個動いている（停止ボタンなし）"
   }
  ],
  "axeMerged": [
