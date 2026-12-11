@@ -1,21 +1,27 @@
 {
- "generatedAt": "2026-12-11T07:16:10.140Z",
+ "generatedAt": "2026-12-11T09:52:15.341Z",
  "today": "2026-12-11",
  "nextThursday": "2026-12-17",
  "weekRange": {
   "from": "2026-12-11",
   "to": "2026-12-17"
  },
- "thisWeek": [],
+ "thisWeek": [
+  "770f048a0000",
+  "4033a5b51ba5",
+  "ee3040e80c38",
+  "98e3cd88c8cd",
+  "b57c95e3450c"
+ ],
  "queueLength": 0,
  "lastCollect": {
-  "date": "2026-12-10",
-  "at": "2026-12-10T08:17:26.817Z",
+  "date": "2026-12-11",
+  "at": "2026-12-11T09:43:21.866Z",
   "sources": [
    {
     "id": "good-web-design",
     "found": 24,
-    "added": 0
+    "added": 1
    },
    {
     "id": "minimal-gallery",
@@ -40,7 +46,7 @@
    {
     "id": "sankoudesign",
     "found": 81,
-    "added": 0
+    "added": 6
    },
    {
     "id": "brilliantdesign",
@@ -50,23 +56,23 @@
    {
     "id": "s5-style",
     "found": 120,
-    "added": 3
+    "added": 1
    },
    {
     "id": "muuuuu",
     "found": 96,
-    "added": 0
+    "added": 1
    },
    {
     "id": "901-design",
     "found": 12,
-    "added": 0
+    "added": 1
    },
    {
     "id": "prtimes",
-    "found": 15,
-    "added": 6,
-    "note": "タイトル条件に合うリリース 15件 "
+    "found": 9,
+    "added": 4,
+    "note": "タイトル条件に合うリリース 9件 "
    }
   ]
  },
@@ -118,6 +124,56 @@
  ],
  "sites": [
   {
+   "id": "770f048a0000",
+   "url": "https://www.cic.co.jp/",
+   "domain": "cic.co.jp",
+   "title": "指定信用情報機関のCIC",
+   "ogImage": "https://www.cic.co.jp/uploads/og_img.jpg",
+   "sources": [
+    "sankoudesign"
+   ],
+   "manual": false,
+   "date": "2026-12-11",
+   "discoveredAt": "2026-12-11",
+   "ok": true,
+   "score": 95,
+   "breakdown": {
+    "axe": 85,
+    "contrast": 100,
+    "keyboard": 92,
+    "structure": 100,
+    "motion": 100
+   },
+   "axeSevere": 1,
+   "bad": 1,
+   "warn": 1
+  },
+  {
+   "id": "4033a5b51ba5",
+   "url": "https://www.washinmura.jp/",
+   "domain": "washinmura.jp",
+   "title": "和心村｜千葉・富津、猫と過ごす里山の宿・古民家グランピング",
+   "ogImage": "https://www.washinmura.jp/inner-photos/village-aerial.jpg",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-11",
+   "discoveredAt": "2026-12-11",
+   "ok": true,
+   "score": 93,
+   "breakdown": {
+    "axe": 84,
+    "contrast": 97,
+    "keyboard": 91,
+    "structure": 100,
+    "motion": 100
+   },
+   "axeSevere": 1,
+   "bad": 1,
+   "warn": 2
+  },
+  {
    "id": "0191b8d80d81",
    "url": "https://www.ntt-west.co.jp/challenged/",
    "domain": "ntt-west.co.jp",
@@ -144,6 +200,396 @@
    "warn": 3
   },
   {
+   "id": "ee3040e80c38",
+   "url": "https://ddf.zebrasand.co.jp/",
+   "domain": "ddf.zebrasand.co.jp",
+   "title": "Dazzle Debt Fund（ダズルデットファンド）",
+   "ogImage": "https://ddf.zebrasand.co.jp/favicon/ogp.png",
+   "sources": [
+    "muuuuu"
+   ],
+   "manual": false,
+   "date": "2026-12-11",
+   "discoveredAt": "2026-12-11",
+   "ok": true,
+   "score": 91,
+   "breakdown": {
+    "axe": 83,
+    "contrast": 91,
+    "keyboard": 87,
+    "structure": 100,
+    "motion": 100
+   },
+   "axeSevere": 1,
+   "bad": 2,
+   "warn": 2
+  },
+  {
+   "id": "98e3cd88c8cd",
+   "url": "https://www.plathome.co.jp/",
+   "domain": "plathome.co.jp",
+   "title": "ぷらっとホーム株式会社",
+   "ogImage": "https://www.plathome.co.jp/wp-content/uploads/plathome_logo.jpg",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-11",
+   "discoveredAt": "2026-12-11",
+   "ok": true,
+   "score": 84,
+   "breakdown": {
+    "axe": 65,
+    "contrast": 87,
+    "keyboard": 81,
+    "structure": 100,
+    "motion": 100
+   },
+   "axeSevere": 2,
+   "bad": 2,
+   "warn": 3
+  },
+  {
+   "id": "b57c95e3450c",
+   "url": "https://kodomono-mori.ed.jp/",
+   "domain": "kodomono-mori.ed.jp",
+   "title": "学校法人子どもの森｜このまちと育てる、一生モノのつながり",
+   "ogImage": "https://kodomono-mori.ed.jp/wp-content/themes/kodomonomori/img/OGP_company.jpg",
+   "sources": [
+    "sankoudesign"
+   ],
+   "manual": false,
+   "date": "2026-12-11",
+   "discoveredAt": "2026-12-11",
+   "ok": true,
+   "score": 80,
+   "breakdown": {
+    "axe": 72,
+    "contrast": 100,
+    "keyboard": 69,
+    "structure": 82,
+    "motion": 75
+   },
+   "axeSevere": 1,
+   "bad": 2,
+   "warn": 7
+  },
+  {
+   "id": "d8cc88b5474e",
+   "url": "https://www.unfiltrdstudio.com/",
+   "domain": "unfiltrdstudio.com",
+   "title": "Unfiltrd Studio | Film, Photo, Branding and Websites",
+   "ogImage": "https://framerusercontent.com/assets/A0tU0GVfYo166WFQnt73HQ.png",
+   "sources": [
+    "minimal-gallery"
+   ],
+   "manual": false,
+   "date": "2026-12-11",
+   "discoveredAt": "2026-12-11",
+   "ok": true,
+   "score": 78,
+   "breakdown": {
+    "axe": 82,
+    "contrast": 86,
+    "keyboard": 91,
+    "structure": 71,
+    "motion": 45
+   },
+   "axeSevere": 1,
+   "bad": 2,
+   "warn": 5
+  },
+  {
+   "id": "c02f4427d7fe",
+   "url": "https://www.blond.cc/",
+   "domain": "blond.cc",
+   "title": "BLOND — Industrial Design and Product Design",
+   "ogImage": "https://cdn.sanity.io/images/ozzlcma6/production/70b77d6e9fc4aaf8b0e38afab2f13e90d0641db1-1200x630.jpg?auto=format&q=100&w=1200&format=png",
+   "sources": [
+    "minimal-gallery"
+   ],
+   "manual": false,
+   "date": "2026-12-11",
+   "discoveredAt": "2026-12-11",
+   "ok": true,
+   "score": 77,
+   "breakdown": {
+    "axe": 66,
+    "contrast": 88,
+    "keyboard": 91,
+    "structure": 100,
+    "motion": 35
+   },
+   "axeSevere": 1,
+   "bad": 2,
+   "warn": 6
+  },
+  {
+   "id": "41015a47bc23",
+   "url": "https://www.hagoromofoods.co.jp/",
+   "domain": "hagoromofoods.co.jp",
+   "title": "はごろもフーズ株式会社　人と自然を、おいしくつなぐ",
+   "ogImage": "https://www.hagoromofoods.co.jp/og.png",
+   "sources": [
+    "io3000"
+   ],
+   "manual": false,
+   "date": "2026-12-11",
+   "discoveredAt": "2026-12-11",
+   "ok": true,
+   "score": 72,
+   "breakdown": {
+    "axe": 43,
+    "contrast": 96,
+    "keyboard": 83,
+    "structure": 92,
+    "motion": 45
+   },
+   "axeSevere": 2,
+   "bad": 3,
+   "warn": 8
+  },
+  {
+   "id": "a5d73aeb4b36",
+   "url": "https://heralbonyfoundation.org/",
+   "domain": "heralbonyfoundation.org",
+   "title": "ヘラルボニー財団｜ほんとうの、さいわい。",
+   "ogImage": "https://heralbonyfoundation.org/ogp.jpg",
+   "sources": [
+    "sankoudesign"
+   ],
+   "manual": false,
+   "date": "2026-12-11",
+   "discoveredAt": "2026-12-11",
+   "ok": true,
+   "score": 72,
+   "breakdown": {
+    "axe": 100,
+    "contrast": 50,
+    "keyboard": 42,
+    "structure": 100,
+    "motion": 75
+   },
+   "axeSevere": 0,
+   "bad": 2,
+   "warn": 4
+  },
+  {
+   "id": "9e2834872273",
+   "url": "https://bstage.in/?hl=ja",
+   "domain": "bstage.in",
+   "title": "ファンダムビジネストータルソリューション、b.stage",
+   "ogImage": "https://bmf-web-cdn.static.astage.in/images/en/01_og_home.png",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-11",
+   "discoveredAt": "2026-12-11",
+   "ok": true,
+   "score": 71,
+   "breakdown": {
+    "axe": 60,
+    "contrast": 100,
+    "keyboard": 66,
+    "structure": 71,
+    "motion": 45
+   },
+   "axeSevere": 1,
+   "bad": 4,
+   "warn": 9
+  },
+  {
+   "id": "0d5f89f33240",
+   "url": "https://www.jintec.com/",
+   "domain": "jintec.com",
+   "title": "顧客データベースマネジメント・顧客接点支援｜株式会社ジンテック",
+   "ogImage": "https://www.jintec.com/wp/wp-content/uploads/2026/10/ogp.png",
+   "sources": [
+    "901-design"
+   ],
+   "manual": false,
+   "date": "2026-12-11",
+   "discoveredAt": "2026-12-11",
+   "ok": true,
+   "score": 69,
+   "breakdown": {
+    "axe": 40,
+    "contrast": 68,
+    "keyboard": 78,
+    "structure": 100,
+    "motion": 75
+   },
+   "axeSevere": 3,
+   "bad": 6,
+   "warn": 4
+  },
+  {
+   "id": "5b6fa7474cc8",
+   "url": "https://www.tateyama.jp/",
+   "domain": "tateyama.jp",
+   "title": "社会を、ゆっくり、大きく変えていく｜立山科学グループ",
+   "ogImage": "https://www.tateyama.jp/wp/wp-content/themes/tateyama/images/ogp/ogp.png",
+   "sources": [
+    "sankoudesign"
+   ],
+   "manual": false,
+   "date": "2026-12-11",
+   "discoveredAt": "2026-12-11",
+   "ok": true,
+   "score": 69,
+   "breakdown": {
+    "axe": 33,
+    "contrast": 72,
+    "keyboard": 83,
+    "structure": 100,
+    "motion": 75
+   },
+   "axeSevere": 2,
+   "bad": 4,
+   "warn": 6
+  },
+  {
+   "id": "cc630e461128",
+   "url": "https://koma-house.com/",
+   "domain": "koma-house.com",
+   "title": "KOMA HOUSE｜一棟貸切宿の新ブランド｜千葉県木更津市",
+   "ogImage": "https://koma-house.com/OGP.png",
+   "sources": [
+    "sankoudesign"
+   ],
+   "manual": false,
+   "date": "2026-12-11",
+   "discoveredAt": "2026-12-11",
+   "ok": true,
+   "score": 67,
+   "breakdown": {
+    "axe": 0,
+    "contrast": 100,
+    "keyboard": 69,
+    "structure": 88,
+    "motion": 100
+   },
+   "axeSevere": 7,
+   "bad": 9,
+   "warn": 3
+  },
+  {
+   "id": "94cd266e1582",
+   "url": "https://kicets.com/",
+   "domain": "kicets.com",
+   "title": "Kicets｜デザイン事務所",
+   "ogImage": "https://kicets.com/assets/images/ogp.png?v=3",
+   "sources": [
+    "s5-style"
+   ],
+   "manual": false,
+   "date": "2026-12-11",
+   "discoveredAt": "2026-12-11",
+   "ok": true,
+   "score": 63,
+   "breakdown": {
+    "axe": 54,
+    "contrast": 20,
+    "keyboard": 84,
+    "structure": 100,
+    "motion": 82
+   },
+   "axeSevere": 2,
+   "bad": 3,
+   "warn": 6
+  },
+  {
+   "id": "775ad59d5ff7",
+   "url": "https://www.cross-docking.com/",
+   "domain": "cross-docking.com",
+   "title": "WMS（倉庫管理システム）ならシーネット｜クラウドWMS売上シェアNo.1",
+   "ogImage": "",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-11",
+   "discoveredAt": "2026-12-11",
+   "ok": true,
+   "score": 59,
+   "breakdown": {
+    "axe": 0,
+    "contrast": 89,
+    "keyboard": 91,
+    "structure": 76,
+    "motion": 45
+   },
+   "axeSevere": 5,
+   "bad": 6,
+   "warn": 8
+  },
+  {
+   "id": "e1d1957739c9",
+   "url": "https://www.gks-es.co.jp/",
+   "domain": "gks-es.co.jp",
+   "title": "グローバル環境サービス株式会社｜産業廃棄物・医療廃棄物（感染性廃棄物）処理（愛媛県西条市・松山市）",
+   "ogImage": "https://storage.googleapis.com/production-os-assets/assets/f53e1529-3ff0-45c7-8dc8-0123b48ef906",
+   "sources": [
+    "webdesigngarden"
+   ],
+   "manual": false,
+   "date": "2026-12-11",
+   "discoveredAt": "2026-12-11",
+   "ok": true,
+   "score": 56,
+   "breakdown": {
+    "axe": 17,
+    "contrast": 70,
+    "keyboard": 73,
+    "structure": 53,
+    "motion": 75
+   },
+   "axeSevere": 3,
+   "bad": 7,
+   "warn": 6
+  },
+  {
+   "id": "0c9270bd1476",
+   "url": "https://yanokuchi.ed.jp/",
+   "domain": "yanokuchi.ed.jp",
+   "title": "矢の口幼稚園・子どもの森矢の口保育園｜東京都稲城市",
+   "ogImage": "https://yanokuchi.ed.jp/wp-content/themes/yanokuchi/img/OGP.png",
+   "sources": [
+    "sankoudesign"
+   ],
+   "manual": false,
+   "date": "2026-12-11",
+   "discoveredAt": "2026-12-11",
+   "ok": false,
+   "error": "page.goto: Navigation to \"https://yanokuchi.ed.jp/\" is interrupted by another navigation to \"https://yanokuchi.ed.jp/\"\nCall log:\n  - navigating to \"https://yanokuchi.ed.jp/\", waiting until \"load\"\n",
+   "score": null,
+   "breakdown": null,
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 0
+  },
+  {
+   "id": "27c7a4361048",
+   "url": "https://desse.osaka/",
+   "domain": "desse.osaka",
+   "title": "大阪サウナDESSE ［都市型サウナ施設］",
+   "ogImage": "https://cdn.shopify.com/s/files/1/0643/6710/0072/files/ogp.png?v=1722442839",
+   "sources": [
+    "brilliantdesign"
+   ],
+   "manual": false,
+   "date": "2026-12-11",
+   "discoveredAt": "2026-12-11",
+   "ok": false,
+   "error": "page.addScriptTag: Executing inline script violates the following Content Security Policy directive 'script-src 'self' https://www.googletagmanager.com https://www.google-analytics.com https://cdn.shopify.com 'nonce-a15714297c8b57f5e7b91ea0d02ae480' 'nonce-8807fe2a5b7b4ac61c6ba54aed312728''. Either ",
+   "score": null,
+   "breakdown": null,
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 0
+  },
+  {
    "id": "352b580740b4",
    "url": "https://www.oki.com/global/ja/",
    "domain": "oki.com",
@@ -153,6 +599,26 @@
     "manual"
    ],
    "manual": true,
+   "date": "2026-12-11",
+   "discoveredAt": "2026-12-11",
+   "ok": false,
+   "error": "HTTP 403",
+   "score": null,
+   "breakdown": null,
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 0
+  },
+  {
+   "id": "d1f2c31136c0",
+   "url": "https://tympanus.net/codrops/discover/",
+   "domain": "tympanus.net",
+   "title": "",
+   "ogImage": "",
+   "sources": [
+    "good-web-design"
+   ],
+   "manual": false,
    "date": "2026-12-11",
    "discoveredAt": "2026-12-11",
    "ok": false,

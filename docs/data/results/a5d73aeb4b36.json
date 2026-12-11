@@ -1,0 +1,175 @@
+{
+ "id": "a5d73aeb4b36",
+ "url": "https://heralbonyfoundation.org/",
+ "domain": "heralbonyfoundation.org",
+ "sources": [
+  "sankoudesign"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-11",
+ "date": "2026-12-11",
+ "auditedAt": "2026-12-11T09:47:08.980Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://heralbonyfoundation.org/",
+ "static": {
+  "title": "ヘラルボニー財団｜ほんとうの、さいわい。",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "ほんとうの、さいわい。 ほんとうの、さいわい。"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 48,
+  "imgNoAlt": 0,
+  "ogImage": "https://heralbonyfoundation.org/ogp.jpg",
+  "description": "ヘラルボニー財団は、「ほんとうの、さいわい。」とは何かを問い、障害のある人が直面する社会課題に向き合うために設立された財団です。研究活動・社会運動を起点に、多角的な事業を展開します。"
+ },
+ "axePC": [],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 8,
+  "trapped": false,
+  "indicatorRatio": 0.125,
+  "noIndicator": [
+   "button「松田 文登Fumito Matsuda」",
+   "button「岸田 奈美Nami Kishida」",
+   "button「板垣 崇志Takashi Itagaki」",
+   "button「松田 崇弥Takaya Matsuda」",
+   "button「永田 暁彦Akihiko Nagata」",
+   "button「曽我 美紀子Mikiko Soga」",
+   "button「増田 英次Eiji Masuda」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 0,
+  "items": []
+ },
+ "axeSP": [],
+ "menu": {
+  "found": true,
+  "name": "メニュー",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": false,
+  "escCloses": false,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 1,
+   "cells": 0,
+   "fps": 12
+  },
+  "views": {
+   "first": {
+    "changedIntervals": 2,
+    "intervals": 7,
+    "maxArea": 74.4
+   },
+   "second": {
+    "changedIntervals": 1,
+    "intervals": 2,
+    "maxArea": 22.5
+   }
+  },
+  "moving": {
+   "changedIntervals": 2,
+   "intervals": 7,
+   "maxArea": 74.4
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー"
+  ],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 48,
+ "score": 72,
+ "breakdown": {
+  "axe": 100,
+  "contrast": 50,
+  "keyboard": 42,
+  "structure": 100,
+  "motion": 75
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 88%（例：button「松田 文登Fumito Matsuda」、button「岸田 奈美Nami Kishida」、button「板垣 崇志Takashi Itagaki」）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビューで5秒を過ぎても動き続ける領域（画面の約74.4%）があり、止めるボタンが見つからない（「動きを減らす」設定では止まる）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "テキストを測定できませんでした（ローディング画面や重なった要素で文字が隠れている可能性）。目視での確認を推奨"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューを開いたままTabを押すと、背後のページにフォーカスが移る"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escキーでメニューが閉じない"
+  },
+  {
+   "level": "good",
+   "area": "axe",
+   "text": "axe-core（WCAG 2.2 A/AA＋ベストプラクティス）の違反ゼロ"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": []
+}

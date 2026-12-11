@@ -1,0 +1,437 @@
+{
+ "id": "9e2834872273",
+ "url": "https://bstage.in/?hl=ja",
+ "domain": "bstage.in",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-11",
+ "date": "2026-12-11",
+ "auditedAt": "2026-12-11T09:51:15.400Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://bstage.in/?hl=ja",
+ "static": {
+  "title": "ファンダムビジネストータルソリューション、b.stage",
+  "lang": "ja",
+  "h1Count": 0,
+  "h1Text": [],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": true,
+  "imgTotal": 50,
+  "imgNoAlt": 0,
+  "ogImage": "https://bmf-web-cdn.static.astage.in/images/en/01_og_home.png",
+  "description": "b.stageは、オーナーとグローバルファンダムの成長をサポートする「ファンダムビジネストータルソリューション」です。単独プラットフォームの構築からオーダーメイドのビジネスソリューションまで - グローバルファンダム、成長のためのすべて、b.stageとともにしましょう。"
+ },
+ "axePC": [
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 6,
+   "samples": [
+    {
+     "target": "a[href=\"/?hl=ja\"]",
+     "html": "<a href=\"/?hl=ja\">"
+    },
+    {
+     "target": "a[href$=\"bstage_\"]",
+     "html": "<a href=\"https://twitter.com/bstage_\" target=\"_blank\">"
+    },
+    {
+     "target": ".theme--type3 > a[target=\"_blank\"]:nth-child(2)",
+     "html": "<a href=\"https://www.instagram.com/bstage.in\" target=\"_blank\">"
+    }
+   ]
+  },
+  {
+   "id": "meta-viewport",
+   "impact": "moderate",
+   "help": "Zooming and scaling must not be disabled",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag144"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "meta[name=\"viewport\"]",
+     "html": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0\">"
+    }
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja\" class=\"ja\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".CookieConfirm_description__yjbsA",
+     "html": "<div class=\"CookieConfirm_description__yjbsA\"><h2 class=\"typo-6 ja\">ウェブサイト運営のために<br class=\"mo\">Cookieを使用しています。</h2><p class=\"text-1 ja\">Cookieの設定により、一部の項目を<br c"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 2,
+  "intervals": 3,
+  "maxArea": 86.3
+ },
+ "motion": {
+  "infiniteReduced": 2,
+  "infiniteNormal": 2,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 80,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [
+   "a「お問い合わせ」",
+   "a「Entertainment & TalentJamie MillerPop ar」",
+   "a「BrandKREAMThe Limited-Edition Trading Pl」",
+   "a「Entertainment & TalentTAEMINManaging an 」",
+   "a「Entertainment & TalentG-DRAGON\bG-DRAGONO」",
+   "a「Entertainment & TalentCompany SoosooRecr」",
+   "a「Entertainment & TalentNA INWOOOperating 」",
+   "a「Entertainment & TalentHWASAEngaging with」",
+   "a「Entertainment & TalentSolarRecruiting me」",
+   "a「Entertainment & TalentMoon ByulLaunching」"
+  ],
+  "hiddenFocusCount": 52,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 45,
+  "passAA": 45,
+  "passAAA": 42,
+  "min": 4.78,
+  "fails": []
+ },
+ "axeSP": [
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 6,
+   "samples": [
+    {
+     "target": "a[href=\"/?hl=ja\"]",
+     "html": "<a href=\"/?hl=ja\">"
+    },
+    {
+     "target": "a[href$=\"bstage_\"]",
+     "html": "<a href=\"https://twitter.com/bstage_\" target=\"_blank\">"
+    },
+    {
+     "target": ".theme--type3 > a[target=\"_blank\"]:nth-child(2)",
+     "html": "<a href=\"https://www.instagram.com/bstage.in\" target=\"_blank\">"
+    }
+   ]
+  },
+  {
+   "id": "meta-viewport",
+   "impact": "moderate",
+   "help": "Zooming and scaling must not be disabled",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag144"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "meta[name=\"viewport\"]",
+     "html": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".CookieConfirm_description__yjbsA",
+     "html": "<div class=\"CookieConfirm_description__yjbsA\"><h2 class=\"typo-6 ja\">ウェブサイト運営のために<br class=\"mo\">Cookieを使用しています。</h2><p class=\"text-1 ja\">Cookieの設定により、一部の項目を<br c"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "Menu",
+  "hasExpanded": false,
+  "expandedToggles": false,
+  "opened": true,
+  "focusStays": false,
+  "escCloses": false,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 2,
+   "cells": 0,
+   "fps": 26
+  },
+  "views": {
+   "first": {
+    "changedIntervals": 3,
+    "intervals": 7,
+    "maxArea": 86.3
+   },
+   "second": {
+    "changedIntervals": 2,
+    "intervals": 2,
+    "maxArea": 40
+   }
+  },
+  "moving": {
+   "changedIntervals": 3,
+   "intervals": 7,
+   "maxArea": 86.3
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 5,
+  "infinite": 2,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 2,
+   "intervals": 3,
+   "maxArea": 86.3
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー",
+   "セカンドビュー"
+  ],
+  "reducedStillMoving": true,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 60,
+ "score": 71,
+ "breakdown": {
+  "axe": 60,
+  "contrast": 100,
+  "keyboard": 66,
+  "structure": 71,
+  "motion": 45
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Links must have discernible text（link-name・6か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 52か所（例：a「お問い合わせ」、a「Entertainment & TalentJamie MillerPop ar」）"
+  },
+  {
+   "level": "bad",
+   "area": "構造",
+   "text": "viewport の指定で拡大が禁止されている"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビュー・セカンドビューで5秒を過ぎても動き続ける領域（画面の約86.3%）があり、止めるボタンが見つからない"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Zooming and scaling must not be disabled（meta-viewport・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Page should contain a level-one heading（page-has-heading-one・1か所・PC）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューボタンに aria-expanded がない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューを開いたままTabを押すと、背後のページにフォーカスが移る"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escキーでメニューが閉じない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "h1 がない"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも動き続ける"
+  },
+  {
+   "level": "good",
+   "area": "コントラスト",
+   "text": "実画面で測った 45 個のテキストがすべてAA合格（AAA合格 42個）"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 80 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "count": 6,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "a[href=\"/?hl=ja\"]",
+     "html": "<a href=\"/?hl=ja\">"
+    },
+    {
+     "target": "a[href$=\"bstage_\"]",
+     "html": "<a href=\"https://twitter.com/bstage_\" target=\"_blank\">"
+    },
+    {
+     "target": ".theme--type3 > a[target=\"_blank\"]:nth-child(2)",
+     "html": "<a href=\"https://www.instagram.com/bstage.in\" target=\"_blank\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "meta-viewport",
+   "impact": "moderate",
+   "help": "Zooming and scaling must not be disabled",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "meta[name=\"viewport\"]",
+     "html": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0\">"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag144"
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja\" class=\"ja\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".CookieConfirm_description__yjbsA",
+     "html": "<div class=\"CookieConfirm_description__yjbsA\"><h2 class=\"typo-6 ja\">ウェブサイト運営のために<br class=\"mo\">Cookieを使用しています。</h2><p class=\"text-1 ja\">Cookieの設定により、一部の項目を<br c"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

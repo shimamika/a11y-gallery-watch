@@ -1,0 +1,624 @@
+{
+ "id": "e1d1957739c9",
+ "url": "https://www.gks-es.co.jp/",
+ "domain": "gks-es.co.jp",
+ "sources": [
+  "webdesigngarden"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-11",
+ "date": "2026-12-11",
+ "auditedAt": "2026-12-11T09:45:15.980Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.gks-es.co.jp/",
+ "static": {
+  "title": "グローバル環境サービス株式会社｜産業廃棄物・医療廃棄物（感染性廃棄物）処理（愛媛県西条市・松山市）",
+  "lang": "",
+  "h1Count": 0,
+  "h1Text": [],
+  "hasMain": false,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 19,
+  "imgNoAlt": 0,
+  "ogImage": "https://storage.googleapis.com/production-os-assets/assets/f53e1529-3ff0-45c7-8dc8-0123b48ef906",
+  "description": "グローバル環境サービス愛媛県を拠点に産業廃棄物・医療廃棄物（感染性廃棄物）の収集・運搬から中間処理まで一貫対応。独自の「燃やさない」滅菌・乾燥技術と加水分解による再資源化で、地球環境の未来を守る、持続可能な社会に貢献します。"
+ },
+ "axePC": [
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "button",
+     "html": "<button data-s-4f8bdeaa-ba01-43b9-8acc-45f423dd98ca=\"\" type=\"button\" class=\"link sd appear\"><i data-s-7da77141-d697-47de-afab-7be1419a5d5f=\"\" class=\"icon materi"
+    }
+   ]
+  },
+  {
+   "id": "html-has-lang",
+   "impact": "serious",
+   "help": "<html> element must have a lang attribute",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag311"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"\">"
+    }
+   ]
+  },
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "help": "Document should have one main landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"\">"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "a[data-s-24352f23-2577-483d-b463-ad1ba8e0c7b0=\"\"]",
+     "html": "<a data-s-24352f23-2577-483d-b463-ad1ba8e0c7b0=\"\" href=\"/\" data-r-0_0_0_3fa5fc06-0e68-41c8-a34b-1e4cb13ad749_24352f23-2577-483d-b463-ad1ba8e0c7b0=\"\" class=\"imag"
+    }
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 17,
+   "samples": [
+    {
+     "target": "div[data-s-c3ace5fb-d39b-4ef2-be79-750127dad822=\"\"]",
+     "html": "<div data-s-c3ace5fb-d39b-4ef2-be79-750127dad822=\"\" class=\"sd appear\">"
+    },
+    {
+     "target": "div[data-s-8df5c632-76e9-4867-8519-88e1896fa504=\"\"]",
+     "html": "<div data-s-8df5c632-76e9-4867-8519-88e1896fa504=\"\" class=\"sd appear\">"
+    },
+    {
+     "target": "div[data-s-47fecbfc-8dbb-445d-8605-35f4b0aaeaab=\"\"]",
+     "html": "<div data-s-47fecbfc-8dbb-445d-8605-35f4b0aaeaab=\"\" class=\"sd appear\">"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 1,
+  "intervals": 3,
+  "maxArea": 30
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 25,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 70,
+  "passAA": 49,
+  "passAAA": 45,
+  "min": 1.11,
+  "fails": [
+   {
+    "text": "CONNECTING",
+    "ratio": 1.11,
+    "fs": 72,
+    "large": true,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "Copyright © グローバル環境サービス株式会社 All Rights R",
+    "ratio": 2.24,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(205,209,212)"
+   },
+   {
+    "text": "運ぶ",
+    "ratio": 2.56,
+    "fs": 20,
+    "large": true,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "処理する",
+    "ratio": 2.56,
+    "fs": 20,
+    "large": true,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "〒793-0075 愛媛県西条市氷見戊9番地３",
+    "ratio": 2.57,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "本社",
+    "ratio": 2.6,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "〒791-1104 愛媛県松山市北土居四丁目23番9号",
+    "ratio": 2.75,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "松山営業所",
+    "ratio": 2.78,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "産業廃棄物",
+    "ratio": 2.99,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(139,151,160)"
+   },
+   {
+    "text": "産業廃棄物",
+    "ratio": 2.99,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(139,151,160)"
+   },
+   {
+    "text": "2026.12.01",
+    "ratio": 2.99,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(139,151,160)"
+   },
+   {
+    "text": "2026.11.13",
+    "ratio": 2.99,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(139,151,160)"
+   },
+   {
+    "text": "2026.09.25",
+    "ratio": 2.99,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(139,151,160)"
+   },
+   {
+    "text": "会社情報",
+    "ratio": 3.04,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "事業内容",
+    "ratio": 3.04,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "html-has-lang",
+   "impact": "serious",
+   "help": "<html> element must have a lang attribute",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag311"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"\">"
+    }
+   ]
+  },
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "help": "Document should have one main landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"\">"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "a[data-s-24352f23-2577-483d-b463-ad1ba8e0c7b0=\"\"]",
+     "html": "<a data-s-24352f23-2577-483d-b463-ad1ba8e0c7b0=\"\" href=\"/\" data-r-0_0_0_3b39c056-3c1c-47a2-95e2-cb4b6bbfc442_24352f23-2577-483d-b463-ad1ba8e0c7b0=\"\" class=\"imag"
+    }
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 16,
+   "samples": [
+    {
+     "target": "div[data-s-8df5c632-76e9-4867-8519-88e1896fa504=\"\"]",
+     "html": "<div data-s-8df5c632-76e9-4867-8519-88e1896fa504=\"\" class=\"sd appear\">"
+    },
+    {
+     "target": "div[data-s-47fecbfc-8dbb-445d-8605-35f4b0aaeaab=\"\"]",
+     "html": "<div data-s-47fecbfc-8dbb-445d-8605-35f4b0aaeaab=\"\" class=\"sd appear\">"
+    },
+    {
+     "target": "p[data-s-2335e37e-e27c-4d1b-9489-60f26acf77da=\"\"]",
+     "html": "<p data-s-2335e37e-e27c-4d1b-9489-60f26acf77da=\"\" data-r-3_1_0_2335e37e-e27c-4d1b-9489-60f26acf77da=\"\" class=\"text sd appear\">CONNECTING<br>SMILES<br>TO THE FUT"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "menu",
+  "hasExpanded": false,
+  "expandedToggles": false,
+  "opened": false,
+  "focusStays": null,
+  "escCloses": null,
+  "focusReturns": null
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 1,
+   "cells": 0,
+   "fps": 13
+  },
+  "views": {
+   "first": {
+    "changedIntervals": 2,
+    "intervals": 7,
+    "maxArea": 38.8
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 2,
+   "intervals": 7,
+   "maxArea": 38.8
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 1,
+   "intervals": 3,
+   "maxArea": 30
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー"
+  ],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 49,
+ "score": 56,
+ "breakdown": {
+  "axe": 17,
+  "contrast": 70,
+  "keyboard": 73,
+  "structure": 53,
+  "motion": 75
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[致命的] Buttons must have discernible text（button-name・1か所・PC）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] <html> element must have a lang attribute（html-has-lang・1か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Links must have discernible text（link-name・1か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 21/70 個のテキストがAA未満（例：「CONNECTING」1.11:1、「Copyright © グロ」2.24:1、「運ぶ」2.56:1）"
+  },
+  {
+   "level": "bad",
+   "area": "スマホメニュー",
+   "text": "Enterキーでメニューが開かない"
+  },
+  {
+   "level": "bad",
+   "area": "構造",
+   "text": "html要素に lang 属性がない"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビューで5秒を過ぎても動き続ける領域（画面の約38.8%）があり、止めるボタンが見つからない（「動きを減らす」設定では止まる）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Document should have one main landmark（landmark-one-main・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Page should contain a level-one heading（page-has-heading-one・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・17か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "h1 がない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "main ランドマークがない"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 25 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": "button",
+     "html": "<button data-s-4f8bdeaa-ba01-43b9-8acc-45f423dd98ca=\"\" type=\"button\" class=\"link sd appear\"><i data-s-7da77141-d697-47de-afab-7be1419a5d5f=\"\" class=\"icon materi"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "html-has-lang",
+   "impact": "serious",
+   "help": "<html> element must have a lang attribute",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag311"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "a[data-s-24352f23-2577-483d-b463-ad1ba8e0c7b0=\"\"]",
+     "html": "<a data-s-24352f23-2577-483d-b463-ad1ba8e0c7b0=\"\" href=\"/\" data-r-0_0_0_3fa5fc06-0e68-41c8-a34b-1e4cb13ad749_24352f23-2577-483d-b463-ad1ba8e0c7b0=\"\" class=\"imag"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "help": "Document should have one main landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 17,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "div[data-s-c3ace5fb-d39b-4ef2-be79-750127dad822=\"\"]",
+     "html": "<div data-s-c3ace5fb-d39b-4ef2-be79-750127dad822=\"\" class=\"sd appear\">"
+    },
+    {
+     "target": "div[data-s-8df5c632-76e9-4867-8519-88e1896fa504=\"\"]",
+     "html": "<div data-s-8df5c632-76e9-4867-8519-88e1896fa504=\"\" class=\"sd appear\">"
+    },
+    {
+     "target": "div[data-s-47fecbfc-8dbb-445d-8605-35f4b0aaeaab=\"\"]",
+     "html": "<div data-s-47fecbfc-8dbb-445d-8605-35f4b0aaeaab=\"\" class=\"sd appear\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

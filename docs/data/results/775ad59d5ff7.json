@@ -1,0 +1,823 @@
+{
+ "id": "775ad59d5ff7",
+ "url": "https://www.cross-docking.com/",
+ "domain": "cross-docking.com",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-11",
+ "date": "2026-12-11",
+ "auditedAt": "2026-12-11T09:50:09.972Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.cross-docking.com/",
+ "static": {
+  "title": "WMS（倉庫管理システム）ならシーネット｜クラウドWMS売上シェアNo.1",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "WMS（倉庫管理システム）ならシーネット｜クラウドWMS売上シェアNo.1"
+  ],
+  "hasMain": false,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 307,
+  "imgNoAlt": 52,
+  "ogImage": "",
+  "description": "クラウド型WMS売上シェア13年連続No.1のシーネット。低価格での導入・運用が可能で、カスタマイズもできます。シーネットは、リアルタイムの在庫管理、手厚いサポート、他システムやマテハンとのシームレスな連携を提供し、KPI管理から物流現場の作業改善まで、物流の業務効率化をワンストップで実現する物流システムインテグレータ"
+ },
+ "axePC": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "wcag": [],
+   "count": 6,
+   "samples": [
+    {
+     "target": ".slider.owl-carousel.owl-loaded > .owl-nav > .owl-prev",
+     "html": "<button type=\"button\" role=\"presentation\" class=\"owl-prev\"></button>"
+    },
+    {
+     "target": ".slider.owl-carousel.owl-loaded > .owl-nav > .owl-next",
+     "html": "<button type=\"button\" role=\"presentation\" class=\"owl-next\"></button>"
+    },
+    {
+     "target": ".service_carousel > .owl-nav > .owl-prev",
+     "html": "<button type=\"button\" role=\"presentation\" class=\"owl-prev\"></button>"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 5,
+   "samples": [
+    {
+     "target": ".news_cat_all > article:nth-child(1) > time[datetime=\"2026-12-11T14:27:47+09:00\"]",
+     "html": "<time class=\"date entry-date published\" datetime=\"2026-12-11T14:27:47+09:00\">2026.12.11</time>"
+    },
+    {
+     "target": ".news_cat_all > article:nth-child(2) > time[datetime=\"2026-12-03T12:43:21+09:00\"]",
+     "html": "<time class=\"date entry-date published\" datetime=\"2026-12-03T12:43:21+09:00\">2026.12.02</time>"
+    },
+    {
+     "target": "article:nth-child(3) > time[datetime=\"2026-11-25T15:09:01+09:00\"]",
+     "html": "<time class=\"date entry-date published\" datetime=\"2026-11-25T15:09:01+09:00\">2026.11.19</time>"
+    }
+   ]
+  },
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ],
+   "count": 52,
+   "samples": [
+    {
+     "target": "#js-megamenu878 > .mega_menu_list > .image > img[width=\"540\"][height=\"540\"][loading=\"lazy\"]",
+     "html": "<img loading=\"lazy\" src=\"https://www.cross-docking.com/wp-content/uploads/2026/12/menuB.png\" width=\"540\" height=\"540\">"
+    },
+    {
+     "target": "#js-megamenu4004 > .mega_menu_list > .image > img[width=\"540\"][height=\"540\"][loading=\"lazy\"]",
+     "html": "<img loading=\"lazy\" src=\"https://www.cross-docking.com/wp-content/uploads/2026/12/menuA.png\" width=\"540\" height=\"540\">"
+    },
+    {
+     "target": ".cloned.owl-item:nth-child(1) > article > .animate_image.image_wrap > .image > img[loading=\"lazy\"][width=\"515\"][height=\"325\"]",
+     "html": "<img loading=\"lazy\" src=\"https://www.cross-docking.com/wp-content/uploads/2026/09/International-Logistics-Expo-2026_1-515x325.png\" width=\"515\" height=\"325\">"
+    }
+   ]
+  },
+  {
+   "id": "label",
+   "impact": "critical",
+   "help": "Form elements must have labels",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#header_search_input",
+     "html": "<input type=\"text\" value=\"\" id=\"header_search_input\" name=\"s\" autocomplete=\"off\">"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 36,
+   "samples": [
+    {
+     "target": ".slider.owl-carousel.owl-loaded > .owl-stage-outer > .owl-stage > .cloned.owl-item:nth-child(1) > article > .animate_image.image_wrap",
+     "html": "<a class=\"image_wrap animate_image\" href=\"https://www.cross-docking.com/ltt2026/\">\n      <div class=\"image\">\n       <img loading=\"lazy\" src=\"https://www.cross-d"
+    },
+    {
+     "target": ".slider.owl-carousel.owl-loaded > .owl-stage-outer > .owl-stage > .cloned.owl-item:nth-child(2) > article > .animate_image.image_wrap",
+     "html": "<a class=\"image_wrap animate_image\" href=\"https://www.cross-docking.com/the-proper-use-of-single-and-total-picking-methods/\">"
+    },
+    {
+     "target": ".slider.owl-carousel.owl-loaded > .owl-stage-outer > .owl-stage > .cloned.owl-item:nth-child(3) > article > .animate_image.image_wrap",
+     "html": "<a class=\"image_wrap animate_image\" href=\"https://www.cross-docking.com/warehouse-shipping-errors/\">"
+    }
+   ]
+  },
+  {
+   "id": "presentation-role-conflict",
+   "impact": "minor",
+   "help": "Elements marked as presentational should be consistently ignored",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/presentation-role-conflict?application=axeAPI",
+   "wcag": [],
+   "count": 6,
+   "samples": [
+    {
+     "target": ".slider.owl-carousel.owl-loaded > .owl-nav > .owl-prev",
+     "html": "<button type=\"button\" role=\"presentation\" class=\"owl-prev\"></button>"
+    },
+    {
+     "target": ".slider.owl-carousel.owl-loaded > .owl-nav > .owl-next",
+     "html": "<button type=\"button\" role=\"presentation\" class=\"owl-next\"></button>"
+    },
+    {
+     "target": ".service_carousel > .owl-nav > .owl-prev",
+     "html": "<button type=\"button\" role=\"presentation\" class=\"owl-prev\"></button>"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 21,
+   "samples": [
+    {
+     "target": "#index_header_content",
+     "html": "<div id=\"index_header_content\">"
+    },
+    {
+     "target": ".item1",
+     "html": "<div class=\"item video item1 first_item slick-slide slick-current slick-active animate\" data-slick-index=\"0\" aria-hidden=\"false\" style=\"width: 1440px; position:"
+    },
+    {
+     "target": "#cb_content_2 > .cb_header",
+     "html": "<div class=\"cb_header\">\n    <h2>\n        <span class=\"catch common_catch\">お知らせ</span>\n  </h2>\n       </div>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 3,
+  "intervals": 3,
+  "maxArea": 62.5
+ },
+ "motion": {
+  "infiniteReduced": 4,
+  "infiniteNormal": 4,
+  "autoplayVideosReduced": 1,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 0,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 102,
+  "passAA": 91,
+  "passAAA": 88,
+  "min": 2.53,
+  "fails": [
+   {
+    "text": "お問合せ",
+    "ratio": 2.53,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(30,42,90)"
+   },
+   {
+    "text": "導入事例",
+    "ratio": 2.61,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(30,42,90)"
+   },
+   {
+    "text": "展示会・セミナー",
+    "ratio": 2.75,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(30,42,90)"
+   },
+   {
+    "text": "2026.12.11",
+    "ratio": 2.85,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(153,153,153)"
+   },
+   {
+    "text": "2026.12.02",
+    "ratio": 2.85,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(153,153,153)"
+   },
+   {
+    "text": "2026.11.19",
+    "ratio": 2.85,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(153,153,153)"
+   },
+   {
+    "text": "2026.10.27",
+    "ratio": 2.85,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(153,153,153)"
+   },
+   {
+    "text": "2026.10.16",
+    "ratio": 2.85,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(153,153,153)"
+   },
+   {
+    "text": "お役立ち",
+    "ratio": 3.26,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(30,42,90)"
+   },
+   {
+    "text": "実績",
+    "ratio": 3.55,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(30,42,90)"
+   },
+   {
+    "text": "会社案内",
+    "ratio": 3.84,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(30,42,90)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 5,
+   "samples": [
+    {
+     "target": ".news_cat_all > article:nth-child(1) > time[datetime=\"2026-12-11T14:27:47+09:00\"]",
+     "html": "<time class=\"date entry-date published\" datetime=\"2026-12-11T14:27:47+09:00\">2026.12.11</time>"
+    },
+    {
+     "target": ".news_cat_all > article:nth-child(2) > time[datetime=\"2026-12-03T12:43:21+09:00\"]",
+     "html": "<time class=\"date entry-date published\" datetime=\"2026-12-03T12:43:21+09:00\">2026.12.02</time>"
+    },
+    {
+     "target": "article:nth-child(3) > time[datetime=\"2026-11-25T15:09:01+09:00\"]",
+     "html": "<time class=\"date entry-date published\" datetime=\"2026-11-25T15:09:01+09:00\">2026.11.19</time>"
+    }
+   ]
+  },
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ],
+   "count": 26,
+   "samples": [
+    {
+     "target": ".cloned.owl-item:nth-child(1) > .no_br > .animate_background > .image_wrap > .image > img[width=\"1030\"][height=\"520\"]",
+     "html": "<img src=\"https://www.cross-docking.com/wp-content/uploads/2025/07/compass-main-1030x520.jpg\" width=\"1030\" height=\"520\">"
+    },
+    {
+     "target": ".cloned.owl-item:nth-child(2) > .no_br > .animate_background > .image_wrap > .image > img[width=\"1030\"][height=\"520\"]",
+     "html": "<img src=\"https://www.cross-docking.com/wp-content/uploads/2025/07/compass-main-1030x520.jpg\" width=\"1030\" height=\"520\">"
+    },
+    {
+     "target": ".cloned.owl-item:nth-child(3) > .no_br > .animate_background > .image_wrap > .image > img[width=\"1030\"][height=\"520\"]",
+     "html": "<img src=\"https://www.cross-docking.com/wp-content/uploads/2026/11/download-1030x520.webp\" width=\"1030\" height=\"520\">"
+    }
+   ]
+  },
+  {
+   "id": "label",
+   "impact": "critical",
+   "help": "Form elements must have labels",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#drawer_menu_search > form > .input_area > input[type=\"text\"][name=\"s\"][autocomplete=\"off\"]",
+     "html": "<input type=\"text\" value=\"\" name=\"s\" autocomplete=\"off\">"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 14,
+   "samples": [
+    {
+     "target": "#drawer_menu_button",
+     "html": "<a id=\"drawer_menu_button\" href=\"#\"><span></span><span></span><span></span></a>"
+    },
+    {
+     "target": "#header_scroll_button",
+     "html": "<a href=\"#content_builder\" class=\"no_auto_scroll animate\" id=\"header_scroll_button\"><span>SCROLL</span></a>"
+    },
+    {
+     "target": ".cloned.owl-item:nth-child(1) > article > .animate_image.image_wrap",
+     "html": "<a class=\"image_wrap animate_image\" href=\"https://www.cross-docking.com/case/yongyu/\">\n    <div class=\"image\">\n     <img src=\"https://www.cross-docking.com/wp-c"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 22,
+   "samples": [
+    {
+     "target": "#index_header_content",
+     "html": "<div id=\"index_header_content\">"
+    },
+    {
+     "target": ".item1",
+     "html": "<div class=\"item video item1 first_item slick-slide slick-current slick-active animate\" data-slick-index=\"0\" aria-hidden=\"false\" style=\"width: 390px; position: "
+    },
+    {
+     "target": "#cb_content_2 > .cb_header",
+     "html": "<div class=\"cb_header\">\n    <h2>\n        <span class=\"catch common_catch\">お知らせ</span>\n  </h2>\n       </div>"
+    }
+   ]
+  },
+  {
+   "id": "scrollable-region-focusable",
+   "impact": "serious",
+   "help": "Scrollable region must have keyboard access",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag211",
+    "wcag213"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".header_data_content",
+     "html": "<div class=\"header_data_content animate_item use_scroll animate\">"
+    },
+    {
+     "target": ".news_category_sort_button",
+     "html": "<div class=\"news_category_sort_button use_scroll\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 1,
+   "cells": 0,
+   "fps": 24
+  },
+  "views": {
+   "first": {
+    "changedIntervals": 7,
+    "intervals": 7,
+    "maxArea": 70.6
+   },
+   "second": {
+    "changedIntervals": 2,
+    "intervals": 2,
+    "maxArea": 26.9
+   }
+  },
+  "moving": {
+   "changedIntervals": 7,
+   "intervals": 7,
+   "maxArea": 70.6
+  },
+  "videos": [
+   {
+    "autoplay": true,
+    "playing": true,
+    "muted": true,
+    "loop": false,
+    "controls": false,
+    "duration": 14,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 12,
+    "src": "https://www.cross-docking.com/wp-content/uploads/2024/11/shutterstock_1065464989.mov"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": false,
+    "controls": false,
+    "duration": 10,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://www.cross-docking.com/wp-content/uploads/2026/03/shutterstock_3716964579.mov"
+   },
+   {
+    "autoplay": true,
+    "playing": true,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 14,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 12,
+    "src": "https://www.cross-docking.com/wp-content/uploads/2024/11/shutterstock_1065464989.mov"
+   }
+  ],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 10,
+  "infinite": 4,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 3,
+   "intervals": 3,
+   "maxArea": 62.5
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー",
+   "セカンドビュー"
+  ],
+  "reducedStillMoving": true,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 65,
+ "score": 59,
+ "breakdown": {
+  "axe": 0,
+  "contrast": 89,
+  "keyboard": 91,
+  "structure": 76,
+  "motion": 45
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[致命的] Images must have alternative text（image-alt・52か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[致命的] Form elements must have labels（label・1か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・5か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Links must have discernible text（link-name・36か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Scrollable region must have keyboard access（scrollable-region-focusable・2か所・スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビュー・セカンドビューで5秒を過ぎても動き続ける領域（画面の約70.6%）があり、止めるボタンが見つからない"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・22か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[軽微] ARIA role should be appropriate for the element（aria-allowed-role・6か所・PC）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[軽微] Elements marked as presentational should be consistently ignored（presentation-role-conflict・6か所・PC）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 11/102 個のテキストがAA未満（例：「お問合せ」2.53:1、「導入事例」2.61:1、「展示会・セミナー」2.75:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "main ランドマークがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "alt 属性がない画像 52個"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも動き続ける"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "count": 52,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#js-megamenu878 > .mega_menu_list > .image > img[width=\"540\"][height=\"540\"][loading=\"lazy\"]",
+     "html": "<img loading=\"lazy\" src=\"https://www.cross-docking.com/wp-content/uploads/2026/12/menuB.png\" width=\"540\" height=\"540\">"
+    },
+    {
+     "target": "#js-megamenu4004 > .mega_menu_list > .image > img[width=\"540\"][height=\"540\"][loading=\"lazy\"]",
+     "html": "<img loading=\"lazy\" src=\"https://www.cross-docking.com/wp-content/uploads/2026/12/menuA.png\" width=\"540\" height=\"540\">"
+    },
+    {
+     "target": ".cloned.owl-item:nth-child(1) > article > .animate_image.image_wrap > .image > img[loading=\"lazy\"][width=\"515\"][height=\"325\"]",
+     "html": "<img loading=\"lazy\" src=\"https://www.cross-docking.com/wp-content/uploads/2026/09/International-Logistics-Expo-2026_1-515x325.png\" width=\"515\" height=\"325\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ]
+  },
+  {
+   "id": "label",
+   "impact": "critical",
+   "help": "Form elements must have labels",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#header_search_input",
+     "html": "<input type=\"text\" value=\"\" id=\"header_search_input\" name=\"s\" autocomplete=\"off\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 5,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".news_cat_all > article:nth-child(1) > time[datetime=\"2026-12-11T14:27:47+09:00\"]",
+     "html": "<time class=\"date entry-date published\" datetime=\"2026-12-11T14:27:47+09:00\">2026.12.11</time>"
+    },
+    {
+     "target": ".news_cat_all > article:nth-child(2) > time[datetime=\"2026-12-03T12:43:21+09:00\"]",
+     "html": "<time class=\"date entry-date published\" datetime=\"2026-12-03T12:43:21+09:00\">2026.12.02</time>"
+    },
+    {
+     "target": "article:nth-child(3) > time[datetime=\"2026-11-25T15:09:01+09:00\"]",
+     "html": "<time class=\"date entry-date published\" datetime=\"2026-11-25T15:09:01+09:00\">2026.11.19</time>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "count": 36,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".slider.owl-carousel.owl-loaded > .owl-stage-outer > .owl-stage > .cloned.owl-item:nth-child(1) > article > .animate_image.image_wrap",
+     "html": "<a class=\"image_wrap animate_image\" href=\"https://www.cross-docking.com/ltt2026/\">\n      <div class=\"image\">\n       <img loading=\"lazy\" src=\"https://www.cross-d"
+    },
+    {
+     "target": ".slider.owl-carousel.owl-loaded > .owl-stage-outer > .owl-stage > .cloned.owl-item:nth-child(2) > article > .animate_image.image_wrap",
+     "html": "<a class=\"image_wrap animate_image\" href=\"https://www.cross-docking.com/the-proper-use-of-single-and-total-picking-methods/\">"
+    },
+    {
+     "target": ".slider.owl-carousel.owl-loaded > .owl-stage-outer > .owl-stage > .cloned.owl-item:nth-child(3) > article > .animate_image.image_wrap",
+     "html": "<a class=\"image_wrap animate_image\" href=\"https://www.cross-docking.com/warehouse-shipping-errors/\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "scrollable-region-focusable",
+   "impact": "serious",
+   "help": "Scrollable region must have keyboard access",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axeAPI",
+   "count": 2,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".header_data_content",
+     "html": "<div class=\"header_data_content animate_item use_scroll animate\">"
+    },
+    {
+     "target": ".news_category_sort_button",
+     "html": "<div class=\"news_category_sort_button use_scroll\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag211",
+    "wcag213"
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 22,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#index_header_content",
+     "html": "<div id=\"index_header_content\">"
+    },
+    {
+     "target": ".item1",
+     "html": "<div class=\"item video item1 first_item slick-slide slick-current slick-active animate\" data-slick-index=\"0\" aria-hidden=\"false\" style=\"width: 1440px; position:"
+    },
+    {
+     "target": "#cb_content_2 > .cb_header",
+     "html": "<div class=\"cb_header\">\n    <h2>\n        <span class=\"catch common_catch\">お知らせ</span>\n  </h2>\n       </div>"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "count": 6,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": ".slider.owl-carousel.owl-loaded > .owl-nav > .owl-prev",
+     "html": "<button type=\"button\" role=\"presentation\" class=\"owl-prev\"></button>"
+    },
+    {
+     "target": ".slider.owl-carousel.owl-loaded > .owl-nav > .owl-next",
+     "html": "<button type=\"button\" role=\"presentation\" class=\"owl-next\"></button>"
+    },
+    {
+     "target": ".service_carousel > .owl-nav > .owl-prev",
+     "html": "<button type=\"button\" role=\"presentation\" class=\"owl-prev\"></button>"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "presentation-role-conflict",
+   "impact": "minor",
+   "help": "Elements marked as presentational should be consistently ignored",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/presentation-role-conflict?application=axeAPI",
+   "count": 6,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": ".slider.owl-carousel.owl-loaded > .owl-nav > .owl-prev",
+     "html": "<button type=\"button\" role=\"presentation\" class=\"owl-prev\"></button>"
+    },
+    {
+     "target": ".slider.owl-carousel.owl-loaded > .owl-nav > .owl-next",
+     "html": "<button type=\"button\" role=\"presentation\" class=\"owl-next\"></button>"
+    },
+    {
+     "target": ".service_carousel > .owl-nav > .owl-prev",
+     "html": "<button type=\"button\" role=\"presentation\" class=\"owl-prev\"></button>"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

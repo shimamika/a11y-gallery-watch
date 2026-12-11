@@ -1,0 +1,142 @@
+{
+ "id": "0c9270bd1476",
+ "url": "https://yanokuchi.ed.jp/",
+ "domain": "yanokuchi.ed.jp",
+ "sources": [
+  "sankoudesign"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-11",
+ "date": "2026-12-11",
+ "auditedAt": "2026-12-11T09:46:08.464Z",
+ "ok": false,
+ "status": 200,
+ "finalUrl": "https://yanokuchi.ed.jp/",
+ "static": {
+  "title": "矢の口幼稚園・子どもの森矢の口保育園｜東京都稲城市",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "あそびこむって、冒険だ。"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 66,
+  "imgNoAlt": 0,
+  "ogImage": "https://yanokuchi.ed.jp/wp-content/themes/yanokuchi/img/OGP.png",
+  "description": "東京都稲城市にある幼保連携型認定こども園「矢の口幼稚園」と認可保育所「子どもの森矢の口保育園」の公式サイトです。あそびを通した学びを大切に、一人ひとりの成長を育んでいます。"
+ },
+ "axePC": [
+  {
+   "id": "aria-allowed-attr",
+   "impact": "critical",
+   "help": "Elements must only use supported ARIA attributes",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 5,
+   "samples": [
+    {
+     "target": ".l-header__item--has-child.l-header__item:nth-child(1) > .l-header__display-link",
+     "html": "<div class=\"l-header__display-link\" aria-expanded=\"false\"><span>園について</span><svg width=\"16\" height=\"16\" aria-hidden=\"true\"><use href=\"#icon_open\"></use></svg></"
+    },
+    {
+     "target": ".l-header__item--has-child.l-header__item:nth-child(2) > .l-header__display-link",
+     "html": "<div class=\"l-header__display-link\" aria-expanded=\"false\"><span>アクセス</span><svg width=\"16\" height=\"16\" aria-hidden=\"true\"><use href=\"#icon_open\"></use></svg></d"
+    },
+    {
+     "target": ".l-header__item--facility.l-header__item--emphasis.l-header__item--has-child:nth-child(4) > .l-header__display-link",
+     "html": "<div class=\"l-header__display-link\" aria-expanded=\"true\"><span>3-5歳児</span><svg width=\"16\" height=\"16\" aria-hidden=\"true\"><use href=\"#icon_open\"></use></svg></d"
+    }
+   ]
+  },
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "wcag": [],
+   "count": 4,
+   "samples": [
+    {
+     "target": "#splide01-slide01",
+     "html": "<li class=\"splide__slide is-active is-visible is-kv-zoom\" id=\"splide01-slide01\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"1 of 4\" style=\"width: calc"
+    },
+    {
+     "target": "#splide02-clone06",
+     "html": "<li class=\"splide__slide splide__slide--clone is-visible is-prev\" id=\"splide02-clone06\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"6 of 6\" style=\"mar"
+    },
+    {
+     "target": "#splide02-slide01",
+     "html": "<li class=\"splide__slide is-active is-visible\" id=\"splide02-slide01\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"1 of 6\" style=\"margin-right: 3rem; wi"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 5,
+   "samples": [
+    {
+     "target": ".p-top-news__item:nth-child(1) > a > .p-top-news__category",
+     "html": "<p class=\"p-top-news__category\">イベント</p>"
+    },
+    {
+     "target": ".p-top-news__item:nth-child(2) > a > .p-top-news__category",
+     "html": "<p class=\"p-top-news__category\">イベント</p>"
+    },
+    {
+     "target": ".p-top-news__item:nth-child(3) > a > .p-top-news__category",
+     "html": "<p class=\"p-top-news__category\">お知らせ</p>"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".l-footer-bottom__sns-link[target=\"_blank\"][rel=\"noopener noreferrer\"]:nth-child(1)",
+     "html": "<a href=\"https://www.instagram.com/yanokuchi_kindergarten\" class=\"l-footer-bottom__sns-link\" target=\"_blank\" rel=\"noopener noreferrer\">"
+    },
+    {
+     "target": ".l-footer-bottom__sns-link[target=\"_blank\"][rel=\"noopener noreferrer\"]:nth-child(2)",
+     "html": "<a href=\"https://line.me/R/ti/p/@yanokuchi1962?from=page&liff.referrer=https%3A%2F%2Fyanokuchi.ed.jp%2F&searchId=yanokuchi1962\" class=\"l-footer-bottom__sns-link"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 3,
+  "intervals": 3,
+  "maxArea": 3.8
+ },
+ "motion": {
+  "infiniteReduced": 2,
+  "infiniteNormal": 2,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "error": "page.evaluate: Execution context was destroyed, most likely because of a navigation"
+ },
+ "error": "page.goto: Navigation to \"https://yanokuchi.ed.jp/\" is interrupted by another navigation to \"https://yanokuchi.ed.jp/\"\nCall log:\n  - navigating to \"https://yanokuchi.ed.jp/\", waiting until \"load\"\n",
+ "durationSec": 12
+}

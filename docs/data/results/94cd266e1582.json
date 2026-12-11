@@ -1,0 +1,562 @@
+{
+ "id": "94cd266e1582",
+ "url": "https://kicets.com/",
+ "domain": "kicets.com",
+ "sources": [
+  "s5-style"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-11",
+ "date": "2026-12-11",
+ "auditedAt": "2026-12-11T09:48:16.408Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://kicets.com/",
+ "static": {
+  "title": "Kicets｜デザイン事務所",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "デザイン事務所 季節株式会社"
+  ],
+  "hasMain": true,
+  "skipLink": "本文へ移動",
+  "zoomBlocked": false,
+  "imgTotal": 25,
+  "imgNoAlt": 0,
+  "ogImage": "https://kicets.com/assets/images/ogp.png?v=3",
+  "description": "キセツ（Kicets）は、ブランドづくりやWebサイトから、動きや実装までを手がけるデザイン事務所です。話を聞くところから最後まで責任を持って担当し、細かいところまできちんと仕上げます。"
+ },
+ "axePC": [
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#hdr > .ctl[data-astro-cid-nen7h5rs=\"\"] > .seg[role=\"group\"][aria-label=\"言語\"] > a[lang=\"en\"][aria-label=\"English\"][href$=\"en/\"]",
+     "html": "<a class=\"lang\" href=\"/en/\" hreflang=\"en\" lang=\"en\" aria-label=\"English\" data-astro-cid-nen7h5rs=\"\">EN</a>"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 4,
+   "samples": [
+    {
+     "target": "#hdr > .clock[aria-label=\"東京の時刻\"]",
+     "html": "<p class=\"clock\" aria-label=\"東京の時刻\" data-astro-cid-nen7h5rs=\"\"><span data-astro-cid-nen7h5rs=\"\">Tokyo</span><span class=\"js-clock-d\" data-astro-cid-nen7h5rs=\"\">"
+    },
+    {
+     "target": "#hdr > .ctl[data-astro-cid-nen7h5rs=\"\"] > .seg[role=\"group\"][aria-label=\"言語\"]",
+     "html": "<div class=\"seg\" role=\"group\" aria-label=\"言語\" data-astro-cid-nen7h5rs=\"\">"
+    },
+    {
+     "target": ".sr-only[data-astro-cid-lcdefpme=\"\"]",
+     "html": "<span class=\"sr-only\" data-astro-cid-lcdefpme=\"\">デザイン事務所 季節株式会社</span>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "intervals": 3,
+  "maxArea": 0
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 2,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 29,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [
+   "button「Scroll to Content[↓]」(1:1)",
+   "a「ご相談、お待ちしてます。」(1:1)",
+   "a「Kicets」(1:1)",
+   "a「Topトップページ[→]」(1:1)",
+   "a「About Kicets私たちについて[→]」(1:1)",
+   "a「How We Workプロジェクトの進め方[→]」(1:1)",
+   "a「All Works実績一覧[→]」(1:1)",
+   "a「Contactお問い合わせ[→]」(1:1)",
+   "a「Privacy Policy」(1:1)",
+   "a「daisukematsumoto.com（別のタブで開きます）[↗︎]」(1:1)"
+  ],
+  "weakOutlineCount": 10,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 10,
+  "passAA": 2,
+  "passAAA": 2,
+  "min": 1.2,
+  "fails": [
+   {
+    "text": "3",
+    "ratio": 1.2,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "8",
+    "ratio": 1.24,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "3",
+    "ratio": 1.26,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "4",
+    "ratio": 1.39,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "1",
+    "ratio": 1.43,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "8",
+    "ratio": 1.53,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "2026.Dec.11",
+    "ratio": 1.63,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "Tokyo",
+    "ratio": 1.69,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 8,
+   "samples": [
+    {
+     "target": ".leadBlock > h2",
+     "html": "<h2 data-astro-cid-lcdefpme=\"\">小さな事務所ですが、<br data-astro-cid-lcdefpme=\"\">大きな仕事も、まかせてください。</h2>"
+    },
+    {
+     "target": ".js-body",
+     "html": "<span class=\"js-body\" data-astro-cid-lcdefpme=\"\">話を聞いて、考えて、つくって、仕上げる。<br data-astro-cid-lcdefpme=\"\">そのぜんぶを、最後まで責任を持って担当します。<br data-astro-cid-lcdefpme=\"\">ブランドやW"
+    },
+    {
+     "target": ".card:nth-child(2) > .tx > .meta > p:nth-child(2)",
+     "html": "<p data-astro-cid-ryuh4v2g=\"\">2024</p>"
+    }
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 6,
+   "samples": [
+    {
+     "target": "#hdr > .ctl[data-astro-cid-nen7h5rs=\"\"] > .seg[role=\"group\"][aria-label=\"言語\"] > a[lang=\"en\"][aria-label=\"English\"][href$=\"en/\"]",
+     "html": "<a class=\"lang\" href=\"/en/\" hreflang=\"en\" lang=\"en\" aria-label=\"English\" data-astro-cid-nen7h5rs=\"\">EN</a>"
+    },
+    {
+     "target": "a[href$=\"yard-dental.com/\"]",
+     "html": "<a href=\"https://yard-dental.com/\" class=\"lk s12 pair ja\" target=\"_blank\" rel=\"noopener\" aria-label=\"Yard Dental Clinic のサイトを見る（別のタブで開きます）\" data-astro-cid-ryuh4"
+    },
+    {
+     "target": "a[aria-label=\"Yard Dental Clinic のケーススタディ\"]",
+     "html": "<a href=\"/case-study/yard-dental-clinic/\" class=\"lk s12 pair ja\" aria-label=\"Yard Dental Clinic のケーススタディ\" data-astro-cid-ryuh4v2g=\"true\" data-astro-cid-heywgk3r"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 3,
+   "samples": [
+    {
+     "target": "#hdr > .ctl[data-astro-cid-nen7h5rs=\"\"] > .seg[role=\"group\"][aria-label=\"言語\"]",
+     "html": "<div class=\"seg\" role=\"group\" aria-label=\"言語\" data-astro-cid-nen7h5rs=\"\">"
+    },
+    {
+     "target": ".sr-only[data-astro-cid-lcdefpme=\"\"]",
+     "html": "<span class=\"sr-only\" data-astro-cid-lcdefpme=\"\">デザイン事務所 季節株式会社</span>"
+    },
+    {
+     "target": "#smallLogo",
+     "html": "<a id=\"smallLogo\" href=\"/\" aria-label=\"Kicets トップページへ\" tabindex=\"-1\" data-astro-cid-lcdefpme=\"\" style=\"opacity: 0; pointer-events: none;\"><img src=\"/assets/imag"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "Menu",
+  "hasExpanded": false,
+  "expandedToggles": false,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": false,
+  "focusReturns": true
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 50
+  },
+  "views": {
+   "first": {
+    "changedIntervals": 1,
+    "intervals": 7,
+    "maxArea": 1.3
+   },
+   "second": null
+  },
+  "moving": {
+   "changedIntervals": 1,
+   "intervals": 7,
+   "maxArea": 1.3
+  },
+  "videos": [
+   {
+    "autoplay": true,
+    "playing": true,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 9,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 9,
+    "src": "https://kicets.com/_astro/all.BsaPpZqi.mp4"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": null,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": ""
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": false,
+    "controls": false,
+    "duration": 1,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://kicets.com/_astro/walk.BPKnOJrc.webm"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": false,
+    "controls": false,
+    "duration": 3,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://kicets.com/_astro/idle.ySfP8L37.webm"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": false,
+    "controls": false,
+    "duration": 3,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://kicets.com/_astro/wave.BCNcyt8O.webm"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": false,
+    "controls": false,
+    "duration": 5,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://kicets.com/_astro/pause.CNFJnGKX.webm"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": false,
+    "controls": false,
+    "duration": 1,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://kicets.com/_astro/turn_in.DNoetdaB.webm"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": false,
+    "controls": false,
+    "duration": 1,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://kicets.com/_astro/settle.CLC3TOxa.webm"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": false,
+    "controls": false,
+    "duration": 1,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://kicets.com/_astro/turn_out.CbgMzOyb.webm"
+   }
+  ],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 2,
+  "animatedImages": [
+   {
+    "url": "https://images.microcms-assets.io/assets/f16f53c1f4ea4a70ab94288afc6756d8/e9ea1d236af64e72931ad350fb4cc930/08_s%26c_01.g",
+    "type": "WebP",
+    "frames": 60,
+    "ms": 0,
+    "infinite": true
+   },
+   {
+    "url": "https://images.microcms-assets.io/assets/f16f53c1f4ea4a70ab94288afc6756d8/6067a537747641e3af96ae21558b087f/04_mjh_01.web",
+    "type": "WebP",
+    "frames": 4,
+    "ms": 10000,
+    "infinite": true
+   }
+  ],
+  "reduced": {
+   "changedIntervals": 0,
+   "intervals": 3,
+   "maxArea": 0
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー"
+  ],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 39,
+ "score": 63,
+ "breakdown": {
+  "axe": 54,
+  "contrast": 20,
+  "keyboard": 84,
+  "structure": 100,
+  "motion": 82
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must have their visible text as part of their accessible name（label-content-name-mismatch・6か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・8か所・スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 8/10 個のテキストがAA未満（例：「3」1.2:1、「8」1.24:1、「3」1.26:1）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・4か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカス枠と背景のコントラストが3:1未満 10か所（例：button「Scroll to Content[↓]」(1:1)、a「ご相談、お待ちしてます。」(1:1)）"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューボタンに aria-expanded がない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escキーでメニューが閉じない"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "ファーストビューで5秒を過ぎても動き続ける領域（画面の約1.3%）があり、止めるボタンが見つからない（「動きを減らす」設定では止まる）"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "ループするアニメーション画像 2個（WebP・止める手段なし）"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 29 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "count": 6,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#hdr > .ctl[data-astro-cid-nen7h5rs=\"\"] > .seg[role=\"group\"][aria-label=\"言語\"] > a[lang=\"en\"][aria-label=\"English\"][href$=\"en/\"]",
+     "html": "<a class=\"lang\" href=\"/en/\" hreflang=\"en\" lang=\"en\" aria-label=\"English\" data-astro-cid-nen7h5rs=\"\">EN</a>"
+    }
+   ],
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 8,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".leadBlock > h2",
+     "html": "<h2 data-astro-cid-lcdefpme=\"\">小さな事務所ですが、<br data-astro-cid-lcdefpme=\"\">大きな仕事も、まかせてください。</h2>"
+    },
+    {
+     "target": ".js-body",
+     "html": "<span class=\"js-body\" data-astro-cid-lcdefpme=\"\">話を聞いて、考えて、つくって、仕上げる。<br data-astro-cid-lcdefpme=\"\">そのぜんぶを、最後まで責任を持って担当します。<br data-astro-cid-lcdefpme=\"\">ブランドやW"
+    },
+    {
+     "target": ".card:nth-child(2) > .tx > .meta > p:nth-child(2)",
+     "html": "<p data-astro-cid-ryuh4v2g=\"\">2024</p>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 4,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#hdr > .clock[aria-label=\"東京の時刻\"]",
+     "html": "<p class=\"clock\" aria-label=\"東京の時刻\" data-astro-cid-nen7h5rs=\"\"><span data-astro-cid-nen7h5rs=\"\">Tokyo</span><span class=\"js-clock-d\" data-astro-cid-nen7h5rs=\"\">"
+    },
+    {
+     "target": "#hdr > .ctl[data-astro-cid-nen7h5rs=\"\"] > .seg[role=\"group\"][aria-label=\"言語\"]",
+     "html": "<div class=\"seg\" role=\"group\" aria-label=\"言語\" data-astro-cid-nen7h5rs=\"\">"
+    },
+    {
+     "target": ".sr-only[data-astro-cid-lcdefpme=\"\"]",
+     "html": "<span class=\"sr-only\" data-astro-cid-lcdefpme=\"\">デザイン事務所 季節株式会社</span>"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

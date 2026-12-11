@@ -1,0 +1,17 @@
+{
+ "id": "d1f2c31136c0",
+ "url": "https://tympanus.net/codrops/discover/",
+ "domain": "tympanus.net",
+ "sources": [
+  "good-web-design"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-11",
+ "date": "2026-12-11",
+ "auditedAt": "2026-12-11T09:44:17.587Z",
+ "ok": false,
+ "status": 403,
+ "finalUrl": "https://tympanus.net/codrops/discover/",
+ "error": "HTTP 403",
+ "durationSec": 10
+}

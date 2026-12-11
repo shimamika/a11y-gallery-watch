@@ -1,0 +1,647 @@
+{
+ "id": "5b6fa7474cc8",
+ "url": "https://www.tateyama.jp/",
+ "domain": "tateyama.jp",
+ "sources": [
+  "sankoudesign"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-11",
+ "date": "2026-12-11",
+ "auditedAt": "2026-12-11T09:47:06.775Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.tateyama.jp/",
+ "static": {
+  "title": "社会を、ゆっくり、大きく変えていく｜立山科学グループ",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "社会を、ゆっくり、大きく変えていく。"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 43,
+  "imgNoAlt": 0,
+  "ogImage": "https://www.tateyama.jp/wp/wp-content/themes/tateyama/images/ogp/ogp.png",
+  "description": "立山科学グループのコーポレートサイト。「品質は生命」を信条に、電子部品・電子機器・産業用生産装置・精密部品加工・ソフトウエア開発など幅広い事業を展開しています。グループ概要、事業・製品情報、サステナビリティ情報、採用情報を紹介しています。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 31,
+   "samples": [
+    {
+     "target": ".is-active.js-templates-home-kv-segment[aria-label=\"原点\"] > .pc\\:left-\\[16rem\\].font-medium.sp\\:left-\\[16rem\\]",
+     "html": "<span class=\"absolute z-10 u-text-trim font-en font-medium tracking-6 text-white opacity-50 [.is-active_&amp;]:opacity-100 group-hover:opacity-100 pc:left-[16re"
+    },
+    {
+     "target": ".is-active.js-templates-home-kv-segment[aria-label=\"原点\"] > .pc\\:text-\\[12rem\\].opacity-50.\\[\\.is-active_\\&\\]\\:opacity-100",
+     "html": "<span class=\"relative z-10 u-text-trim text-white opacity-50 u-text-label [.is-active_&amp;]:opacity-100 group-hover:opacity-100 pc:text-[12rem] sp:text-[12rem]"
+    },
+    {
+     "target": ".js-templates-home-kv-segment.sp\\:top-0[aria-label=\"問い\"] > .pc\\:left-\\[16rem\\].font-medium.sp\\:left-\\[16rem\\]",
+     "html": "<span class=\"absolute z-10 u-text-trim font-en font-medium tracking-6 text-white opacity-50 [.is-active_&amp;]:opacity-100 group-hover:opacity-100 pc:left-[16re"
+    }
+   ]
+  },
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "help": "Heading levels should only increase by one",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".swiper-slide-active > h4",
+     "html": "<h4 class=\"leading-150 -my-[0.25em] text-black line-clamp-1 u-text-label pc:text-[16rem] sp:text-[14rem]\">自律搬送ロボット TARシリーズ</h4>"
+    }
+   ]
+  },
+  {
+   "id": "image-redundant-alt",
+   "impact": "minor",
+   "help": "Alternative text of images should not be repeated as text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=axeAPI",
+   "wcag": [],
+   "count": 9,
+   "samples": [
+    {
+     "target": "img[alt=\"自律搬送ロボット TARシリーズ\"]",
+     "html": "<img src=\"https://www.tateyama.jp/wp/wp-content/uploads/2026/09/c3bf394f5420e698057aba67a5b68e04.webp\" alt=\"自律搬送ロボット TARシリーズ\" loading=\"lazy\" width=\"1800\" height"
+    },
+    {
+     "target": "img[alt=\"ナンバープレート認識システム 認識番長３\"]",
+     "html": "<img src=\"https://www.tateyama.jp/wp/wp-content/uploads/2026/09/DSC_1573-scaled-1.webp\" alt=\"ナンバープレート認識システム 認識番長３\" loading=\"lazy\" width=\"2560\" height=\"1707\" sty"
+    },
+    {
+     "target": "img[alt=\"TSR_G 角形厚膜チップ抵抗器\"]",
+     "html": "<img src=\"https://www.tateyama.jp/wp/wp-content/uploads/2026/08/a3b68e461be3d2dc950cf01ccf432bee.webp\" alt=\"TSR_G 角形厚膜チップ抵抗器\" loading=\"lazy\" width=\"1800\" height"
+    }
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 5,
+   "samples": [
+    {
+     "target": ".is-active.js-templates-home-kv-segment[aria-label=\"原点\"]",
+     "html": "<button class=\"js-templates-home-kv...\" type=\"button\" aria-label=\"原点\" style=\"clip-path: polygon(8...\">"
+    },
+    {
+     "target": ".js-templates-home-kv-segment.sp\\:top-0[aria-label=\"問い\"]",
+     "html": "<button class=\"js-templates-home-kv...\" type=\"button\" aria-label=\"問い\" style=\"clip-path: polygon(8...\">"
+    },
+    {
+     "target": ".js-templates-home-kv-segment.sp\\:top-0[aria-label=\"対応力\"]",
+     "html": "<button class=\"js-templates-home-kv...\" type=\"button\" aria-label=\"対応力\" style=\"clip-path: polygon(8...\">"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "header > nav",
+     "html": "<nav class=\"absolute left-1/2 -translate-x-1/2 is-nav-open:hidden\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".pc\\:pr-\\[calc\\(var\\(--spacing-side-pc\\)\\+46rem\\)\\]",
+     "html": "<div class=\"pc:pl-side-pc pc:pr-[calc(var(--spacing-side-pc)+46rem)] pc:flex pc:items-center pc1000:flex-col pc1000:gap-[10rem] sp:pt-[40rem] sp:px-[28rem]\">"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "intervals": 3,
+  "maxArea": 0
+ },
+ "motion": {
+  "infiniteReduced": 1,
+  "infiniteNormal": 1,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 50,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 39,
+  "passAA": 28,
+  "passAAA": 28,
+  "min": 1.63,
+  "fails": [
+   {
+    "text": "Innovation",
+    "ratio": 1.63,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(200,203,204)"
+   },
+   {
+    "text": "Sustainability",
+    "ratio": 1.63,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(200,203,204)"
+   },
+   {
+    "text": "Careers",
+    "ratio": 1.63,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(200,203,204)"
+   },
+   {
+    "text": "Service",
+    "ratio": 2.29,
+    "fs": 96,
+    "large": true,
+    "color": "rgb(0,176,236)"
+   },
+   {
+    "text": "THE FUTURE",
+    "ratio": 2.29,
+    "fs": 96,
+    "large": true,
+    "color": "rgb(0,176,236)"
+   },
+   {
+    "text": "Electronic Components Business",
+    "ratio": 2.32,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "閉じる",
+    "ratio": 2.49,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "Group",
+    "ratio": 2.49,
+    "fs": 96,
+    "large": true,
+    "color": "rgb(0,176,236)"
+   },
+   {
+    "text": "経営基盤",
+    "ratio": 2.49,
+    "fs": 36,
+    "large": true,
+    "color": "rgb(0,176,236)"
+   },
+   {
+    "text": "グループについて",
+    "ratio": 2.49,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "Products",
+    "ratio": 2.49,
+    "fs": 60,
+    "large": true,
+    "color": "rgb(0,176,236)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 29,
+   "samples": [
+    {
+     "target": ".is-active.js-templates-home-kv-segment[aria-label=\"原点\"] > .pc\\:left-\\[16rem\\].font-medium.sp\\:left-\\[16rem\\]",
+     "html": "<span class=\"absolute z-10 u-text-trim font-en font-medium tracking-6 text-white opacity-50 [.is-active_&amp;]:opacity-100 group-hover:opacity-100 pc:left-[16re"
+    },
+    {
+     "target": ".is-active.js-templates-home-kv-segment[aria-label=\"原点\"] > .pc\\:text-\\[12rem\\].opacity-50.\\[\\.is-active_\\&\\]\\:opacity-100",
+     "html": "<span class=\"relative z-10 u-text-trim text-white opacity-50 u-text-label [.is-active_&amp;]:opacity-100 group-hover:opacity-100 pc:text-[12rem] sp:text-[12rem]"
+    },
+    {
+     "target": ".js-templates-home-kv-segment.sp\\:top-0[aria-label=\"問い\"] > .pc\\:left-\\[16rem\\].font-medium.sp\\:left-\\[16rem\\]",
+     "html": "<span class=\"absolute z-10 u-text-trim font-en font-medium tracking-6 text-white opacity-50 [.is-active_&amp;]:opacity-100 group-hover:opacity-100 pc:left-[16re"
+    }
+   ]
+  },
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "help": "Heading levels should only increase by one",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".swiper-slide-active > h4",
+     "html": "<h4 class=\"leading-150 -my-[0.25em] text-black line-clamp-1 u-text-label pc:text-[16rem] sp:text-[14rem]\">自律搬送ロボット TARシリーズ</h4>"
+    }
+   ]
+  },
+  {
+   "id": "image-redundant-alt",
+   "impact": "minor",
+   "help": "Alternative text of images should not be repeated as text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=axeAPI",
+   "wcag": [],
+   "count": 9,
+   "samples": [
+    {
+     "target": "img[alt=\"自律搬送ロボット TARシリーズ\"]",
+     "html": "<img src=\"https://www.tateyama.jp/wp/wp-content/uploads/2026/09/c3bf394f5420e698057aba67a5b68e04.webp\" alt=\"自律搬送ロボット TARシリーズ\" loading=\"lazy\" width=\"1800\" height"
+    },
+    {
+     "target": "img[alt=\"ナンバープレート認識システム 認識番長３\"]",
+     "html": "<img src=\"https://www.tateyama.jp/wp/wp-content/uploads/2026/09/DSC_1573-scaled-1.webp\" alt=\"ナンバープレート認識システム 認識番長３\" loading=\"lazy\" width=\"2560\" height=\"1707\" sty"
+    },
+    {
+     "target": "img[alt=\"TSR_G 角形厚膜チップ抵抗器\"]",
+     "html": "<img src=\"https://www.tateyama.jp/wp/wp-content/uploads/2026/08/a3b68e461be3d2dc950cf01ccf432bee.webp\" alt=\"TSR_G 角形厚膜チップ抵抗器\" loading=\"lazy\" width=\"1800\" height"
+    }
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".is-active.js-templates-home-kv-segment[aria-label=\"原点\"]",
+     "html": "<button class=\"js-templates-home-kv...\" type=\"button\" aria-label=\"原点\" style=\"clip-path: polygon(8...\">"
+    },
+    {
+     "target": ".js-templates-home-kv-segment.sp\\:top-0[aria-label=\"問い\"]",
+     "html": "<button class=\"js-templates-home-kv...\" type=\"button\" aria-label=\"問い\" style=\"clip-path: polygon(8...\">"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "header > nav",
+     "html": "<nav class=\"absolute left-1/2 -translate-x-1/2 is-nav-open:hidden\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".pc\\:pr-\\[calc\\(var\\(--spacing-side-pc\\)\\+46rem\\)\\]",
+     "html": "<div class=\"pc:pl-side-pc pc:pr-[calc(var(--spacing-side-pc)+46rem)] pc:flex pc:items-center pc1000:flex-col pc1000:gap-[10rem] sp:pt-[40rem] sp:px-[28rem]\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "メニュー",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": false,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 55
+  },
+  "views": {
+   "first": {
+    "changedIntervals": 1,
+    "intervals": 7,
+    "maxArea": 5.6
+   },
+   "second": {
+    "changedIntervals": 2,
+    "intervals": 2,
+    "maxArea": 30.6
+   }
+  },
+  "moving": {
+   "changedIntervals": 2,
+   "intervals": 2,
+   "maxArea": 30.6
+  },
+  "videos": [
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": null,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://www.tateyama.jp/wp/wp-content/themes/tateyama/videos/home/service/service-01.mp4"
+   }
+  ],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 2,
+  "infinite": 1,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "intervals": 3,
+   "maxArea": 0
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー",
+   "セカンドビュー"
+  ],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 65,
+ "score": 69,
+ "breakdown": {
+  "axe": 33,
+  "contrast": 72,
+  "keyboard": 83,
+  "structure": 100,
+  "motion": 75
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・31か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must have their visible text as part of their accessible name（label-content-name-mismatch・5か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 11/39 個のテキストがAA未満（例：「Innovation」1.63:1、「Sustainability」1.63:1、「Careers」1.63:1）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビュー・セカンドビューで5秒を過ぎても動き続ける領域（画面の約30.6%）があり、止めるボタンが見つからない（「動きを減らす」設定では止まる）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Heading levels should only increase by one（heading-order・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Landmarks should have a unique role or role/label/title (i.e. accessible name) combination（landmark-unique・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[軽微] Alternative text of images should not be repeated as text（image-redundant-alt・9か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escキーでメニューが閉じない"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 50 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 31,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".is-active.js-templates-home-kv-segment[aria-label=\"原点\"] > .pc\\:left-\\[16rem\\].font-medium.sp\\:left-\\[16rem\\]",
+     "html": "<span class=\"absolute z-10 u-text-trim font-en font-medium tracking-6 text-white opacity-50 [.is-active_&amp;]:opacity-100 group-hover:opacity-100 pc:left-[16re"
+    },
+    {
+     "target": ".is-active.js-templates-home-kv-segment[aria-label=\"原点\"] > .pc\\:text-\\[12rem\\].opacity-50.\\[\\.is-active_\\&\\]\\:opacity-100",
+     "html": "<span class=\"relative z-10 u-text-trim text-white opacity-50 u-text-label [.is-active_&amp;]:opacity-100 group-hover:opacity-100 pc:text-[12rem] sp:text-[12rem]"
+    },
+    {
+     "target": ".js-templates-home-kv-segment.sp\\:top-0[aria-label=\"問い\"] > .pc\\:left-\\[16rem\\].font-medium.sp\\:left-\\[16rem\\]",
+     "html": "<span class=\"absolute z-10 u-text-trim font-en font-medium tracking-6 text-white opacity-50 [.is-active_&amp;]:opacity-100 group-hover:opacity-100 pc:left-[16re"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "count": 5,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".is-active.js-templates-home-kv-segment[aria-label=\"原点\"]",
+     "html": "<button class=\"js-templates-home-kv...\" type=\"button\" aria-label=\"原点\" style=\"clip-path: polygon(8...\">"
+    },
+    {
+     "target": ".js-templates-home-kv-segment.sp\\:top-0[aria-label=\"問い\"]",
+     "html": "<button class=\"js-templates-home-kv...\" type=\"button\" aria-label=\"問い\" style=\"clip-path: polygon(8...\">"
+    },
+    {
+     "target": ".js-templates-home-kv-segment.sp\\:top-0[aria-label=\"対応力\"]",
+     "html": "<button class=\"js-templates-home-kv...\" type=\"button\" aria-label=\"対応力\" style=\"clip-path: polygon(8...\">"
+    }
+   ],
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ]
+  },
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "help": "Heading levels should only increase by one",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".swiper-slide-active > h4",
+     "html": "<h4 class=\"leading-150 -my-[0.25em] text-black line-clamp-1 u-text-label pc:text-[16rem] sp:text-[14rem]\">自律搬送ロボット TARシリーズ</h4>"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "header > nav",
+     "html": "<nav class=\"absolute left-1/2 -translate-x-1/2 is-nav-open:hidden\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".pc\\:pr-\\[calc\\(var\\(--spacing-side-pc\\)\\+46rem\\)\\]",
+     "html": "<div class=\"pc:pl-side-pc pc:pr-[calc(var(--spacing-side-pc)+46rem)] pc:flex pc:items-center pc1000:flex-col pc1000:gap-[10rem] sp:pt-[40rem] sp:px-[28rem]\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "image-redundant-alt",
+   "impact": "minor",
+   "help": "Alternative text of images should not be repeated as text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=axeAPI",
+   "count": 9,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "img[alt=\"自律搬送ロボット TARシリーズ\"]",
+     "html": "<img src=\"https://www.tateyama.jp/wp/wp-content/uploads/2026/09/c3bf394f5420e698057aba67a5b68e04.webp\" alt=\"自律搬送ロボット TARシリーズ\" loading=\"lazy\" width=\"1800\" height"
+    },
+    {
+     "target": "img[alt=\"ナンバープレート認識システム 認識番長３\"]",
+     "html": "<img src=\"https://www.tateyama.jp/wp/wp-content/uploads/2026/09/DSC_1573-scaled-1.webp\" alt=\"ナンバープレート認識システム 認識番長３\" loading=\"lazy\" width=\"2560\" height=\"1707\" sty"
+    },
+    {
+     "target": "img[alt=\"TSR_G 角形厚膜チップ抵抗器\"]",
+     "html": "<img src=\"https://www.tateyama.jp/wp/wp-content/uploads/2026/08/a3b68e461be3d2dc950cf01ccf432bee.webp\" alt=\"TSR_G 角形厚膜チップ抵抗器\" loading=\"lazy\" width=\"1800\" height"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

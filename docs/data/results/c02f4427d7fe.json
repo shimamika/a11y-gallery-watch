@@ -1,0 +1,416 @@
+{
+ "id": "c02f4427d7fe",
+ "url": "https://www.blond.cc/",
+ "domain": "blond.cc",
+ "sources": [
+  "minimal-gallery"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-11",
+ "date": "2026-12-11",
+ "auditedAt": "2026-12-11T09:44:17.587Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.blond.cc/",
+ "static": {
+  "title": "BLOND — Industrial Design and Product Design",
+  "lang": "en",
+  "h1Count": 1,
+  "h1Text": [
+   "BLOND — Award-Winning London Industrial Design & Product Consultancy"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 29,
+  "imgNoAlt": 0,
+  "ogImage": "https://cdn.sanity.io/images/ozzlcma6/production/70b77d6e9fc4aaf8b0e38afab2f13e90d0641db1-1200x630.jpg?auto=format&q=100&w=1200&format=png",
+  "description": "London Industrial Design agency BLOND. Design Consulting, Branding, UX UI, Packaging. Ranked top product design consultancy Red Dot Awards."
+ },
+ "axePC": [
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".inset-0[role=\"region\"][aria-label=\"Video player\"]",
+     "html": "<div role=\"region\" aria-label=\"Video player\" class=\"absolute inset-0\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".top-10",
+     "html": "<div class=\"absolute inset-x-10 top-10 flex justify-center 800:top-[calc(50%-185px)]\">"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 6,
+   "samples": [
+    {
+     "target": ".col-span-1 > ul > li:nth-child(1) > .link-opacity[rel=\"noopener noreferrer\"][target=\"_blank\"]",
+     "html": "<a class=\"link-opacity\" target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.instagram.com/blondcreative/\">Instagram</a>"
+    },
+    {
+     "target": ".col-span-1 > ul > li:nth-child(2) > .link-opacity[rel=\"noopener noreferrer\"][target=\"_blank\"]",
+     "html": "<a class=\"link-opacity\" target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.behance.net/blondcreative\">Behance</a>"
+    },
+    {
+     "target": ".col-span-1 > ul > li:nth-child(3) > .link-opacity[rel=\"noopener noreferrer\"][target=\"_blank\"]",
+     "html": "<a class=\"link-opacity\" target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://uk.linkedin.com/company/blond-ltd\">LinkedIn</a>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 3,
+  "intervals": 3,
+  "maxArea": 14.4
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 42,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 50,
+  "passAA": 44,
+  "passAAA": 43,
+  "min": 1.68,
+  "fails": [
+   {
+    "text": "124",
+    "ratio": 1.68,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(29,23,23)"
+   },
+   {
+    "text": "We use essential cookies and Google Anal",
+    "ratio": 2.81,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(29,23,23)"
+   },
+   {
+    "text": "Learn more",
+    "ratio": 2.9,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(29,23,23)"
+   },
+   {
+    "text": "All",
+    "ratio": 3.18,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(29,23,23)"
+   },
+   {
+    "text": "30",
+    "ratio": 3.34,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(29,23,23)"
+   },
+   {
+    "text": "Office",
+    "ratio": 3.34,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(29,23,23)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".inset-0[role=\"region\"][aria-label=\"Video player\"]",
+     "html": "<div role=\"region\" aria-label=\"Video player\" class=\"absolute inset-0\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "div[data-marqy-content=\"\"]:nth-child(1) > div[data-marqy-item=\"\"]:nth-child(1)",
+     "html": "<div data-marqy-item=\"\"><span class=\"pr-30\">We are BLOND. We make things better.</span></div>"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 9,
+   "samples": [
+    {
+     "target": "a[href$=\"mailto:hello@blond.cc\"]",
+     "html": "<a href=\"mailto:hello@blond.cc\" class=\"block\">hello@blond.cc</a>"
+    },
+    {
+     "target": "a[href$=\"mailto:jobs@blond.cc\"]",
+     "html": "<a href=\"mailto:jobs@blond.cc\" class=\"block\">jobs@blond.cc</a>"
+    },
+    {
+     "target": "a[href$=\"mailto:press@blond.cc\"]",
+     "html": "<a href=\"mailto:press@blond.cc\" class=\"block\">press@blond.cc</a>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 1,
+   "cells": 0,
+   "fps": 30
+  },
+  "views": {
+   "first": {
+    "changedIntervals": 7,
+    "intervals": 7,
+    "maxArea": 96.3
+   },
+   "second": {
+    "changedIntervals": 1,
+    "intervals": 2,
+    "maxArea": 97.5
+   }
+  },
+  "moving": {
+   "changedIntervals": 1,
+   "intervals": 2,
+   "maxArea": 97.5
+  },
+  "videos": [
+   {
+    "autoplay": true,
+    "playing": true,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 66,
+    "captions": false,
+    "audioBytes": 221540,
+    "playedSec": 13,
+    "src": "blob:https://www.blond.cc/bbab0c4a-9ddd-4740-9b87-9f958894844e"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": null,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": ""
+   }
+  ],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 3,
+   "intervals": 3,
+   "maxArea": 14.4
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー",
+   "セカンドビュー"
+  ],
+  "reducedStillMoving": true,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 58,
+ "score": 77,
+ "breakdown": {
+  "axe": 66,
+  "contrast": 88,
+  "keyboard": 91,
+  "structure": 100,
+  "motion": 35
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] All touch targets must be 24px large, or leave sufficient space（target-size・9か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビュー・セカンドビューで5秒を過ぎても動き続ける領域（画面の約97.5%）があり、止めるボタンが見つからない"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Landmarks should have a unique role or role/label/title (i.e. accessible name) combination（landmark-unique・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 6/50 個のテキストがAA未満（例：「124」1.68:1、「We use essenti」2.81:1、「Learn more」2.9:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも動き続ける"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "音声付きの可能性がある動画 1本に字幕トラックがない（内容により必要）"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 42 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "count": 9,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".col-span-1 > ul > li:nth-child(1) > .link-opacity[rel=\"noopener noreferrer\"][target=\"_blank\"]",
+     "html": "<a class=\"link-opacity\" target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.instagram.com/blondcreative/\">Instagram</a>"
+    },
+    {
+     "target": ".col-span-1 > ul > li:nth-child(2) > .link-opacity[rel=\"noopener noreferrer\"][target=\"_blank\"]",
+     "html": "<a class=\"link-opacity\" target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.behance.net/blondcreative\">Behance</a>"
+    },
+    {
+     "target": ".col-span-1 > ul > li:nth-child(3) > .link-opacity[rel=\"noopener noreferrer\"][target=\"_blank\"]",
+     "html": "<a class=\"link-opacity\" target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://uk.linkedin.com/company/blond-ltd\">LinkedIn</a>"
+    }
+   ],
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".inset-0[role=\"region\"][aria-label=\"Video player\"]",
+     "html": "<div role=\"region\" aria-label=\"Video player\" class=\"absolute inset-0\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".top-10",
+     "html": "<div class=\"absolute inset-x-10 top-10 flex justify-center 800:top-[calc(50%-185px)]\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

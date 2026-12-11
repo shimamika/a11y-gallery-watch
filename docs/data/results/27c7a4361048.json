@@ -1,0 +1,32 @@
+{
+ "id": "27c7a4361048",
+ "url": "https://desse.osaka/",
+ "domain": "desse.osaka",
+ "sources": [
+  "brilliantdesign"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-11",
+ "date": "2026-12-11",
+ "auditedAt": "2026-12-11T09:48:11.351Z",
+ "ok": false,
+ "status": 200,
+ "finalUrl": "https://desse.osaka/",
+ "static": {
+  "title": "大阪サウナDESSE ［都市型サウナ施設］",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "大阪サウナ DESSE"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 127,
+  "imgNoAlt": 4,
+  "ogImage": "https://cdn.shopify.com/s/files/1/0643/6710/0072/files/ogp.png?v=1722442839",
+  "description": "大阪サウナDESSE（デッセ）の公式サイト。大阪府 心斎橋駅から徒歩３分、貸切を含めた８つのサウナを完備した都市型サウナ施設。"
+ },
+ "error": "page.addScriptTag: Executing inline script violates the following Content Security Policy directive 'script-src 'self' https://www.googletagmanager.com https://www.google-analytics.com https://cdn.shopify.com 'nonce-a15714297c8b57f5e7b91ea0d02ae480' 'nonce-8807fe2a5b7b4ac61c6ba54aed312728''. Either ",
+ "durationSec": 5
+}

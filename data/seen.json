@@ -395,7 +395,8 @@
  "https://ysmgroup-inc.com/": {
   "firstSeen": "2026-12-09",
   "sources": [
-   "webdesigngarden"
+   "webdesigngarden",
+   "muuuuu"
   ]
  },
  "https://www.hyperion.co.jp/": {
@@ -1058,7 +1059,8 @@
   "sources": [
    "brilliantdesign",
    "s5-style",
-   "muuuuu"
+   "muuuuu",
+   "sankoudesign"
   ]
  },
  "https://nikkenhomes.co.jp/chumon/": {
@@ -1502,7 +1504,8 @@
  "https://dougu.tanukie.jp/": {
   "firstSeen": "2026-12-09",
   "sources": [
-   "s5-style"
+   "s5-style",
+   "sankoudesign"
   ]
  },
  "https://ultralmtm.com/": {
@@ -1661,7 +1664,8 @@
  "https://www.fancl.jp/recruit/fresh/": {
   "firstSeen": "2026-12-09",
   "sources": [
-   "s5-style"
+   "s5-style",
+   "sankoudesign"
   ]
  },
  "https://www.cielia.com/m/special/compass/": {
@@ -1908,7 +1912,8 @@
   "firstSeen": "2026-12-09",
   "sources": [
    "muuuuu",
-   "good-web-design"
+   "good-web-design",
+   "sankoudesign"
   ]
  },
  "https://madeinevolve.com/": {
@@ -2016,7 +2021,8 @@
  "https://recruit.toyox.co.jp/": {
   "firstSeen": "2026-12-09",
   "sources": [
-   "muuuuu"
+   "muuuuu",
+   "901-design"
   ]
  },
  "https://www.awakeagency.dev/": {
@@ -2402,6 +2408,120 @@
   "firstSeen": "2026-12-11",
   "sources": [
    "manual"
+  ]
+ },
+ "https://tympanus.net/codrops/discover/": {
+  "firstSeen": "2026-12-11",
+  "sources": [
+   "good-web-design"
+  ]
+ },
+ "https://www.blond.cc/": {
+  "firstSeen": "2026-12-11",
+  "sources": [
+   "minimal-gallery"
+  ]
+ },
+ "https://www.unfiltrdstudio.com/": {
+  "firstSeen": "2026-12-11",
+  "sources": [
+   "minimal-gallery"
+  ]
+ },
+ "https://www.hagoromofoods.co.jp/": {
+  "firstSeen": "2026-12-11",
+  "sources": [
+   "io3000"
+  ]
+ },
+ "https://www.gks-es.co.jp/": {
+  "firstSeen": "2026-12-11",
+  "sources": [
+   "webdesigngarden"
+  ]
+ },
+ "https://kodomono-mori.ed.jp/": {
+  "firstSeen": "2026-12-11",
+  "sources": [
+   "sankoudesign"
+  ]
+ },
+ "https://yanokuchi.ed.jp/": {
+  "firstSeen": "2026-12-11",
+  "sources": [
+   "sankoudesign"
+  ]
+ },
+ "https://koma-house.com/": {
+  "firstSeen": "2026-12-11",
+  "sources": [
+   "sankoudesign"
+  ]
+ },
+ "https://www.tateyama.jp/": {
+  "firstSeen": "2026-12-11",
+  "sources": [
+   "sankoudesign"
+  ]
+ },
+ "https://heralbonyfoundation.org/": {
+  "firstSeen": "2026-12-11",
+  "sources": [
+   "sankoudesign"
+  ]
+ },
+ "https://www.cic.co.jp/": {
+  "firstSeen": "2026-12-11",
+  "sources": [
+   "sankoudesign"
+  ]
+ },
+ "https://desse.osaka/": {
+  "firstSeen": "2026-12-11",
+  "sources": [
+   "brilliantdesign"
+  ]
+ },
+ "https://kicets.com/": {
+  "firstSeen": "2026-12-11",
+  "sources": [
+   "s5-style"
+  ]
+ },
+ "https://ddf.zebrasand.co.jp/": {
+  "firstSeen": "2026-12-11",
+  "sources": [
+   "muuuuu"
+  ]
+ },
+ "https://www.jintec.com/": {
+  "firstSeen": "2026-12-11",
+  "sources": [
+   "901-design"
+  ]
+ },
+ "https://www.washinmura.jp/": {
+  "firstSeen": "2026-12-11",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://www.cross-docking.com/": {
+  "firstSeen": "2026-12-11",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://www.plathome.co.jp/": {
+  "firstSeen": "2026-12-11",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://bstage.in/?hl=ja": {
+  "firstSeen": "2026-12-11",
+  "sources": [
+   "prtimes"
   ]
  }
 }

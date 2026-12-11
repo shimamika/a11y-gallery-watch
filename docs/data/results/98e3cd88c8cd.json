@@ -1,0 +1,422 @@
+{
+ "id": "98e3cd88c8cd",
+ "url": "https://www.plathome.co.jp/",
+ "domain": "plathome.co.jp",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-11",
+ "date": "2026-12-11",
+ "auditedAt": "2026-12-11T09:50:55.029Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.plathome.co.jp/",
+ "static": {
+  "title": "ぷらっとホーム株式会社",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "AIがモノと出会う時代に、 信頼のインターフェースを。"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 81,
+  "imgNoAlt": 0,
+  "ogImage": "https://www.plathome.co.jp/wp-content/uploads/plathome_logo.jpg",
+  "description": "ぷらっとホームは、ネットワークアプライアンスやIoTゲートウェイを通じて、日本の現場を支えます。製品情報・導入事例・セミナー・最新ニュースをご紹介します。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 24,
+   "samples": [
+    {
+     "target": "a[href$=\"plathome.com/\"]",
+     "html": "<a href=\"https://www.plathome.com/\" target=\"_blank\" rel=\"noopener\" lang=\"en\" hreflang=\"en\" aria-label=\"English（英語サイト・新しいタブで開きます）\">EN</a>"
+    },
+    {
+     "target": ".c-button--sm.c-button--outline.c-button",
+     "html": "<a class=\"c-button c-button--sm c-button--outline\" href=\"https://www.plathome.co.jp/product/catalog/\">\n                  資料ダウンロード\n                </a>"
+    },
+    {
+     "target": ".p-top-cv > .c-button--outline.c-button",
+     "html": "<a class=\"c-button c-button--outline\" href=\"https://www.plathome.co.jp/product/catalog/\">\n            資料ダウンロード\n            <span class=\"material-symbols-outline"
+    }
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "a[href$=\"plathome.com/\"]",
+     "html": "<a href=\"https://www.plathome.com/\" target=\"_blank\" rel=\"noopener\" lang=\"en\" hreflang=\"en\" aria-label=\"English（英語サイト・新しいタブで開きます）\">EN</a>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 2,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 80,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [
+   "a「ぷらっとホーム トップへ」(2.74:1)",
+   "button「検索ボックスを開く」(2.74:1)",
+   "a「English（英語サイト・新しいタブで開きます）」(2.46:1)",
+   "button「製品」(2.74:1)",
+   "a「製品 TOP arrow_forward」(2.52:1)",
+   "a「導入事例」(2.74:1)",
+   "a「サポート」(2.74:1)",
+   "a「イベント情報」(2.74:1)",
+   "a「ニュース」(2.74:1)",
+   "a「会社情報」(2.74:1)"
+  ],
+  "weakOutlineCount": 26,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 179,
+  "passAA": 155,
+  "passAAA": 155,
+  "min": 2.46,
+  "fails": [
+   {
+    "text": "EN",
+    "ratio": 2.46,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(31,158,217)"
+   },
+   {
+    "text": "資料ダウンロード",
+    "ratio": 2.5,
+    "fs": 18,
+    "large": false,
+    "color": "rgb(31,158,217)"
+   },
+   {
+    "text": "を。",
+    "ratio": 2.57,
+    "fs": 48,
+    "large": true,
+    "color": "rgb(252,253,255)"
+   },
+   {
+    "text": "資料ダウンロード",
+    "ratio": 2.74,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(31,158,217)"
+   },
+   {
+    "text": "続きを読む",
+    "ratio": 2.74,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(31,158,217)"
+   },
+   {
+    "text": "続きを読む",
+    "ratio": 2.74,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(31,158,217)"
+   },
+   {
+    "text": "続きを読む",
+    "ratio": 2.74,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(31,158,217)"
+   },
+   {
+    "text": "EasyBlocks Syslogシリーズ",
+    "ratio": 2.97,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(31,158,217)"
+   },
+   {
+    "text": "EasyBlocks DHCPシリーズ",
+    "ratio": 2.97,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(31,158,217)"
+   },
+   {
+    "text": "EasyBlocks DDNシリーズ",
+    "ratio": 2.97,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(31,158,217)"
+   },
+   {
+    "text": "EasyBlocks 監視シリーズ",
+    "ratio": 2.97,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(31,158,217)"
+   },
+   {
+    "text": "自社プロダクト(ネットワーク)",
+    "ratio": 2.97,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(252,253,255)"
+   },
+   {
+    "text": "自社プロダクト(ネットワーク)",
+    "ratio": 2.97,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(252,253,255)"
+   },
+   {
+    "text": "自社プロダクト(ネットワーク)",
+    "ratio": 2.97,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(252,253,255)"
+   },
+   {
+    "text": "パートナーソリューション",
+    "ratio": 2.97,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(252,253,255)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 11,
+   "samples": [
+    {
+     "target": ".p-top-cv > .c-button--outline.c-button",
+     "html": "<a class=\"c-button c-button--outline\" href=\"https://www.plathome.co.jp/product/catalog/\">\n            資料ダウンロード\n            <span class=\"material-symbols-outline"
+    },
+    {
+     "target": ".p-top-solution-card:nth-child(1) > .p-top-linkmore.jsc-carousel-link > .p-top-linkmore-label",
+     "html": "<span class=\"p-top-linkmore-label\">EasyBlocks Syslogシリーズ</span>"
+    },
+    {
+     "target": ".p-top-solution-card:nth-child(2) > .p-top-linkmore.jsc-carousel-link > .p-top-linkmore-label",
+     "html": "<span class=\"p-top-linkmore-label\">EasyBlocks DHCPシリーズ</span>"
+    }
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "a[href$=\"plathome.com/\"]",
+     "html": "<a href=\"https://www.plathome.com/\" target=\"_blank\" rel=\"noopener\" lang=\"en\" hreflang=\"en\" aria-label=\"English（英語サイト・新しいタブで開きます）\">EN</a>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "メニューを開く",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": true,
+  "focusReturns": true
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 0
+  },
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "maxArea": 0,
+    "intervals": 7
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 7
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 71,
+  "infinite": 2,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3
+  },
+  "movingAfter5s": false,
+  "movingViews": [],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 75,
+ "score": 84,
+ "breakdown": {
+  "axe": 65,
+  "contrast": 87,
+  "keyboard": 81,
+  "structure": 100,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・24か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must have their visible text as part of their accessible name（label-content-name-mismatch・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 24/179 個のテキストがAA未満（例：「EN」2.46:1、「資料ダウンロード」2.5:1、「を。」2.57:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカス枠と背景のコントラストが3:1未満 26か所（例：a「ぷらっとホーム トップへ」(2.74:1)、button「検索ボックスを開く」(2.74:1)）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 80 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "スマホメニュー",
+   "text": "メニューボタン「メニューを開く」は開閉・フォーカス管理・Escまで正しく動く"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "読み込み5秒後に動き続ける要素なし"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 24,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "a[href$=\"plathome.com/\"]",
+     "html": "<a href=\"https://www.plathome.com/\" target=\"_blank\" rel=\"noopener\" lang=\"en\" hreflang=\"en\" aria-label=\"English（英語サイト・新しいタブで開きます）\">EN</a>"
+    },
+    {
+     "target": ".c-button--sm.c-button--outline.c-button",
+     "html": "<a class=\"c-button c-button--sm c-button--outline\" href=\"https://www.plathome.co.jp/product/catalog/\">\n                  資料ダウンロード\n                </a>"
+    },
+    {
+     "target": ".p-top-cv > .c-button--outline.c-button",
+     "html": "<a class=\"c-button c-button--outline\" href=\"https://www.plathome.co.jp/product/catalog/\">\n            資料ダウンロード\n            <span class=\"material-symbols-outline"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "a[href$=\"plathome.com/\"]",
+     "html": "<a href=\"https://www.plathome.com/\" target=\"_blank\" rel=\"noopener\" lang=\"en\" hreflang=\"en\" aria-label=\"English（英語サイト・新しいタブで開きます）\">EN</a>"
+    }
+   ],
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ]
+  }
+ ]
+}

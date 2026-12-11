@@ -1,0 +1,351 @@
+{
+ "id": "b57c95e3450c",
+ "url": "https://kodomono-mori.ed.jp/",
+ "domain": "kodomono-mori.ed.jp",
+ "sources": [
+  "sankoudesign"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-11",
+ "date": "2026-12-11",
+ "auditedAt": "2026-12-11T09:46:05.033Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://kodomono-mori.ed.jp/",
+ "static": {
+  "title": "学校法人子どもの森｜このまちと育てる、一生モノのつながり",
+  "lang": "ja",
+  "h1Count": 0,
+  "h1Text": [],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 47,
+  "imgNoAlt": 0,
+  "ogImage": "https://kodomono-mori.ed.jp/wp-content/themes/kodomonomori/img/OGP_company.jpg",
+  "description": "学校法人子どもの森は、東京都稲城市を拠点に、認定こども園・保育園・学童クラブ・児童館・発達支援施設を運営しています。子ども、家庭、地域とのつながりを大切に、一人ひとりの育ちを支えています。"
+ },
+ "axePC": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "wcag": [],
+   "count": 4,
+   "samples": [
+    {
+     "target": "#kv-splide-slide01",
+     "html": "<li class=\"splide__slide is-active is-visible\" id=\"kv-splide-slide01\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"1 of 3\" style=\"width: calc(100%); tr"
+    },
+    {
+     "target": "#facility-splide-slide01",
+     "html": "<li class=\"splide__slide is-active is-visible\" id=\"facility-splide-slide01\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"1 of 10\" style=\"margin-right: "
+    },
+    {
+     "target": "#facility-splide-slide02",
+     "html": "<li class=\"splide__slide is-visible is-next\" id=\"facility-splide-slide02\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"2 of 10\" style=\"margin-right: 2."
+    }
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja\" style=\"--vw: 14.4px;\">"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "intervals": 3,
+  "maxArea": 0
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 54,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [
+   "a「042-377-7654」(1.36:1)",
+   "a「Webサイト」(1.36:1)",
+   "a「Instagram」(1.36:1)",
+   "a「042-370-2880」(1.36:1)",
+   "a「Webサイト」(1.36:1)",
+   "a「042-401-5133」(1.36:1)",
+   "a「Webサイト」(1.36:1)",
+   "a「Instagram」(1.36:1)",
+   "a「042-401-5550」(1.36:1)",
+   "a「Webサイト」(1.36:1)"
+  ],
+  "weakOutlineCount": 43,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 248,
+  "passAA": 248,
+  "passAAA": 219,
+  "min": 5.28,
+  "fails": []
+ },
+ "axeSP": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "wcag": [],
+   "count": 2,
+   "samples": [
+    {
+     "target": "#kv-splide-slide01",
+     "html": "<li class=\"splide__slide is-active is-visible\" id=\"kv-splide-slide01\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"1 of 3\" style=\"width: calc(100%); tr"
+    },
+    {
+     "target": "#facility-splide-slide01",
+     "html": "<li class=\"splide__slide is-active is-visible\" id=\"facility-splide-slide01\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"1 of 10\" style=\"margin-right: "
+    }
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".l-header__ham-menu",
+     "html": "<button class=\"l-header__ham-menu js-ham-menu\" aria-label=\"メニューを開く\" aria-expanded=\"false\" aria-controls=\"headerNav\" data-a11yw-menu=\"\">"
+    }
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja\" style=\"--vw: 3.9px;\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "メニューを開く",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": false,
+  "escCloses": false,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 1,
+   "cells": 0,
+   "fps": 60
+  },
+  "views": {
+   "first": {
+    "changedIntervals": 2,
+    "intervals": 7,
+    "maxArea": 78.1
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 2,
+   "intervals": 7,
+   "maxArea": 78.1
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 3,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "intervals": 3,
+   "maxArea": 0
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー"
+  ],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 62,
+ "score": 80,
+ "breakdown": {
+  "axe": 72,
+  "contrast": 100,
+  "keyboard": 69,
+  "structure": 82,
+  "motion": 75
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must have their visible text as part of their accessible name（label-content-name-mismatch・1か所・スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビューで5秒を過ぎても動き続ける領域（画面の約78.1%）があり、止めるボタンが見つからない（「動きを減らす」設定では止まる）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Page should contain a level-one heading（page-has-heading-one・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[軽微] ARIA role should be appropriate for the element（aria-allowed-role・4か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカス枠と背景のコントラストが3:1未満 43か所（例：a「042-377-7654」(1.36:1)、a「Webサイト」(1.36:1)）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューを開いたままTabを押すと、背後のページにフォーカスが移る"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escキーでメニューが閉じない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "h1 がない"
+  },
+  {
+   "level": "good",
+   "area": "コントラスト",
+   "text": "実画面で測った 248 個のテキストがすべてAA合格（AAA合格 219個）"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 54 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "count": 1,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".l-header__ham-menu",
+     "html": "<button class=\"l-header__ham-menu js-ham-menu\" aria-label=\"メニューを開く\" aria-expanded=\"false\" aria-controls=\"headerNav\" data-a11yw-menu=\"\">"
+    }
+   ],
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja\" style=\"--vw: 14.4px;\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "count": 4,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#kv-splide-slide01",
+     "html": "<li class=\"splide__slide is-active is-visible\" id=\"kv-splide-slide01\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"1 of 3\" style=\"width: calc(100%); tr"
+    },
+    {
+     "target": "#facility-splide-slide01",
+     "html": "<li class=\"splide__slide is-active is-visible\" id=\"facility-splide-slide01\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"1 of 10\" style=\"margin-right: "
+    },
+    {
+     "target": "#facility-splide-slide02",
+     "html": "<li class=\"splide__slide is-visible is-next\" id=\"facility-splide-slide02\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"2 of 10\" style=\"margin-right: 2."
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

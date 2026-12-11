@@ -1,0 +1,303 @@
+{
+ "id": "d8cc88b5474e",
+ "url": "https://www.unfiltrdstudio.com/",
+ "domain": "unfiltrdstudio.com",
+ "sources": [
+  "minimal-gallery"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-11",
+ "date": "2026-12-11",
+ "auditedAt": "2026-12-11T09:44:27.479Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.unfiltrdstudio.com/",
+ "static": {
+  "title": "Unfiltrd Studio | Film, Photo, Branding and Websites",
+  "lang": "en",
+  "h1Count": 0,
+  "h1Text": [],
+  "hasMain": false,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 19,
+  "imgNoAlt": 0,
+  "ogImage": "https://framerusercontent.com/assets/A0tU0GVfYo166WFQnt73HQ.png",
+  "description": "Independent creative studio by Jari Viaene. Cinematic film, photography, branding and websites for brands that refuse to be boring. Available worldwide."
+ },
+ "axePC": [
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 7,
+   "samples": [
+    {
+     "target": "div[aria-label=\"Open case study: STRAFF Shoot\"]",
+     "html": "<div role=\"button\" tabindex=\"0\" aria-label=\"Open case study: STRAFF Shoot\" data-uf-cursor=\"play\" style=\"display: block; cursor: pointer;\">"
+    },
+    {
+     "target": "div:nth-child(2) > div > div[data-uf-cursor=\"view\"][role=\"button\"]",
+     "html": "<div role=\"button\" tabindex=\"0\" aria-label=\"Open case study: London // Low Shutter\" data-uf-cursor=\"view\" style=\"display: block; cursor: pointer;\">"
+    },
+    {
+     "target": "div:nth-child(7) > div > div[aria-label=\"Open case study: Solarize\"][data-uf-cursor=\"view\"][role=\"button\"]",
+     "html": "<div role=\"button\" tabindex=\"0\" aria-label=\"Open case study: Solarize\" data-uf-cursor=\"view\" style=\"display: block; cursor: pointer;\">"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 3,
+  "intervals": 3,
+  "maxArea": 17.5
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 2,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 30,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 21,
+  "passAA": 18,
+  "passAAA": 8,
+  "min": 4.01,
+  "fails": [
+   {
+    "text": "2026",
+    "ratio": 4.01,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,251,245)"
+   },
+   {
+    "text": "2026",
+    "ratio": 4.05,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,251,245)"
+   },
+   {
+    "text": "2025",
+    "ratio": 4.05,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,251,245)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 7,
+   "samples": [
+    {
+     "target": "div:nth-child(1) > div > div[aria-label=\"Open case study: STRAFF Shoot\"][data-uf-cursor=\"play\"][role=\"button\"]",
+     "html": "<div role=\"button\" tabindex=\"0\" aria-label=\"Open case study: STRAFF Shoot\" data-uf-cursor=\"play\" style=\"display: block; cursor: pointer;\">"
+    },
+    {
+     "target": "div:nth-child(4) > div > div[aria-label=\"Open case study: Het Archief\"][data-uf-cursor=\"view\"][role=\"button\"]",
+     "html": "<div role=\"button\" tabindex=\"0\" aria-label=\"Open case study: Het Archief\" data-uf-cursor=\"view\" style=\"display: block; cursor: pointer;\">"
+    },
+    {
+     "target": "div:nth-child(7) > div > div[aria-label=\"Open case study: Lunair\"][data-uf-cursor=\"view\"][role=\"button\"]",
+     "html": "<div role=\"button\" tabindex=\"0\" aria-label=\"Open case study: Lunair\" data-uf-cursor=\"view\" style=\"display: block; cursor: pointer;\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 1,
+   "cells": 0,
+   "fps": 27
+  },
+  "views": {
+   "first": {
+    "changedIntervals": 7,
+    "intervals": 7,
+    "maxArea": 18.1
+   },
+   "second": null
+  },
+  "moving": {
+   "changedIntervals": 7,
+   "intervals": 7,
+   "maxArea": 18.1
+  },
+  "videos": [
+   {
+    "autoplay": true,
+    "playing": true,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 14,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 13,
+    "src": "https://framerusercontent.com/assets/WQLFEaXErZXqn46DXq0uW1cnuU.mp4"
+   },
+   {
+    "autoplay": true,
+    "playing": true,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 3,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 3,
+    "src": "https://framerusercontent.com/assets/MuYWR1htgj85u3n2epwuUgm6UvI.mp4"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": null,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": ""
+   }
+  ],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 2,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 3,
+   "intervals": 3,
+   "maxArea": 17.5
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー"
+  ],
+  "reducedStillMoving": true,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 46,
+ "score": 78,
+ "breakdown": {
+  "axe": 82,
+  "contrast": 86,
+  "keyboard": 91,
+  "structure": 71,
+  "motion": 45
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must have their visible text as part of their accessible name（label-content-name-mismatch・7か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビューで5秒を過ぎても動き続ける領域（画面の約18.1%）があり、止めるボタンが見つからない"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 3/21 個のテキストがAA未満（例：「2026」4.01:1、「2026」4.05:1、「2025」4.05:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "h1 がない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "main ランドマークがない"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも動き続ける"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 30 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "count": 7,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "div[aria-label=\"Open case study: STRAFF Shoot\"]",
+     "html": "<div role=\"button\" tabindex=\"0\" aria-label=\"Open case study: STRAFF Shoot\" data-uf-cursor=\"play\" style=\"display: block; cursor: pointer;\">"
+    },
+    {
+     "target": "div:nth-child(2) > div > div[data-uf-cursor=\"view\"][role=\"button\"]",
+     "html": "<div role=\"button\" tabindex=\"0\" aria-label=\"Open case study: London // Low Shutter\" data-uf-cursor=\"view\" style=\"display: block; cursor: pointer;\">"
+    },
+    {
+     "target": "div:nth-child(7) > div > div[aria-label=\"Open case study: Solarize\"][data-uf-cursor=\"view\"][role=\"button\"]",
+     "html": "<div role=\"button\" tabindex=\"0\" aria-label=\"Open case study: Solarize\" data-uf-cursor=\"view\" style=\"display: block; cursor: pointer;\">"
+    }
+   ],
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,555 @@
+{
+ "id": "0d5f89f33240",
+ "url": "https://www.jintec.com/",
+ "domain": "jintec.com",
+ "sources": [
+  "901-design"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-11",
+ "date": "2026-12-11",
+ "auditedAt": "2026-12-11T09:49:04.320Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.jintec.com/",
+ "static": {
+  "title": "顧客データベースマネジメント・顧客接点支援｜株式会社ジンテック",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "株式会社ジンテック"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 44,
+  "imgNoAlt": 0,
+  "ogImage": "https://www.jintec.com/wp/wp-content/uploads/2026/10/ogp.png",
+  "description": "株式会社ジンテックは、顧客データベースマネジメントを軸に、与信、顧客コミュニケーション、認証セキュリティ、データ活用など、企業と顧客のつながりを支えるソリューション・サービスを提供しています。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 25,
+   "samples": [
+    {
+     "target": ".l-header__button-text",
+     "html": "<span class=\"l-header__button-text\">お問い合わせ</span>"
+    },
+    {
+     "target": "a[data-tab-target=\"service\"] > .p-home-nav__navs-text",
+     "html": "<span class=\"p-home-nav__navs-text\">サービスから探す</span>"
+    },
+    {
+     "target": "div[data-tab-name=\"solution\"] > .p-home-nav__more > .p-home-nav__more-link > .p-home-nav__more-text",
+     "html": "<span class=\"p-home-nav__more-text\">ソリューション一覧</span>"
+    }
+   ]
+  },
+  {
+   "id": "nested-interactive",
+   "impact": "serious",
+   "help": "Interactive controls must not be nested",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/nested-interactive?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 4,
+   "samples": [
+    {
+     "target": ".c-footer-sitemap__column:nth-child(1) > .c-footer-sitemap__group[data-accordion-responsive=\"949\"][open=\"open\"] > .c-footer-sitemap__group-title.is-link",
+     "html": "<summary class=\"c-footer-sitemap__group-title is-link\" data-accordion-title=\"menu-title\">\n\t\t\t\t\t\t\t\t<a href=\"https://www.jintec.com/solution/\">ソリューション</a>\n\t\t\t\t\t\t\t"
+    },
+    {
+     "target": ".c-footer-sitemap__column:nth-child(2) > .c-footer-sitemap__group[data-accordion-responsive=\"949\"][open=\"open\"] > .c-footer-sitemap__group-title.is-link",
+     "html": "<summary class=\"c-footer-sitemap__group-title is-link\" data-accordion-title=\"menu-title\">\n\t\t\t\t\t\t\t\t<a href=\"https://www.jintec.com/service/\">サービス</a>\n\t\t\t\t\t\t\t</su"
+    },
+    {
+     "target": ".c-footer-sitemap__group[data-accordion-responsive=\"949\"][open=\"open\"]:nth-child(2) > .c-footer-sitemap__group-title.is-link",
+     "html": "<summary class=\"c-footer-sitemap__group-title is-link\" data-accordion-title=\"menu-title\">\n\t\t\t\t\t\t\t\t<a href=\"https://www.jintec.com/company/\">会社概要</a>\n\t\t\t\t\t\t\t</su"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".c-block-cookie__text",
+     "html": "<p class=\"c-block-cookie__text\">当サイトでは、お客様の利便性向上やサイト改善のためにCookieを使用しています。詳細については<a class=\"c-block-cookie__link\" href=\"https://www.jintec.com/cookie-policy/\">Coo"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 1,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 80,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [
+   "a「一覧を見る」"
+  ],
+  "hiddenFocusCount": 1,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 211,
+  "passAA": 143,
+  "passAAA": 136,
+  "min": 2.82,
+  "fails": [
+   {
+    "text": "サービスから探す",
+    "ratio": 2.82,
+    "fs": 20,
+    "large": true,
+    "color": "rgb(140,140,140)"
+   },
+   {
+    "text": "郵便不着で困っている",
+    "ratio": 2.96,
+    "fs": 17,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "セキュリティ対策を強化したい",
+    "ratio": 3.01,
+    "fs": 17,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "AIを活用して顧客接点業務を高度化、効率化したい",
+    "ratio": 3.03,
+    "fs": 17,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "適切な与信判断でリスクを回避したい",
+    "ratio": 3.05,
+    "fs": 17,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "電話がつながらないお客さまと至急連絡をとりたい",
+    "ratio": 3.05,
+    "fs": 17,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "顧客データを維持・管理・活用したい",
+    "ratio": 3.05,
+    "fs": 17,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "マーケティング・キャンペーンを効率化したい",
+    "ratio": 3.05,
+    "fs": 17,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "なるほどコラム",
+    "ratio": 3.08,
+    "fs": 17,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "2026.11.16",
+    "ratio": 3.11,
+    "fs": 17,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "FIT2026「システム障害発生、最初の5分―自衛隊式・図上演習で鍛える金融機関",
+    "ratio": 3.11,
+    "fs": 17,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "2026.12.02",
+    "ratio": 3.11,
+    "fs": 17,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "1000年企業に学ぶ「ぶれない軸」 〜なぜ京都の老舗は変わり続けられるのか？〜（",
+    "ratio": 3.11,
+    "fs": 17,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "つなタイ - 対談",
+    "ratio": 3.15,
+    "fs": 17,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "セミナー",
+    "ratio": 3.22,
+    "fs": 17,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "aria-prohibited-attr",
+   "impact": "serious",
+   "help": "Elements must only use permitted ARIA attributes",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".p-home-hero__title-en",
+     "html": "<span class=\"p-home-hero__title-en c-char-appear js-char-appear is-split is-active\" aria-label=\"KeepConnecting.\">"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 8,
+   "samples": [
+    {
+     "target": ".c-slidebar-button__text.is-open",
+     "html": "<span class=\"c-slidebar-button__text is-open\">MENU</span>"
+    },
+    {
+     "target": ".p-home-marquee__text:nth-child(1) > span:nth-child(1)",
+     "html": "<span>Keep Connecting</span>"
+    },
+    {
+     "target": ".l-offer__card-ja",
+     "html": "<span class=\"l-offer__card-ja\">お問い合わせ</span>"
+    }
+   ]
+  },
+  {
+   "id": "nested-interactive",
+   "impact": "serious",
+   "help": "Interactive controls must not be nested",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/nested-interactive?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 4,
+   "samples": [
+    {
+     "target": ".c-footer-sitemap__column:nth-child(1) > .c-footer-sitemap__group[data-accordion-responsive=\"949\"] > .c-footer-sitemap__group-title.is-link",
+     "html": "<summary class=\"c-footer-sitemap__group-title is-link\" data-accordion-title=\"menu-title\">\n\t\t\t\t\t\t\t\t<a href=\"https://www.jintec.com/solution/\">ソリューション</a>\n\t\t\t\t\t\t\t"
+    },
+    {
+     "target": ".c-footer-sitemap__column:nth-child(2) > .c-footer-sitemap__group[data-accordion-responsive=\"949\"] > .c-footer-sitemap__group-title.is-link",
+     "html": "<summary class=\"c-footer-sitemap__group-title is-link\" data-accordion-title=\"menu-title\">\n\t\t\t\t\t\t\t\t<a href=\"https://www.jintec.com/service/\">サービス</a>\n\t\t\t\t\t\t\t</su"
+    },
+    {
+     "target": ".c-footer-sitemap__group[data-accordion-responsive=\"949\"]:nth-child(2) > .c-footer-sitemap__group-title.is-link",
+     "html": "<summary class=\"c-footer-sitemap__group-title is-link\" data-accordion-title=\"menu-title\">\n\t\t\t\t\t\t\t\t<a href=\"https://www.jintec.com/company/\">会社概要</a>\n\t\t\t\t\t\t\t</su"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".c-block-cookie__text",
+     "html": "<p class=\"c-block-cookie__text\">当サイトでは、お客様の利便性向上やサイト改善のためにCookieを使用しています。詳細については<a class=\"c-block-cookie__link\" href=\"https://www.jintec.com/cookie-policy/\">Coo"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "メニューを開閉する MENU",
+  "hasExpanded": false,
+  "expandedToggles": false,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": false,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 47
+  },
+  "views": {
+   "first": {
+    "changedIntervals": 5,
+    "intervals": 7,
+    "maxArea": 33.1
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 5,
+   "intervals": 7,
+   "maxArea": 33.1
+  },
+  "videos": [
+   {
+    "autoplay": true,
+    "playing": true,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 15,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 13,
+    "src": "https://www.jintec.com/wp/wp-content/themes/jintec-html/dist/assets/images/bg-home-mv-pc.mp4?ver=1.0.13"
+   }
+  ],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 11,
+  "infinite": 1,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー"
+  ],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 66,
+ "score": 69,
+ "breakdown": {
+  "axe": 40,
+  "contrast": 68,
+  "keyboard": 78,
+  "structure": 100,
+  "motion": 75
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・25か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Interactive controls must not be nested（nested-interactive・4か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must only use permitted ARIA attributes（aria-prohibited-attr・1か所・スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 68/211 個のテキストがAA未満（例：「サービスから探す」2.82:1、「郵便不着で困っている」2.96:1、「セキュリティ対策を強化したい」3.01:1）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 1か所（例：a「一覧を見る」）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビューで5秒を過ぎても動き続ける領域（画面の約33.1%）があり、止めるボタンが見つからない（「動きを減らす」設定では止まる）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューボタンに aria-expanded がない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escキーでメニューが閉じない"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 80 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 25,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".l-header__button-text",
+     "html": "<span class=\"l-header__button-text\">お問い合わせ</span>"
+    },
+    {
+     "target": "a[data-tab-target=\"service\"] > .p-home-nav__navs-text",
+     "html": "<span class=\"p-home-nav__navs-text\">サービスから探す</span>"
+    },
+    {
+     "target": "div[data-tab-name=\"solution\"] > .p-home-nav__more > .p-home-nav__more-link > .p-home-nav__more-text",
+     "html": "<span class=\"p-home-nav__more-text\">ソリューション一覧</span>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "nested-interactive",
+   "impact": "serious",
+   "help": "Interactive controls must not be nested",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/nested-interactive?application=axeAPI",
+   "count": 4,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".c-footer-sitemap__column:nth-child(1) > .c-footer-sitemap__group[data-accordion-responsive=\"949\"][open=\"open\"] > .c-footer-sitemap__group-title.is-link",
+     "html": "<summary class=\"c-footer-sitemap__group-title is-link\" data-accordion-title=\"menu-title\">\n\t\t\t\t\t\t\t\t<a href=\"https://www.jintec.com/solution/\">ソリューション</a>\n\t\t\t\t\t\t\t"
+    },
+    {
+     "target": ".c-footer-sitemap__column:nth-child(2) > .c-footer-sitemap__group[data-accordion-responsive=\"949\"][open=\"open\"] > .c-footer-sitemap__group-title.is-link",
+     "html": "<summary class=\"c-footer-sitemap__group-title is-link\" data-accordion-title=\"menu-title\">\n\t\t\t\t\t\t\t\t<a href=\"https://www.jintec.com/service/\">サービス</a>\n\t\t\t\t\t\t\t</su"
+    },
+    {
+     "target": ".c-footer-sitemap__group[data-accordion-responsive=\"949\"][open=\"open\"]:nth-child(2) > .c-footer-sitemap__group-title.is-link",
+     "html": "<summary class=\"c-footer-sitemap__group-title is-link\" data-accordion-title=\"menu-title\">\n\t\t\t\t\t\t\t\t<a href=\"https://www.jintec.com/company/\">会社概要</a>\n\t\t\t\t\t\t\t</su"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "aria-prohibited-attr",
+   "impact": "serious",
+   "help": "Elements must only use permitted ARIA attributes",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axeAPI",
+   "count": 1,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".p-home-hero__title-en",
+     "html": "<span class=\"p-home-hero__title-en c-char-appear js-char-appear is-split is-active\" aria-label=\"KeepConnecting.\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".c-block-cookie__text",
+     "html": "<p class=\"c-block-cookie__text\">当サイトでは、お客様の利便性向上やサイト改善のためにCookieを使用しています。詳細については<a class=\"c-block-cookie__link\" href=\"https://www.jintec.com/cookie-policy/\">Coo"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

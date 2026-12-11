@@ -1,0 +1,488 @@
+{
+ "id": "41015a47bc23",
+ "url": "https://www.hagoromofoods.co.jp/",
+ "domain": "hagoromofoods.co.jp",
+ "sources": [
+  "io3000"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-11",
+ "date": "2026-12-11",
+ "auditedAt": "2026-12-11T09:45:13.142Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.hagoromofoods.co.jp/",
+ "static": {
+  "title": "はごろもフーズ株式会社　人と自然を、おいしくつなぐ",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "はごろもフーズ"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 148,
+  "imgNoAlt": 0,
+  "ogImage": "https://www.hagoromofoods.co.jp/og.png",
+  "description": "“人と自然をおいしくつなぐ”をコンセプトに、レシピや商品情報、最新のお知らせ、企業情報などさまざまな情報を掲載しています。"
+ },
+ "axePC": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "wcag": [],
+   "count": 9,
+   "samples": [
+    {
+     "target": "#splide03-slide01",
+     "html": "<li class=\"splide__slide recommend_slide_item is-active is-visible\" id=\"splide03-slide01\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"1 of 11\">"
+    },
+    {
+     "target": "#splide03-slide02",
+     "html": "<li class=\"splide__slide recommend_slide_item is-visible is-next\" id=\"splide03-slide02\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"2 of 11\">"
+    },
+    {
+     "target": "#splide04-slide01",
+     "html": "<li class=\"splide__slide product_slide_item is-active is-visible\" id=\"splide04-slide01\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"1 of 22\">"
+    }
+   ]
+  },
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".js-everyday_slide_play_toggle",
+     "html": "<button class=\"other_slide_play_toggle js-everyday_slide_play_toggle is-playing\" type=\"button\"><span></span></button>"
+    },
+    {
+     "target": ".js-petfood_slide_play_toggle",
+     "html": "<button class=\"other_slide_play_toggle js-petfood_slide_play_toggle is-playing\" type=\"button\"><span></span></button>"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 3,
+   "samples": [
+    {
+     "target": ".c-news_list_item.news_list_item:nth-child(1) > a[rel=\"noopener\"][target=\"_blank\"] > .c-news_list_info > .c-news_list_category._bg_pink.u-typo_tag_s",
+     "html": "<span class=\"c-news_list_category _bg_pink u-typo_tag_s\">CM・キャンペーン</span>"
+    },
+    {
+     "target": ".c-news_list_item.news_list_item:nth-child(2) > a[rel=\"noopener\"][target=\"_blank\"] > .c-news_list_info > .c-news_list_category._bg_pink.u-typo_tag_s",
+     "html": "<span class=\"c-news_list_category _bg_pink u-typo_tag_s\">CM・キャンペーン</span>"
+    },
+    {
+     "target": ".c-news_list_item.news_list_item:nth-child(3) > a[rel=\"noopener\"][target=\"_blank\"] > .c-news_list_info > .c-news_list_category._bg_pink.u-typo_tag_s",
+     "html": "<span class=\"c-news_list_category _bg_pink u-typo_tag_s\">CM・キャンペーン</span>"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#splide03",
+     "html": "<div class=\"splide js-recommend_slide js-numbering_slide is-overflow splide--loop splide--ltr splide--draggable is-active is-initialized\" id=\"splide03\" role=\"re"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 2,
+  "intervals": 3,
+  "maxArea": 8.8
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 75,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [
+   "button「Go to last slide」(2.2:1)",
+   "button「Next slide」(2.2:1)",
+   "button「Go to last slide」(2.2:1)",
+   "button「Next slide」(2.2:1)"
+  ],
+  "weakOutlineCount": 4,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 84,
+  "passAA": 81,
+  "passAAA": 81,
+  "min": 2.56,
+  "fails": [
+   {
+    "text": "トピックス",
+    "ratio": 2.56,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "CM・キャンペーン",
+    "ratio": 3.4,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "CM・キャンペーン",
+    "ratio": 3.4,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "wcag": [],
+   "count": 4,
+   "samples": [
+    {
+     "target": "#splide03-slide01",
+     "html": "<li class=\"splide__slide recommend_slide_item is-active is-visible\" id=\"splide03-slide01\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"1 of 11\" style=\""
+    },
+    {
+     "target": "#splide04-slide01",
+     "html": "<li class=\"splide__slide product_slide_item is-active is-visible\" id=\"splide04-slide01\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"1 of 22\" style=\"ma"
+    },
+    {
+     "target": "#splide01-slide01",
+     "html": "<li class=\"splide__slide other_slide_item is-active is-visible\" id=\"splide01-slide01\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"1 of 3\" style=\"trans"
+    }
+   ]
+  },
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".js-everyday_slide_play_toggle",
+     "html": "<button class=\"other_slide_play_toggle js-everyday_slide_play_toggle is-playing\" type=\"button\"><span></span></button>"
+    },
+    {
+     "target": ".js-petfood_slide_play_toggle",
+     "html": "<button class=\"other_slide_play_toggle js-petfood_slide_play_toggle is-playing\" type=\"button\"><span></span></button>"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 3,
+   "samples": [
+    {
+     "target": ".c-news_list_item.news_list_item:nth-child(1) > a[rel=\"noopener\"][target=\"_blank\"] > .c-news_list_info > .c-news_list_category._bg_pink.u-typo_tag_s",
+     "html": "<span class=\"c-news_list_category _bg_pink u-typo_tag_s\">CM・キャンペーン</span>"
+    },
+    {
+     "target": ".c-news_list_item.news_list_item:nth-child(2) > a[rel=\"noopener\"][target=\"_blank\"] > .c-news_list_info > .c-news_list_category._bg_pink.u-typo_tag_s",
+     "html": "<span class=\"c-news_list_category _bg_pink u-typo_tag_s\">CM・キャンペーン</span>"
+    },
+    {
+     "target": ".c-news_list_item.news_list_item:nth-child(3) > a[rel=\"noopener\"][target=\"_blank\"] > .c-news_list_info > .c-news_list_category._bg_pink.u-typo_tag_s",
+     "html": "<span class=\"c-news_list_category _bg_pink u-typo_tag_s\">CM・キャンペーン</span>"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#splide03",
+     "html": "<div class=\"splide js-recommend_slide js-numbering_slide is-overflow splide--loop splide--ltr splide--draggable is-active is-initialized\" id=\"splide03\" role=\"re"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "メニュー開閉ボタン",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": false,
+  "focusReturns": true
+ },
+ "reflow": {
+  "width320": 340,
+  "overflow": 20
+ },
+ "media": {
+  "flash": {
+   "flashes": 1,
+   "cells": 0,
+   "fps": 10
+  },
+  "views": {
+   "first": {
+    "changedIntervals": 1,
+    "intervals": 7,
+    "maxArea": 3.1
+   },
+   "second": {
+    "changedIntervals": 1,
+    "intervals": 2,
+    "maxArea": 30
+   }
+  },
+  "moving": {
+   "changedIntervals": 1,
+   "intervals": 2,
+   "maxArea": 30
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 6,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 2,
+   "intervals": 3,
+   "maxArea": 8.8
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー",
+   "セカンドビュー"
+  ],
+  "reducedStillMoving": true,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 55,
+ "score": 72,
+ "breakdown": {
+  "axe": 43,
+  "contrast": 96,
+  "keyboard": 83,
+  "structure": 92,
+  "motion": 45
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[致命的] Buttons must have discernible text（button-name・2か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・3か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビュー・セカンドビューで5秒を過ぎても動き続ける領域（画面の約30%）があり、止めるボタンが見つからない"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Landmarks should have a unique role or role/label/title (i.e. accessible name) combination（landmark-unique・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[軽微] ARIA role should be appropriate for the element（aria-allowed-role・9か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 3/84 個のテキストがAA未満（例：「トピックス」2.56:1、「CM・キャンペーン」3.4:1、「CM・キャンペーン」3.4:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカス枠と背景のコントラストが3:1未満 4か所（例：button「Go to last slide」(2.2:1)、button「Next slide」(2.2:1)）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escキーでメニューが閉じない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "幅320pxで横スクロールが発生（20pxはみ出し）"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも動き続ける"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 75 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".js-everyday_slide_play_toggle",
+     "html": "<button class=\"other_slide_play_toggle js-everyday_slide_play_toggle is-playing\" type=\"button\"><span></span></button>"
+    },
+    {
+     "target": ".js-petfood_slide_play_toggle",
+     "html": "<button class=\"other_slide_play_toggle js-petfood_slide_play_toggle is-playing\" type=\"button\"><span></span></button>"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 3,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".c-news_list_item.news_list_item:nth-child(1) > a[rel=\"noopener\"][target=\"_blank\"] > .c-news_list_info > .c-news_list_category._bg_pink.u-typo_tag_s",
+     "html": "<span class=\"c-news_list_category _bg_pink u-typo_tag_s\">CM・キャンペーン</span>"
+    },
+    {
+     "target": ".c-news_list_item.news_list_item:nth-child(2) > a[rel=\"noopener\"][target=\"_blank\"] > .c-news_list_info > .c-news_list_category._bg_pink.u-typo_tag_s",
+     "html": "<span class=\"c-news_list_category _bg_pink u-typo_tag_s\">CM・キャンペーン</span>"
+    },
+    {
+     "target": ".c-news_list_item.news_list_item:nth-child(3) > a[rel=\"noopener\"][target=\"_blank\"] > .c-news_list_info > .c-news_list_category._bg_pink.u-typo_tag_s",
+     "html": "<span class=\"c-news_list_category _bg_pink u-typo_tag_s\">CM・キャンペーン</span>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#splide03",
+     "html": "<div class=\"splide js-recommend_slide js-numbering_slide is-overflow splide--loop splide--ltr splide--draggable is-active is-initialized\" id=\"splide03\" role=\"re"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "count": 9,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#splide03-slide01",
+     "html": "<li class=\"splide__slide recommend_slide_item is-active is-visible\" id=\"splide03-slide01\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"1 of 11\">"
+    },
+    {
+     "target": "#splide03-slide02",
+     "html": "<li class=\"splide__slide recommend_slide_item is-visible is-next\" id=\"splide03-slide02\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"2 of 11\">"
+    },
+    {
+     "target": "#splide04-slide01",
+     "html": "<li class=\"splide__slide product_slide_item is-active is-visible\" id=\"splide04-slide01\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"1 of 22\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}
