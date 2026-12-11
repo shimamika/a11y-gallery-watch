@@ -4,6 +4,6 @@ import { chromium } from 'playwright';
 export function launch() {
   return chromium.launch({
     executablePath: process.env.CHROME_PATH || undefined,
-    args: ['--no-sandbox', '--disable-dev-shm-usage', '--disable-gpu', '--mute-audio'],
+    args: ['--no-sandbox', '--disable-dev-shm-usage', '--disable-gpu', '--mute-audio', '--autoplay-policy=no-user-gesture-required'],
   });
 }

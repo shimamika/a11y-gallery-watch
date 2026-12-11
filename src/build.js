@@ -4,6 +4,7 @@ import path from 'node:path';
 import { limits, sources } from '../config/sources.js';
 import { readJSON, writeJSON, files, RESULTS, jstDate } from './lib/store.js';
 import { rankSites, weekRange, nextThursday } from './lib/rank.js';
+import { score } from './lib/score.js';
 
 export function build() {
   const weekly = readJSON(files.weekly, []);
@@ -16,6 +17,12 @@ export function build() {
     const r = readJSON(p, null);
     if (!r) continue;
     if (r.date < cutoff && !keepIds.has(r.id)) { fs.unlinkSync(p); continue; } // 古い結果は削除
+    // 採点方法を変えたときも過去の結果に反映されるよう、保存済みの計測値から毎回採点し直す
+    if (r.ok) {
+      const before = r.score;
+      Object.assign(r, score(r));
+      if (r.score !== before) writeJSON(p, r);
+    }
     list.push({
       id: r.id, url: r.url, domain: r.domain, title: r.static?.title || '', ogImage: r.static?.ogImage || '',
       sources: r.sources, manual: r.manual, date: r.date, discoveredAt: r.discoveredAt, ok: r.ok,

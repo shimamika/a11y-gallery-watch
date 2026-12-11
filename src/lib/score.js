@@ -1,5 +1,5 @@
 // 計測結果を100点満点のスコアと日本語の指摘にまとめる
-// 配点：axe 30% / コントラスト 25% / キーボード 25% / 構造 20%
+// 配点：axe 25% / コントラスト 25% / キーボード 20% / 構造 15% / 動き 15%
 
 const IMPACT = { critical: 25, serious: 15, moderate: 7, minor: 3 };
 const IMPACT_JA = { critical: '致命的', serious: '重大', moderate: '中', minor: '軽微' };
@@ -57,6 +57,7 @@ export function score(r) {
     kbScore += k.hiddenFocusCount ? Math.max(0, 10 - k.hiddenFocusCount * 2) : 10;
     kbScore += k.weakOutlineCount ? Math.max(0, 10 - k.weakOutlineCount) : 10;
     kbScore += k.trapped ? 0 : 5;
+    kbScore = (kbScore / 80) * 100; // 上の5項目（最大80点）を100点満点に換算
     if (k.noIndicator?.length) add(k.indicatorRatio < 0.9 ? 'bad' : 'warn', 'キーボード', `フォーカスしても見た目が変わらない要素 ${Math.round((1 - k.indicatorRatio) * 100)}%（例：${k.noIndicator.slice(0, 3).join('、')}）`);
     else if (k.stops) add('good', 'キーボード', `Tabで止まる ${k.stops} か所すべてでフォーカスが見える`);
     if (k.weakOutlineCount) add('warn', 'キーボード', `フォーカス枠と背景のコントラストが3:1未満 ${k.weakOutlineCount}か所（例：${k.weakOutline.slice(0, 2).join('、')}）`);
@@ -94,13 +95,46 @@ export function score(r) {
   if (s.imgTotal === 0 || s.imgNoAlt === 0) st += 10; else { st += Math.max(0, 10 - s.imgNoAlt); add('warn', '構造', `alt 属性がない画像 ${s.imgNoAlt}個`); }
   const of = r.reflow?.overflow ?? 0;
   if (of <= 2) st += 15; else { st += of < 40 ? 8 : 0; add(of < 40 ? 'warn' : 'bad', '構造', `幅320pxで横スクロールが発生（${of}pxはみ出し）`); }
-  const mo = r.motion || {};
-  if (mo.infiniteReduced > 0 && !mo.pauseControl) add('warn', '動き', `「動きを減らす」設定でも無限ループのアニメーションが ${mo.infiniteReduced} 個動いている（停止ボタンなし）`);
-  else st += 15;
-  if (mo.pauseControl && mo.infiniteNormal > 0) add('good', '動き', 'アニメーションを止めるボタンがある');
+  st = (st / 85) * 100; // 動きは独立した項目に移したので、構造は85点満点を100点に換算
 
-  const breakdown = { axe: clamp(axeScore), contrast: clamp(contrastScore), keyboard: clamp(kbScore), structure: clamp(st) };
-  const total = Math.round(breakdown.axe * 0.3 + breakdown.contrast * 0.25 + breakdown.keyboard * 0.25 + breakdown.structure * 0.2);
+  // --- 動き（2.2.2 / 2.3.1 / 1.4.2 / 1.2.2 / 「動きを減らす」） ---
+  const md = r.media;
+  let motionScore = null;
+  if (md && !md.error) {
+    motionScore = 100;
+    if (md.flashFail) { motionScore -= 60; add('bad', '動き', `1秒に3回を超える点滅を検出（最大${md.flash.flashes}回/秒）。光過敏性発作の危険があります`); }
+    if (md.autoAudio) { motionScore -= 35; add('bad', '動き', '自動再生で音が鳴る（止める・音量を下げる手段の確認が必要）'); }
+    if (md.movingAfter5s) {
+      const big = md.moving.maxArea >= 2;
+      const reducedOk = md.reduced && !md.reduced.error && !md.reducedStillMoving;
+      if (md.pauseControl) add('good', '動き', `動き続ける要素があり、止めるボタン「${md.pauseControl.slice(0, 20)}」がある`);
+      else {
+        let pen = big ? 30 : 12;
+        if (reducedOk) pen = Math.round(pen / 2);
+        motionScore -= pen;
+        add(big ? 'bad' : 'warn', '動き', `読み込み5秒後も動き続ける領域（画面の約${md.moving.maxArea}%）があり、止めるボタンが見つからない${reducedOk ? '（「動きを減らす」設定では止まる）' : ''}`);
+      }
+      if (md.reducedStillMoving) { motionScore -= 15; add('warn', '動き', '「動きを減らす」設定でも動き続ける'); }
+      else if (reducedOk && md.pauseControl) add('good', '動き', '「動きを減らす」設定では動きが止まる');
+    } else {
+      add('good', '動き', '読み込み5秒後に動き続ける要素なし');
+    }
+    const anim = md.animatedImages || [];
+    if (anim.length && !md.pauseControl) { motionScore -= 10; add('warn', '動き', `ループするアニメーション画像 ${anim.length}個（${anim[0].type}・止める手段なし）`); }
+    const content = (md.videos || []).filter((v) => v.controls || v.audioBytes > 0 || (!v.muted && !v.autoplay));
+    const noCap = content.filter((v) => !v.captions);
+    if (noCap.length) { motionScore -= 10; add('warn', '動き', `音声付きの可能性がある動画 ${noCap.length}本に字幕トラックがない（内容により必要）`); }
+    if (md.embeds?.length) add('warn', '動き', `埋め込み動画 ${md.embeds.length}本（${[...new Set(md.embeds.map((e) => e.host))].join('・')}）：字幕の有無は目視で確認`);
+    if (md.flash && !md.flashFail && md.movingAfter5s) add('good', '動き', '危険な点滅は検出されなかった');
+    motionScore = clamp(motionScore);
+  }
+  const breakdown = { axe: clamp(axeScore), contrast: clamp(contrastScore), keyboard: clamp(kbScore), structure: clamp(st), motion: motionScore };
+  // 配点：axe 25 / コントラスト 25 / キーボード 20 / 構造 15 / 動き 15
+  // 動きを計測していない古い結果は、残り4項目で按分する
+  const W = { axe: 25, contrast: 25, keyboard: 20, structure: 15, motion: 15 };
+  let sum = 0, wsum = 0;
+  for (const [k, w] of Object.entries(W)) if (breakdown[k] != null) { sum += breakdown[k] * w; wsum += w; }
+  const total = Math.round(sum / wsum);
   const order = { bad: 0, warn: 1, good: 2 };
   findings.sort((a, b) => order[a.level] - order[b.level]);
   return { score: total, breakdown, findings, axeMerged: axe.map(({ id, impact, help, helpUrl, count, where, samples, wcag }) => ({ id, impact, help, helpUrl, count, where, samples, wcag })) };

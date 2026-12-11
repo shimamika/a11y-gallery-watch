@@ -6,6 +6,7 @@ import { createRequire } from 'node:module';
 import { PNG } from 'pngjs';
 import { limits } from '../config/sources.js';
 import { score } from './lib/score.js';
+import { motionAudit, reducedMotionSample } from './motion.js';
 
 const require = createRequire(import.meta.url);
 const AXE_SOURCE = fs.readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8');
@@ -187,6 +188,7 @@ async function keyboardCheck(page) {
         props.forEach((p) => (s[p] = cs[p]));
         for (const pe of ['::before', '::after']) { const c = getComputedStyle(el, pe); s[pe] = [c.content, c.backgroundColor, c.borderTopColor, c.opacity, c.transform, c.width, c.boxShadow, c.outlineStyle].join('|'); }
         [...el.querySelectorAll('*')].slice(0, 4).forEach((c, k) => { const cc = getComputedStyle(c); s['c' + k] = [cc.color, cc.backgroundColor, cc.textDecorationLine, cc.transform, cc.boxShadow].join('|'); });
+        [...(el.labels || [])].slice(0, 2).forEach((l, k) => { const lc = getComputedStyle(l); s['l' + k] = [lc.outlineStyle, lc.outlineWidth, lc.boxShadow, lc.backgroundColor, lc.color, lc.textDecorationLine].join('|'); });
         return s;
       };
       const r = el.getBoundingClientRect();
@@ -197,6 +199,11 @@ async function keyboardCheck(page) {
         if (c.visibility === 'hidden' || c.display === 'none') hiddenBy = 'hidden';
         if (x.getAttribute('aria-hidden') === 'true') hiddenBy = 'aria-hidden';
       }
+      // 見た目を隠したラジオ・チェックボックスは、表示されているラベルを実体として扱う（よくある正しい作り）
+      const proxyLabel = el.matches('input[type=radio],input[type=checkbox]') && op < 0.05
+        ? [...(el.labels || [])].find((l) => { const lr = l.getBoundingClientRect(); return lr.width > 0 && lr.height > 0 && getComputedStyle(l).visibility !== 'hidden'; })
+        : null;
+      if (proxyLabel) op = 1;
       const offscreen = r.width < 1 || r.height < 1 || r.bottom < 0 || r.top > innerHeight || r.right < 0 || r.left > innerWidth;
       const focused = snap();
       el.blur();
@@ -337,12 +344,17 @@ export async function auditSite(browser, url) {
   const sp = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 1, isMobile: true, hasTouch: true, locale: 'ja-JP', ignoreHTTPSErrors: true, userAgent: 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1' });
   try {
     const page = await pc.newPage();
+    const loadedAt = Date.now();
     const res = await open(page, url);
     result.status = res?.status();
     result.finalUrl = page.url();
     if (result.status >= 400) throw new Error(`HTTP ${result.status}`);
     result.static = await staticChecks(page);
     result.axePC = await runAxe(page);
+    // 「動きを減らす」設定で、読み込み5秒後にまだ動いているか
+    const since = Date.now() - loadedAt;
+    if (since < 5500) await sleep(5500 - since);
+    result.motionReduced = await reducedMotionSample(page);
     result.motion = await motionCheck(page).catch((e) => ({ error: String(e.message) }));
     result.keyboard = await keyboardCheck(page).catch((e) => ({ error: String(e.message) }));
     // キーボード操作でページ状態が変わるので読み込み直してからコントラスト
@@ -354,6 +366,8 @@ export async function auditSite(browser, url) {
     result.menu = m.menu;
     result.reflow = m.reflow;
     if (m.error) result.mobileError = m.error;
+    // 通常設定での動き・点滅・動画/音声・アニメーション画像
+    result.media = await motionAudit(browser, url, open, result.motionReduced).catch((e) => ({ error: String(e.message) }));
     result.ok = true;
   } catch (e) {
     result.error = String(e.message || e).slice(0, 300);

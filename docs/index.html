@@ -3,9 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gallery A11y Watch｜ギャラリー掲載サイトのアクセシビリティ定点観測</title>
+<title>A11Y WATCH｜ギャラリー掲載サイトのアクセシビリティ定点観測</title>
 <meta name="description" content="Webデザインギャラリーに掲載されたサイトのアクセシビリティを毎日計測し、木曜日にベスト候補を選びます。">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2214%22 fill=%22%230a5a48%22/%3E%3Cpath d=%22M16 2a14 14 0 0 1 0 28z%22 fill=%22%23f6f4ef%22/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%2216%22 fill=%22%23191E2E%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%227%22 fill=%22%23EE4545%22/%3E%3C/svg%3E">
+<script>
+  // 選んだテーマを読み込み時に反映（ちらつき防止）
+  try { const t = localStorage.getItem('a11yw-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;700;800&family=BIZ+UDPGothic:wght@400;700&display=swap">
 <link rel="stylesheet" href="style.css">
 <script src="config.js"></script>
 <script src="app.js" defer></script>
@@ -14,141 +21,146 @@
 <a class="skip" href="#main">本文へ移動</a>
 
 <header class="site-header">
-  <div class="wrap header-inner">
-    <p class="brand"><span class="brand-mark" aria-hidden="true">◐</span> Gallery A11y Watch</p>
-    <nav aria-label="ページ内">
-      <ul>
-        <li><a href="#pick">今週のベスト</a></li>
-        <li><a href="#check">URLを確認</a></li>
-        <li><a href="#ranking">ランキング</a></li>
-        <li><a href="#archive">過去の木曜ピック</a></li>
-        <li><a href="#method">計測方法</a></li>
-      </ul>
-    </nav>
+  <a class="logo" href="./"><span class="logo-a">A11Y</span> <span class="logo-b">WATCH</span><span class="visually-hidden">（トップへ）</span></a>
+  <nav class="gnav" aria-label="メイン">
+    <ul>
+      <li><a class="pill is-current" href="#pick" aria-current="true">今週のベスト</a></li>
+      <li><a class="pill" href="#ranking">ランキング</a></li>
+      <li><a class="pill" href="#check">URLを確認</a></li>
+      <li><a class="pill" href="#archive">過去のピック</a></li>
+      <li><a class="pill" href="#method">計測方法</a></li>
+    </ul>
+  </nav>
+  <div class="theme" role="group" aria-labelledby="theme-label">
+    <span id="theme-label" class="theme-label">テーマ</span>
+    <div class="theme-switch">
+      <button type="button" data-theme-set="light" aria-pressed="false">
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><circle cx="12" cy="12" r="5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 1.5v2.5M12 20v2.5M1.5 12H4M20 12h2.5M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/></g></svg>
+        <span class="visually-hidden">ライト</span>
+      </button>
+      <button type="button" data-theme-set="dark" aria-pressed="false">
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path d="M20.5 14.6A8.5 8.5 0 0 1 9.4 3.5a8.5 8.5 0 1 0 11.1 11.1z" fill="currentColor"/></svg>
+        <span class="visually-hidden">ダーク</span>
+      </button>
+    </div>
   </div>
 </header>
 
 <main id="main" tabindex="-1">
-  <div class="wrap">
-    <section class="intro" aria-labelledby="intro-title">
-      <h1 id="intro-title">ギャラリー掲載サイトの<br>アクセシビリティ定点観測</h1>
-      <p class="lead">11のWebデザインギャラリーとPR TIMESを毎朝巡回し、新しく掲載されたサイトを自動で計測しています。毎週木曜日に、その週いちばんアクセシブルなサイトを選びます。</p>
-      <dl class="stats" id="stats" aria-live="polite">
-        <div><dt>最終更新</dt><dd id="stat-updated">—</dd></div>
-        <div><dt>計測済み</dt><dd id="stat-count">—</dd></div>
-        <div><dt>計測待ち</dt><dd id="stat-queue">—</dd></div>
-        <div><dt>次の選出日</dt><dd id="stat-next">—</dd></div>
-      </dl>
-    </section>
+  <h1 class="visually-hidden">A11Y WATCH ギャラリー掲載サイトのアクセシビリティ定点観測</h1>
 
-    <section id="pick" class="block" aria-labelledby="pick-title">
-      <div class="block-head">
-        <h2 id="pick-title">今週のベスト候補</h2>
-        <p class="block-note" id="pick-note"></p>
-      </div>
-      <div id="pick-body"><p class="muted">読み込み中…</p></div>
-    </section>
+  <section id="pick" class="pick-wrap" aria-labelledby="pick-title">
+    <h2 id="pick-title" class="visually-hidden">今週のベスト候補</h2>
+    <div id="pick-body"><div class="pick-card"><p>読み込み中…</p></div></div>
+  </section>
 
-    <section id="check" class="block" aria-labelledby="check-title">
-      <div class="block-head">
-        <h2 id="check-title">URLを指定して確認する</h2>
-        <p class="block-note">送信するとGitHubで計測が始まり、数分後に結果がIssueへのコメントとこのページの「手動チェック」に届きます（このリポジトリの持ち主のアカウントでログインしている必要があります）。</p>
-      </div>
-      <form id="check-form" class="check-form" novalidate>
-        <label for="check-url">サイトのURL</label>
-        <div class="check-row">
-          <input id="check-url" name="url" type="url" inputmode="url" autocomplete="url" placeholder="https://example.com/" required aria-describedby="check-error">
-          <button type="submit" class="btn">計測を依頼する</button>
-        </div>
-        <p id="check-error" class="error" role="alert"></p>
-      </form>
-      <h3 class="sub">最近の手動チェック</h3>
-      <div id="manual-list"><p class="muted">まだありません。</p></div>
-    </section>
+  <section class="count" aria-label="計測の状況">
+    <p class="count-main"><span class="count-num" id="stat-count">—</span><span class="count-unit">サイト計測済み</span></p>
+    <dl class="count-meta">
+      <div><dt>最終更新</dt><dd id="stat-updated">—</dd></div>
+      <div><dt>次の選出日</dt><dd id="stat-next">—</dd></div>
+      <div><dt>計測待ち</dt><dd id="stat-queue">—</dd></div>
+    </dl>
+  </section>
 
-    <section id="ranking" class="block" aria-labelledby="ranking-title">
-      <div class="block-head">
-        <h2 id="ranking-title">ランキング</h2>
-      </div>
-      <form class="filters" id="filters" aria-label="ランキングの絞り込み">
-        <div class="field">
-          <label for="f-period">期間</label>
-          <select id="f-period">
-            <option value="week">今週（金〜木）</option>
-            <option value="30">直近30日</option>
-            <option value="all">すべて</option>
-          </select>
-        </div>
-        <div class="field">
-          <label for="f-source">掲載元</label>
-          <select id="f-source"><option value="">すべて</option></select>
-        </div>
-        <div class="field grow">
-          <label for="f-q">サイト名・URLで検索</label>
-          <input id="f-q" type="search">
-        </div>
-      </form>
-      <p id="rank-count" class="muted" aria-live="polite"></p>
-      <div class="table-wrap" tabindex="0" role="region" aria-labelledby="ranking-title">
-        <table class="rank">
-          <caption class="visually-hidden">ランキング。総合点の高い順。</caption>
-          <thead>
-            <tr>
-              <th scope="col">順位</th>
-              <th scope="col">サイト</th>
-              <th scope="col">総合</th>
-              <th scope="col"><abbr title="axe-coreの自動チェック">axe</abbr></th>
-              <th scope="col">コントラスト</th>
-              <th scope="col">キーボード</th>
-              <th scope="col">構造</th>
-              <th scope="col">掲載元</th>
-              <th scope="col">計測日</th>
-            </tr>
-          </thead>
-          <tbody id="rank-body"></tbody>
-        </table>
-      </div>
-    </section>
+  <section class="sec" id="runners-sec" aria-labelledby="runners-title" hidden>
+    <div class="sec-head">
+      <h2 id="runners-title">次点</h2>
+      <p class="sec-note" id="pick-note"></p>
+    </div>
+    <ul class="cards cards-4" id="runners"></ul>
+  </section>
 
-    <section id="archive" class="block" aria-labelledby="archive-title">
-      <div class="block-head"><h2 id="archive-title">過去の木曜ピック</h2></div>
-      <ol id="archive-list" class="archive"><li class="muted">まだありません。</li></ol>
-    </section>
-
-    <section id="method" class="block" aria-labelledby="method-title">
-      <div class="block-head"><h2 id="method-title">計測方法と配点</h2></div>
-      <div class="method">
-        <div>
-          <h3>axe-core（30%）</h3>
-          <p>WCAG 2.2 A/AA とベストプラクティスのルールで、PC幅（1440px）とスマホ幅（390px）の両方を検査します。違反1種類ごとに、重要度（致命的25・重大15・中7・軽微3点）と該当数に応じて減点します。</p>
+  <section class="sec" id="ranking" aria-labelledby="ranking-title">
+    <div class="sec-head">
+      <h2 id="ranking-title">ランキング</h2>
+      <p class="sec-note">総合点の高い順。点数が同じ場合は、重大なaxe違反が少ない順です。</p>
+    </div>
+    <form class="filters" id="filters" aria-label="ランキングの絞り込み" onsubmit="return false">
+      <fieldset class="seg">
+        <legend>期間</legend>
+        <div class="seg-items">
+          <input type="radio" name="period" id="p-week" value="week" checked><label for="p-week">今週</label>
+          <input type="radio" name="period" id="p-30" value="30"><label for="p-30">30日</label>
+          <input type="radio" name="period" id="p-all" value="all"><label for="p-all">すべて</label>
         </div>
-        <div>
-          <h3>実画面のコントラスト（25%）</h3>
-          <p>実際に描画した画面から文字だけを消したスクリーンショットを撮り、各テキストの背後のピクセルと文字色のコントラスト比を測ります。グラデーションや写真の上の文字も判定できます。AA合格率がそのまま点数になります。</p>
-        </div>
-        <div>
-          <h3>キーボード操作（25%）</h3>
-          <p>Tabキーで最大80か所を移動し、フォーカスで見た目が変わるか、フォーカス枠と背景の差、見えない要素へのフォーカス、キーボードトラップ、スキップリンクを確認します。スマホ幅ではメニューボタンの名前・開閉・フォーカス管理・Escキーも試します。</p>
-        </div>
-        <div>
-          <h3>構造（20%）</h3>
-          <p>lang・title・h1・mainランドマーク・拡大の禁止・alt属性・幅320pxでの横スクロール・「動きを減らす」設定での無限アニメーションを確認します。</p>
-        </div>
+      </fieldset>
+      <div class="field">
+        <label for="f-source">掲載元</label>
+        <select id="f-source" class="pill-input"><option value="">すべて</option></select>
       </div>
-      <p class="muted small">自動計測には限界があります。スクリーンリーダーでの読み上げの自然さや、内容の分かりやすさは測れません。ベスト候補は、最終的に人の目で確かめてください。</p>
-    </section>
-  </div>
+      <div class="field grow">
+        <label for="f-q">サイト名・URLで検索</label>
+        <input id="f-q" type="search" class="pill-input">
+      </div>
+    </form>
+    <p id="rank-count" class="rank-count" aria-live="polite"></p>
+    <ol class="cards" id="rank-list"></ol>
+    <div class="more-wrap"><button type="button" class="pill pill-solid" id="more" hidden>もっと見る</button></div>
+  </section>
+
+  <section class="sec" id="check" aria-labelledby="check-title">
+    <div class="sec-head">
+      <h2 id="check-title">URLを指定して確認</h2>
+      <p class="sec-note">送信するとGitHubのIssue作成画面が開きます。そのまま送信すると数分で計測が終わり、結果がIssueと下の「最近の手動チェック」に届きます（リポジトリの持ち主のアカウントのみ実行されます）。</p>
+    </div>
+    <form id="check-form" class="check-form" novalidate>
+      <label for="check-url">サイトのURL</label>
+      <div class="check-row">
+        <input id="check-url" class="pill-input" name="url" type="url" inputmode="url" autocomplete="url" placeholder="https://example.com/" required aria-describedby="check-error">
+        <button type="submit" class="pill pill-solid">計測を依頼する <span aria-hidden="true">→</span></button>
+      </div>
+      <p id="check-error" class="error" role="alert"></p>
+    </form>
+    <h3 class="sub">最近の手動チェック</h3>
+    <div id="manual-list"><p class="muted">まだありません。</p></div>
+  </section>
+
+  <section class="sec" id="archive" aria-labelledby="archive-title">
+    <div class="sec-head"><h2 id="archive-title">過去の木曜ピック</h2></div>
+    <ol id="archive-list" class="archive"><li class="muted">まだありません。</li></ol>
+  </section>
+
+  <section class="sec" id="method" aria-labelledby="method-title">
+    <div class="sec-head"><h2 id="method-title">計測方法と配点</h2></div>
+    <div class="method">
+      <article><p class="method-pct">25<span>%</span></p><h3>axe-core</h3><p>WCAG 2.2 A/AA とベストプラクティスのルールで、PC幅（1440px）とスマホ幅（390px）を検査。違反1種類ごとに重要度と該当数で減点します。</p></article>
+      <article><p class="method-pct">25<span>%</span></p><h3>実画面のコントラスト</h3><p>文字を消したスクリーンショットで、各テキストの背後のピクセルを実測。グラデーションや写真の上の文字も判定し、AA合格率を点数にします。</p></article>
+      <article><p class="method-pct">20<span>%</span></p><h3>キーボード操作</h3><p>Tabで最大80か所を移動し、フォーカスの見え方・枠と背景の差・見えない要素へのフォーカス・トラップ・スキップリンクを確認。スマホではメニューの開閉とEscも試します。</p></article>
+      <article><p class="method-pct">15<span>%</span></p><h3>構造</h3><p>lang・title・h1・main・拡大禁止・alt・幅320pxでの横スクロールを確認します。</p></article>
+      <article><p class="method-pct">15<span>%</span></p><h3>動き</h3><p>読み込み5秒後から7秒間を毎秒最大60コマで記録し、動き続ける領域と止めるボタン、1秒に3回を超える点滅、自動再生の音、動画の字幕、ループするアニメーション画像、「動きを減らす」設定で止まるかを確認します。</p></article>
+    </div>
+    <p class="muted small">自動計測には限界があります。読み上げの自然さや内容の分かりやすさは測れないので、ベスト候補は最後に人の目で確かめてください。</p>
+  </section>
 </main>
 
 <footer class="site-footer">
-  <div class="wrap"><p>Gallery A11y Watch — GitHub Actions で毎朝4時（日本時間）に更新</p></div>
+  <nav class="fnav" aria-label="フッター">
+    <ul>
+      <li><a class="pill" href="#pick">今週のベスト</a></li>
+      <li><a class="pill" href="#ranking">ランキング</a></li>
+      <li><a class="pill" href="#check">URLを確認</a></li>
+      <li><a class="pill" href="#archive">過去のピック</a></li>
+      <li><a class="pill" href="#method">計測方法</a></li>
+    </ul>
+  </nav>
+  <div class="foot-line">
+    <p>エー・イレブン・ワイ・ウォッチ</p>
+    <p>GitHub Actions で毎朝4時（日本時間）に更新</p>
+  </div>
+  <div class="wordmark" aria-hidden="true">
+    <span class="wm-a">A11Y</span><span class="wm-b">WATCH</span>
+    <span class="wm-tag t1">DAILY AUDIT</span>
+    <span class="wm-tag t2">MOTION &amp; CONTRAST</span>
+    <span class="wm-tag t3">THURSDAY PICK</span>
+  </div>
 </footer>
 
 <dialog id="detail" aria-labelledby="detail-title">
   <div class="dialog-inner">
     <div class="dialog-head">
       <h2 id="detail-title">サイトの詳細</h2>
-      <button type="button" class="btn-close" id="detail-close">閉じる</button>
+      <button type="button" class="pill pill-solid" id="detail-close">閉じる</button>
     </div>
     <div id="detail-body"></div>
   </div>

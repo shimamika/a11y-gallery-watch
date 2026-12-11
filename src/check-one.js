@@ -37,7 +37,7 @@ async function main() {
         `## ${r.static?.title || r.domain}`,
         `${url}`,
         '',
-        `**総合 ${r.score} 点**（axe ${r.breakdown.axe} / コントラスト ${r.breakdown.contrast} / キーボード ${r.breakdown.keyboard} / 構造 ${r.breakdown.structure}）`,
+        `**総合 ${r.score} 点**（axe ${r.breakdown.axe} / コントラスト ${r.breakdown.contrast} / キーボード ${r.breakdown.keyboard} / 構造 ${r.breakdown.structure} / 動き ${r.breakdown.motion ?? '—'}）`,
         '',
         ...r.findings.map((f) => `- ${icon[f.level]} **${f.area}** ${f.text}`),
         '',
