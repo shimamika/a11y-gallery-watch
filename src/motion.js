@@ -51,23 +51,28 @@ async function recordFrames(page, ms) {
 }
 
 // 1秒ごとの区間に分け、区間の最初の画面から変化したマスがあるかを数える（区間内のすべてのコマを比較）
-function movingFrom(frames, ms) {
-  if (frames.length < 2) return { changedIntervals: 0, maxArea: 0, intervals: Math.floor(ms / 1000) };
+// 面積は「観測中に一度でも変化したマス」の合計（ゆっくり動く要素が多いページも取りこぼさない）
+// fromMs を指定すると、その時刻以降の区間だけを数える（スクロールして表示されてから5秒後以降など）
+function movingFrom(frames, ms, fromMs = 0) {
+  const intervalsTotal = Math.floor((ms - fromMs) / 1000);
+  if (frames.length < 2) return { changedIntervals: 0, maxArea: 0, intervals: intervalsTotal };
   const at = (t) => { let f = frames[0]; for (const x of frames) { if (x.t <= t) f = x; else break; } return f; };
-  let changedIntervals = 0, maxArea = 0, intervals = 0;
-  for (let t = 1000; t <= ms; t += 1000) {
+  const union = new Uint8Array(GRID_W * GRID_H);
+  let changedIntervals = 0, intervals = 0;
+  for (let t = fromMs + 1000; t <= ms; t += 1000) {
     intervals++;
     const base = at(t - 1000);
     const inside = frames.filter((f) => f.t > t - 1000 && f.t <= t);
     let best = 0;
     for (const f of inside) {
       let cells = 0;
-      for (let k = 0; k < base.grid.length; k++) if (Math.abs(base.grid[k] - f.grid[k]) > 6) cells++;
+      for (let k = 0; k < base.grid.length; k++) if (Math.abs(base.grid[k] - f.grid[k]) > 6) { cells++; union[k] = 1; }
       best = Math.max(best, cells);
     }
-    if (best >= 2) { changedIntervals++; maxArea = Math.max(maxArea, best / base.grid.length); }
+    if (best >= 2) changedIntervals++;
   }
-  return { changedIntervals, intervals, maxArea: Math.round(maxArea * 1000) / 10 };
+  const area = union.reduce((a, b) => a + b, 0) / union.length;
+  return { changedIntervals, intervals, maxArea: changedIntervals ? Math.round(area * 1000) / 10 : 0 };
 }
 
 // 点滅：同じマスで「明るくなる→暗くなる」の組が1秒に3回を超えるか
@@ -201,16 +206,32 @@ export async function motionAudit(browser, url, open, reduced) {
     if (wait > 0) await sleep(wait);
     const WINDOW = 7000;
     const frames = await recordFrames(page, WINDOW + 200);
-    out.moving = movingFrom(frames, WINDOW);
+    const first = movingFrom(frames, WINDOW);
     out.flash = flashFrom(frames);
     const inv = await mediaInventory(page);
+    // セカンドビュー：1画面分スクロールし、表示されてから5秒後以降も動いているか
+    let second = null;
+    const pageH = await page.evaluate(() => document.documentElement.scrollHeight - innerHeight);
+    if (pageH > 300) {
+      await page.evaluate(() => window.scrollTo({ top: innerHeight, behavior: 'instant' }));
+      const f2 = await recordFrames(page, 7200);
+      second = movingFrom(f2, 7000, 5000);
+      const fl2 = flashFrom(f2);
+      if (fl2.flashes > out.flash.flashes) out.flash = fl2;
+      await page.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }));
+    }
+    out.views = { first, second };
+    out.moving = second && second.maxArea > first.maxArea && second.changedIntervals ? second : first;
     Object.assign(out, inv);
     out.animatedImages = await animatedImages(inv.animCandidates);
     delete out.animCandidates;
     out.reduced = reduced || null;
     // 判定
     const hint = inv.infinite > 0 || inv.carousels > 0 || inv.videos.some((v) => v.playing && (v.loop || (v.duration || 0) > 5));
-    out.movingAfter5s = out.moving.changedIntervals >= 2 || (out.moving.changedIntervals >= 1 && hint);
+    const firstMoving = first.changedIntervals >= 2 || (first.changedIntervals >= 1 && hint);
+    const secondMoving = !!(second && (second.changedIntervals >= 2 || (second.changedIntervals >= 1 && hint)));
+    out.movingAfter5s = firstMoving || secondMoving;
+    out.movingViews = [firstMoving && 'ファーストビュー', secondMoving && 'セカンドビュー'].filter(Boolean);
     out.reducedStillMoving = !!(reduced && !reduced.error && reduced.changedIntervals >= 2);
     // ユーザー操作なしに、音声付き・ミュートなしで3秒以上再生されたもの（1.4.2）
     out.autoAudio = [...inv.videos, ...inv.audios].some((m) => !m.muted && m.playedSec >= 3 && m.audioBytes > 10000);

@@ -221,7 +221,7 @@
           <dt>Escで閉じる</dt><dd>${yes(m.escCloses)}</dd>
           <dt>ボタンに戻る</dt><dd>${yes(m.focusReturns)}</dd></dl>` : '<p class="muted">メニューボタンは見つかりませんでした（ナビが常に表示されている可能性）。</p>'}</section>
         <section><h3>動き・メディア</h3>${md && !md.error ? `<dl class="kv">
-          <dt>5秒後も動く</dt><dd>${md.movingAfter5s ? `はい（画面の約${md.moving.maxArea}%）` : 'いいえ'}</dd>
+          <dt>5秒後も動く</dt><dd>${md.movingAfter5s ? `はい（${esc((md.movingViews || []).join('・'))}・画面の約${md.moving.maxArea}%）` : 'いいえ'}</dd>
           <dt>止めるボタン</dt><dd>${md.pauseControl ? esc(md.pauseControl.slice(0, 24)) : (md.movingAfter5s ? '<strong class="g-bad">見つからない</strong>' : '—')}</dd>
           <dt>動きを減らす設定</dt><dd>${md.movingAfter5s ? (md.reducedStillMoving ? '<strong class="g-bad">動き続ける</strong>' : '止まる') : '—'}</dd>
           <dt>点滅</dt><dd>${md.flashFail ? `<strong class="g-bad">${md.flash.flashes}回/秒</strong>` : `問題なし（最大${md.flash?.flashes ?? 0}回/秒）`}</dd>

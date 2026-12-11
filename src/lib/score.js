@@ -109,10 +109,11 @@ export function score(r) {
       const reducedOk = md.reduced && !md.reduced.error && !md.reducedStillMoving;
       if (md.pauseControl) add('good', '動き', `動き続ける要素があり、止めるボタン「${md.pauseControl.slice(0, 20)}」がある`);
       else {
-        let pen = big ? 30 : 12;
-        if (reducedOk) pen = Math.round(pen / 2);
+        // 2.2.2（レベルA）は「止める手段」を求める。OSの「動きを減らす」設定は知らない人も多いので軽減は一部だけ
+        let pen = big ? 40 : 15;
+        if (reducedOk) pen = big ? 25 : 8;
         motionScore -= pen;
-        add(big ? 'bad' : 'warn', '動き', `読み込み5秒後も動き続ける領域（画面の約${md.moving.maxArea}%）があり、止めるボタンが見つからない${reducedOk ? '（「動きを減らす」設定では止まる）' : ''}`);
+        add(big ? 'bad' : 'warn', '動き', `${(md.movingViews || []).join('・') || '画面'}で5秒を過ぎても動き続ける領域（画面の約${md.moving.maxArea}%）があり、止めるボタンが見つからない${reducedOk ? '（「動きを減らす」設定では止まる）' : ''}`);
       }
       if (md.reducedStillMoving) { motionScore -= 15; add('warn', '動き', '「動きを減らす」設定でも動き続ける'); }
       else if (reducedOk && md.pauseControl) add('good', '動き', '「動きを減らす」設定では動きが止まる');
