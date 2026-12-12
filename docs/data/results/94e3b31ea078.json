@@ -1,0 +1,150 @@
+{
+ "id": "94e3b31ea078",
+ "url": "https://threeequalone.com/",
+ "domain": "threeequalone.com",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-12",
+ "date": "2026-12-12",
+ "auditedAt": "2026-12-12T10:09:16.153Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://threeequalone.com/",
+ "static": {
+  "title": "株式会社THREE EQUAL ONE｜東京・関東の店舗内装・外装・開店支援",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "店づくりを、工事の見積もりから。"
+  ],
+  "hasMain": true,
+  "skipLink": "本文へ移動",
+  "zoomBlocked": false,
+  "imgTotal": 3,
+  "imgNoAlt": 0,
+  "ogImage": "",
+  "description": "株式会社THREE EQUAL ONEは、東京を中心に関東で、物件や工事内容に合う内装・外装の施工チームをご紹介します。新規開店・増店・改装の相見積もりや、開店準備をご相談いただけます。"
+ },
+ "axePC": [],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 23,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [
+   "a「ご相談窓口」(1.38:1)",
+   "summary「経営・AI・SNSの追加支援別料金・個別見積もり」(2.94:1)",
+   "a「inoue@threeequalone.com」(2.83:1)"
+  ],
+  "weakOutlineCount": 3,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 83,
+  "passAA": 83,
+  "passAAA": 68,
+  "min": 4.95,
+  "fails": []
+ },
+ "axeSP": [],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 0
+  },
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "maxArea": 0,
+    "intervals": 7
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 7
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3
+  },
+  "movingAfter5s": false,
+  "movingViews": [],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 53,
+ "score": 99,
+ "breakdown": {
+  "axe": 100,
+  "contrast": 100,
+  "keyboard": 97,
+  "structure": 100,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカス枠と背景のコントラストが3:1未満 3か所（例：a「ご相談窓口」(1.38:1)、summary「経営・AI・SNSの追加支援別料金・個別見積もり」(2.94:1)）"
+  },
+  {
+   "level": "good",
+   "area": "axe",
+   "text": "axe-core（WCAG 2.2 A/AA＋ベストプラクティス）の違反ゼロ"
+  },
+  {
+   "level": "good",
+   "area": "コントラスト",
+   "text": "実画面で測った 83 個のテキストがすべてAA合格（AAA合格 68個）"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 23 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "読み込み5秒後に動き続ける要素なし"
+  }
+ ],
+ "axeMerged": []
+}

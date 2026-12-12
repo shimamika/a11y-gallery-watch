@@ -1,0 +1,1020 @@
+{
+ "id": "1db851e597a8",
+ "url": "https://www.vonder.ai/",
+ "domain": "vonder.ai",
+ "sources": [
+  "muuuuu"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-12",
+ "date": "2026-12-12",
+ "auditedAt": "2026-12-12T10:09:03.380Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.vonder.ai/",
+ "static": {
+  "title": "VONDER Intelligent Eyewear | Made for Your Mind",
+  "lang": "en",
+  "h1Count": 2,
+  "h1Text": [
+   "Made for Your Mind",
+   "A living map of your mind"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 79,
+  "imgNoAlt": 0,
+  "ogImage": "https://images.prismic.io/vonder/B0a8x-YzUzNkW7XY_VONDER-SocialShare.jpg?auto=format%2Ccompress&w=2400&h=1260",
+  "description": "AI smart glasses that remember what matters—and keep it yours. Eyewear first, made to your prescription, with patented bone-conduction microphones and a Persona"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 32,
+   "samples": [
+    {
+     "target": ".index-module-scss-module__yH9Syq__word[data-word=\"\"]:nth-child(1)",
+     "html": "<span data-word=\"\" class=\"index-module-scss-module__yH9Syq__word\" style=\"--word-opacity: 0.15;\">VONDER</span>"
+    },
+    {
+     "target": ".index-module-scss-module__yH9Syq__word[data-word=\"\"]:nth-child(2)",
+     "html": "<span data-word=\"\" class=\"index-module-scss-module__yH9Syq__word\" style=\"--word-opacity: 0.15;\">eyewear</span>"
+    },
+    {
+     "target": ".index-module-scss-module__yH9Syq__word[data-word=\"\"]:nth-child(4)",
+     "html": "<span data-word=\"\" class=\"index-module-scss-module__yH9Syq__word\" style=\"--word-opacity: 0.15;\">integrates</span>"
+    }
+   ]
+  },
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "help": "Heading levels should only increase by one",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".index-module-scss-module___8CMUW__inputSection:nth-child(1) > h5",
+     "html": "<h5 class=\"index-module-scss-module___8CMUW__groupTitle\">Frame</h5>"
+    }
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".index-module-scss-module__tZvfcq__overlay",
+     "html": "<div class=\"index-module-scss-module__tZvfcq__overlay index-module-scss-module__c6j5Aa__video\" role=\"button\" tabindex=\"0\" aria-label=\"Play\">"
+    }
+   ]
+  },
+  {
+   "id": "nested-interactive",
+   "impact": "serious",
+   "help": "Interactive controls must not be nested",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/nested-interactive?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 5,
+   "samples": [
+    {
+     "target": ".index-module-scss-module__c6j5Aa__thumbnail",
+     "html": "<div role=\"button\" tabindex=\"0\" class=\"index-module-scss-module__c6j5Aa__thumbnail\">"
+    },
+    {
+     "target": ".index-module-scss-module__tZvfcq__overlay",
+     "html": "<div class=\"index-module-scss-module__tZvfcq__overlay index-module-scss-module__c6j5Aa__video\" role=\"button\" tabindex=\"0\" aria-label=\"Play\">"
+    },
+    {
+     "target": "div[data-flip-id=\"content-solid\"]",
+     "html": "<div class=\"index-module-scss-module__2gRa8a__content index-module-scss-module__2gRa8a__collapsible\" data-input-content=\"\" data-flip-id=\"content-solid\" data-pre"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 11,
+   "samples": [
+    {
+     "target": ".index-module-scss-module__U35R7G__productTitleLink[href$=\"eyeglasses\"] > .index-module-scss-module__U35R7G__srOnly",
+     "html": "<span class=\"index-module-scss-module__U35R7G__srOnly\">Eyeglasses</span>"
+    },
+    {
+     "target": "a[aria-label=\"Eyeglasses\"]",
+     "html": "<a class=\"index-module-scss-module__U35R7G__productCard\" aria-label=\"Eyeglasses\" href=\"/collections/eyeglasses\" style=\"translate: none; rotate: none; scale: non"
+    },
+    {
+     "target": ".index-module-scss-module__U35R7G__productTitleLink[href$=\"sunglasses\"] > .index-module-scss-module__U35R7G__srOnly",
+     "html": "<span class=\"index-module-scss-module__U35R7G__srOnly\">Sunglasses</span>"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 16,
+   "samples": [
+    {
+     "target": "button[aria-label=\"Dark Gray\"]",
+     "html": "<button type=\"button\" class=\"index-module-scss-module__ZHuJLG__container\" aria-pressed=\"false\" style=\"--variantFill:#181818\" aria-label=\"Dark Gray\" data-swatch="
+    },
+    {
+     "target": "button[data-flip-id=\"swatch-image_grad_gray\"]",
+     "html": "<button type=\"button\" class=\"index-module-scss-module__ZHuJLG__container\" aria-pressed=\"false\" style=\"--variantFill:linear-gradient(180deg, #8A8A8A 0%, #CFCFCF "
+    },
+    {
+     "target": "button[data-flip-id=\"swatch-image_trans_gray\"]",
+     "html": "<button type=\"button\" class=\"index-module-scss-module__ZHuJLG__container index-module-scss-module__ZHuJLG__selected\" aria-pressed=\"true\" style=\"--variantFill:li"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 3,
+  "intervals": 3,
+  "maxArea": 10.6
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 1,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 80,
+  "trapped": false,
+  "indicatorRatio": 0.3382352941176471,
+  "noIndicator": [
+   "button「MENUCLOSE」",
+   "a「Shop All」",
+   "a「VONDER home」",
+   "a「EyeglassesEyeglassesEyeglasses」",
+   "a「SunglassesSunglassesSunglasses」",
+   "button「Play video」",
+   "span「Play video: your」",
+   "span「Play video: everyday」",
+   "span「Play video: life」",
+   "div「Close」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [
+   "a「Eyeglasses」",
+   "a「Sunglasses」",
+   "a「Smoke— Acetate frame」",
+   "a「Whiskey — Acetate frame」",
+   "a「Black — TR90」",
+   "a「Smoke— Acetate frame」",
+   "a「Whiskey — Acetate frame」",
+   "a「Smoke— Acetate frame」",
+   "a「Whiskey — Acetate frame」",
+   "button「Close」"
+  ],
+  "hiddenFocusCount": 12,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 115,
+  "passAA": 75,
+  "passAAA": 70,
+  "min": 1.38,
+  "fails": [
+   {
+    "text": "VONDER",
+    "ratio": 1.38,
+    "fs": 35,
+    "large": true,
+    "color": "rgb(15,15,15)"
+   },
+   {
+    "text": "eyewear",
+    "ratio": 1.38,
+    "fs": 35,
+    "large": true,
+    "color": "rgb(15,15,15)"
+   },
+   {
+    "text": "integrates",
+    "ratio": 1.38,
+    "fs": 35,
+    "large": true,
+    "color": "rgb(15,15,15)"
+   },
+   {
+    "text": "seamlessly",
+    "ratio": 1.38,
+    "fs": 35,
+    "large": true,
+    "color": "rgb(15,15,15)"
+   },
+   {
+    "text": "into",
+    "ratio": 1.38,
+    "fs": 35,
+    "large": true,
+    "color": "rgb(15,15,15)"
+   },
+   {
+    "text": "your",
+    "ratio": 1.38,
+    "fs": 35,
+    "large": true,
+    "color": "rgb(15,15,15)"
+   },
+   {
+    "text": "everyday",
+    "ratio": 1.38,
+    "fs": 35,
+    "large": true,
+    "color": "rgb(15,15,15)"
+   },
+   {
+    "text": "life",
+    "ratio": 1.38,
+    "fs": 35,
+    "large": true,
+    "color": "rgb(15,15,15)"
+   },
+   {
+    "text": ".",
+    "ratio": 1.38,
+    "fs": 35,
+    "large": true,
+    "color": "rgb(15,15,15)"
+   },
+   {
+    "text": "Premium",
+    "ratio": 1.38,
+    "fs": 35,
+    "large": true,
+    "color": "rgb(15,15,15)"
+   },
+   {
+    "text": "materials",
+    "ratio": 1.38,
+    "fs": 35,
+    "large": true,
+    "color": "rgb(15,15,15)"
+   },
+   {
+    "text": ",",
+    "ratio": 1.38,
+    "fs": 35,
+    "large": true,
+    "color": "rgb(15,15,15)"
+   },
+   {
+    "text": "made",
+    "ratio": 1.38,
+    "fs": 35,
+    "large": true,
+    "color": "rgb(15,15,15)"
+   },
+   {
+    "text": "for",
+    "ratio": 1.38,
+    "fs": 35,
+    "large": true,
+    "color": "rgb(15,15,15)"
+   },
+   {
+    "text": "your",
+    "ratio": 1.38,
+    "fs": 35,
+    "large": true,
+    "color": "rgb(15,15,15)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 31,
+   "samples": [
+    {
+     "target": ".index-module-scss-module__yH9Syq__word[data-word=\"\"]:nth-child(1)",
+     "html": "<span data-word=\"\" class=\"index-module-scss-module__yH9Syq__word\" style=\"--word-opacity: 0.15;\">VONDER</span>"
+    },
+    {
+     "target": ".index-module-scss-module__yH9Syq__word[data-word=\"\"]:nth-child(2)",
+     "html": "<span data-word=\"\" class=\"index-module-scss-module__yH9Syq__word\" style=\"--word-opacity: 0.15;\">eyewear</span>"
+    },
+    {
+     "target": ".index-module-scss-module__yH9Syq__word[data-word=\"\"]:nth-child(4)",
+     "html": "<span data-word=\"\" class=\"index-module-scss-module__yH9Syq__word\" style=\"--word-opacity: 0.15;\">integrates</span>"
+    }
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".index-module-scss-module__tZvfcq__overlay",
+     "html": "<div class=\"index-module-scss-module__tZvfcq__overlay index-module-scss-module__c6j5Aa__video\" role=\"button\" tabindex=\"0\" aria-label=\"Play\">"
+    }
+   ]
+  },
+  {
+   "id": "landmark-no-duplicate-contentinfo",
+   "impact": "moderate",
+   "help": "Document should not have more than one contentinfo landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-no-duplicate-contentinfo?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".index-module-scss-module__U35R7G__mobileCredits",
+     "html": "<footer class=\"index-module-scss-module__U35R7G__mobileCredits\">"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".index-module-scss-module__U35R7G__mobileCredits",
+     "html": "<footer class=\"index-module-scss-module__U35R7G__mobileCredits\">"
+    }
+   ]
+  },
+  {
+   "id": "nested-interactive",
+   "impact": "serious",
+   "help": "Interactive controls must not be nested",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/nested-interactive?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 5,
+   "samples": [
+    {
+     "target": ".index-module-scss-module__c6j5Aa__thumbnail",
+     "html": "<div role=\"button\" tabindex=\"0\" class=\"index-module-scss-module__c6j5Aa__thumbnail\">"
+    },
+    {
+     "target": ".index-module-scss-module__tZvfcq__overlay",
+     "html": "<div class=\"index-module-scss-module__tZvfcq__overlay index-module-scss-module__c6j5Aa__video\" role=\"button\" tabindex=\"0\" aria-label=\"Play\">"
+    },
+    {
+     "target": "div[data-flip-id=\"content-solid\"]",
+     "html": "<div class=\"index-module-scss-module__2gRa8a__content index-module-scss-module__2gRa8a__collapsible\" data-input-content=\"\" data-flip-id=\"content-solid\" data-pre"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 10,
+   "samples": [
+    {
+     "target": ".index-module-scss-module__U35R7G__mobilePrimaryItem:nth-child(2) > .index-module-scss-module__U35R7G__mobileLinkMask",
+     "html": "<span class=\"index-module-scss-module__U35R7G__mobileLinkMask\">"
+    },
+    {
+     "target": ".index-module-scss-module__U35R7G__mobilePrimaryItem:nth-child(3) > .index-module-scss-module__U35R7G__mobileLinkMask",
+     "html": "<span class=\"index-module-scss-module__U35R7G__mobileLinkMask\">"
+    },
+    {
+     "target": ".index-module-scss-module__U35R7G__mobilePrimaryItem:nth-child(4) > .index-module-scss-module__U35R7G__mobileLinkMask",
+     "html": "<span class=\"index-module-scss-module__U35R7G__mobileLinkMask\">"
+    }
+   ]
+  },
+  {
+   "id": "scrollable-region-focusable",
+   "impact": "serious",
+   "help": "Scrollable region must have keyboard access",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag211",
+    "wcag213"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".index-module-scss-module__6dk3wa__track",
+     "html": "<div class=\"index-module-scss-module__6dk3wa__track\">"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 16,
+   "samples": [
+    {
+     "target": "button[aria-label=\"Dark Gray\"]",
+     "html": "<button type=\"button\" class=\"index-module-scss-module__ZHuJLG__container\" aria-pressed=\"false\" style=\"--variantFill:#181818\" aria-label=\"Dark Gray\" data-swatch="
+    },
+    {
+     "target": "button[data-flip-id=\"swatch-image_grad_gray\"]",
+     "html": "<button type=\"button\" class=\"index-module-scss-module__ZHuJLG__container\" aria-pressed=\"false\" style=\"--variantFill:linear-gradient(180deg, #8A8A8A 0%, #CFCFCF "
+    },
+    {
+     "target": "button[data-flip-id=\"swatch-image_trans_gray\"]",
+     "html": "<button type=\"button\" class=\"index-module-scss-module__ZHuJLG__container index-module-scss-module__ZHuJLG__selected\" aria-pressed=\"true\" style=\"--variantFill:li"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "MENU CLOSE",
+  "hasExpanded": false,
+  "expandedToggles": false,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": true,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 26
+  },
+  "views": {
+   "first": {
+    "changedIntervals": 5,
+    "intervals": 7,
+    "maxArea": 11.9
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 5,
+   "intervals": 7,
+   "maxArea": 11.9
+  },
+  "videos": [
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": false,
+    "controls": false,
+    "duration": 10,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 10,
+    "src": "https://vonder.cdn.prismic.io/vonder/judTs1KjAb6V2paW_Man-01-HomepageHeroFullSilouhette-Transparent3_1.webm"
+   },
+   {
+    "autoplay": true,
+    "playing": true,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 1,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 1,
+    "src": "https://www.vonder.ai/videos/HomeIntro-Sequence/sequence.webm"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 10,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://vonder.cdn.prismic.io/vonder/9X4ohDeuhr0u66Ng_ADaywithVONDERThumbnail.mp4"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": null,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://vonder.cdn.prismic.io/vonder/8gUgEGAbsl7sMNKV_Whisper.mp4"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": null,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://vonder.cdn.prismic.io/vonder/SsGG4yXTCdfwl3ID_Homepage-Carousel03.mp4"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": null,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://vonder.cdn.prismic.io/vonder/eVr1wUTG8MCjU-vx_Vonder-carousel-cue-your-music-2-_1-web.mp4"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": null,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://vonder.cdn.prismic.io/vonder/r2-iAJgo1CBVXg9C_Onboarding_Privacy02_3.mp4"
+   },
+   {
+    "autoplay": true,
+    "playing": true,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 4,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 4,
+    "src": "https://vonder.cdn.prismic.io/vonder/dh9diy31Ut5MpT8A_Homepage-carousel-04-1-.mp4"
+   },
+   {
+    "autoplay": true,
+    "playing": true,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 5,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 5,
+    "src": "https://vonder.cdn.prismic.io/vonder/bRWfNdndSl_epAuv_Scene-26.mp4"
+   },
+   {
+    "autoplay": true,
+    "playing": true,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 4,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 4,
+    "src": "https://vonder.cdn.prismic.io/vonder/XGIRls9Eke-TElBc_Vonder-Never-lose-tought.mp4"
+   },
+   {
+    "autoplay": true,
+    "playing": true,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 4,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 4,
+    "src": "https://vonder.cdn.prismic.io/vonder/pq0x7bcqI7n_y6TF_Vonder-A-feed.mp4"
+   },
+   {
+    "autoplay": true,
+    "playing": true,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 6,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 6,
+    "src": "https://vonder.cdn.prismic.io/vonder/EJ3voZBsWi7pSm49_V_C_01.mp4"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 5,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://vonder.cdn.prismic.io/vonder/afR0XcBOoF08xiE1_Vonder-Letters-animation.webm"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": false,
+    "controls": false,
+    "duration": 3,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://www.vonder.ai/videos/footer/desktop-recoded.mp4"
+   }
+  ],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": "Play video",
+  "carousels": 3,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 3,
+   "intervals": 3,
+   "maxArea": 10.6
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー"
+  ],
+  "reducedStillMoving": true,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 70,
+ "score": 52,
+ "breakdown": {
+  "axe": 0,
+  "contrast": 65,
+  "keyboard": 46,
+  "structure": 92,
+  "motion": 85
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・32か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must have their visible text as part of their accessible name（label-content-name-mismatch・1か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Interactive controls must not be nested（nested-interactive・5か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] All touch targets must be 24px large, or leave sufficient space（target-size・16か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Scrollable region must have keyboard access（scrollable-region-focusable・1か所・スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 40/115 個のテキストがAA未満（例：「VONDER」1.38:1、「eyewear」1.38:1、「integrates」1.38:1）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 66%（例：button「MENUCLOSE」、a「Shop All」、a「VONDER home」）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 12か所（例：a「Eyeglasses」、a「Sunglasses」）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Heading levels should only increase by one（heading-order・1か所・PC）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・11か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Document should not have more than one contentinfo landmark（landmark-no-duplicate-contentinfo・1か所・スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Landmarks should have a unique role or role/label/title (i.e. accessible name) combination（landmark-unique・1か所・スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューボタンに aria-expanded がない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escで閉じた後、フォーカスがメニューボタンに戻らない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "h1 が 2 個ある"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも動き続ける"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "動き続ける要素があり、止めるボタン「Play video」がある"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 32,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".index-module-scss-module__yH9Syq__word[data-word=\"\"]:nth-child(1)",
+     "html": "<span data-word=\"\" class=\"index-module-scss-module__yH9Syq__word\" style=\"--word-opacity: 0.15;\">VONDER</span>"
+    },
+    {
+     "target": ".index-module-scss-module__yH9Syq__word[data-word=\"\"]:nth-child(2)",
+     "html": "<span data-word=\"\" class=\"index-module-scss-module__yH9Syq__word\" style=\"--word-opacity: 0.15;\">eyewear</span>"
+    },
+    {
+     "target": ".index-module-scss-module__yH9Syq__word[data-word=\"\"]:nth-child(4)",
+     "html": "<span data-word=\"\" class=\"index-module-scss-module__yH9Syq__word\" style=\"--word-opacity: 0.15;\">integrates</span>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".index-module-scss-module__tZvfcq__overlay",
+     "html": "<div class=\"index-module-scss-module__tZvfcq__overlay index-module-scss-module__c6j5Aa__video\" role=\"button\" tabindex=\"0\" aria-label=\"Play\">"
+    }
+   ],
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ]
+  },
+  {
+   "id": "nested-interactive",
+   "impact": "serious",
+   "help": "Interactive controls must not be nested",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/nested-interactive?application=axeAPI",
+   "count": 5,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".index-module-scss-module__c6j5Aa__thumbnail",
+     "html": "<div role=\"button\" tabindex=\"0\" class=\"index-module-scss-module__c6j5Aa__thumbnail\">"
+    },
+    {
+     "target": ".index-module-scss-module__tZvfcq__overlay",
+     "html": "<div class=\"index-module-scss-module__tZvfcq__overlay index-module-scss-module__c6j5Aa__video\" role=\"button\" tabindex=\"0\" aria-label=\"Play\">"
+    },
+    {
+     "target": "div[data-flip-id=\"content-solid\"]",
+     "html": "<div class=\"index-module-scss-module__2gRa8a__content index-module-scss-module__2gRa8a__collapsible\" data-input-content=\"\" data-flip-id=\"content-solid\" data-pre"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "count": 16,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "button[aria-label=\"Dark Gray\"]",
+     "html": "<button type=\"button\" class=\"index-module-scss-module__ZHuJLG__container\" aria-pressed=\"false\" style=\"--variantFill:#181818\" aria-label=\"Dark Gray\" data-swatch="
+    },
+    {
+     "target": "button[data-flip-id=\"swatch-image_grad_gray\"]",
+     "html": "<button type=\"button\" class=\"index-module-scss-module__ZHuJLG__container\" aria-pressed=\"false\" style=\"--variantFill:linear-gradient(180deg, #8A8A8A 0%, #CFCFCF "
+    },
+    {
+     "target": "button[data-flip-id=\"swatch-image_trans_gray\"]",
+     "html": "<button type=\"button\" class=\"index-module-scss-module__ZHuJLG__container index-module-scss-module__ZHuJLG__selected\" aria-pressed=\"true\" style=\"--variantFill:li"
+    }
+   ],
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ]
+  },
+  {
+   "id": "scrollable-region-focusable",
+   "impact": "serious",
+   "help": "Scrollable region must have keyboard access",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axeAPI",
+   "count": 1,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".index-module-scss-module__6dk3wa__track",
+     "html": "<div class=\"index-module-scss-module__6dk3wa__track\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag211",
+    "wcag213"
+   ]
+  },
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "help": "Heading levels should only increase by one",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": ".index-module-scss-module___8CMUW__inputSection:nth-child(1) > h5",
+     "html": "<h5 class=\"index-module-scss-module___8CMUW__groupTitle\">Frame</h5>"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 11,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".index-module-scss-module__U35R7G__productTitleLink[href$=\"eyeglasses\"] > .index-module-scss-module__U35R7G__srOnly",
+     "html": "<span class=\"index-module-scss-module__U35R7G__srOnly\">Eyeglasses</span>"
+    },
+    {
+     "target": "a[aria-label=\"Eyeglasses\"]",
+     "html": "<a class=\"index-module-scss-module__U35R7G__productCard\" aria-label=\"Eyeglasses\" href=\"/collections/eyeglasses\" style=\"translate: none; rotate: none; scale: non"
+    },
+    {
+     "target": ".index-module-scss-module__U35R7G__productTitleLink[href$=\"sunglasses\"] > .index-module-scss-module__U35R7G__srOnly",
+     "html": "<span class=\"index-module-scss-module__U35R7G__srOnly\">Sunglasses</span>"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "landmark-no-duplicate-contentinfo",
+   "impact": "moderate",
+   "help": "Document should not have more than one contentinfo landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-no-duplicate-contentinfo?application=axeAPI",
+   "count": 1,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".index-module-scss-module__U35R7G__mobileCredits",
+     "html": "<footer class=\"index-module-scss-module__U35R7G__mobileCredits\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "count": 1,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".index-module-scss-module__U35R7G__mobileCredits",
+     "html": "<footer class=\"index-module-scss-module__U35R7G__mobileCredits\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

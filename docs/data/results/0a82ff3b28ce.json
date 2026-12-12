@@ -1,0 +1,268 @@
+{
+ "id": "0a82ff3b28ce",
+ "url": "https://sunbornjapan.co.jp/ga/fw_k0cMp",
+ "domain": "sunbornjapan.co.jp",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-12",
+ "date": "2026-12-12",
+ "auditedAt": "2026-12-12T10:10:08.900Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://sunbornjapan.co.jp/event/df2-c109/",
+ "static": {
+  "title": "コミックマーケット109 出展情報 | ドールズフロントライン2：エクシリウム",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "C109 コミックマーケット109に出展！"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 86,
+  "imgNoAlt": 0,
+  "ogImage": "https://sunbornjapan.co.jp/event/df2-c109/assets/share.jpg?v=6301a433",
+  "description": "ドールズフロントライン2：エクシリウムがコミックマーケット109に出展！2026/12/29(火)～12/31(木)、東京ビッグサイト 企業ブース西3ホールNo. 1241にて、コスプレイヤーも登場し、描き下ろしグッズの販売やノベルティの配布を行います。"
+ },
+ "axePC": [],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": true
+ },
+ "keyboard": {
+  "stops": 28,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [
+   "a「ページの先頭へ戻る」(1:1)",
+   "a「出展概要」(1:1)",
+   "a「販売グッズ」(1:1)",
+   "a「来場コスプレイヤー」(1:1)",
+   "a「スペシャルゲスト」(1:1)",
+   "a「ミッション」(1:1)",
+   "a「ノベルティ」(1:1)",
+   "a「Xでポストする（新しいタブで開く）」(1:1)",
+   "a「YUKO喵_のXアカウント（新しいタブで開く）」(1.1:1)",
+   "a「翊YokoのXアカウント（新しいタブで開く）」(1.1:1)"
+  ],
+  "weakOutlineCount": 14,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 100,
+  "passAA": 91,
+  "passAAA": 74,
+  "min": 2.57,
+  "fails": [
+   {
+    "text": "出展概要",
+    "ratio": 2.57,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(146,150,164)"
+   },
+   {
+    "text": "コミックマーケット",
+    "ratio": 2.73,
+    "fs": 53,
+    "large": true,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "販売グッズ",
+    "ratio": 2.81,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(146,150,164)"
+   },
+   {
+    "text": "ノベルティ",
+    "ratio": 2.81,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(146,150,164)"
+   },
+   {
+    "text": "スペシャルゲスト",
+    "ratio": 2.82,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(146,150,164)"
+   },
+   {
+    "text": "ミッション",
+    "ratio": 2.82,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(146,150,164)"
+   },
+   {
+    "text": "来場コスプレイヤー",
+    "ratio": 2.86,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(146,150,164)"
+   },
+   {
+    "text": "アルヴァ",
+    "ratio": 3.63,
+    "fs": 20,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "フェアリン",
+    "ratio": 4.07,
+    "fs": 20,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   }
+  ]
+ },
+ "axeSP": [],
+ "menu": {
+  "found": true,
+  "name": "メニューを開く",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": false,
+  "escCloses": true,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 2,
+   "cells": 0,
+   "fps": 25
+  },
+  "views": {
+   "first": {
+    "changedIntervals": 7,
+    "intervals": 7,
+    "maxArea": 90
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 7,
+   "intervals": 7,
+   "maxArea": 90
+  },
+  "videos": [
+   {
+    "autoplay": true,
+    "playing": true,
+    "muted": true,
+    "loop": false,
+    "controls": false,
+    "duration": 30,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 18,
+    "src": "https://sunbornjapan.co.jp/event/df2-c109/assets/header.webm?v=2ad3ac87"
+   }
+  ],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": "背景動画を一時停止",
+  "carousels": 0,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー"
+  ],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 63,
+ "score": 92,
+ "breakdown": {
+  "axe": 100,
+  "contrast": 91,
+  "keyboard": 73,
+  "structure": 100,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 9/100 個のテキストがAA未満（例：「出展概要」2.57:1、「コミックマーケット」2.73:1、「販売グッズ」2.81:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカス枠と背景のコントラストが3:1未満 14か所（例：a「ページの先頭へ戻る」(1:1)、a「出展概要」(1:1)）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューを開いたままTabを押すと、背後のページにフォーカスが移る"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escで閉じた後、フォーカスがメニューボタンに戻らない"
+  },
+  {
+   "level": "good",
+   "area": "axe",
+   "text": "axe-core（WCAG 2.2 A/AA＋ベストプラクティス）の違反ゼロ"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 28 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "動き続ける要素があり、止めるボタン「背景動画を一時停止」がある"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "「動きを減らす」設定では動きが止まる"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": []
+}

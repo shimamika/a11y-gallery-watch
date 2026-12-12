@@ -1,27 +1,27 @@
 {
- "generatedAt": "2026-12-11T09:52:15.341Z",
- "today": "2026-12-11",
+ "generatedAt": "2026-12-12T10:11:12.444Z",
+ "today": "2026-12-12",
  "nextThursday": "2026-12-17",
  "weekRange": {
   "from": "2026-12-11",
   "to": "2026-12-17"
  },
  "thisWeek": [
+  "94e3b31ea078",
   "770f048a0000",
   "4033a5b51ba5",
-  "ee3040e80c38",
-  "98e3cd88c8cd",
-  "b57c95e3450c"
+  "0a82ff3b28ce",
+  "ee3040e80c38"
  ],
  "queueLength": 0,
  "lastCollect": {
-  "date": "2026-12-11",
-  "at": "2026-12-11T09:43:21.866Z",
+  "date": "2026-12-12",
+  "at": "2026-12-12T10:07:23.079Z",
   "sources": [
    {
     "id": "good-web-design",
     "found": 24,
-    "added": 1
+    "added": 0
    },
    {
     "id": "minimal-gallery",
@@ -31,12 +31,12 @@
    {
     "id": "io3000",
     "found": 12,
-    "added": 1
+    "added": 0
    },
    {
     "id": "webdesigngarden",
     "found": 10,
-    "added": 1
+    "added": 0
    },
    {
     "id": "1guu",
@@ -46,17 +46,17 @@
    {
     "id": "sankoudesign",
     "found": 81,
-    "added": 6
+    "added": 0
    },
    {
     "id": "brilliantdesign",
     "found": 84,
-    "added": 1
+    "added": 0
    },
    {
     "id": "s5-style",
-    "found": 120,
-    "added": 1
+    "found": 119,
+    "added": 0
    },
    {
     "id": "muuuuu",
@@ -66,13 +66,13 @@
    {
     "id": "901-design",
     "found": 12,
-    "added": 1
+    "added": 0
    },
    {
     "id": "prtimes",
-    "found": 9,
-    "added": 4,
-    "note": "タイトル条件に合うリリース 9件 "
+    "found": 11,
+    "added": 2,
+    "note": "タイトル条件に合うリリース 11件 "
    }
   ]
  },
@@ -123,6 +123,131 @@
   }
  ],
  "sites": [
+  {
+   "id": "94e3b31ea078",
+   "url": "https://threeequalone.com/",
+   "domain": "threeequalone.com",
+   "title": "株式会社THREE EQUAL ONE｜東京・関東の店舗内装・外装・開店支援",
+   "ogImage": "",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-12",
+   "discoveredAt": "2026-12-12",
+   "ok": true,
+   "score": 99,
+   "breakdown": {
+    "axe": 100,
+    "contrast": 100,
+    "keyboard": 97,
+    "structure": 100,
+    "motion": 100
+   },
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 1
+  },
+  {
+   "id": "0a82ff3b28ce",
+   "url": "https://sunbornjapan.co.jp/ga/fw_k0cMp",
+   "domain": "sunbornjapan.co.jp",
+   "title": "コミックマーケット109 出展情報 | ドールズフロントライン2：エクシリウム",
+   "ogImage": "https://sunbornjapan.co.jp/event/df2-c109/assets/share.jpg?v=6301a433",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-12",
+   "discoveredAt": "2026-12-12",
+   "ok": true,
+   "score": 92,
+   "breakdown": {
+    "axe": 100,
+    "contrast": 91,
+    "keyboard": 73,
+    "structure": 100,
+    "motion": 100
+   },
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 5
+  },
+  {
+   "id": "24251cf31475",
+   "url": "https://candelaoffice.com/",
+   "domain": "candelaoffice.com",
+   "title": "Candela Office — Digital & Creative Agency, Barcelona",
+   "ogImage": "https://candelaoffice.com/og.jpg",
+   "sources": [
+    "minimal-gallery"
+   ],
+   "manual": false,
+   "date": "2026-12-12",
+   "discoveredAt": "2026-12-12",
+   "ok": true,
+   "score": 90,
+   "breakdown": {
+    "axe": 76,
+    "contrast": 100,
+    "keyboard": 91,
+    "structure": 88,
+    "motion": 100
+   },
+   "axeSevere": 1,
+   "bad": 1,
+   "warn": 3
+  },
+  {
+   "id": "ca515cc9ab03",
+   "url": "https://fieldunit.co/",
+   "domain": "fieldunit.co",
+   "title": "Field Unit",
+   "ogImage": "",
+   "sources": [
+    "minimal-gallery"
+   ],
+   "manual": false,
+   "date": "2026-12-12",
+   "discoveredAt": "2026-12-12",
+   "ok": true,
+   "score": 69,
+   "breakdown": {
+    "axe": 100,
+    "contrast": 10,
+    "keyboard": 91,
+    "structure": 82,
+    "motion": 75
+   },
+   "axeSevere": 0,
+   "bad": 2,
+   "warn": 2
+  },
+  {
+   "id": "1db851e597a8",
+   "url": "https://www.vonder.ai/",
+   "domain": "vonder.ai",
+   "title": "VONDER Intelligent Eyewear | Made for Your Mind",
+   "ogImage": "https://images.prismic.io/vonder/B0a8x-YzUzNkW7XY_VONDER-SocialShare.jpg?auto=format%2Ccompress&w=2400&h=1260",
+   "sources": [
+    "muuuuu"
+   ],
+   "manual": false,
+   "date": "2026-12-12",
+   "discoveredAt": "2026-12-12",
+   "ok": true,
+   "score": 52,
+   "breakdown": {
+    "axe": 0,
+    "contrast": 65,
+    "keyboard": 46,
+    "structure": 92,
+    "motion": 85
+   },
+   "axeSevere": 5,
+   "bad": 8,
+   "warn": 9
+  },
   {
    "id": "770f048a0000",
    "url": "https://www.cic.co.jp/",

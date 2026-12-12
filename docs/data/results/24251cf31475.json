@@ -1,0 +1,299 @@
+{
+ "id": "24251cf31475",
+ "url": "https://candelaoffice.com/",
+ "domain": "candelaoffice.com",
+ "sources": [
+  "minimal-gallery"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-12",
+ "date": "2026-12-12",
+ "auditedAt": "2026-12-12T10:08:19.646Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://candelaoffice.com/",
+ "static": {
+  "title": "Candela Office — Digital & Creative Agency, Barcelona",
+  "lang": "en",
+  "h1Count": 1,
+  "h1Text": [
+   "Candela Office."
+  ],
+  "hasMain": false,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 57,
+  "imgNoAlt": 0,
+  "ogImage": "https://candelaoffice.com/og.jpg",
+  "description": "Candela Office is a digital marketing and creative services agency in Barcelona for fashion, beauty, jewellery, hospitality and luxury brands."
+ },
+ "axePC": [
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".otro",
+     "html": "<a class=\"otro\" href=\"/es/\" aria-label=\"Switch to Spanish\">ES</a>"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 4,
+   "samples": [
+    {
+     "target": "#col",
+     "html": "<div class=\"col\" id=\"col\">"
+    },
+    {
+     "target": ".marq",
+     "html": "<p class=\"marq\">"
+    },
+    {
+     "target": "h1",
+     "html": "<h1 class=\"marca\"><a id=\"marca\" href=\"/\" aria-label=\"Candela Office — home\" data-typing=\"si\">Candela Office.</a></h1>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 4,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 6,
+  "passAA": 6,
+  "passAAA": 6,
+  "min": 11.52,
+  "fails": []
+ },
+ "axeSP": [
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 2,
+   "samples": [
+    {
+     "target": "#col",
+     "html": "<div class=\"col\" id=\"col\">"
+    },
+    {
+     "target": "h1",
+     "html": "<h1 class=\"marca\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 37
+  },
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "intervals": 7,
+    "maxArea": 0
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 0,
+   "intervals": 7,
+   "maxArea": 0
+  },
+  "videos": [
+   {
+    "autoplay": true,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": null,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": ""
+   },
+   {
+    "autoplay": true,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": null,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": ""
+   },
+   {
+    "autoplay": true,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": null,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": ""
+   }
+  ],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3
+  },
+  "movingAfter5s": false,
+  "movingViews": [],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 57,
+ "score": 90,
+ "breakdown": {
+  "axe": 76,
+  "contrast": 100,
+  "keyboard": 91,
+  "structure": 88,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must have their visible text as part of their accessible name（label-content-name-mismatch・1か所・PC）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・4か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "main ランドマークがない"
+  },
+  {
+   "level": "good",
+   "area": "コントラスト",
+   "text": "実画面で測った 6 個のテキストがすべてAA合格（AAA合格 6個）"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 4 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "読み込み5秒後に動き続ける要素なし"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": ".otro",
+     "html": "<a class=\"otro\" href=\"/es/\" aria-label=\"Switch to Spanish\">ES</a>"
+    }
+   ],
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 4,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#col",
+     "html": "<div class=\"col\" id=\"col\">"
+    },
+    {
+     "target": ".marq",
+     "html": "<p class=\"marq\">"
+    },
+    {
+     "target": "h1",
+     "html": "<h1 class=\"marca\"><a id=\"marca\" href=\"/\" aria-label=\"Candela Office — home\" data-typing=\"si\">Candela Office.</a></h1>"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

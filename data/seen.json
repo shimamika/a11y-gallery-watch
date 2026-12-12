@@ -88,7 +88,8 @@
    "good-web-design",
    "sankoudesign",
    "s5-style",
-   "muuuuu"
+   "muuuuu",
+   "brilliantdesign"
   ]
  },
  "https://ondocollective.jp/": {
@@ -336,7 +337,8 @@
  "https://www.ohtake.ac.jp/bbs/": {
   "firstSeen": "2026-12-09",
   "sources": [
-   "io3000"
+   "io3000",
+   "s5-style"
   ]
  },
  "https://www.jafco.co.jp/": {
@@ -476,7 +478,8 @@
  "https://withmidwife.jp/": {
   "firstSeen": "2026-12-09",
   "sources": [
-   "1guu"
+   "1guu",
+   "s5-style"
   ]
  },
  "https://cornrevolution.resn.global/": {
@@ -494,7 +497,8 @@
  "https://words-inc.co.jp/": {
   "firstSeen": "2026-12-09",
   "sources": [
-   "1guu"
+   "1guu",
+   "s5-style"
   ]
  },
  "https://www.wearebulletproof.com/": {
@@ -2520,6 +2524,36 @@
  },
  "https://bstage.in/?hl=ja": {
   "firstSeen": "2026-12-11",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://candelaoffice.com/": {
+  "firstSeen": "2026-12-12",
+  "sources": [
+   "minimal-gallery"
+  ]
+ },
+ "https://fieldunit.co/": {
+  "firstSeen": "2026-12-12",
+  "sources": [
+   "minimal-gallery"
+  ]
+ },
+ "https://www.vonder.ai/": {
+  "firstSeen": "2026-12-12",
+  "sources": [
+   "muuuuu"
+  ]
+ },
+ "https://threeequalone.com/": {
+  "firstSeen": "2026-12-12",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://sunbornjapan.co.jp/ga/fw_k0cMp": {
+  "firstSeen": "2026-12-12",
   "sources": [
    "prtimes"
   ]
