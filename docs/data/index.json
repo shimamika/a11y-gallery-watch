@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-12T10:11:12.444Z",
- "today": "2026-12-12",
+ "generatedAt": "2026-12-13T08:02:41.899Z",
+ "today": "2026-12-13",
  "nextThursday": "2026-12-17",
  "weekRange": {
   "from": "2026-12-11",
@@ -15,8 +15,8 @@
  ],
  "queueLength": 0,
  "lastCollect": {
-  "date": "2026-12-12",
-  "at": "2026-12-12T10:07:23.079Z",
+  "date": "2026-12-13",
+  "at": "2026-12-13T07:59:05.474Z",
   "sources": [
    {
     "id": "good-web-design",
@@ -26,7 +26,7 @@
    {
     "id": "minimal-gallery",
     "found": 23,
-    "added": 2
+    "added": 1
    },
    {
     "id": "io3000",
@@ -36,7 +36,7 @@
    {
     "id": "webdesigngarden",
     "found": 10,
-    "added": 0
+    "added": 1
    },
    {
     "id": "1guu",
@@ -51,7 +51,7 @@
    {
     "id": "brilliantdesign",
     "found": 84,
-    "added": 0
+    "added": 1
    },
    {
     "id": "s5-style",
@@ -61,17 +61,17 @@
    {
     "id": "muuuuu",
     "found": 96,
-    "added": 1
+    "added": 0
    },
    {
     "id": "901-design",
     "found": 12,
-    "added": 0
+    "added": 1
    },
    {
     "id": "prtimes",
     "found": 11,
-    "added": 2,
+    "added": 1,
     "note": "タイトル条件に合うリリース 11件 "
    }
   ]
@@ -123,6 +123,126 @@
   }
  ],
  "sites": [
+  {
+   "id": "866dde5761d6",
+   "url": "https://vucko.co/",
+   "domain": "vucko.co",
+   "title": "VUCKO — Motion Identity & Brand Motion Systems | Vucko",
+   "ogImage": "",
+   "sources": [
+    "brilliantdesign"
+   ],
+   "manual": false,
+   "date": "2026-12-13",
+   "discoveredAt": "2026-12-13",
+   "ok": true,
+   "score": 90,
+   "breakdown": {
+    "axe": 92,
+    "contrast": 93,
+    "keyboard": 89,
+    "structure": 100,
+    "motion": 75
+   },
+   "axeSevere": 0,
+   "bad": 1,
+   "warn": 4
+  },
+  {
+   "id": "f937396466cc",
+   "url": "https://guide.complai.co.jp/",
+   "domain": "guide.complai.co.jp",
+   "title": "コンプラガイド | ハラスメント対策・カスハラ対策がわかる、企業向けの情報サイト",
+   "ogImage": "https://guide.complai.co.jp/wp-content/themes/cocoon-master/screenshot.jpg",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-13",
+   "discoveredAt": "2026-12-13",
+   "ok": true,
+   "score": 87,
+   "breakdown": {
+    "axe": 64,
+    "contrast": 82,
+    "keyboard": 100,
+    "structure": 100,
+    "motion": 100
+   },
+   "axeSevere": 1,
+   "bad": 2,
+   "warn": 2
+  },
+  {
+   "id": "400fbad9c5e2",
+   "url": "https://www.takumi-tateyama.co.jp/",
+   "domain": "takumi-tateyama.co.jp",
+   "title": "株式会社 匠美 | そのひと粒から、おいしい未来をしぼりだそう。",
+   "ogImage": "https://www.takumi-tateyama.co.jp/wp-content/uploads/2026/07/ogp.jpg",
+   "sources": [
+    "901-design"
+   ],
+   "manual": false,
+   "date": "2026-12-13",
+   "discoveredAt": "2026-12-13",
+   "ok": true,
+   "score": 74,
+   "breakdown": {
+    "axe": 64,
+    "contrast": 92,
+    "keyboard": 83,
+    "structure": 80,
+    "motion": 45
+   },
+   "axeSevere": 1,
+   "bad": 2,
+   "warn": 8
+  },
+  {
+   "id": "98285e3f61fc",
+   "url": "https://knock.co.jp/",
+   "domain": "knock.co.jp",
+   "title": "株式会社KNOCK｜大食いクリエイター支援と企業コラボで成果を生むマーケティングカンパニー",
+   "ogImage": "https://framerusercontent.com/assets/tHeZU58kGSuLNKJHcEUQwae8Y.png",
+   "sources": [
+    "webdesigngarden"
+   ],
+   "manual": false,
+   "date": "2026-12-13",
+   "discoveredAt": "2026-12-13",
+   "ok": true,
+   "score": 56,
+   "breakdown": {
+    "axe": 37,
+    "contrast": 28,
+    "keyboard": 91,
+    "structure": 71,
+    "motion": 75
+   },
+   "axeSevere": 2,
+   "bad": 4,
+   "warn": 6
+  },
+  {
+   "id": "b7c240483d8c",
+   "url": "https://enroute.cc/",
+   "domain": "enroute.cc",
+   "title": "",
+   "ogImage": "",
+   "sources": [
+    "minimal-gallery"
+   ],
+   "manual": false,
+   "date": "2026-12-13",
+   "discoveredAt": "2026-12-13",
+   "ok": false,
+   "error": "HTTP 403",
+   "score": null,
+   "breakdown": null,
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 0
+  },
   {
    "id": "94e3b31ea078",
    "url": "https://threeequalone.com/",

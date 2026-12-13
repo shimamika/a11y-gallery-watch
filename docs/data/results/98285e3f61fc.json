@@ -1,0 +1,571 @@
+{
+ "id": "98285e3f61fc",
+ "url": "https://knock.co.jp/",
+ "domain": "knock.co.jp",
+ "sources": [
+  "webdesigngarden"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-13",
+ "date": "2026-12-13",
+ "auditedAt": "2026-12-13T07:59:54.247Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://knock.co.jp/",
+ "static": {
+  "title": "株式会社KNOCK｜大食いクリエイター支援と企業コラボで成果を生むマーケティングカンパニー",
+  "lang": "ja-JP",
+  "h1Count": 0,
+  "h1Text": [],
+  "hasMain": false,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 91,
+  "imgNoAlt": 0,
+  "ogImage": "https://framerusercontent.com/assets/tHeZU58kGSuLNKJHcEUQwae8Y.png",
+  "description": "KNOCKは「食×エンタメ×マーケティング」で人を動かす体験をデザインします。大食いクリエイターの活躍を支援し、企業との新しい共創を生み出すクリエイティブチームです。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 14,
+   "samples": [
+    {
+     "target": ".framer-1q14nbf > p",
+     "html": "<p dir=\"auto\" style=\"--font-selector:R0Y7...\" class=\"framer-text\">"
+    },
+    {
+     "target": ".framer-1x7kyhg > p",
+     "html": "<p dir=\"auto\" style=\"--font-selector:R0Y7...\" class=\"framer-text\">"
+    },
+    {
+     "target": ".framer-29cfbb > p",
+     "html": "<p dir=\"auto\" style=\"--font-selector:R0Y7...\" class=\"framer-text\">"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".framer-1kf1ra1",
+     "html": "<a as=\"a\" class=\"framer-1kf1ra1 framer-dqz5jc\" data-framer-name=\"Footer logo\" href=\"./\" data-framer-page-link-current=\"true\" style=\"height: auto; aspect-ratio: "
+    },
+    {
+     "target": ".framer-n0ovpi",
+     "html": "<a as=\"a\" class=\"framer-n0ovpi framer-1pmecdy\" data-framer-name=\"Footer logo\" href=\"./\" data-framer-page-link-current=\"true\" style=\"height: auto; aspect-ratio: "
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 53,
+   "samples": [
+    {
+     "target": ".framer-giwm06",
+     "html": "<div class=\"framer-giwm06\" data-framer-name=\"ABOUT US\" data-framer-component-type=\"RichTextContainer\" style=\"--extracted-r6o4lv: rgb(255, 255, 255); --framer-pa"
+    },
+    {
+     "target": ".framer-ncp1c5",
+     "html": "<div class=\"framer-ncp1c5\" data-framer-name=\"SERVICE\" data-framer-component-type=\"RichTextContainer\" style=\"--extracted-r6o4lv: rgb(255, 255, 255); --framer-par"
+    },
+    {
+     "target": ".framer-vzntz8",
+     "html": "<div class=\"framer-vzntz8\" data-framer-name=\"CREATORS\" data-framer-component-type=\"RichTextContainer\" style=\"--extracted-r6o4lv: rgb(255, 255, 255); --framer-pa"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "intervals": 3,
+  "maxArea": 0
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 40,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 80,
+  "passAA": 22,
+  "passAAA": 3,
+  "min": 3.24,
+  "fails": [
+   {
+    "text": "Gastronomy",
+    "ratio": 3.24,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(236,87,38)"
+   },
+   {
+    "text": "Cinematics",
+    "ratio": 3.24,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(236,87,38)"
+   },
+   {
+    "text": "MARKETING",
+    "ratio": 3.24,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(236,87,38)"
+   },
+   {
+    "text": "SCROLL DOWN",
+    "ratio": 3.24,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(236,87,38)"
+   },
+   {
+    "text": "© KNOCK",
+    "ratio": 3.24,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(236,87,38)"
+   },
+   {
+    "text": "サイトマップ",
+    "ratio": 3.41,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(236,78,26)"
+   },
+   {
+    "text": "個人情報保護方針",
+    "ratio": 3.41,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(236,78,26)"
+   },
+   {
+    "text": "食に精通したインフルエンサーと共創し、“美味しい”だけでは終わらない、新しい体験",
+    "ratio": 3.52,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "KNOCKは、食領域に特化したインフルエンサーと共に、動画を通じて食の魅力を立体",
+    "ratio": 3.52,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "2026/11/02",
+    "ratio": 3.52,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "お知らせ",
+    "ratio": 3.52,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "2026/10/06",
+    "ratio": 3.52,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "お知らせ",
+    "ratio": 3.52,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "ABOUT US",
+    "ratio": 3.7,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "SERVICE",
+    "ratio": 3.7,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 15,
+   "samples": [
+    {
+     "target": ".framer-1fq8nd4 > p",
+     "html": "<p dir=\"auto\" style=\"--font-selector:R0Y7...\" class=\"framer-text\">"
+    },
+    {
+     "target": ".framer-PEsqK.framer-vgxj57[href$=\"about\"] > .framer-u9uq6q[data-framer-name=\"VIEW ALL\"][data-framer-component-type=\"RichTextContainer\"] > p",
+     "html": "<p dir=\"auto\" class=\"framer-text\" style=\"--font-selector:R0Y7...\">"
+    },
+    {
+     "target": ".framer-176vy42 > p",
+     "html": "<p dir=\"auto\" style=\"--font-selector:R0Y7Tm90byBTYW5zIEpQLTcwMA==;--framer-font-family:\"Noto Sans JP\", \"Noto Sans JP Placeholder\", sans-serif;--framer-font-weig"
+    }
+   ]
+  },
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "help": "Document should have one main landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja-JP\" dir=\"ltr\">"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".framer-n0ovpi",
+     "html": "<a as=\"a\" class=\"framer-n0ovpi framer-1pmecdy\" data-framer-name=\"Footer logo\" href=\"./\" data-framer-page-link-current=\"true\" style=\"height: auto; aspect-ratio: "
+    },
+    {
+     "target": ".framer-81o5uc",
+     "html": "<a as=\"a\" class=\"framer-81o5uc framer-1p3qlr6\" data-framer-name=\"Footer logo\" href=\"./\" data-framer-page-link-current=\"true\" style=\"height:auto;aspect-ratio:5.6"
+    }
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja-JP\" dir=\"ltr\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 41,
+   "samples": [
+    {
+     "target": ".framer-1xhn5c3 > .hidden-1yf9ur8.hidden-72rtr7.ssr-variant",
+     "html": "<div class=\"ssr-variant hidden-1yf9ur8 hidden-72rtr7\">"
+    },
+    {
+     "target": ".framer-a493lz-container",
+     "html": "<div class=\"framer-a493lz-container\">"
+    },
+    {
+     "target": ".framer-g6f59a > .hidden-1yf9ur8.hidden-72rtr7.ssr-variant",
+     "html": "<div class=\"ssr-variant hidden-1yf9ur8 hidden-72rtr7\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 59
+  },
+  "views": {
+   "first": {
+    "changedIntervals": 5,
+    "intervals": 7,
+    "maxArea": 5
+   },
+   "second": {
+    "changedIntervals": 1,
+    "intervals": 2,
+    "maxArea": 1.3
+   }
+  },
+  "moving": {
+   "changedIntervals": 5,
+   "intervals": 7,
+   "maxArea": 5
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "intervals": 3,
+   "maxArea": 0
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー"
+  ],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 69,
+ "score": 56,
+ "breakdown": {
+  "axe": 37,
+  "contrast": 28,
+  "keyboard": 91,
+  "structure": 71,
+  "motion": 75
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・15か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Links must have discernible text（link-name・2か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 58/80 個のテキストがAA未満（例：「Gastronomy」3.24:1、「Cinematics」3.24:1、「MARKETING」3.24:1）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビューで5秒を過ぎても動き続ける領域（画面の約5%）があり、止めるボタンが見つからない（「動きを減らす」設定では止まる）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・53か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Document should have one main landmark（landmark-one-main・1か所・スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Page should contain a level-one heading（page-has-heading-one・1か所・スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "h1 がない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "main ランドマークがない"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 40 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 15,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".framer-1q14nbf > p",
+     "html": "<p dir=\"auto\" style=\"--font-selector:R0Y7...\" class=\"framer-text\">"
+    },
+    {
+     "target": ".framer-1x7kyhg > p",
+     "html": "<p dir=\"auto\" style=\"--font-selector:R0Y7...\" class=\"framer-text\">"
+    },
+    {
+     "target": ".framer-29cfbb > p",
+     "html": "<p dir=\"auto\" style=\"--font-selector:R0Y7...\" class=\"framer-text\">"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".framer-1kf1ra1",
+     "html": "<a as=\"a\" class=\"framer-1kf1ra1 framer-dqz5jc\" data-framer-name=\"Footer logo\" href=\"./\" data-framer-page-link-current=\"true\" style=\"height: auto; aspect-ratio: "
+    },
+    {
+     "target": ".framer-n0ovpi",
+     "html": "<a as=\"a\" class=\"framer-n0ovpi framer-1pmecdy\" data-framer-name=\"Footer logo\" href=\"./\" data-framer-page-link-current=\"true\" style=\"height: auto; aspect-ratio: "
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 53,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".framer-giwm06",
+     "html": "<div class=\"framer-giwm06\" data-framer-name=\"ABOUT US\" data-framer-component-type=\"RichTextContainer\" style=\"--extracted-r6o4lv: rgb(255, 255, 255); --framer-pa"
+    },
+    {
+     "target": ".framer-ncp1c5",
+     "html": "<div class=\"framer-ncp1c5\" data-framer-name=\"SERVICE\" data-framer-component-type=\"RichTextContainer\" style=\"--extracted-r6o4lv: rgb(255, 255, 255); --framer-par"
+    },
+    {
+     "target": ".framer-vzntz8",
+     "html": "<div class=\"framer-vzntz8\" data-framer-name=\"CREATORS\" data-framer-component-type=\"RichTextContainer\" style=\"--extracted-r6o4lv: rgb(255, 255, 255); --framer-pa"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "help": "Document should have one main landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+   "count": 1,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja-JP\" dir=\"ltr\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "count": 1,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja-JP\" dir=\"ltr\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

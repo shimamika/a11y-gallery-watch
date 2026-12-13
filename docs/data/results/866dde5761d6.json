@@ -1,0 +1,332 @@
+{
+ "id": "866dde5761d6",
+ "url": "https://vucko.co/",
+ "domain": "vucko.co",
+ "sources": [
+  "brilliantdesign"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-13",
+ "date": "2026-12-13",
+ "auditedAt": "2026-12-13T08:00:05.053Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://vucko.co/",
+ "static": {
+  "title": "VUCKO — Motion Identity & Brand Motion Systems | Vucko",
+  "lang": "en",
+  "h1Count": 1,
+  "h1Text": [
+   "Home – We partner with brands to shape systems & strategies for motion."
+  ],
+  "hasMain": true,
+  "skipLink": "Skip to main content",
+  "zoomBlocked": false,
+  "imgTotal": 23,
+  "imgNoAlt": 0,
+  "ogImage": "",
+  "description": "VUCKO is a motion identity studio specializing in motion strategy, systems and guidelines for global brands across marketing, product and events."
+ },
+ "axePC": [
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 3,
+   "samples": [
+    {
+     "target": ".c-sidebar_clock",
+     "html": "<div class=\"c-sidebar_clock\">"
+    },
+    {
+     "target": ".c-showreel > .c-video-inline.is-video-inview.grid-stacking > .c-video-inline_video.\\[\\&\\.is-ready\\]\\:opacity-100[autoplay=\"\"]",
+     "html": "<video src=\"https://cdn.shotstack.io/au/v1/q07gw3ij8j/337a79e3-e8fe-4dbf-8252-805e8a130d97.mp4\" preload=\"auto\" muted=\"\" loop=\"\" playsinline=\"\" autoplay=\"\" class"
+    },
+    {
+     "target": ".c-sidebar_projects",
+     "html": "<div class=\"c-sidebar_projects\">"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 3,
+  "intervals": 3,
+  "maxArea": 60.6
+ },
+ "motion": {
+  "infiniteReduced": 5,
+  "infiniteNormal": 5,
+  "autoplayVideosReduced": 2,
+  "pauseControl": true
+ },
+ "keyboard": {
+  "stops": 16,
+  "trapped": false,
+  "indicatorRatio": 0.75,
+  "noIndicator": [
+   "a「The motion system, identity, toolkit & a」",
+   "a「It's Nice That: A Motion Identity Built 」",
+   "a「Creative Review: Why Motion is an Essent」",
+   "a「The Brand Identity: The Process Behind S」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 41,
+  "passAA": 38,
+  "passAAA": 27,
+  "min": 1.14,
+  "fails": [
+   {
+    "text": "Read article",
+    "ratio": 1.14,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(253,253,252)"
+   },
+   {
+    "text": "Read article",
+    "ratio": 1.14,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(253,253,252)"
+   },
+   {
+    "text": "Read article",
+    "ratio": 1.14,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(253,253,252)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 3,
+   "samples": [
+    {
+     "target": ".c-sidebar_logo",
+     "html": "<span class=\"c-sidebar_logo\">"
+    },
+    {
+     "target": ".c-video-inline_video.\\[\\&\\.is-ready\\]\\:opacity-100[preload=\"none\"]",
+     "html": "<video src=\"https://cdn.shotstack.io/au/v1/q07gw3ij8j/337a79e3-e8fe-4dbf-8252-805e8a130d97.mp4\" preload=\"none\" muted=\"\" loop=\"\" playsinline=\"\" autoplay=\"\" class"
+    },
+    {
+     "target": ".c-sidebar_projects",
+     "html": "<div class=\"c-sidebar_projects\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "Open menu",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": true,
+  "focusReturns": true
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 2,
+   "cells": 0,
+   "fps": 23
+  },
+  "views": {
+   "first": {
+    "changedIntervals": 7,
+    "intervals": 7,
+    "maxArea": 60.6
+   },
+   "second": {
+    "changedIntervals": 2,
+    "intervals": 2,
+    "maxArea": 43.8
+   }
+  },
+  "moving": {
+   "changedIntervals": 7,
+   "intervals": 7,
+   "maxArea": 60.6
+  },
+  "videos": [
+   {
+    "autoplay": true,
+    "playing": true,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 44,
+    "captions": false,
+    "audioBytes": 304909,
+    "playedSec": 18,
+    "src": "https://cdn.shotstack.io/au/v1/q07gw3ij8j/337a79e3-e8fe-4dbf-8252-805e8a130d97.mp4"
+   },
+   {
+    "autoplay": true,
+    "playing": true,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 4,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 4,
+    "src": "https://d3psd9tmbzljyp.cloudfront.net/002_Work/Wrapped-2026/herostich_2.mp4"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 7,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://d3psd9tmbzljyp.cloudfront.net/004_Thinking/MediaCoverage_ItsNiceThat_4x5_A002.mp4"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 10,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://d3psd9tmbzljyp.cloudfront.net/004_Thinking/MediaCoverage_CreativeReview_4x5_v003.mp4"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 16,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://d3psd9tmbzljyp.cloudfront.net/004_Thinking/Wrapped26_BTS_4x5_v001.mp4"
+   }
+  ],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": "Play showreel — Showcase",
+  "carousels": 22,
+  "infinite": 5,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 3,
+   "intervals": 3,
+   "maxArea": 60.6
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー",
+   "セカンドビュー"
+  ],
+  "reducedStillMoving": true,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 78,
+ "score": 90,
+ "breakdown": {
+  "axe": 92,
+  "contrast": 93,
+  "keyboard": 89,
+  "structure": 100,
+  "motion": 75
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 25%（例：a「The motion system, identity, toolkit & a」、a「It's Nice That: A Motion Identity Built 」、a「Creative Review: Why Motion is an Essent」）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・3か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 3/41 個のテキストがAA未満（例：「Read article」1.14:1、「Read article」1.14:1、「Read article」1.14:1）"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも動き続ける"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "音声付きの可能性がある動画 1本に字幕トラックがない（内容により必要）"
+  },
+  {
+   "level": "good",
+   "area": "スマホメニュー",
+   "text": "メニューボタン「Open menu」は開閉・フォーカス管理・Escまで正しく動く"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "動き続ける要素があり、止めるボタン「Play showreel — Show」がある"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 3,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".c-sidebar_clock",
+     "html": "<div class=\"c-sidebar_clock\">"
+    },
+    {
+     "target": ".c-showreel > .c-video-inline.is-video-inview.grid-stacking > .c-video-inline_video.\\[\\&\\.is-ready\\]\\:opacity-100[autoplay=\"\"]",
+     "html": "<video src=\"https://cdn.shotstack.io/au/v1/q07gw3ij8j/337a79e3-e8fe-4dbf-8252-805e8a130d97.mp4\" preload=\"auto\" muted=\"\" loop=\"\" playsinline=\"\" autoplay=\"\" class"
+    },
+    {
+     "target": ".c-sidebar_projects",
+     "html": "<div class=\"c-sidebar_projects\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

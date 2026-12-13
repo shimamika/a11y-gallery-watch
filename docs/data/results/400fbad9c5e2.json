@@ -1,0 +1,466 @@
+{
+ "id": "400fbad9c5e2",
+ "url": "https://www.takumi-tateyama.co.jp/",
+ "domain": "takumi-tateyama.co.jp",
+ "sources": [
+  "901-design"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-13",
+ "date": "2026-12-13",
+ "auditedAt": "2026-12-13T08:01:03.145Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.takumi-tateyama.co.jp/",
+ "static": {
+  "title": "株式会社 匠美 | そのひと粒から、おいしい未来をしぼりだそう。",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "そのひと粒から、おいしい未来をしぼりだそう。"
+  ],
+  "hasMain": false,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 92,
+  "imgNoAlt": 0,
+  "ogImage": "https://www.takumi-tateyama.co.jp/wp-content/uploads/2026/07/ogp.jpg",
+  "description": "富山県の豆乳・天然水メーカー、株式会社匠美の公式サイトです。株式会社 匠美は、豆乳・味噌でおなじみのマルサンアイグループの一員です。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 4,
+   "samples": [
+    {
+     "target": "time[datetime=\"2026-10-20\"]",
+     "html": "<time datetime=\"2026-10-20\" class=\"en\">2026.10.20</time>"
+    },
+    {
+     "target": ".news-list-item.js-fadeup:nth-child(2) > .news-list-item-data > time[datetime=\"2026-09-23\"]",
+     "html": "<time datetime=\"2026-09-23\" class=\"en\">2026.09.23</time>"
+    },
+    {
+     "target": ".news-list-item.js-fadeup:nth-child(3) > .news-list-item-data > time[datetime=\"2026-09-23\"]",
+     "html": "<time datetime=\"2026-09-23\" class=\"en\">2026.09.23</time>"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".gnav-inner",
+     "html": "<nav class=\"gnav-inner\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 16,
+   "samples": [
+    {
+     "target": "h1",
+     "html": "<h1 class=\"catch\">そのひと粒から、<br>おいしい未来を<br class=\"sp\">しぼりだそう。</h1>"
+    },
+    {
+     "target": ".front-about > .box",
+     "html": "<div class=\"box\">"
+    },
+    {
+     "target": ".products-text",
+     "html": "<div class=\"products-text\">"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 2,
+  "intervals": 3,
+  "maxArea": 66.9
+ },
+ "motion": {
+  "infiniteReduced": 2,
+  "infiniteNormal": 2,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 38,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 136,
+  "passAA": 125,
+  "passAAA": 50,
+  "min": 4.05,
+  "fails": [
+   {
+    "text": "C",
+    "ratio": 4.05,
+    "fs": 17,
+    "large": false,
+    "color": "rgb(230,12,20)"
+   },
+   {
+    "text": "O",
+    "ratio": 4.05,
+    "fs": 17,
+    "large": false,
+    "color": "rgb(230,12,20)"
+   },
+   {
+    "text": "N",
+    "ratio": 4.05,
+    "fs": 17,
+    "large": false,
+    "color": "rgb(230,12,20)"
+   },
+   {
+    "text": "T",
+    "ratio": 4.05,
+    "fs": 17,
+    "large": false,
+    "color": "rgb(230,12,20)"
+   },
+   {
+    "text": "A",
+    "ratio": 4.05,
+    "fs": 17,
+    "large": false,
+    "color": "rgb(230,12,20)"
+   },
+   {
+    "text": "C",
+    "ratio": 4.05,
+    "fs": 17,
+    "large": false,
+    "color": "rgb(230,12,20)"
+   },
+   {
+    "text": "T",
+    "ratio": 4.05,
+    "fs": 17,
+    "large": false,
+    "color": "rgb(230,12,20)"
+   },
+   {
+    "text": "N",
+    "ratio": 4.43,
+    "fs": 17,
+    "large": false,
+    "color": "rgb(230,12,20)"
+   },
+   {
+    "text": "E",
+    "ratio": 4.43,
+    "fs": 17,
+    "large": false,
+    "color": "rgb(230,12,20)"
+   },
+   {
+    "text": "W",
+    "ratio": 4.43,
+    "fs": 17,
+    "large": false,
+    "color": "rgb(230,12,20)"
+   },
+   {
+    "text": "S",
+    "ratio": 4.43,
+    "fs": 17,
+    "large": false,
+    "color": "rgb(230,12,20)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 4,
+   "samples": [
+    {
+     "target": "time[datetime=\"2026-10-20\"]",
+     "html": "<time datetime=\"2026-10-20\" class=\"en\">2026.10.20</time>"
+    },
+    {
+     "target": ".news-list-item.js-fadeup:nth-child(2) > .news-list-item-data > time[datetime=\"2026-09-23\"]",
+     "html": "<time datetime=\"2026-09-23\" class=\"en\">2026.09.23</time>"
+    },
+    {
+     "target": ".news-list-item.js-fadeup:nth-child(3) > .news-list-item-data > time[datetime=\"2026-09-23\"]",
+     "html": "<time datetime=\"2026-09-23\" class=\"en\">2026.09.23</time>"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".gnav-inner",
+     "html": "<nav class=\"gnav-inner\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 12,
+   "samples": [
+    {
+     "target": "h1",
+     "html": "<h1 class=\"catch\">そのひと粒から、<br>おいしい未来を<br class=\"sp\">しぼりだそう。</h1>"
+    },
+    {
+     "target": ".front-about > .box",
+     "html": "<div class=\"box\">"
+    },
+    {
+     "target": ".products-text",
+     "html": "<div class=\"products-text\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "商品紹介",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": false,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 342,
+  "overflow": 22
+ },
+ "media": {
+  "flash": {
+   "flashes": 2,
+   "cells": 0,
+   "fps": 57
+  },
+  "views": {
+   "first": {
+    "changedIntervals": 4,
+    "intervals": 7,
+    "maxArea": 71.9
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 4,
+   "intervals": 7,
+   "maxArea": 71.9
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 42,
+  "infinite": 2,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 2,
+   "intervals": 3,
+   "maxArea": 66.9
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー"
+  ],
+  "reducedStillMoving": true,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 99,
+ "score": 74,
+ "breakdown": {
+  "axe": 64,
+  "contrast": 92,
+  "keyboard": 83,
+  "structure": 80,
+  "motion": 45
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・4か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビューで5秒を過ぎても動き続ける領域（画面の約71.9%）があり、止めるボタンが見つからない"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Landmarks should have a unique role or role/label/title (i.e. accessible name) combination（landmark-unique・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・16か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 11/136 個のテキストがAA未満（例：「C」4.05:1、「O」4.05:1、「N」4.05:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escキーでメニューが閉じない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "main ランドマークがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "幅320pxで横スクロールが発生（22pxはみ出し）"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも動き続ける"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 38 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 4,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "time[datetime=\"2026-10-20\"]",
+     "html": "<time datetime=\"2026-10-20\" class=\"en\">2026.10.20</time>"
+    },
+    {
+     "target": ".news-list-item.js-fadeup:nth-child(2) > .news-list-item-data > time[datetime=\"2026-09-23\"]",
+     "html": "<time datetime=\"2026-09-23\" class=\"en\">2026.09.23</time>"
+    },
+    {
+     "target": ".news-list-item.js-fadeup:nth-child(3) > .news-list-item-data > time[datetime=\"2026-09-23\"]",
+     "html": "<time datetime=\"2026-09-23\" class=\"en\">2026.09.23</time>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".gnav-inner",
+     "html": "<nav class=\"gnav-inner\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 16,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "h1",
+     "html": "<h1 class=\"catch\">そのひと粒から、<br>おいしい未来を<br class=\"sp\">しぼりだそう。</h1>"
+    },
+    {
+     "target": ".front-about > .box",
+     "html": "<div class=\"box\">"
+    },
+    {
+     "target": ".products-text",
+     "html": "<div class=\"products-text\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

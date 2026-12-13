@@ -1,0 +1,17 @@
+{
+ "id": "b7c240483d8c",
+ "url": "https://enroute.cc/",
+ "domain": "enroute.cc",
+ "sources": [
+  "minimal-gallery"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-13",
+ "date": "2026-12-13",
+ "auditedAt": "2026-12-13T07:59:54.247Z",
+ "ok": false,
+ "status": 403,
+ "finalUrl": "https://enroute.cc/",
+ "error": "HTTP 403",
+ "durationSec": 11
+}

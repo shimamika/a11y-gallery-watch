@@ -2557,5 +2557,35 @@
   "sources": [
    "prtimes"
   ]
+ },
+ "https://enroute.cc/": {
+  "firstSeen": "2026-12-13",
+  "sources": [
+   "minimal-gallery"
+  ]
+ },
+ "https://knock.co.jp/": {
+  "firstSeen": "2026-12-13",
+  "sources": [
+   "webdesigngarden"
+  ]
+ },
+ "https://vucko.co/": {
+  "firstSeen": "2026-12-13",
+  "sources": [
+   "brilliantdesign"
+  ]
+ },
+ "https://www.takumi-tateyama.co.jp/": {
+  "firstSeen": "2026-12-13",
+  "sources": [
+   "901-design"
+  ]
+ },
+ "https://guide.complai.co.jp/": {
+  "firstSeen": "2026-12-13",
+  "sources": [
+   "prtimes"
+  ]
  }
 }
