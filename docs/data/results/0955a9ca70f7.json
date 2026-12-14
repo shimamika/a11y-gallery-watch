@@ -1,0 +1,17 @@
+{
+ "id": "0955a9ca70f7",
+ "url": "https://www.urban-research.jp/shop/pages/c-special-onlinestore-261127-holiday.aspx",
+ "domain": "urban-research.jp",
+ "sources": [
+  "sankoudesign"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-14",
+ "date": "2026-12-14",
+ "auditedAt": "2026-12-14T08:40:15.807Z",
+ "ok": false,
+ "status": 403,
+ "finalUrl": "https://www.urban-research.jp/shop/pages/c-special-onlinestore-261127-holiday.aspx",
+ "error": "HTTP 403",
+ "durationSec": 3
+}

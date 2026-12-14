@@ -1,0 +1,193 @@
+{
+ "id": "3c81462d7714",
+ "url": "https://kurayasoba.com/",
+ "domain": "kurayasoba.com",
+ "sources": [
+  "sankoudesign",
+  "brilliantdesign"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-14",
+ "date": "2026-12-14",
+ "auditedAt": "2026-12-14T08:39:17.343Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://kurayasoba.com/",
+ "static": {
+  "title": "喫茶くらや｜くらやのてりんぬ",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "喫茶くらや"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 38,
+  "imgNoAlt": 0,
+  "ogImage": "https://kurayasoba.com/images/ogp.jpg",
+  "description": "茨城県阿見町、林のなかにひっそりとたたずむ喫茶店「くらや」。一面の畳座敷で、珈琲・薄茶と、芋と栗の焼き菓子「くらやのてりんぬ」をどうぞ。"
+ },
+ "axePC": [],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "intervals": 3,
+  "maxArea": 0
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 14,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 43,
+  "passAA": 40,
+  "passAAA": 38,
+  "min": 1.67,
+  "fails": [
+   {
+    "text": "くらやは、",
+    "ratio": 1.67,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(29,29,27)"
+   },
+   {
+    "text": "珈琲・薄茶を待つあいだ、",
+    "ratio": 1.67,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(29,29,27)"
+   },
+   {
+    "text": "食後の一服に、珈琲と甘いものを。",
+    "ratio": 3.78,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   }
+  ]
+ },
+ "axeSP": [],
+ "menu": {
+  "found": true,
+  "name": "Menu",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": false,
+  "escCloses": true,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 10
+  },
+  "views": {
+   "first": {
+    "changedIntervals": 2,
+    "intervals": 7,
+    "maxArea": 40
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 2,
+   "intervals": 7,
+   "maxArea": 40
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "intervals": 3,
+   "maxArea": 0
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー"
+  ],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 58,
+ "score": 91,
+ "breakdown": {
+  "axe": 100,
+  "contrast": 93,
+  "keyboard": 83,
+  "structure": 100,
+  "motion": 75
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビューで5秒を過ぎても動き続ける領域（画面の約40%）があり、止めるボタンが見つからない（「動きを減らす」設定では止まる）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 3/43 個のテキストがAA未満（例：「くらやは、」1.67:1、「珈琲・薄茶を待つあいだ、」1.67:1、「食後の一服に、珈琲と甘いもの」3.78:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューを開いたままTabを押すと、背後のページにフォーカスが移る"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escで閉じた後、フォーカスがメニューボタンに戻らない"
+  },
+  {
+   "level": "good",
+   "area": "axe",
+   "text": "axe-core（WCAG 2.2 A/AA＋ベストプラクティス）の違反ゼロ"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 14 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": []
+}

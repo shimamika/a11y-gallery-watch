@@ -1,0 +1,726 @@
+{
+ "id": "49f6120a9d7c",
+ "url": "https://www.fsi.co.jp/",
+ "domain": "fsi.co.jp",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-14",
+ "date": "2026-12-14",
+ "auditedAt": "2026-12-14T08:42:25.984Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.fsi.co.jp/",
+ "static": {
+  "title": "トップページ ｜富士ソフト株式会社",
+  "lang": "",
+  "h1Count": 0,
+  "h1Text": [],
+  "hasMain": true,
+  "skipLink": "本文へ",
+  "zoomBlocked": false,
+  "imgTotal": 22,
+  "imgNoAlt": 2,
+  "ogImage": "",
+  "description": ""
+ },
+ "axePC": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#splide01-slide01",
+     "html": "<li class=\"splide__slide is-active is-visible\" id=\"splide01-slide01\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"1 of 1\" style=\"width: calc(100%);\">"
+    }
+   ]
+  },
+  {
+   "id": "html-has-lang",
+   "impact": "serious",
+   "help": "<html> element must have a lang attribute",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag311"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html>"
+    }
+   ]
+  },
+  {
+   "id": "image-redundant-alt",
+   "impact": "minor",
+   "help": "Alternative text of images should not be repeated as text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=axeAPI",
+   "wcag": [],
+   "count": 6,
+   "samples": [
+    {
+     "target": "img[src$=\"top_link_img01.png\"]",
+     "html": "<img src=\"/img/top_link_img01.png\" alt=\"IT×OT×AIで導く\">"
+    },
+    {
+     "target": "img[src$=\"top_link_img03.png\"]",
+     "html": "<img src=\"/img/top_link_img03.png\" alt=\"会社情報\">"
+    },
+    {
+     "target": "img[src$=\"top_link_img04.png\"]",
+     "html": "<img src=\"/img/top_link_img04.png\" alt=\"サステナビリティ\">"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#splide01",
+     "html": "<div class=\"splide splide--slide splide--ltr is-active is-initialized\" id=\"splide01\" role=\"region\" aria-roledescription=\"carousel\">"
+    }
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html>"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".pc_mr_20",
+     "html": "<p class=\"pc_mr_20\">当ウェブサイトでは、お客様の利便性の向上およびサービスの品質維持・向上を目的として、クッキーを利用しています。<br role=\"presentation\">クッキーの利用にご同意いただける場合は、「同意する」ボタンを押してください。詳細につきましては、<a href=\"/gui"
+    }
+   ]
+  },
+  {
+   "id": "skip-link",
+   "impact": "moderate",
+   "help": "The skip-link target should exist and be focusable",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/skip-link?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".skip-link",
+     "html": "<a href=\"#main-content\" class=\"skip-link\">本文へ</a>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 80,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [
+   "a「2026年 12月14日 製品 富士ソフト、組込み開発サイト「FSI Embed」",
+   "input「Conduct a search」"
+  ],
+  "hiddenFocusCount": 2,
+  "skipLinkFirst": true
+ },
+ "contrast": {
+  "measured": 77,
+  "passAA": 58,
+  "passAAA": 48,
+  "min": 2.13,
+  "fails": [
+   {
+    "text": "お問い合わせ",
+    "ratio": 2.13,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "サステナビリティニュース",
+    "ratio": 2.14,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "組織",
+    "ratio": 2.47,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "外部評価",
+    "ratio": 2.48,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "採用情報",
+    "ratio": 2.48,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "ガバナンス",
+    "ratio": 2.7,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "製品",
+    "ratio": 2.76,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "決算関連情報",
+    "ratio": 2.81,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "事業登録",
+    "ratio": 2.93,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "富士ソフトグループ",
+    "ratio": 3.07,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "人的資本",
+    "ratio": 3.07,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "ニュースリリース",
+    "ratio": 3.17,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "国内外拠点一覧",
+    "ratio": 3.37,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "社会",
+    "ratio": 3.42,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "会社概要／役員一覧",
+    "ratio": 3.6,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#splide01-slide01",
+     "html": "<li class=\"splide__slide is-active is-visible\" id=\"splide01-slide01\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"1 of 1\" style=\"width: calc(100%);\">"
+    }
+   ]
+  },
+  {
+   "id": "aria-hidden-focus",
+   "impact": "serious",
+   "help": "ARIA hidden element must not be focusable or contain focusable elements",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-hidden-focus?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 4,
+   "samples": [
+    {
+     "target": "#sub-nav-1",
+     "html": "<div class=\"subnav noshow\" id=\"sub-nav-1\" aria-hidden=\"true\">"
+    },
+    {
+     "target": "#sub-nav-2",
+     "html": "<div class=\"subnav noshow\" id=\"sub-nav-2\" aria-hidden=\"true\">"
+    },
+    {
+     "target": "#sub-nav-3",
+     "html": "<div class=\"subnav noshow\" id=\"sub-nav-3\" aria-hidden=\"true\">"
+    }
+   ]
+  },
+  {
+   "id": "html-has-lang",
+   "impact": "serious",
+   "help": "<html> element must have a lang attribute",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag311"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html>"
+    }
+   ]
+  },
+  {
+   "id": "image-redundant-alt",
+   "impact": "minor",
+   "help": "Alternative text of images should not be repeated as text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=axeAPI",
+   "wcag": [],
+   "count": 6,
+   "samples": [
+    {
+     "target": "img[src$=\"top_link_img01.png\"]",
+     "html": "<img src=\"/img/top_link_img01.png\" alt=\"IT×OT×AIで導く\">"
+    },
+    {
+     "target": "img[src$=\"top_link_img03.png\"]",
+     "html": "<img src=\"/img/top_link_img03.png\" alt=\"会社情報\">"
+    },
+    {
+     "target": "img[src$=\"top_link_img04.png\"]",
+     "html": "<img src=\"/img/top_link_img04.png\" alt=\"サステナビリティ\">"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#splide01",
+     "html": "<div class=\"splide splide--slide splide--ltr is-active is-initialized\" id=\"splide01\" role=\"region\" aria-roledescription=\"carousel\">"
+    }
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html>"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".pc_mr_20",
+     "html": "<p class=\"pc_mr_20\">当ウェブサイトでは、お客様の利便性の向上およびサービスの品質維持・向上を目的として、クッキーを利用しています。<br role=\"presentation\">クッキーの利用にご同意いただける場合は、「同意する」ボタンを押してください。詳細につきましては、<a href=\"/gui"
+    }
+   ]
+  },
+  {
+   "id": "skip-link",
+   "impact": "moderate",
+   "help": "The skip-link target should exist and be focusable",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/skip-link?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".skip-link",
+     "html": "<a href=\"#main-content\" class=\"skip-link\">本文へ</a>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "サイト内検索",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": false,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 1,
+   "cells": 0,
+   "fps": 57
+  },
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "maxArea": 0,
+    "intervals": 7
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 7
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 3,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3
+  },
+  "movingAfter5s": false,
+  "movingViews": [],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 72,
+ "score": 68,
+ "breakdown": {
+  "axe": 28,
+  "contrast": 75,
+  "keyboard": 88,
+  "structure": 62,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] <html> element must have a lang attribute（html-has-lang・1か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] ARIA hidden element must not be focusable or contain focusable elements（aria-hidden-focus・4か所・スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 19/77 個のテキストがAA未満（例：「お問い合わせ」2.13:1、「サステナビリティニュース」2.14:1、「組織」2.47:1）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 2か所（例：a「2026年 12月14日 製品 富士ソフト、組込み開発サイト「FSI Embed」、input「Conduct a search」）"
+  },
+  {
+   "level": "bad",
+   "area": "構造",
+   "text": "html要素に lang 属性がない"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Landmarks should have a unique role or role/label/title (i.e. accessible name) combination（landmark-unique・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Page should contain a level-one heading（page-has-heading-one・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] The skip-link target should exist and be focusable（skip-link・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[軽微] ARIA role should be appropriate for the element（aria-allowed-role・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[軽微] Alternative text of images should not be repeated as text（image-redundant-alt・6か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escキーでメニューが閉じない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "h1 がない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "alt 属性がない画像 2個"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 80 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "読み込み5秒後に動き続ける要素なし"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "html-has-lang",
+   "impact": "serious",
+   "help": "<html> element must have a lang attribute",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html>"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag311"
+   ]
+  },
+  {
+   "id": "aria-hidden-focus",
+   "impact": "serious",
+   "help": "ARIA hidden element must not be focusable or contain focusable elements",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-hidden-focus?application=axeAPI",
+   "count": 4,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#sub-nav-1",
+     "html": "<div class=\"subnav noshow\" id=\"sub-nav-1\" aria-hidden=\"true\">"
+    },
+    {
+     "target": "#sub-nav-2",
+     "html": "<div class=\"subnav noshow\" id=\"sub-nav-2\" aria-hidden=\"true\">"
+    },
+    {
+     "target": "#sub-nav-3",
+     "html": "<div class=\"subnav noshow\" id=\"sub-nav-3\" aria-hidden=\"true\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#splide01",
+     "html": "<div class=\"splide splide--slide splide--ltr is-active is-initialized\" id=\"splide01\" role=\"region\" aria-roledescription=\"carousel\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html>"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".pc_mr_20",
+     "html": "<p class=\"pc_mr_20\">当ウェブサイトでは、お客様の利便性の向上およびサービスの品質維持・向上を目的として、クッキーを利用しています。<br role=\"presentation\">クッキーの利用にご同意いただける場合は、「同意する」ボタンを押してください。詳細につきましては、<a href=\"/gui"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "skip-link",
+   "impact": "moderate",
+   "help": "The skip-link target should exist and be focusable",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/skip-link?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".skip-link",
+     "html": "<a href=\"#main-content\" class=\"skip-link\">本文へ</a>"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#splide01-slide01",
+     "html": "<li class=\"splide__slide is-active is-visible\" id=\"splide01-slide01\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"1 of 1\" style=\"width: calc(100%);\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "image-redundant-alt",
+   "impact": "minor",
+   "help": "Alternative text of images should not be repeated as text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=axeAPI",
+   "count": 6,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "img[src$=\"top_link_img01.png\"]",
+     "html": "<img src=\"/img/top_link_img01.png\" alt=\"IT×OT×AIで導く\">"
+    },
+    {
+     "target": "img[src$=\"top_link_img03.png\"]",
+     "html": "<img src=\"/img/top_link_img03.png\" alt=\"会社情報\">"
+    },
+    {
+     "target": "img[src$=\"top_link_img04.png\"]",
+     "html": "<img src=\"/img/top_link_img04.png\" alt=\"サステナビリティ\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

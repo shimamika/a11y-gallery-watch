@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-13T08:02:41.899Z",
- "today": "2026-12-13",
+ "generatedAt": "2026-12-14T08:47:10.286Z",
+ "today": "2026-12-14",
  "nextThursday": "2026-12-17",
  "weekRange": {
   "from": "2026-12-11",
@@ -11,12 +11,12 @@
   "770f048a0000",
   "4033a5b51ba5",
   "0a82ff3b28ce",
-  "ee3040e80c38"
+  "3c81462d7714"
  ],
  "queueLength": 0,
  "lastCollect": {
-  "date": "2026-12-13",
-  "at": "2026-12-13T07:59:05.474Z",
+  "date": "2026-12-14",
+  "at": "2026-12-14T08:36:16.170Z",
   "sources": [
    {
     "id": "good-web-design",
@@ -26,17 +26,17 @@
    {
     "id": "minimal-gallery",
     "found": 23,
-    "added": 1
+    "added": 2
    },
    {
     "id": "io3000",
     "found": 12,
-    "added": 0
+    "added": 1
    },
    {
     "id": "webdesigngarden",
     "found": 10,
-    "added": 1
+    "added": 0
    },
    {
     "id": "1guu",
@@ -46,12 +46,12 @@
    {
     "id": "sankoudesign",
     "found": 81,
-    "added": 0
+    "added": 4
    },
    {
     "id": "brilliantdesign",
     "found": 84,
-    "added": 1
+    "added": 0
    },
    {
     "id": "s5-style",
@@ -61,18 +61,18 @@
    {
     "id": "muuuuu",
     "found": 96,
-    "added": 0
+    "added": 1
    },
    {
     "id": "901-design",
     "found": 12,
-    "added": 1
+    "added": 0
    },
    {
     "id": "prtimes",
-    "found": 11,
-    "added": 1,
-    "note": "タイトル条件に合うリリース 11件 "
+    "found": 15,
+    "added": 10,
+    "note": "タイトル条件に合うリリース 15件 "
    }
   ]
  },
@@ -123,6 +123,442 @@
   }
  ],
  "sites": [
+  {
+   "id": "3c81462d7714",
+   "url": "https://kurayasoba.com/",
+   "domain": "kurayasoba.com",
+   "title": "喫茶くらや｜くらやのてりんぬ",
+   "ogImage": "https://kurayasoba.com/images/ogp.jpg",
+   "sources": [
+    "sankoudesign",
+    "brilliantdesign"
+   ],
+   "manual": false,
+   "date": "2026-12-14",
+   "discoveredAt": "2026-12-14",
+   "ok": true,
+   "score": 91,
+   "breakdown": {
+    "axe": 100,
+    "contrast": 93,
+    "keyboard": 83,
+    "structure": 100,
+    "motion": 75
+   },
+   "axeSevere": 0,
+   "bad": 1,
+   "warn": 4
+  },
+  {
+   "id": "0f611ef4dda3",
+   "url": "https://ai-cmo.co.jp/",
+   "domain": "ai-cmo.co.jp",
+   "title": "Ai CMO株式会社｜社外CMOとAIエージェントで、マーケティングの戦略から実行まで",
+   "ogImage": "https://ai-cmo.co.jp/og.png",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-14",
+   "discoveredAt": "2026-12-14",
+   "ok": true,
+   "score": 87,
+   "breakdown": {
+    "axe": 80,
+    "contrast": 77,
+    "keyboard": 92,
+    "structure": 94,
+    "motion": 100
+   },
+   "axeSevere": 1,
+   "bad": 2,
+   "warn": 3
+  },
+  {
+   "id": "7b2dd8d1c1de",
+   "url": "https://francoisbach.com/",
+   "domain": "francoisbach.com",
+   "title": "Frank Bach — Design & code",
+   "ogImage": "https://francoisbach.com/assets/og-francoisbach.jpg?v=3",
+   "sources": [
+    "minimal-gallery"
+   ],
+   "manual": false,
+   "date": "2026-12-14",
+   "discoveredAt": "2026-12-14",
+   "ok": true,
+   "score": 85,
+   "breakdown": {
+    "axe": 77,
+    "contrast": 89,
+    "keyboard": 88,
+    "structure": 100,
+    "motion": 75
+   },
+   "axeSevere": 1,
+   "bad": 2,
+   "warn": 4
+  },
+  {
+   "id": "08b4801ed455",
+   "url": "https://bitfan.id/",
+   "domain": "bitfan.id",
+   "title": "Bitfan - ファンクラブをつくるならBitfan",
+   "ogImage": "https://bitfan.id/ogp_logo.png",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-14",
+   "discoveredAt": "2026-12-14",
+   "ok": true,
+   "score": 84,
+   "breakdown": {
+    "axe": 76,
+    "contrast": 85,
+    "keyboard": 79,
+    "structure": 89,
+    "motion": 100
+   },
+   "axeSevere": 1,
+   "bad": 2,
+   "warn": 6
+  },
+  {
+   "id": "524ddc85c0f8",
+   "url": "https://www.abdulsamad.co.uk/",
+   "domain": "abdulsamad.co.uk",
+   "title": "Abdul Samad - Award-winning designer in London",
+   "ogImage": "https://www.abdulsamad.co.uk/wp-content/themes/abdulsamad-portfolio/assets/images/share/home.jpg",
+   "sources": [
+    "muuuuu"
+   ],
+   "manual": false,
+   "date": "2026-12-14",
+   "discoveredAt": "2026-12-14",
+   "ok": true,
+   "score": 84,
+   "breakdown": {
+    "axe": 65,
+    "contrast": 89,
+    "keyboard": 88,
+    "structure": 88,
+    "motion": 100
+   },
+   "axeSevere": 1,
+   "bad": 1,
+   "warn": 6
+  },
+  {
+   "id": "d27358de01a4",
+   "url": "https://mini-mal.tokyo/pages/wander-biscuits",
+   "domain": "mini-mal.tokyo",
+   "title": "WANDER BISCUITS – Minimal - Bean to Bar Chocolate -",
+   "ogImage": "https://mini-mal.tokyo/cdn/shop/t/184/assets/custom-wander-biscuits-ogimage.png?v=116786071942954965271795132916",
+   "sources": [
+    "sankoudesign"
+   ],
+   "manual": false,
+   "date": "2026-12-14",
+   "discoveredAt": "2026-12-14",
+   "ok": true,
+   "score": 82,
+   "breakdown": {
+    "axe": 65,
+    "contrast": 93,
+    "keyboard": 79,
+    "structure": 100,
+    "motion": 75
+   },
+   "axeSevere": 2,
+   "bad": 4,
+   "warn": 4
+  },
+  {
+   "id": "dce70975a19c",
+   "url": "https://s-rent.jp/",
+   "domain": "s-rent.jp",
+   "title": "S-RENT｜株式会社タカネットサービス",
+   "ogImage": "",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-14",
+   "discoveredAt": "2026-12-14",
+   "ok": true,
+   "score": 82,
+   "breakdown": {
+    "axe": 65,
+    "contrast": 85,
+    "keyboard": 83,
+    "structure": 88,
+    "motion": 100
+   },
+   "axeSevere": 1,
+   "bad": 2,
+   "warn": 6
+  },
+  {
+   "id": "4bfe3548f129",
+   "url": "https://kyotophonie.jp/",
+   "domain": "kyotophonie.jp",
+   "title": "KYOTOPHONIE Borderless Music Festival ― キョウトフォニー",
+   "ogImage": "https://kyotophonie.jp/kp2023/wp-content/uploads/2026/12/ogp2027.png",
+   "sources": [
+    "io3000"
+   ],
+   "manual": false,
+   "date": "2026-12-14",
+   "discoveredAt": "2026-12-14",
+   "ok": true,
+   "score": 69,
+   "breakdown": {
+    "axe": 39,
+    "contrast": 98,
+    "keyboard": 76,
+    "structure": 88,
+    "motion": 45
+   },
+   "axeSevere": 2,
+   "bad": 3,
+   "warn": 10
+  },
+  {
+   "id": "49f6120a9d7c",
+   "url": "https://www.fsi.co.jp/",
+   "domain": "fsi.co.jp",
+   "title": "トップページ ｜富士ソフト株式会社",
+   "ogImage": "",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-14",
+   "discoveredAt": "2026-12-14",
+   "ok": true,
+   "score": 68,
+   "breakdown": {
+    "axe": 28,
+    "contrast": 75,
+    "keyboard": 88,
+    "structure": 62,
+    "motion": 100
+   },
+   "axeSevere": 2,
+   "bad": 5,
+   "warn": 9
+  },
+  {
+   "id": "946ecf4c0319",
+   "url": "https://kujimaru.tasc-service.com/",
+   "domain": "kujimaru.tasc-service.com",
+   "title": "くじマル｜個人向け",
+   "ogImage": "",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-14",
+   "discoveredAt": "2026-12-14",
+   "ok": true,
+   "score": 67,
+   "breakdown": {
+    "axe": 57,
+    "contrast": 61,
+    "keyboard": 79,
+    "structure": 100,
+    "motion": 45
+   },
+   "axeSevere": 2,
+   "bad": 4,
+   "warn": 5
+  },
+  {
+   "id": "9fb3fc3a4a22",
+   "url": "https://probel.jp/",
+   "domain": "probel.jp",
+   "title": "プロベル｜「人」で外注先を探せるビジネスマッチングサービス",
+   "ogImage": "https://dkj6q63ieosle.cloudfront.net/113/build/assets/ogp-m6mEas8P.jpg",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-14",
+   "discoveredAt": "2026-12-14",
+   "ok": true,
+   "score": 66,
+   "breakdown": {
+    "axe": 21,
+    "contrast": 88,
+    "keyboard": 79,
+    "structure": 80,
+    "motion": 75
+   },
+   "axeSevere": 3,
+   "bad": 6,
+   "warn": 6
+  },
+  {
+   "id": "dea83b4959eb",
+   "url": "https://beamroom.com/",
+   "domain": "beamroom.com",
+   "title": "Beamroom | Your Favorite Sunglasses Brands. And Your Next Ones.",
+   "ogImage": "https://beamroom.com/cdn/shop/files/beamroom-og-image-1200x630.gif?v=1787650454&width=1200",
+   "sources": [
+    "minimal-gallery"
+   ],
+   "manual": false,
+   "date": "2026-12-14",
+   "discoveredAt": "2026-12-14",
+   "ok": true,
+   "score": 66,
+   "breakdown": {
+    "axe": 36,
+    "contrast": 77,
+    "keyboard": 85,
+    "structure": 100,
+    "motion": 35
+   },
+   "axeSevere": 3,
+   "bad": 6,
+   "warn": 6
+  },
+  {
+   "id": "8c986a02537a",
+   "url": "https://www.recruit.coprec.co.jp/",
+   "domain": "recruit.coprec.co.jp",
+   "title": "静岡県掛川市の板金加工・溶接の求人｜株式会社コプレック採用サイト",
+   "ogImage": "https://www.recruit.coprec.co.jp/wp/wp-content/uploads/2026/11/ogp.jpg",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-14",
+   "discoveredAt": "2026-12-14",
+   "ok": true,
+   "score": 62,
+   "breakdown": {
+    "axe": 9,
+    "contrast": 96,
+    "keyboard": 46,
+    "structure": 100,
+    "motion": 75
+   },
+   "axeSevere": 4,
+   "bad": 7,
+   "warn": 6
+  },
+  {
+   "id": "47b50c3c91c6",
+   "url": "https://ajike.co.jp/financial-communication/words",
+   "domain": "ajike.co.jp",
+   "title": "金融機関のための伝わる用語変換表｜株式会社アジケ",
+   "ogImage": "https://storage.googleapis.com/production-os-assets/assets/437bb35e-4560-4c74-8c11-0074faacf898",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-14",
+   "discoveredAt": "2026-12-14",
+   "ok": true,
+   "score": 60,
+   "breakdown": {
+    "axe": 0,
+    "contrast": 72,
+    "keyboard": 64,
+    "structure": 92,
+    "motion": 100
+   },
+   "axeSevere": 5,
+   "bad": 8,
+   "warn": 6
+  },
+  {
+   "id": "08cc841f7d90",
+   "url": "https://www.okinawastory.jp/feature/shurijo_R5/",
+   "domain": "okinawastory.jp",
+   "title": "首里城復興は新しいステージへ | 沖縄観光情報WEBサイト おきなわ物語",
+   "ogImage": "https://www.okinawastory.jp/files/features/000/000/144/image_c8a8727e24f033195d6109cbf6b23acd3026e0f6-w1200.jpg",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-14",
+   "discoveredAt": "2026-12-14",
+   "ok": true,
+   "score": 57,
+   "breakdown": {
+    "axe": 0,
+    "contrast": 74,
+    "keyboard": 48,
+    "structure": 92,
+    "motion": 100
+   },
+   "axeSevere": 6,
+   "bad": 8,
+   "warn": 5
+  },
+  {
+   "id": "0955a9ca70f7",
+   "url": "https://www.urban-research.jp/shop/pages/c-special-onlinestore-261127-holiday.aspx",
+   "domain": "urban-research.jp",
+   "title": "",
+   "ogImage": "",
+   "sources": [
+    "sankoudesign"
+   ],
+   "manual": false,
+   "date": "2026-12-14",
+   "discoveredAt": "2026-12-14",
+   "ok": false,
+   "error": "HTTP 403",
+   "score": null,
+   "breakdown": null,
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 0
+  },
+  {
+   "id": "598168c16939",
+   "url": "https://asobidas.com/",
+   "domain": "asobidas.com",
+   "title": "株式会社アソビダス｜「熱量」を「価値」に変える",
+   "ogImage": "https://asobidas.com/images/og.jpg",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-14",
+   "discoveredAt": "2026-12-14",
+   "ok": false,
+   "error": "page.addScriptTag: Executing inline script violates the following Content Security Policy directive 'script-src 'self' https://www.googletagmanager.com https://challenges.cloudflare.com https://static.cloudflareinsights.com'. Either the 'unsafe-inline' keyword, a hash ('sha256-KTSJmUUM3yhJqOcLeRL8La",
+   "score": null,
+   "breakdown": null,
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 0
+  },
+  {
+   "id": "bc3ff3a8b74f",
+   "url": "https://www.azumagumi.co.jp/underwater-drone/",
+   "domain": "azumagumi.co.jp",
+   "title": "水中ドローン調査・点検サービス｜港湾・橋梁・ダムの水中調査なら東組",
+   "ogImage": "https://www.azumagumi.co.jp/corporate/wp-content/uploads/2026/10/OGP.jpg",
+   "sources": [
+    "sankoudesign"
+   ],
+   "manual": false,
+   "date": "2026-12-14",
+   "discoveredAt": "2026-12-14",
+   "ok": false,
+   "error": "page.goto: Navigation to \"https://www.azumagumi.co.jp/underwater-drone/\" is interrupted by another navigation to \"https://www.azumagumi.co.jp/underwater-drone/\"\nCall log:\n  - navigating to \"https://www.azumagumi.co.jp/underwater-drone/\", waiting until \"load\"\n",
+   "score": null,
+   "breakdown": null,
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 0
+  },
   {
    "id": "866dde5761d6",
    "url": "https://vucko.co/",

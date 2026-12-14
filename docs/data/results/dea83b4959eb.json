@@ -1,0 +1,575 @@
+{
+ "id": "dea83b4959eb",
+ "url": "https://beamroom.com/",
+ "domain": "beamroom.com",
+ "sources": [
+  "minimal-gallery"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-14",
+ "date": "2026-12-14",
+ "auditedAt": "2026-12-14T08:37:16.485Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://beamroom.com/",
+ "static": {
+  "title": "Beamroom | Your Favorite Sunglasses Brands. And Your Next Ones.",
+  "lang": "en",
+  "h1Count": 1,
+  "h1Text": [
+   "The Art of Padel with RETROSUPERFUTURE & Club Vasca"
+  ],
+  "hasMain": true,
+  "skipLink": "Skip to content",
+  "zoomBlocked": false,
+  "imgTotal": 42,
+  "imgNoAlt": 0,
+  "ogImage": "https://beamroom.com/cdn/shop/files/beamroom-og-image-1200x630.gif?v=1787650454&width=1200",
+  "description": "The new home of sunglasses, bringing together the most exciting names in eyewear today."
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 4,
+   "samples": [
+    {
+     "target": ".is-snapped.is-in-view[aria-label=\"1 of 4\"] > .group\\/card.aspect-4\\/5.text-background > .p-5.z-2.pointer-events-none > .t-h-2",
+     "html": "<h3 class=\"t-h-2\">Le Specs</h3>"
+    },
+    {
+     "target": ".is-in-view[aria-label=\"2 of 4\"][aria-roledescription=\"slide\"] > .group\\/card.aspect-4\\/5.text-background > .p-5.z-2.pointer-events-none > .t-h-2",
+     "html": "<h3 class=\"t-h-2\">Bru Eyewear</h3>"
+    },
+    {
+     "target": ".is-in-view[aria-label=\"3 of 4\"][aria-roledescription=\"slide\"] > .group\\/card.aspect-4\\/5.text-background > .p-5.z-2.pointer-events-none > .t-h-2",
+     "html": "<h3 class=\"t-h-2\">Flatlist</h3>"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".col-start-2:nth-child(3)",
+     "html": "<nav class=\"col-start-2 max-sm:hidden\">"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".md\\:aspect-auto",
+     "html": "<a href=\"/pages/stores\" class=\"relative aspect-square overflow-hidden bg-image-placeholder md:aspect-auto md:h-full block link-hover [--link-hover-opacity:0.8]\""
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".fixed\\!",
+     "html": "<a class=\"group/button relativ...\" href=\"#main\">"
+    },
+    {
+     "target": ".bg-\\(--background\\)",
+     "html": "<div class=\"relative bg-(--background) text-center text-(--color)\" style=\"--color:#ffffff;--background:#000000;--emphasize:#ffffff;\">"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": "div[aria-label=\"1 of 12\"] > .js-item-card.js-product-tabs-card.bg-subtle > .p-3.flex-col.flex > .items-start.gap-1.flex > .gap-0\\.5.flex-1.min-w-0 > h3 > .block.link-hover[href$=\"retrosuperfuture\"]",
+     "html": "<a href=\"/collections/retrosuperfuture\" class=\"block link-hover\">\n\t\t\t\t\t\t\t\t\t<span class=\"block truncate\">RETROSUPERFUTURE</span>\n\t\t\t\t\t\t\t\t</a>"
+    },
+    {
+     "target": ".js-card-link.t-b-2[aria-label=\"View Cerchietto Cremoso\"]",
+     "html": "<a href=\"/products/cerchietto-cremoso-retrosuperfuture?variant=68816548757615\" aria-label=\"View Cerchietto Cremoso\" class=\"js-card-link block t-b-2 link-hover\">"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 3,
+  "intervals": 3,
+  "maxArea": 100
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 10,
+  "autoplayVideosReduced": 1,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 46,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [
+   "input「」",
+   "button「SUBMIT」"
+  ],
+  "hiddenFocusCount": 2,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 44,
+  "passAA": 34,
+  "passAAA": 31,
+  "min": 1.4,
+  "fails": [
+   {
+    "text": "(",
+    "ratio": 1.4,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "0",
+    "ratio": 1.4,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "Login",
+    "ratio": 1.45,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "Shop",
+    "ratio": 1.59,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "Cart",
+    "ratio": 1.59,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "Brands",
+    "ratio": 1.69,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "Search",
+    "ratio": 1.73,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "Perspectives",
+    "ratio": 1.91,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "Locations",
+    "ratio": 1.92,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "Free shipping and returns on all orders.",
+    "ratio": 2.13,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".is-in-view.is-snapped[aria-label=\"1 of 4\"] > .group\\/card.aspect-4\\/5.text-background > .p-5.z-2.pointer-events-none > .t-h-2",
+     "html": "<h3 class=\"t-h-2\">Le Specs</h3>"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".md\\:aspect-auto",
+     "html": "<a href=\"/pages/stores\" class=\"relative aspect-square overflow-hidden bg-image-placeholder md:aspect-auto md:h-full block link-hover [--link-hover-opacity:0.8]\""
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".fixed\\!",
+     "html": "<a class=\"group/button relativ...\" href=\"#main\">"
+    },
+    {
+     "target": ".bg-\\(--background\\)",
+     "html": "<div class=\"relative bg-(--background) text-center text-(--color)\" style=\"--color:#ffffff;--background:#000000;--emphasize:#ffffff;\">"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": "div[aria-label=\"1 of 12\"] > .js-item-card.js-product-tabs-card.bg-subtle > .p-3.flex-col.flex > .items-start.gap-1.flex > .gap-0\\.5.flex-1.min-w-0 > h3 > .block.link-hover[href$=\"retrosuperfuture\"]",
+     "html": "<a href=\"/collections/retrosuperfuture\" class=\"block link-hover\">\n\t\t\t\t\t\t\t\t\t<span class=\"block truncate\">RETROSUPERFUTURE</span>\n\t\t\t\t\t\t\t\t</a>"
+    },
+    {
+     "target": ".js-card-link.t-b-2[aria-label=\"View Cerchietto Cremoso\"]",
+     "html": "<a href=\"/products/cerchietto-cremoso-retrosuperfuture?variant=68816548757615\" aria-label=\"View Cerchietto Cremoso\" class=\"js-card-link block t-b-2 link-hover\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "Cart (0)",
+  "hasExpanded": false,
+  "expandedToggles": false,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": false,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 2,
+   "cells": 0,
+   "fps": 24
+  },
+  "views": {
+   "first": {
+    "changedIntervals": 7,
+    "intervals": 7,
+    "maxArea": 100
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 7,
+   "intervals": 7,
+   "maxArea": 100
+  },
+  "videos": [
+   {
+    "autoplay": true,
+    "playing": true,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 15,
+    "captions": false,
+    "audioBytes": 388240,
+    "playedSec": 15,
+    "src": "https://beamroom.com/cdn/shop/videos/c/vp/6402f958fa724228b343b275991c8c54/6402f958fa724228b343b275991c8c54.HD-1080p-7.2"
+   }
+  ],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 16,
+  "infinite": 10,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 3,
+   "intervals": 3,
+   "maxArea": 100
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー"
+  ],
+  "reducedStillMoving": true,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 86,
+ "score": 66,
+ "breakdown": {
+  "axe": 36,
+  "contrast": 77,
+  "keyboard": 85,
+  "structure": 100,
+  "motion": 35
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・4か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Links must have discernible text（link-name・1か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] All touch targets must be 24px large, or leave sufficient space（target-size・2か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 10/44 個のテキストがAA未満（例：「(」1.4:1、「0」1.4:1、「Login」1.45:1）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 2か所（例：input「」、button「SUBMIT」）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビューで5秒を過ぎても動き続ける領域（画面の約100%）があり、止めるボタンが見つからない"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Landmarks should have a unique role or role/label/title (i.e. accessible name) combination（landmark-unique・1か所・PC）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・2か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューボタンに aria-expanded がない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escキーでメニューが閉じない"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも動き続ける"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "音声付きの可能性がある動画 1本に字幕トラックがない（内容により必要）"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 46 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 4,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".is-snapped.is-in-view[aria-label=\"1 of 4\"] > .group\\/card.aspect-4\\/5.text-background > .p-5.z-2.pointer-events-none > .t-h-2",
+     "html": "<h3 class=\"t-h-2\">Le Specs</h3>"
+    },
+    {
+     "target": ".is-in-view[aria-label=\"2 of 4\"][aria-roledescription=\"slide\"] > .group\\/card.aspect-4\\/5.text-background > .p-5.z-2.pointer-events-none > .t-h-2",
+     "html": "<h3 class=\"t-h-2\">Bru Eyewear</h3>"
+    },
+    {
+     "target": ".is-in-view[aria-label=\"3 of 4\"][aria-roledescription=\"slide\"] > .group\\/card.aspect-4\\/5.text-background > .p-5.z-2.pointer-events-none > .t-h-2",
+     "html": "<h3 class=\"t-h-2\">Flatlist</h3>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".md\\:aspect-auto",
+     "html": "<a href=\"/pages/stores\" class=\"relative aspect-square overflow-hidden bg-image-placeholder md:aspect-auto md:h-full block link-hover [--link-hover-opacity:0.8]\""
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "div[aria-label=\"1 of 12\"] > .js-item-card.js-product-tabs-card.bg-subtle > .p-3.flex-col.flex > .items-start.gap-1.flex > .gap-0\\.5.flex-1.min-w-0 > h3 > .block.link-hover[href$=\"retrosuperfuture\"]",
+     "html": "<a href=\"/collections/retrosuperfuture\" class=\"block link-hover\">\n\t\t\t\t\t\t\t\t\t<span class=\"block truncate\">RETROSUPERFUTURE</span>\n\t\t\t\t\t\t\t\t</a>"
+    },
+    {
+     "target": ".js-card-link.t-b-2[aria-label=\"View Cerchietto Cremoso\"]",
+     "html": "<a href=\"/products/cerchietto-cremoso-retrosuperfuture?variant=68816548757615\" aria-label=\"View Cerchietto Cremoso\" class=\"js-card-link block t-b-2 link-hover\">"
+    }
+   ],
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": ".col-start-2:nth-child(3)",
+     "html": "<nav class=\"col-start-2 max-sm:hidden\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".fixed\\!",
+     "html": "<a class=\"group/button relativ...\" href=\"#main\">"
+    },
+    {
+     "target": ".bg-\\(--background\\)",
+     "html": "<div class=\"relative bg-(--background) text-center text-(--color)\" style=\"--color:#ffffff;--background:#000000;--emphasize:#ffffff;\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

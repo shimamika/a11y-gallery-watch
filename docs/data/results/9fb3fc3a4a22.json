@@ -1,0 +1,547 @@
+{
+ "id": "9fb3fc3a4a22",
+ "url": "https://probel.jp/",
+ "domain": "probel.jp",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-14",
+ "date": "2026-12-14",
+ "auditedAt": "2026-12-14T08:40:53.438Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://probel.jp/",
+ "static": {
+  "title": "プロベル｜「人」で外注先を探せるビジネスマッチングサービス",
+  "lang": "ja",
+  "h1Count": 0,
+  "h1Text": [],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 309,
+  "imgNoAlt": 2,
+  "ogImage": "https://dkj6q63ieosle.cloudfront.net/113/build/assets/ogp-m6mEas8P.jpg",
+  "description": "プロベルは、優れた商品・サービスを提供する誠実な企業のみを集めた、「人」で外注先を探せるビジネスマッチングサービスです。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 26,
+   "samples": [
+    {
+     "target": ".p-top-form__heading",
+     "html": "<p class=\"p-top-form__heading\">外注先のご相談はこちら！（無料）</p>"
+    },
+    {
+     "target": "label[for=\"company\"] > .p-top-form__must",
+     "html": "<span class=\"p-top-form__must\">必須</span>"
+    },
+    {
+     "target": "label[for=\"name\"] > .p-top-form__must",
+     "html": "<span class=\"p-top-form__must\">必須</span>"
+    }
+   ]
+  },
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": "#slick-arrow-next-img",
+     "html": "<img src=\"https://dkj6q63ieosle.cloudfront.net/113/build/assets/arrow_circle-C_No0_l5.svg\" class=\"slick-arrow next-arrow\" id=\"slick-arrow-next-img\" style=\"\">"
+    },
+    {
+     "target": "#slick-arrow-prev-img",
+     "html": "<img src=\"https://dkj6q63ieosle.cloudfront.net/113/build/assets/arrow_circle-C_No0_l5.svg\" class=\"slick-arrow prev-arrow\" id=\"slick-arrow-prev-img\" style=\"\">"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".p-header__nav",
+     "html": "<nav class=\"p-header__nav\">"
+    }
+   ]
+  },
+  {
+   "id": "select-name",
+   "impact": "critical",
+   "help": "Select element must have an accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/select-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#category-select",
+     "html": "<select name=\"\" id=\"category-select\">"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "intervals": 3,
+  "maxArea": 0
+ },
+ "motion": {
+  "infiniteReduced": 1,
+  "infiniteNormal": 1,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 80,
+  "trapped": false,
+  "indicatorRatio": 0.8607594936708861,
+  "noIndicator": [
+   "input「」",
+   "input「」",
+   "input「」",
+   "input「」",
+   "input「」",
+   "button「上記に同意して相談する」",
+   "select「カテゴリを選択 人材採用 採用戦略・計画 採用ブランディング 求人媒体・広告運用」",
+   "input「」",
+   "button「検索する」",
+   "button「坂本 憲昭さんのブックマークについて」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [
+   "a「」"
+  ],
+  "hiddenFocusCount": 1,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 288,
+  "passAA": 252,
+  "passAAA": 247,
+  "min": 2.55,
+  "fails": [
+   {
+    "text": "発注したい方はこちら",
+    "ratio": 2.55,
+    "fs": 10,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "外注先を相談する",
+    "ratio": 2.55,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "プロベルのコンサルタントに",
+    "ratio": 2.55,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "相談する",
+    "ratio": 2.55,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "プライバシーポリシー",
+    "ratio": 2.55,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(32,174,229)"
+   },
+   {
+    "text": "株式会社ロジソリ",
+    "ratio": 2.55,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(32,174,229)"
+   },
+   {
+    "text": "プロベルのコンサルタントに",
+    "ratio": 2.55,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "相談する",
+    "ratio": 2.55,
+    "fs": 20,
+    "large": true,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "プロベルのコンサルタントに",
+    "ratio": 2.55,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "相談する",
+    "ratio": 2.55,
+    "fs": 20,
+    "large": true,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "About “PROBEL”",
+    "ratio": 2.65,
+    "fs": 20,
+    "large": true,
+    "color": "rgb(179,147,84)"
+   },
+   {
+    "text": "A",
+    "ratio": 2.76,
+    "fs": 30,
+    "large": true,
+    "color": "rgb(179,147,84)"
+   },
+   {
+    "text": "Search by category",
+    "ratio": 2.79,
+    "fs": 20,
+    "large": true,
+    "color": "rgb(179,147,84)"
+   },
+   {
+    "text": "Search by problem",
+    "ratio": 2.79,
+    "fs": 20,
+    "large": true,
+    "color": "rgb(179,147,84)"
+   },
+   {
+    "text": "Service",
+    "ratio": 2.79,
+    "fs": 20,
+    "large": true,
+    "color": "rgb(179,147,84)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 24,
+   "samples": [
+    {
+     "target": ".p-top-form__heading",
+     "html": "<p class=\"p-top-form__heading\">外注先のご相談はこちら！（無料）</p>"
+    },
+    {
+     "target": "label[for=\"company\"] > .p-top-form__must",
+     "html": "<span class=\"p-top-form__must\">必須</span>"
+    },
+    {
+     "target": "label[for=\"name\"] > .p-top-form__must",
+     "html": "<span class=\"p-top-form__must\">必須</span>"
+    }
+   ]
+  },
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": "#slick-arrow-next-img",
+     "html": "<img src=\"https://dkj6q63ieosle.cloudfront.net/113/build/assets/arrow_circle-C_No0_l5.svg\" class=\"slick-arrow next-arrow\" id=\"slick-arrow-next-img\" style=\"\">"
+    },
+    {
+     "target": "#slick-arrow-prev-img",
+     "html": "<img src=\"https://dkj6q63ieosle.cloudfront.net/113/build/assets/arrow_circle-C_No0_l5.svg\" class=\"slick-arrow prev-arrow\" id=\"slick-arrow-prev-img\" style=\"\">"
+    }
+   ]
+  },
+  {
+   "id": "select-name",
+   "impact": "critical",
+   "help": "Select element must have an accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/select-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#category-select",
+     "html": "<select name=\"\" id=\"category-select\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "メニュー",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": true,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 52
+  },
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "intervals": 7,
+    "maxArea": 0
+   },
+   "second": {
+    "changedIntervals": 2,
+    "intervals": 2,
+    "maxArea": 9.4
+   }
+  },
+  "moving": {
+   "changedIntervals": 2,
+   "intervals": 2,
+   "maxArea": 9.4
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 611,
+  "infinite": 1,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "intervals": 3,
+   "maxArea": 0
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "セカンドビュー"
+  ],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 93,
+ "score": 66,
+ "breakdown": {
+  "axe": 21,
+  "contrast": 88,
+  "keyboard": 79,
+  "structure": 80,
+  "motion": 75
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[致命的] Images must have alternative text（image-alt・2か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[致命的] Select element must have an accessible name（select-name・1か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・26か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 14%（例：input「」、input「」、input「」）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 1か所（例：a「」）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "セカンドビューで5秒を過ぎても動き続ける領域（画面の約9.4%）があり、止めるボタンが見つからない（「動きを減らす」設定では止まる）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Landmarks should have a unique role or role/label/title (i.e. accessible name) combination（landmark-unique・1か所・PC）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 36/288 個のテキストがAA未満（例：「発注したい方はこちら」2.55:1、「外注先を相談する」2.55:1、「プロベルのコンサルタントに」2.55:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escで閉じた後、フォーカスがメニューボタンに戻らない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "h1 がない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "alt 属性がない画像 2個"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#slick-arrow-next-img",
+     "html": "<img src=\"https://dkj6q63ieosle.cloudfront.net/113/build/assets/arrow_circle-C_No0_l5.svg\" class=\"slick-arrow next-arrow\" id=\"slick-arrow-next-img\" style=\"\">"
+    },
+    {
+     "target": "#slick-arrow-prev-img",
+     "html": "<img src=\"https://dkj6q63ieosle.cloudfront.net/113/build/assets/arrow_circle-C_No0_l5.svg\" class=\"slick-arrow prev-arrow\" id=\"slick-arrow-prev-img\" style=\"\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ]
+  },
+  {
+   "id": "select-name",
+   "impact": "critical",
+   "help": "Select element must have an accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/select-name?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#category-select",
+     "html": "<select name=\"\" id=\"category-select\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 26,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".p-top-form__heading",
+     "html": "<p class=\"p-top-form__heading\">外注先のご相談はこちら！（無料）</p>"
+    },
+    {
+     "target": "label[for=\"company\"] > .p-top-form__must",
+     "html": "<span class=\"p-top-form__must\">必須</span>"
+    },
+    {
+     "target": "label[for=\"name\"] > .p-top-form__must",
+     "html": "<span class=\"p-top-form__must\">必須</span>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": ".p-header__nav",
+     "html": "<nav class=\"p-header__nav\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

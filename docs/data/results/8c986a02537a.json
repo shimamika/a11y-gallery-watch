@@ -1,0 +1,682 @@
+{
+ "id": "8c986a02537a",
+ "url": "https://www.recruit.coprec.co.jp/",
+ "domain": "recruit.coprec.co.jp",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-14",
+ "date": "2026-12-14",
+ "auditedAt": "2026-12-14T08:45:48.501Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.recruit.coprec.co.jp/",
+ "static": {
+  "title": "静岡県掛川市の板金加工・溶接の求人｜株式会社コプレック採用サイト",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "Recruitment Site"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 100,
+  "imgNoAlt": 0,
+  "ogImage": "https://www.recruit.coprec.co.jp/wp/wp-content/uploads/2026/11/ogp.jpg",
+  "description": "【未経験歓迎・転勤なし】静岡県掛川市で精密板金加工を手がける株式会社コプレックの採用サイト。板金CADプログラマー・板金機械オペレーター・曲げ加工技術者・溶接技術者の仕事や、平均年収540万円・育休復帰率100%の働く環境をご紹介します。"
+ },
+ "axePC": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "wcag": [],
+   "count": 12,
+   "samples": [
+    {
+     "target": "#splide07-slide01",
+     "html": "<li class=\"splide__slide is-active is-visible\" id=\"splide07-slide01\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"1 of 2\" style=\"width: calc(100%); tra"
+    },
+    {
+     "target": "#splide08-slide01",
+     "html": "<li class=\"splide__slide is-active is-visible\" id=\"splide08-slide01\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"1 of 2\" style=\"width: calc(100%); tra"
+    },
+    {
+     "target": "#splide09-slide01",
+     "html": "<li class=\"splide__slide is-active is-visible\" id=\"splide09-slide01\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"1 of 2\" style=\"width: calc(100%); tra"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".home_3minutes--en",
+     "html": "<p class=\"home_3minutes--en js-swoosh-lift\" aria-hidden=\"true\">About Us</p>"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".gnav",
+     "html": "<nav class=\"gnav\">"
+    },
+    {
+     "target": "#splide07",
+     "html": "<div class=\"splide hero-top--fade splide--fade splide--ltr splide--draggable is-active is-overflow is-initialized\" data-interval=\"5600\" id=\"splide07\" role=\"regi"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": "a[href=\"javascript:void(0);\"]",
+     "html": "<a href=\"javascript:void(0);\"><img width=\"460\" height=\"60\" src=\"/wp/wp-content/uploads/2026/10/logo.svg\" class=\"\" alt=\"\" decoding=\"async\" style=\"width: 28.75rem"
+    },
+    {
+     "target": ".footer--logo > a[href=\"/\"]",
+     "html": "<a href=\"/\"><img width=\"460\" height=\"60\" src=\"/wp/wp-content/uploads/2026/10/logo.svg\" class=\"\" alt=\"\" decoding=\"async\" loading=\"lazy\" style=\"width: 28.75rem;\">"
+    }
+   ]
+  },
+  {
+   "id": "meta-viewport-large",
+   "impact": "minor",
+   "help": "Users should be able to zoom and scale the text up to 500%",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport-large?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "meta[name=\"viewport\"]",
+     "html": "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0,maximum-scale=2.0,user-scalable=1,viewport-fit=cover\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 3,
+   "samples": [
+    {
+     "target": ".common_cta--copy",
+     "html": "<p class=\"common_cta--copy\">\n      <span>誇れる未来を、</span>\n      <span>ともにつくろう。</span>\n    </p>"
+    },
+    {
+     "target": ".common_cta--entry-txt",
+     "html": "<span class=\"common_cta--entry-txt\">\n    <span class=\"common_cta--entry-en font-en\">Entry</span>\n    <span class=\"common_cta--entry-jp\">エントリー</span>\n  </span>"
+    },
+    {
+     "target": ".common_cta--req-txt",
+     "html": "<span class=\"common_cta--req-txt\">募集要項</span>"
+    }
+   ]
+  },
+  {
+   "id": "scrollable-region-focusable",
+   "impact": "serious",
+   "help": "Scrollable region must have keyboard access",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag211",
+    "wcag213"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".home_3minutes--track",
+     "html": "<div class=\"home_3minutes--track\">"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".fnav--link[href$=\"welfare/\"]",
+     "html": "<a href=\"/welfare/\" class=\"fnav--link\">働く環境・福利厚生</a>"
+    },
+    {
+     "target": ".fnav--link[href$=\"requirements/\"]",
+     "html": "<a href=\"/requirements/\" class=\"fnav--link\">募集要項</a>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 14,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 54,
+  "trapped": false,
+  "indicatorRatio": 0.15384615384615385,
+  "noIndicator": [
+   "a「Recruitment Site」",
+   "a「ENTRY」",
+   "li「」",
+   "a「コプレックを知る」",
+   "a「働く環境」",
+   "a「仕事を知る」",
+   "a「人を知る」",
+   "a「募集要項」",
+   "a「メッセージを見る」",
+   "div「」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [
+   "a「Entry エントリー」",
+   "a「」",
+   "a「0537-24-5280」",
+   "a「ホーム」",
+   "a「お知らせ」",
+   "a「職種紹介」",
+   "a「3分で分かるコプレック」",
+   "a「採用メッセージ」",
+   "a「先輩社員インタビュー」",
+   "a「社員クロストーク」"
+  ],
+  "hiddenFocusCount": 15,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 90,
+  "passAA": 86,
+  "passAAA": 73,
+  "min": 2.35,
+  "fails": [
+   {
+    "text": "#板金機械オペレーター",
+    "ratio": 2.35,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(0,42,110)"
+   },
+   {
+    "text": "#",
+    "ratio": 2.38,
+    "fs": 36,
+    "large": true,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "F.S",
+    "ratio": 3.66,
+    "fs": 18,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "さん",
+    "ratio": 3.66,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "wcag": [],
+   "count": 10,
+   "samples": [
+    {
+     "target": "#splide07-slide02",
+     "html": "<li class=\"splide__slide is-active is-visible\" id=\"splide07-slide02\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"2 of 2\" style=\"width: calc(100%); tra"
+    },
+    {
+     "target": "#splide08-slide02",
+     "html": "<li class=\"splide__slide is-active is-visible\" id=\"splide08-slide02\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"2 of 2\" style=\"width: calc(100%); tra"
+    },
+    {
+     "target": "#splide10-slide02",
+     "html": "<li class=\"splide__slide is-active is-visible\" id=\"splide10-slide02\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"2 of 2\" style=\"width: calc(100%); tra"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".gnav",
+     "html": "<nav class=\"gnav\">"
+    },
+    {
+     "target": "#splide07",
+     "html": "<div class=\"splide hero-top--fade splide--fade splide--ltr splide--draggable is-active is-overflow is-initialized\" data-interval=\"5600\" id=\"splide07\" role=\"regi"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": "a[href=\"javascript:void(0);\"]",
+     "html": "<a href=\"javascript:void(0);\"><img width=\"460\" height=\"60\" src=\"/wp/wp-content/uploads/2026/10/logo.svg\" class=\"\" alt=\"\" decoding=\"async\" style=\"width: 28.75rem"
+    },
+    {
+     "target": ".footer--logo > a[href=\"/\"]",
+     "html": "<a href=\"/\"><img width=\"460\" height=\"60\" src=\"/wp/wp-content/uploads/2026/10/logo.svg\" class=\"\" alt=\"\" decoding=\"async\" loading=\"lazy\" style=\"width: 28.75rem;\">"
+    }
+   ]
+  },
+  {
+   "id": "meta-viewport-large",
+   "impact": "minor",
+   "help": "Users should be able to zoom and scale the text up to 500%",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport-large?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "meta[name=\"viewport\"]",
+     "html": "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0,maximum-scale=2.0,user-scalable=1,viewport-fit=cover\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 3,
+   "samples": [
+    {
+     "target": ".common_cta--copy",
+     "html": "<p class=\"common_cta--copy\">\n      <span>誇れる未来を、</span>\n      <span>ともにつくろう。</span>\n    </p>"
+    },
+    {
+     "target": ".common_cta--entry-txt",
+     "html": "<span class=\"common_cta--entry-txt\">\n    <span class=\"common_cta--entry-en font-en\">Entry</span>\n    <span class=\"common_cta--entry-jp\">エントリー</span>\n  </span>"
+    },
+    {
+     "target": ".common_cta--req-txt",
+     "html": "<span class=\"common_cta--req-txt\">募集要項</span>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 2,
+   "cells": 0,
+   "fps": 60
+  },
+  "views": {
+   "first": {
+    "changedIntervals": 7,
+    "intervals": 7,
+    "maxArea": 63.8
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 7,
+   "intervals": 7,
+   "maxArea": 63.8
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 12,
+  "infinite": 14,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー"
+  ],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 82,
+ "score": 62,
+ "breakdown": {
+  "axe": 9,
+  "contrast": 96,
+  "keyboard": 46,
+  "structure": 100,
+  "motion": 75
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・1か所・PC）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Links must have discernible text（link-name・2か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Scrollable region must have keyboard access（scrollable-region-focusable・1か所・PC）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] All touch targets must be 24px large, or leave sufficient space（target-size・2か所・PC）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 85%（例：a「Recruitment Site」、a「ENTRY」、li「」）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 15か所（例：a「Entry エントリー」、a「」）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビューで5秒を過ぎても動き続ける領域（画面の約63.8%）があり、止めるボタンが見つからない（「動きを減らす」設定では止まる）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Landmarks should have a unique role or role/label/title (i.e. accessible name) combination（landmark-unique・2か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・3か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[軽微] ARIA role should be appropriate for the element（aria-allowed-role・12か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[軽微] Users should be able to zoom and scale the text up to 500%（meta-viewport-large・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 4/90 個のテキストがAA未満（例：「#板金機械オペレーター」2.35:1、「#」2.38:1、「F.S」3.66:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": ".home_3minutes--en",
+     "html": "<p class=\"home_3minutes--en js-swoosh-lift\" aria-hidden=\"true\">About Us</p>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "a[href=\"javascript:void(0);\"]",
+     "html": "<a href=\"javascript:void(0);\"><img width=\"460\" height=\"60\" src=\"/wp/wp-content/uploads/2026/10/logo.svg\" class=\"\" alt=\"\" decoding=\"async\" style=\"width: 28.75rem"
+    },
+    {
+     "target": ".footer--logo > a[href=\"/\"]",
+     "html": "<a href=\"/\"><img width=\"460\" height=\"60\" src=\"/wp/wp-content/uploads/2026/10/logo.svg\" class=\"\" alt=\"\" decoding=\"async\" loading=\"lazy\" style=\"width: 28.75rem;\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "scrollable-region-focusable",
+   "impact": "serious",
+   "help": "Scrollable region must have keyboard access",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": ".home_3minutes--track",
+     "html": "<div class=\"home_3minutes--track\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag211",
+    "wcag213"
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": ".fnav--link[href$=\"welfare/\"]",
+     "html": "<a href=\"/welfare/\" class=\"fnav--link\">働く環境・福利厚生</a>"
+    },
+    {
+     "target": ".fnav--link[href$=\"requirements/\"]",
+     "html": "<a href=\"/requirements/\" class=\"fnav--link\">募集要項</a>"
+    }
+   ],
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".gnav",
+     "html": "<nav class=\"gnav\">"
+    },
+    {
+     "target": "#splide07",
+     "html": "<div class=\"splide hero-top--fade splide--fade splide--ltr splide--draggable is-active is-overflow is-initialized\" data-interval=\"5600\" id=\"splide07\" role=\"regi"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 3,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".common_cta--copy",
+     "html": "<p class=\"common_cta--copy\">\n      <span>誇れる未来を、</span>\n      <span>ともにつくろう。</span>\n    </p>"
+    },
+    {
+     "target": ".common_cta--entry-txt",
+     "html": "<span class=\"common_cta--entry-txt\">\n    <span class=\"common_cta--entry-en font-en\">Entry</span>\n    <span class=\"common_cta--entry-jp\">エントリー</span>\n  </span>"
+    },
+    {
+     "target": ".common_cta--req-txt",
+     "html": "<span class=\"common_cta--req-txt\">募集要項</span>"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "count": 12,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#splide07-slide01",
+     "html": "<li class=\"splide__slide is-active is-visible\" id=\"splide07-slide01\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"1 of 2\" style=\"width: calc(100%); tra"
+    },
+    {
+     "target": "#splide08-slide01",
+     "html": "<li class=\"splide__slide is-active is-visible\" id=\"splide08-slide01\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"1 of 2\" style=\"width: calc(100%); tra"
+    },
+    {
+     "target": "#splide09-slide01",
+     "html": "<li class=\"splide__slide is-active is-visible\" id=\"splide09-slide01\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"1 of 2\" style=\"width: calc(100%); tra"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "meta-viewport-large",
+   "impact": "minor",
+   "help": "Users should be able to zoom and scale the text up to 500%",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport-large?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "meta[name=\"viewport\"]",
+     "html": "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0,maximum-scale=2.0,user-scalable=1,viewport-fit=cover\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

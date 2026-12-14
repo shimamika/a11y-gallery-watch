@@ -1,0 +1,363 @@
+{
+ "id": "0f611ef4dda3",
+ "url": "https://ai-cmo.co.jp/",
+ "domain": "ai-cmo.co.jp",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-14",
+ "date": "2026-12-14",
+ "auditedAt": "2026-12-14T08:43:38.076Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://ai-cmo.co.jp/",
+ "static": {
+  "title": "Ai CMO株式会社｜社外CMOとAIエージェントで、マーケティングの戦略から実行まで",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "経営の判断を、ひとりでしない。"
+  ],
+  "hasMain": true,
+  "skipLink": "本文へ移動",
+  "zoomBlocked": false,
+  "imgTotal": 72,
+  "imgNoAlt": 5,
+  "ogImage": "https://ai-cmo.co.jp/og.png",
+  "description": "社外CMOとAIエージェントで、マーケティングの戦略から実行までを一気通貫で支援します。経営人材が全体を描き、弊社メンバーとAIが実行まで巻き取ります。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 29,
+   "samples": [
+    {
+     "target": ".flow__step:nth-child(1) > .flow__no",
+     "html": "<p class=\"flow__no\" data-astro-cid-lcdefpme=\"\">01</p>"
+    },
+    {
+     "target": ".flow__step:nth-child(2) > .flow__no",
+     "html": "<p class=\"flow__no\" data-astro-cid-lcdefpme=\"\">02</p>"
+    },
+    {
+     "target": ".flow__step:nth-child(3) > .flow__no",
+     "html": "<p class=\"flow__no\" data-astro-cid-lcdefpme=\"\">03</p>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 32,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 43,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 137,
+  "passAA": 106,
+  "passAAA": 99,
+  "min": 3.54,
+  "fails": [
+   {
+    "text": "株式会社ヒューマンアジャスト　営業戦略室マネージャー　恵土 祐次様",
+    "ratio": 3.54,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(123,128,148)"
+   },
+   {
+    "text": "株式会社レックスアドバイザーズ　取締役 営業本部長　石坂 健様",
+    "ratio": 3.54,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(123,128,148)"
+   },
+   {
+    "text": "2026.11.28",
+    "ratio": 3.6,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(123,128,148)"
+   },
+   {
+    "text": "（外部サイト）",
+    "ratio": 3.6,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(123,128,148)"
+   },
+   {
+    "text": "2026.04.26",
+    "ratio": 3.6,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(123,128,148)"
+   },
+   {
+    "text": "（外部サイト）",
+    "ratio": 3.6,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(123,128,148)"
+   },
+   {
+    "text": "© 2026 Ai CMO株式会社",
+    "ratio": 3.6,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(123,128,148)"
+   },
+   {
+    "text": "｜",
+    "ratio": 3.66,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(123,128,148)"
+   },
+   {
+    "text": "支援実績（抜粋）",
+    "ratio": 3.92,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(123,128,148)"
+   },
+   {
+    "text": "01",
+    "ratio": 3.92,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(123,128,148)"
+   },
+   {
+    "text": "02",
+    "ratio": 3.92,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(123,128,148)"
+   },
+   {
+    "text": "03",
+    "ratio": 3.92,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(123,128,148)"
+   },
+   {
+    "text": "01",
+    "ratio": 3.92,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(123,128,148)"
+   },
+   {
+    "text": "02",
+    "ratio": 3.92,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(123,128,148)"
+   },
+   {
+    "text": "03",
+    "ratio": 3.92,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(123,128,148)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 30,
+   "samples": [
+    {
+     "target": ".logos__label",
+     "html": "<p class=\"logos__label container\" data-astro-cid-lcdefpme=\"\">支援実績（抜粋）</p>"
+    },
+    {
+     "target": ".flow__step:nth-child(1) > .flow__no",
+     "html": "<p class=\"flow__no\" data-astro-cid-lcdefpme=\"\">01</p>"
+    },
+    {
+     "target": ".flow__step:nth-child(2) > .flow__no",
+     "html": "<p class=\"flow__no\" data-astro-cid-lcdefpme=\"\">02</p>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "メニューを開く",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": false,
+  "escCloses": true,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 45
+  },
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "intervals": 7,
+    "maxArea": 0
+   },
+   "second": {
+    "changedIntervals": 2,
+    "intervals": 2,
+    "maxArea": 9.4
+   }
+  },
+  "moving": {
+   "changedIntervals": 2,
+   "intervals": 2,
+   "maxArea": 9.4
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": "CxO PLAY! ROOM遊びと信頼でつながる経営者の場",
+  "carousels": 2,
+  "infinite": 32,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "セカンドビュー"
+  ],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 74,
+ "score": 87,
+ "breakdown": {
+  "axe": 80,
+  "contrast": 77,
+  "keyboard": 92,
+  "structure": 94,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・30か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 31/137 個のテキストがAA未満（例：「株式会社ヒューマンアジャスト」3.54:1、「株式会社レックスアドバイザー」3.54:1、「2026.11.28」3.6:1）"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューを開いたままTabを押すと、背後のページにフォーカスが移る"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escで閉じた後、フォーカスがメニューボタンに戻らない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "alt 属性がない画像 5個"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 43 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "動き続ける要素があり、止めるボタン「CxO PLAY! ROOM遊びと信頼で」がある"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "「動きを減らす」設定では動きが止まる"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 30,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".flow__step:nth-child(1) > .flow__no",
+     "html": "<p class=\"flow__no\" data-astro-cid-lcdefpme=\"\">01</p>"
+    },
+    {
+     "target": ".flow__step:nth-child(2) > .flow__no",
+     "html": "<p class=\"flow__no\" data-astro-cid-lcdefpme=\"\">02</p>"
+    },
+    {
+     "target": ".flow__step:nth-child(3) > .flow__no",
+     "html": "<p class=\"flow__no\" data-astro-cid-lcdefpme=\"\">03</p>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  }
+ ]
+}

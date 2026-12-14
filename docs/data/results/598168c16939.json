@@ -1,0 +1,32 @@
+{
+ "id": "598168c16939",
+ "url": "https://asobidas.com/",
+ "domain": "asobidas.com",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-14",
+ "date": "2026-12-14",
+ "auditedAt": "2026-12-14T08:43:47.892Z",
+ "ok": false,
+ "status": 200,
+ "finalUrl": "https://asobidas.com/",
+ "static": {
+  "title": "株式会社アソビダス｜「熱量」を「価値」に変える",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "「熱量」を、「価値」に変える。"
+  ],
+  "hasMain": true,
+  "skipLink": "本文へ移動",
+  "zoomBlocked": false,
+  "imgTotal": 13,
+  "imgNoAlt": 0,
+  "ogImage": "https://asobidas.com/images/og.jpg",
+  "description": "アソビダスはデジタル施策を中心に、ファンビジネスの企画から運営までを支援する会社です。オンライン特典会・サイン会、オンラインくじ、ファンクラブ運営など、ファンとの接点を広げるサービスを提供しています。"
+ },
+ "error": "page.addScriptTag: Executing inline script violates the following Content Security Policy directive 'script-src 'self' https://www.googletagmanager.com https://challenges.cloudflare.com https://static.cloudflareinsights.com'. Either the 'unsafe-inline' keyword, a hash ('sha256-KTSJmUUM3yhJqOcLeRL8La",
+ "durationSec": 3
+}

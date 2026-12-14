@@ -1,0 +1,486 @@
+{
+ "id": "946ecf4c0319",
+ "url": "https://kujimaru.tasc-service.com/",
+ "domain": "kujimaru.tasc-service.com",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-14",
+ "date": "2026-12-14",
+ "auditedAt": "2026-12-14T08:44:52.375Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://kujimaru.tasc-service.com/",
+ "static": {
+  "title": "くじマル｜個人向け",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "スマホひとつで、いつもの飲み会・イベントが劇的に盛り上がる！"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 22,
+  "imgNoAlt": 0,
+  "ogImage": "",
+  "description": "A bilingual platform for creating shareable lotteries, quizzes, surveys, and games for personal events or business promotions, with interactive demos and lead-g"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 46,
+   "samples": [
+    {
+     "target": ".sm\\:px-4.shadow-xs[href=\"./\"]",
+     "html": "<a href=\"./\" class=\"px-2.5 sm:px-4 py-1.5 rounded-full text-[11px] sm:text-sm font-bold whitespace-nowrap transition bg-kred text-white shadow-xs\">個人向け</a>"
+    },
+    {
+     "target": ".px-2.text-kgray.hover\\:text-knavy",
+     "html": "<button class=\"px-2 py-1 rounded-full transition text-kgray hover:text-knavy\">EN</button>"
+    },
+    {
+     "target": ".lg\\:px-5",
+     "html": "<a id=\"btn-signup\" href=\"https://kujimaru-beta.web.app/signup/\" class=\"px-4 lg:px-5 py-2 rounded-full text-xs lg:text-sm font-black bg-kred text-white shadow-sm"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".sm\\:p-1",
+     "html": "<nav class=\"flex items-center bg-kbg border border-kborder rounded-full p-0.5 sm:p-1 shrink-0\">"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": "button[aria-label=\"サークル・学生団体のイベント\"]",
+     "html": "<button type=\"button\" role=\"tab\" aria-selected=\"false\" aria-label=\"サークル・学生団体のイベント\" class=\"h-2.5 rounded-full transition-all duration-300 w-2.5 bg-slate-300 hove"
+    },
+    {
+     "target": "button[aria-label=\"オンライン飲み会・推し活オフ会\"]",
+     "html": "<button type=\"button\" role=\"tab\" aria-selected=\"false\" aria-label=\"オンライン飲み会・推し活オフ会\" class=\"h-2.5 rounded-full transition-all duration-300 w-2.5 bg-slate-300 hov"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 3,
+  "intervals": 3,
+  "maxArea": 11.3
+ },
+ "motion": {
+  "infiniteReduced": 11,
+  "infiniteNormal": 11,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 36,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 137,
+  "passAA": 83,
+  "passAAA": 80,
+  "min": 1.49,
+  "fails": [
+   {
+    "text": "●",
+    "ratio": 1.49,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(148,163,184)"
+   },
+   {
+    "text": "サークル・学生団体のイベント",
+    "ratio": 1.53,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "当",
+    "ratio": 1.89,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "当",
+    "ratio": 1.89,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "EN",
+    "ratio": 2.45,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(148,163,184)"
+   },
+   {
+    "text": "投票",
+    "ratio": 2.45,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(148,163,184)"
+   },
+   {
+    "text": "じゃんけん",
+    "ratio": 2.45,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(148,163,184)"
+   },
+   {
+    "text": "クイズ",
+    "ratio": 2.45,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(148,163,184)"
+   },
+   {
+    "text": "© 2026 Kujimaru All Rights Reserved.",
+    "ratio": 2.56,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(148,163,184)"
+   },
+   {
+    "text": "当",
+    "ratio": 2.69,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "当",
+    "ratio": 2.69,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "POINT 0",
+    "ratio": 3.62,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(230,57,70)"
+   },
+   {
+    "text": "POINT 0",
+    "ratio": 3.62,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(230,57,70)"
+   },
+   {
+    "text": "POINT 0",
+    "ratio": 3.62,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(230,57,70)"
+   },
+   {
+    "text": "ライブモード × ルーレット",
+    "ratio": 3.62,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(230,57,70)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 41,
+   "samples": [
+    {
+     "target": ".sm\\:px-4.shadow-xs[href=\"./\"]",
+     "html": "<a href=\"./\" class=\"px-2.5 sm:px-4 py-1.5 rounded-full text-[11px] sm:text-sm font-bold whitespace-nowrap transition bg-kred text-white shadow-xs\">個人向け</a>"
+    },
+    {
+     "target": ".md\\:hidden > .shadow-xs.whitespace-nowrap",
+     "html": "<a id=\"btn-signup\" href=\"https://kujimaru-beta.web.app/signup/\" class=\"px-3 py-1.5 rounded-full text-[11px] font-black bg-kred text-white shadow-xs whitespace-n"
+    },
+    {
+     "target": ".sm\\:px-8",
+     "html": "<a href=\"https://kujimaru-beta.web.app/signup/\" class=\"w-full sm:w-auto text-center px-7 sm:px-8 py-3.5 sm:py-4 rounded-full bg-kred text-white text-sm sm:text-"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".sm\\:p-1",
+     "html": "<nav class=\"flex items-center bg-kbg border border-kborder rounded-full p-0.5 sm:p-1 shrink-0\">"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": "button[aria-label=\"サークル・学生団体のイベント\"]",
+     "html": "<button type=\"button\" role=\"tab\" aria-selected=\"false\" aria-label=\"サークル・学生団体のイベント\" class=\"h-2.5 rounded-full transition-all duration-300 w-2.5 bg-slate-300 hove"
+    },
+    {
+     "target": "button[aria-label=\"オンライン飲み会・推し活オフ会\"]",
+     "html": "<button type=\"button\" role=\"tab\" aria-selected=\"false\" aria-label=\"オンライン飲み会・推し活オフ会\" class=\"h-2.5 rounded-full transition-all duration-300 w-2.5 bg-slate-300 hov"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "メニューを開閉",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": false,
+  "escCloses": false,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 1,
+   "cells": 0,
+   "fps": 45
+  },
+  "views": {
+   "first": {
+    "changedIntervals": 7,
+    "intervals": 7,
+    "maxArea": 14.4
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 7,
+   "intervals": 7,
+   "maxArea": 14.4
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 11,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 3,
+   "intervals": 3,
+   "maxArea": 11.3
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー"
+  ],
+  "reducedStillMoving": true,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 56,
+ "score": 67,
+ "breakdown": {
+  "axe": 57,
+  "contrast": 61,
+  "keyboard": 79,
+  "structure": 100,
+  "motion": 45
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・46か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] All touch targets must be 24px large, or leave sufficient space（target-size・2か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 54/137 個のテキストがAA未満（例：「●」1.49:1、「サークル・学生団体のイベント」1.53:1、「当」1.89:1）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビューで5秒を過ぎても動き続ける領域（画面の約14.4%）があり、止めるボタンが見つからない"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Landmarks should have a unique role or role/label/title (i.e. accessible name) combination（landmark-unique・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューを開いたままTabを押すと、背後のページにフォーカスが移る"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escキーでメニューが閉じない"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも動き続ける"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 36 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 46,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".sm\\:px-4.shadow-xs[href=\"./\"]",
+     "html": "<a href=\"./\" class=\"px-2.5 sm:px-4 py-1.5 rounded-full text-[11px] sm:text-sm font-bold whitespace-nowrap transition bg-kred text-white shadow-xs\">個人向け</a>"
+    },
+    {
+     "target": ".px-2.text-kgray.hover\\:text-knavy",
+     "html": "<button class=\"px-2 py-1 rounded-full transition text-kgray hover:text-knavy\">EN</button>"
+    },
+    {
+     "target": ".lg\\:px-5",
+     "html": "<a id=\"btn-signup\" href=\"https://kujimaru-beta.web.app/signup/\" class=\"px-4 lg:px-5 py-2 rounded-full text-xs lg:text-sm font-black bg-kred text-white shadow-sm"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "button[aria-label=\"サークル・学生団体のイベント\"]",
+     "html": "<button type=\"button\" role=\"tab\" aria-selected=\"false\" aria-label=\"サークル・学生団体のイベント\" class=\"h-2.5 rounded-full transition-all duration-300 w-2.5 bg-slate-300 hove"
+    },
+    {
+     "target": "button[aria-label=\"オンライン飲み会・推し活オフ会\"]",
+     "html": "<button type=\"button\" role=\"tab\" aria-selected=\"false\" aria-label=\"オンライン飲み会・推し活オフ会\" class=\"h-2.5 rounded-full transition-all duration-300 w-2.5 bg-slate-300 hov"
+    }
+   ],
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".sm\\:p-1",
+     "html": "<nav class=\"flex items-center bg-kbg border border-kborder rounded-full p-0.5 sm:p-1 shrink-0\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

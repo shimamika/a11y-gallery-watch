@@ -1,0 +1,830 @@
+{
+ "id": "08cc841f7d90",
+ "url": "https://www.okinawastory.jp/feature/shurijo_R5/",
+ "domain": "okinawastory.jp",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-14",
+ "date": "2026-12-14",
+ "auditedAt": "2026-12-14T08:41:46.853Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.okinawastory.jp/feature/shurijo_R5/",
+ "static": {
+  "title": "首里城復興は新しいステージへ | 沖縄観光情報WEBサイト おきなわ物語",
+  "lang": "ja",
+  "h1Count": 5,
+  "h1Text": [
+   "沖縄観光情報WEBサイト おきなわ物語",
+   "沖縄観光情報WEBサイト おきなわ物語",
+   "首里城復興は新しいステージへ",
+   "沖縄観光情報WEBサイト おきなわ物語",
+   "沖縄観光情報WEBサイト おきなわ物語"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 66,
+  "imgNoAlt": 0,
+  "ogImage": "https://www.okinawastory.jp/files/features/000/000/144/image_c8a8727e24f033195d6109cbf6b23acd3026e0f6-w1200.jpg",
+  "description": ""
+ },
+ "axePC": [
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "header:nth-child(2) > .os-l-header__wrap > .os-l-header__upside > .os-l-header__menu > .os-l-header__menu-item--search.os-l-header__menu-item--box.os-l-header__menu-item > .os-l-header__menu-pc > form > .os-l-header__search > .os-l-header__search-submit.u-icon-bef-search[type=\"submit\"]",
+     "html": "<button class=\"os-l-header__search-submit u-icon-bef u-icon-bef-search\" type=\"submit\"></button>"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 6,
+   "samples": [
+    {
+     "target": "header:nth-child(2) > .os-l-header__wrap > .os-l-header__upside > .os-l-header__menu > .os-l-header__menu-item--advertise.os-l-header__menu-item > .os-l-header__menu-advertise-link.u-icon-aft-caret-right[href$=\"advertise\"]",
+     "html": "<a class=\"os-l-header__menu-advertise-link u-icon-aft u-icon-aft-caret-right\" href=\"/page/advertise\">テナント登録</a>"
+    },
+    {
+     "target": "dt",
+     "html": "<dt class=\"os-c-parts-update__ymd-item\">掲載日：</dt>"
+    },
+    {
+     "target": "dd",
+     "html": "<dd class=\"os-c-parts-update__ymd-item\">2026.12.10</dd>"
+    }
+   ]
+  },
+  {
+   "id": "label",
+   "impact": "critical",
+   "help": "Form elements must have labels",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "header:nth-child(2) > .os-l-header__wrap > .os-l-header__upside > .os-l-header__menu > .os-l-header__menu-item--search.os-l-header__menu-item--box.os-l-header__menu-item > .os-l-header__menu-pc > form > .os-l-header__search > .os-l-header__search-input[placeholder=\"\"][type=\"text\"]",
+     "html": "<input class=\"os-l-header__search-input\" type=\"text\" name=\"q\" placeholder=\"\" style=\"background: url(&quot;https://www.google.com/cse/static/images/1x/en/brandin"
+    }
+   ]
+  },
+  {
+   "id": "landmark-no-duplicate-banner",
+   "impact": "moderate",
+   "help": "Document should not have more than one banner landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-no-duplicate-banner?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "header:nth-child(2)",
+     "html": "<header class=\"os-l-header os-js-header\">"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 2,
+   "samples": [
+    {
+     "target": "header:nth-child(2)",
+     "html": "<header class=\"os-l-header os-js-header\">"
+    },
+    {
+     "target": "header:nth-child(2) > .os-l-header__wrap > .os-l-header__underside > .os-l-header__nav > .os-l-header__nav-overflow",
+     "html": "<nav id=\"os-js-header__nav-overflow\" class=\"os-l-header__nav-overflow\">"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 4,
+   "samples": [
+    {
+     "target": "header:nth-child(2) > .os-l-header__wrap > .os-l-header__upside > .os-l-header__menu > .os-l-header__menu-item--etc.os-l-header__menu-item > .os-l-header__menu-pc > .os-l-header__etc[ga-action-parents=\"公式SNS(ヘッダー)\"] > .os-l-header__etc-item:nth-child(1) > .u-bg-instagram.os-l-header__etc-link[ga-label=\"instagram\"]",
+     "html": "<a ga-label=\"instagram\" class=\"ga-event-top-page os-l-header__etc-link u-bg-instagram os-js-external-link\" href=\"https://www.instagram.com/okinawastory_ocvb/\" t"
+    },
+    {
+     "target": "header:nth-child(2) > .os-l-header__wrap > .os-l-header__upside > .os-l-header__menu > .os-l-header__menu-item--etc.os-l-header__menu-item > .os-l-header__menu-pc > .os-l-header__etc[ga-action-parents=\"公式SNS(ヘッダー)\"] > .os-l-header__etc-item:nth-child(2) > .u-bg-facebook.os-l-header__etc-link[ga-label=\"facebook\"]",
+     "html": "<a ga-label=\"facebook\" class=\"ga-event-top-page os-l-header__etc-link u-bg-facebook os-js-external-link\" href=\"https://www.facebook.com/mahaechan\" target=\"_blan"
+    },
+    {
+     "target": "header:nth-child(2) > .os-l-header__wrap > .os-l-header__upside > .os-l-header__menu > .os-l-header__menu-item--etc.os-l-header__menu-item > .os-l-header__menu-pc > .os-l-header__etc[ga-action-parents=\"公式SNS(ヘッダー)\"] > .os-l-header__etc-item:nth-child(4) > .u-bg-youtube.os-l-header__etc-link[ga-label=\"youtube\"]",
+     "html": "<a ga-label=\"youtube\" class=\"ga-event-top-page os-l-header__etc-link u-bg-youtube os-js-external-link\" href=\"https://www.youtube.com/channel/UCjv5O8KPfgfjzZGAnQ"
+    }
+   ]
+  },
+  {
+   "id": "list",
+   "impact": "serious",
+   "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag131"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".os-p-ipt-notice__list",
+     "html": "<ul class=\"os-p-ipt-notice__list os-js-ipt-notice slick-initialized slick-slider slick-vertical initialized\">"
+    }
+   ]
+  },
+  {
+   "id": "listitem",
+   "impact": "serious",
+   "help": "<li> elements must be contained in a <ul> or <ol>",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/listitem?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag131"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".slick-current > div > .os-p-ipt-notice__list-line",
+     "html": "<li class=\"os-p-ipt-notice__list-line\" style=\"width: 100%; display: inline-block;\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 5,
+   "samples": [
+    {
+     "target": ".os-p-ipt-notice__title",
+     "html": "<h2 class=\"os-p-ipt-notice__title u-icon-bef u-icon-bef-ipt-alert\"><span class=\"os-p-ipt-notice__title-text\">重要なお知らせ</span></h2>"
+    },
+    {
+     "target": ".slick-current",
+     "html": "<div class=\"slick-slide slick-current slick-active\" data-slick-index=\"0\" aria-hidden=\"false\" style=\"width: 1018px;\">"
+    },
+    {
+     "target": ".os-p-ipt-notice__btn",
+     "html": "<div class=\"os-p-ipt-notice__btn\"><a class=\"os-p-ipt-notice__btn-trigger os-js-ipt-notice-trigger\" href=\"javascript:void(0)\">全3件</a></div>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 1,
+  "intervals": 3,
+  "maxArea": 1.9
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 78,
+  "trapped": false,
+  "indicatorRatio": 0,
+  "noIndicator": [
+   "a「テナント登録」",
+   "input「」",
+   "button「」",
+   "a「海外向けWEBサイト」",
+   "a「」",
+   "a「」",
+   "a「」",
+   "a「」",
+   "a「」",
+   "a「x」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 77,
+  "passAA": 57,
+  "passAAA": 46,
+  "min": 1.67,
+  "fails": [
+   {
+    "text": "2026 Okinawa Convention & Visitors Burea",
+    "ratio": 1.67,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "資料請求",
+    "ratio": 2.21,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "メディア・観光事業者向け沖縄素材集",
+    "ratio": 2.21,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "テナント会員ログイン",
+    "ratio": 2.21,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "テナント登録",
+    "ratio": 2.35,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "同意する",
+    "ratio": 2.35,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "送る",
+    "ratio": 2.64,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "首里城公園",
+    "ratio": 2.82,
+    "fs": 22,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "情報掲載について",
+    "ratio": 3.49,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "お問い合わせ",
+    "ratio": 3.49,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "このサイトについて",
+    "ratio": 3.52,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "プライバシーポリシー",
+    "ratio": 3.52,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "関連リンク",
+    "ratio": 3.52,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "正殿完成後の",
+    "ratio": 3.85,
+    "fs": 22,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "首里城公園",
+    "ratio": 3.91,
+    "fs": 22,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 5,
+   "samples": [
+    {
+     "target": "dt",
+     "html": "<dt class=\"os-c-parts-update__ymd-item\">掲載日：</dt>"
+    },
+    {
+     "target": "dd",
+     "html": "<dd class=\"os-c-parts-update__ymd-item\">2026.12.10</dd>"
+    },
+    {
+     "target": ".os-c-parts-update__disc",
+     "html": "<p class=\"os-c-parts-update__disc\">※掲載内容は、掲載日もしくは更新日時点での情報です。最新情報は、ご利用前に各施設などにご確認下さい。</p>"
+    }
+   ]
+  },
+  {
+   "id": "landmark-no-duplicate-banner",
+   "impact": "moderate",
+   "help": "Document should not have more than one banner landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-no-duplicate-banner?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "header:nth-child(2)",
+     "html": "<header class=\"os-l-header os-js-header\">"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 2,
+   "samples": [
+    {
+     "target": "header:nth-child(2)",
+     "html": "<header class=\"os-l-header os-js-header\">"
+    },
+    {
+     "target": "header:nth-child(2) > .os-l-header__wrap > .os-l-header__underside > .os-l-header__nav > .os-l-header__nav-overflow",
+     "html": "<nav id=\"os-js-header__nav-overflow\" class=\"os-l-header__nav-overflow\">"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".os-l-footer__btn-link",
+     "html": "<a class=\"os-l-footer__btn-link\" href=\"javascript:void(0)\"><i class=\"fa fa-angle-up\"></i></a>"
+    },
+    {
+     "target": "#os-js-cookie-policy-close",
+     "html": "<a id=\"os-js-cookie-policy-close\" class=\"os-l-cookie__close-btn\" href=\"javascript:void(0);\">\n                <span class=\"u-icon-bef u-icon-bef-close\"></span>\n "
+    }
+   ]
+  },
+  {
+   "id": "list",
+   "impact": "serious",
+   "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag131"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".os-p-ipt-notice__list",
+     "html": "<ul class=\"os-p-ipt-notice__list os-js-ipt-notice slick-initialized slick-slider slick-vertical initialized\">"
+    }
+   ]
+  },
+  {
+   "id": "listitem",
+   "impact": "serious",
+   "help": "<li> elements must be contained in a <ul> or <ol>",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/listitem?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag131"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".slick-current > div > .os-p-ipt-notice__list-line",
+     "html": "<li class=\"os-p-ipt-notice__list-line\" style=\"width: 100%; display: inline-block;\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 5,
+   "samples": [
+    {
+     "target": ".os-p-ipt-notice__title",
+     "html": "<h2 class=\"os-p-ipt-notice__title u-icon-bef u-icon-bef-ipt-alert\"><span class=\"os-p-ipt-notice__title-text\">重要なお知らせ</span></h2>"
+    },
+    {
+     "target": ".slick-current",
+     "html": "<div class=\"slick-slide slick-current slick-active\" data-slick-index=\"1\" aria-hidden=\"false\" style=\"width: 348px;\">"
+    },
+    {
+     "target": ".os-p-ipt-notice__btn",
+     "html": "<div class=\"os-p-ipt-notice__btn\"><a class=\"os-p-ipt-notice__btn-trigger os-js-ipt-notice-trigger\" href=\"javascript:void(0)\">全3件</a></div>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 9
+  },
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "intervals": 7,
+    "maxArea": 0
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 0,
+   "intervals": 7,
+   "maxArea": 0
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 1,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 1,
+   "intervals": 3,
+   "maxArea": 1.9
+  },
+  "movingAfter5s": false,
+  "movingViews": [],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 71,
+ "score": 57,
+ "breakdown": {
+  "axe": 0,
+  "contrast": 74,
+  "keyboard": 48,
+  "structure": 92,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[致命的] Buttons must have discernible text（button-name・1か所・PC）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[致命的] Form elements must have labels（label・1か所・PC）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・6か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Links must have discernible text（link-name・4か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] <ul> and <ol> must only directly contain <li>, <script> or <template> elements（list・1か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] <li> elements must be contained in a <ul> or <ol>（listitem・1か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 20/77 個のテキストがAA未満（例：「2026 Okinawa C」1.67:1、「資料請求」2.21:1、「メディア・観光事業者向け沖縄」2.21:1）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 100%（例：a「テナント登録」、input「」、button「」）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Document should not have more than one banner landmark（landmark-no-duplicate-banner・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Landmarks should have a unique role or role/label/title (i.e. accessible name) combination（landmark-unique・2か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・5か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "h1 が 5 個ある"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "読み込み5秒後に動き続ける要素なし"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": "header:nth-child(2) > .os-l-header__wrap > .os-l-header__upside > .os-l-header__menu > .os-l-header__menu-item--search.os-l-header__menu-item--box.os-l-header__menu-item > .os-l-header__menu-pc > form > .os-l-header__search > .os-l-header__search-submit.u-icon-bef-search[type=\"submit\"]",
+     "html": "<button class=\"os-l-header__search-submit u-icon-bef u-icon-bef-search\" type=\"submit\"></button>"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "label",
+   "impact": "critical",
+   "help": "Form elements must have labels",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": "header:nth-child(2) > .os-l-header__wrap > .os-l-header__upside > .os-l-header__menu > .os-l-header__menu-item--search.os-l-header__menu-item--box.os-l-header__menu-item > .os-l-header__menu-pc > form > .os-l-header__search > .os-l-header__search-input[placeholder=\"\"][type=\"text\"]",
+     "html": "<input class=\"os-l-header__search-input\" type=\"text\" name=\"q\" placeholder=\"\" style=\"background: url(&quot;https://www.google.com/cse/static/images/1x/en/brandin"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 6,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "header:nth-child(2) > .os-l-header__wrap > .os-l-header__upside > .os-l-header__menu > .os-l-header__menu-item--advertise.os-l-header__menu-item > .os-l-header__menu-advertise-link.u-icon-aft-caret-right[href$=\"advertise\"]",
+     "html": "<a class=\"os-l-header__menu-advertise-link u-icon-aft u-icon-aft-caret-right\" href=\"/page/advertise\">テナント登録</a>"
+    },
+    {
+     "target": "dt",
+     "html": "<dt class=\"os-c-parts-update__ymd-item\">掲載日：</dt>"
+    },
+    {
+     "target": "dd",
+     "html": "<dd class=\"os-c-parts-update__ymd-item\">2026.12.10</dd>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "count": 4,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "header:nth-child(2) > .os-l-header__wrap > .os-l-header__upside > .os-l-header__menu > .os-l-header__menu-item--etc.os-l-header__menu-item > .os-l-header__menu-pc > .os-l-header__etc[ga-action-parents=\"公式SNS(ヘッダー)\"] > .os-l-header__etc-item:nth-child(1) > .u-bg-instagram.os-l-header__etc-link[ga-label=\"instagram\"]",
+     "html": "<a ga-label=\"instagram\" class=\"ga-event-top-page os-l-header__etc-link u-bg-instagram os-js-external-link\" href=\"https://www.instagram.com/okinawastory_ocvb/\" t"
+    },
+    {
+     "target": "header:nth-child(2) > .os-l-header__wrap > .os-l-header__upside > .os-l-header__menu > .os-l-header__menu-item--etc.os-l-header__menu-item > .os-l-header__menu-pc > .os-l-header__etc[ga-action-parents=\"公式SNS(ヘッダー)\"] > .os-l-header__etc-item:nth-child(2) > .u-bg-facebook.os-l-header__etc-link[ga-label=\"facebook\"]",
+     "html": "<a ga-label=\"facebook\" class=\"ga-event-top-page os-l-header__etc-link u-bg-facebook os-js-external-link\" href=\"https://www.facebook.com/mahaechan\" target=\"_blan"
+    },
+    {
+     "target": "header:nth-child(2) > .os-l-header__wrap > .os-l-header__upside > .os-l-header__menu > .os-l-header__menu-item--etc.os-l-header__menu-item > .os-l-header__menu-pc > .os-l-header__etc[ga-action-parents=\"公式SNS(ヘッダー)\"] > .os-l-header__etc-item:nth-child(4) > .u-bg-youtube.os-l-header__etc-link[ga-label=\"youtube\"]",
+     "html": "<a ga-label=\"youtube\" class=\"ga-event-top-page os-l-header__etc-link u-bg-youtube os-js-external-link\" href=\"https://www.youtube.com/channel/UCjv5O8KPfgfjzZGAnQ"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "list",
+   "impact": "serious",
+   "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".os-p-ipt-notice__list",
+     "html": "<ul class=\"os-p-ipt-notice__list os-js-ipt-notice slick-initialized slick-slider slick-vertical initialized\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag131"
+   ]
+  },
+  {
+   "id": "listitem",
+   "impact": "serious",
+   "help": "<li> elements must be contained in a <ul> or <ol>",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/listitem?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".slick-current > div > .os-p-ipt-notice__list-line",
+     "html": "<li class=\"os-p-ipt-notice__list-line\" style=\"width: 100%; display: inline-block;\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag131"
+   ]
+  },
+  {
+   "id": "landmark-no-duplicate-banner",
+   "impact": "moderate",
+   "help": "Document should not have more than one banner landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-no-duplicate-banner?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "header:nth-child(2)",
+     "html": "<header class=\"os-l-header os-js-header\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "header:nth-child(2)",
+     "html": "<header class=\"os-l-header os-js-header\">"
+    },
+    {
+     "target": "header:nth-child(2) > .os-l-header__wrap > .os-l-header__underside > .os-l-header__nav > .os-l-header__nav-overflow",
+     "html": "<nav id=\"os-js-header__nav-overflow\" class=\"os-l-header__nav-overflow\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 5,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".os-p-ipt-notice__title",
+     "html": "<h2 class=\"os-p-ipt-notice__title u-icon-bef u-icon-bef-ipt-alert\"><span class=\"os-p-ipt-notice__title-text\">重要なお知らせ</span></h2>"
+    },
+    {
+     "target": ".slick-current",
+     "html": "<div class=\"slick-slide slick-current slick-active\" data-slick-index=\"0\" aria-hidden=\"false\" style=\"width: 1018px;\">"
+    },
+    {
+     "target": ".os-p-ipt-notice__btn",
+     "html": "<div class=\"os-p-ipt-notice__btn\"><a class=\"os-p-ipt-notice__btn-trigger os-js-ipt-notice-trigger\" href=\"javascript:void(0)\">全3件</a></div>"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

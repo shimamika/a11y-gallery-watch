@@ -1,0 +1,47 @@
+{
+ "id": "bc3ff3a8b74f",
+ "url": "https://www.azumagumi.co.jp/underwater-drone/",
+ "domain": "azumagumi.co.jp",
+ "sources": [
+  "sankoudesign"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-14",
+ "date": "2026-12-14",
+ "auditedAt": "2026-12-14T08:38:42.232Z",
+ "ok": false,
+ "status": 200,
+ "finalUrl": "https://www.azumagumi.co.jp/underwater-drone/",
+ "static": {
+  "title": "水中ドローン調査・点検サービス｜港湾・橋梁・ダムの水中調査なら東組",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "水中ドローン 点検・撮影・解析"
+  ],
+  "hasMain": true,
+  "skipLink": "本文にスキップ",
+  "zoomBlocked": false,
+  "imgTotal": 29,
+  "imgNoAlt": 0,
+  "ogImage": "https://www.azumagumi.co.jp/corporate/wp-content/uploads/2026/10/OGP.jpg",
+  "description": "株式会社東組の水中ドローン調査・点検サービス。港湾・橋梁・ダム・水門・管路など、さまざまな水中構造物の調査に対応。リアルタイム映像による状況確認から撮影データの解析・報告書作成までワンストップでサポート。和歌山を拠点に全国の水中調査に対応します。"
+ },
+ "axePC": [],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 8,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "error": "page.evaluate: Execution context was destroyed, most likely because of a navigation"
+ },
+ "error": "page.goto: Navigation to \"https://www.azumagumi.co.jp/underwater-drone/\" is interrupted by another navigation to \"https://www.azumagumi.co.jp/underwater-drone/\"\nCall log:\n  - navigating to \"https://www.azumagumi.co.jp/underwater-drone/\", waiting until \"load\"\n",
+ "durationSec": 17
+}

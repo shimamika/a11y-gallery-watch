@@ -338,7 +338,8 @@
   "firstSeen": "2026-12-09",
   "sources": [
    "io3000",
-   "s5-style"
+   "s5-style",
+   "sankoudesign"
   ]
  },
  "https://www.jafco.co.jp/": {
@@ -413,7 +414,8 @@
   "sources": [
    "webdesigngarden",
    "s5-style",
-   "muuuuu"
+   "muuuuu",
+   "sankoudesign"
   ]
  },
  "https://www.ntt-west.co.jp/newgrad/": {
@@ -440,14 +442,17 @@
   "firstSeen": "2026-12-09",
   "sources": [
    "webdesigngarden",
-   "s5-style"
+   "s5-style",
+   "sankoudesign"
   ]
  },
  "https://uramabuta.com/": {
   "firstSeen": "2026-12-09",
   "sources": [
    "webdesigngarden",
-   "s5-style"
+   "s5-style",
+   "good-web-design",
+   "sankoudesign"
   ]
  },
  "https://recruit.tver.co.jp/": {
@@ -826,7 +831,8 @@
  "https://www.gaia-edu.co.jp/": {
   "firstSeen": "2026-12-09",
   "sources": [
-   "sankoudesign"
+   "sankoudesign",
+   "webdesigngarden"
   ]
  },
  "https://mobitect.jp/": {
@@ -1097,7 +1103,8 @@
   "firstSeen": "2026-12-09",
   "sources": [
    "brilliantdesign",
-   "muuuuu"
+   "muuuuu",
+   "sankoudesign"
   ]
  },
  "https://www.kettle.co.jp/": {
@@ -1613,7 +1620,8 @@
  "https://archeco.co.jp/": {
   "firstSeen": "2026-12-09",
   "sources": [
-   "s5-style"
+   "s5-style",
+   "901-design"
   ]
  },
  "https://ise-seaparadise.com/": {
@@ -1631,7 +1639,8 @@
  "https://walk-card.grub.jp/": {
   "firstSeen": "2026-12-09",
   "sources": [
-   "s5-style"
+   "s5-style",
+   "webdesigngarden"
   ]
  },
  "https://miraclesummer.jp/": {
@@ -1662,7 +1671,8 @@
   "firstSeen": "2026-12-09",
   "sources": [
    "s5-style",
-   "muuuuu"
+   "muuuuu",
+   "901-design"
   ]
  },
  "https://www.fancl.jp/recruit/fresh/": {
@@ -2351,7 +2361,8 @@
  "https://buddica.co.jp/": {
   "firstSeen": "2026-12-10",
   "sources": [
-   "brilliantdesign"
+   "brilliantdesign",
+   "sankoudesign"
   ]
  },
  "https://odyssey.nerd-creation.com/": {
@@ -2584,6 +2595,115 @@
  },
  "https://guide.complai.co.jp/": {
   "firstSeen": "2026-12-13",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://beamroom.com/": {
+  "firstSeen": "2026-12-14",
+  "sources": [
+   "minimal-gallery"
+  ]
+ },
+ "https://francoisbach.com/": {
+  "firstSeen": "2026-12-14",
+  "sources": [
+   "minimal-gallery"
+  ]
+ },
+ "https://kyotophonie.jp/": {
+  "firstSeen": "2026-12-14",
+  "sources": [
+   "io3000"
+  ]
+ },
+ "https://www.azumagumi.co.jp/underwater-drone/": {
+  "firstSeen": "2026-12-14",
+  "sources": [
+   "sankoudesign"
+  ]
+ },
+ "https://mini-mal.tokyo/pages/wander-biscuits": {
+  "firstSeen": "2026-12-14",
+  "sources": [
+   "sankoudesign"
+  ]
+ },
+ "https://kurayasoba.com/": {
+  "firstSeen": "2026-12-14",
+  "sources": [
+   "sankoudesign",
+   "brilliantdesign"
+  ]
+ },
+ "https://www.urban-research.jp/shop/pages/c-special-onlinestore-261127-holiday.aspx": {
+  "firstSeen": "2026-12-14",
+  "sources": [
+   "sankoudesign"
+  ]
+ },
+ "https://www.abdulsamad.co.uk/": {
+  "firstSeen": "2026-12-14",
+  "sources": [
+   "muuuuu"
+  ]
+ },
+ "https://probel.jp/": {
+  "firstSeen": "2026-12-14",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://www.okinawastory.jp/feature/shurijo_R5/": {
+  "firstSeen": "2026-12-14",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://www.fsi.co.jp/": {
+  "firstSeen": "2026-12-14",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://s-rent.jp/": {
+  "firstSeen": "2026-12-14",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://ai-cmo.co.jp/": {
+  "firstSeen": "2026-12-14",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://asobidas.com/": {
+  "firstSeen": "2026-12-14",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://ajike.co.jp/financial-communication/words": {
+  "firstSeen": "2026-12-14",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://bitfan.id/": {
+  "firstSeen": "2026-12-14",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://kujimaru.tasc-service.com/": {
+  "firstSeen": "2026-12-14",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://www.recruit.coprec.co.jp/": {
+  "firstSeen": "2026-12-14",
   "sources": [
    "prtimes"
   ]

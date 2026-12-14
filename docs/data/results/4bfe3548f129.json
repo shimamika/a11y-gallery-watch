@@ -1,0 +1,517 @@
+{
+ "id": "4bfe3548f129",
+ "url": "https://kyotophonie.jp/",
+ "domain": "kyotophonie.jp",
+ "sources": [
+  "io3000"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-14",
+ "date": "2026-12-14",
+ "auditedAt": "2026-12-14T08:38:11.607Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://kyotophonie.jp/",
+ "static": {
+  "title": "KYOTOPHONIE Borderless Music Festival ― キョウトフォニー",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "KYOTOPHONIE"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 209,
+  "imgNoAlt": 80,
+  "ogImage": "https://kyotophonie.jp/kp2023/wp-content/uploads/2026/12/ogp2027.png",
+  "description": "KYOTOPHONIEは、新しい芸術表現に挑み、人と人がつながる場として、京都で毎年開催される国際的な音楽祭です。  2O23年、姉妹イベントであるKYOTOGRAPHIE 京都国際写真祭の流れを汲んで誕生しました。以来、アーティストと京都の街が音を通じて対話を重ねています。"
+ },
+ "axePC": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "wcag": [],
+   "count": 5,
+   "samples": [
+    {
+     "target": "#splide01-slide01",
+     "html": "<li class=\"splide__slide is-active is-visible\" id=\"splide01-slide01\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"1 of 73\" style=\"margin-right: 16px; w"
+    },
+    {
+     "target": "#splide01-slide02",
+     "html": "<li class=\"splide__slide is-visible is-next\" id=\"splide01-slide02\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"2 of 73\" style=\"margin-right: 16px; wid"
+    },
+    {
+     "target": "#splide01-slide03",
+     "html": "<li class=\"splide__slide is-visible\" id=\"splide01-slide03\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"3 of 73\" style=\"margin-right: 16px; width: calc"
+    }
+   ]
+  },
+  {
+   "id": "empty-heading",
+   "impact": "minor",
+   "help": "Headings should not be empty",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/empty-heading?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".homeAbout > .-title",
+     "html": "<h2 class=\"-title\">\n\t\t\t\t\t<picture>\n\t\t\t\t\t\t<source media=\"(max-width:767px)\" srcset=\"/kp2023/wp-content/uploads/2026/12/2027spring.svg\">\n\t\t\t\t\t\t<img src=\"/kp2023/w"
+    }
+   ]
+  },
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ],
+   "count": 5,
+   "samples": [
+    {
+     "target": "#splide01-slide01 > a[target=\"_blank\"] > img[loading=\"lazy\"]",
+     "html": "<img src=\"https://kyotophonie.jp/kp2023_ig-api/post/18148129672611673-1.jpg\" loading=\"lazy\">"
+    },
+    {
+     "target": "#splide01-slide02 > a[target=\"_blank\"] > img[loading=\"lazy\"]",
+     "html": "<img src=\"https://kyotophonie.jp/kp2023_ig-api/post/18148129672611673-2.jpg\" loading=\"lazy\">"
+    },
+    {
+     "target": "#splide01-slide03 > a[target=\"_blank\"] > img[loading=\"lazy\"]",
+     "html": "<img src=\"https://kyotophonie.jp/kp2023_ig-api/post/18148129672611673-3.jpg\" loading=\"lazy\">"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#gNav",
+     "html": "<nav class=\"gNav\" id=\"gNav\" data-visibility=\"visible\">"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 5,
+   "samples": [
+    {
+     "target": "#splide01-slide01 > a[target=\"_blank\"]",
+     "html": "<a target=\"_blank\" href=\"https://www.instagram.com/p/DguhX1eGMD8/\"><img src=\"https://kyotophonie.jp/kp2023_ig-api/post/18148129672611673-1.jpg\" loading=\"lazy\"><"
+    },
+    {
+     "target": "#splide01-slide02 > a[target=\"_blank\"]",
+     "html": "<a target=\"_blank\" href=\"https://www.instagram.com/p/DguhX1eGMD8/\"><img src=\"https://kyotophonie.jp/kp2023_ig-api/post/18148129672611673-2.jpg\" loading=\"lazy\"><"
+    },
+    {
+     "target": "#splide01-slide03 > a[target=\"_blank\"]",
+     "html": "<a target=\"_blank\" href=\"https://www.instagram.com/p/DguhX1eGMD8/\"><img src=\"https://kyotophonie.jp/kp2023_ig-api/post/18148129672611673-3.jpg\" loading=\"lazy\"><"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 3,
+  "intervals": 3,
+  "maxArea": 42.5
+ },
+ "motion": {
+  "infiniteReduced": 4,
+  "infiniteNormal": 4,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 50,
+  "trapped": false,
+  "indicatorRatio": 0.92,
+  "noIndicator": [
+   "button「」",
+   "button「Next slide」",
+   "input「」",
+   "button「Submit」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 59,
+  "passAA": 58,
+  "passAAA": 58,
+  "min": 3.87,
+  "fails": [
+   {
+    "text": "第5回となるKYOTOPHONIEでは、トーマ・バンガルテルを招き、京都でジャン",
+    "ratio": 3.87,
+    "fs": 21,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#splide02-slide01",
+     "html": "<li class=\"splide__slide is-active is-visible\" id=\"splide02-slide01\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"1 of 19\" style=\"width: calc(100%);\">"
+    }
+   ]
+  },
+  {
+   "id": "empty-heading",
+   "impact": "minor",
+   "help": "Headings should not be empty",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/empty-heading?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".homeAbout > .-title",
+     "html": "<h2 class=\"-title\">\n\t\t\t\t\t<picture>\n\t\t\t\t\t\t<source media=\"(max-width:767px)\" srcset=\"/kp2023/wp-content/uploads/2026/12/2027spring.svg\">\n\t\t\t\t\t\t<img src=\"/kp2023/w"
+    }
+   ]
+  },
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ],
+   "count": 4,
+   "samples": [
+    {
+     "target": "#splide02-slide01 > a[target=\"_blank\"]:nth-child(1) > img[loading=\"lazy\"]",
+     "html": "<img src=\"https://kyotophonie.jp/kp2023_ig-api/post/18148129672611673-1.jpg\" loading=\"lazy\">"
+    },
+    {
+     "target": "#splide02-slide01 > a[target=\"_blank\"]:nth-child(2) > img[loading=\"lazy\"]",
+     "html": "<img src=\"https://kyotophonie.jp/kp2023_ig-api/post/18148129672611673-2.jpg\" loading=\"lazy\">"
+    },
+    {
+     "target": "#splide02-slide01 > a[target=\"_blank\"]:nth-child(3) > img[loading=\"lazy\"]",
+     "html": "<img src=\"https://kyotophonie.jp/kp2023_ig-api/post/18148129672611673-3.jpg\" loading=\"lazy\">"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 4,
+   "samples": [
+    {
+     "target": "#splide02-slide01 > a[target=\"_blank\"]:nth-child(1)",
+     "html": "<a target=\"_blank\" href=\"https://www.instagram.com/p/DguhX1eGMD8/\"><img src=\"https://kyotophonie.jp/kp2023_ig-api/post/18148129672611673-1.jpg\" loading=\"lazy\"><"
+    },
+    {
+     "target": "#splide02-slide01 > a[target=\"_blank\"]:nth-child(2)",
+     "html": "<a target=\"_blank\" href=\"https://www.instagram.com/p/DguhX1eGMD8/\"><img src=\"https://kyotophonie.jp/kp2023_ig-api/post/18148129672611673-2.jpg\" loading=\"lazy\"><"
+    },
+    {
+     "target": "#splide02-slide01 > a[target=\"_blank\"]:nth-child(3)",
+     "html": "<a target=\"_blank\" href=\"https://www.instagram.com/p/DguhX1eGMD8/\"><img src=\"https://kyotophonie.jp/kp2023_ig-api/post/18148129672611673-3.jpg\" loading=\"lazy\"><"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "MENU",
+  "hasExpanded": false,
+  "expandedToggles": false,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": false,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 60
+  },
+  "views": {
+   "first": {
+    "changedIntervals": 6,
+    "intervals": 7,
+    "maxArea": 32.5
+   },
+   "second": {
+    "changedIntervals": 2,
+    "intervals": 2,
+    "maxArea": 32.5
+   }
+  },
+  "moving": {
+   "changedIntervals": 6,
+   "intervals": 7,
+   "maxArea": 32.5
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 2,
+  "infinite": 4,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 3,
+   "intervals": 3,
+   "maxArea": 42.5
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー",
+   "セカンドビュー"
+  ],
+  "reducedStillMoving": true,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 66,
+ "score": 69,
+ "breakdown": {
+  "axe": 39,
+  "contrast": 98,
+  "keyboard": 76,
+  "structure": 88,
+  "motion": 45
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[致命的] Images must have alternative text（image-alt・5か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Links must have discernible text（link-name・5か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビュー・セカンドビューで5秒を過ぎても動き続ける領域（画面の約32.5%）があり、止めるボタンが見つからない"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Landmarks should have a unique role or role/label/title (i.e. accessible name) combination（landmark-unique・1か所・PC）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[軽微] ARIA role should be appropriate for the element（aria-allowed-role・5か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[軽微] Headings should not be empty（empty-heading・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 1/59 個のテキストがAA未満（例：「第5回となるKYOTOPHO」3.87:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 8%（例：button「」、button「Next slide」、input「」）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューボタンに aria-expanded がない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escキーでメニューが閉じない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "alt 属性がない画像 80個"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも動き続ける"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "count": 5,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#splide01-slide01 > a[target=\"_blank\"] > img[loading=\"lazy\"]",
+     "html": "<img src=\"https://kyotophonie.jp/kp2023_ig-api/post/18148129672611673-1.jpg\" loading=\"lazy\">"
+    },
+    {
+     "target": "#splide01-slide02 > a[target=\"_blank\"] > img[loading=\"lazy\"]",
+     "html": "<img src=\"https://kyotophonie.jp/kp2023_ig-api/post/18148129672611673-2.jpg\" loading=\"lazy\">"
+    },
+    {
+     "target": "#splide01-slide03 > a[target=\"_blank\"] > img[loading=\"lazy\"]",
+     "html": "<img src=\"https://kyotophonie.jp/kp2023_ig-api/post/18148129672611673-3.jpg\" loading=\"lazy\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "count": 5,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#splide01-slide01 > a[target=\"_blank\"]",
+     "html": "<a target=\"_blank\" href=\"https://www.instagram.com/p/DguhX1eGMD8/\"><img src=\"https://kyotophonie.jp/kp2023_ig-api/post/18148129672611673-1.jpg\" loading=\"lazy\"><"
+    },
+    {
+     "target": "#splide01-slide02 > a[target=\"_blank\"]",
+     "html": "<a target=\"_blank\" href=\"https://www.instagram.com/p/DguhX1eGMD8/\"><img src=\"https://kyotophonie.jp/kp2023_ig-api/post/18148129672611673-2.jpg\" loading=\"lazy\"><"
+    },
+    {
+     "target": "#splide01-slide03 > a[target=\"_blank\"]",
+     "html": "<a target=\"_blank\" href=\"https://www.instagram.com/p/DguhX1eGMD8/\"><img src=\"https://kyotophonie.jp/kp2023_ig-api/post/18148129672611673-3.jpg\" loading=\"lazy\"><"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": "#gNav",
+     "html": "<nav class=\"gNav\" id=\"gNav\" data-visibility=\"visible\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "count": 5,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#splide01-slide01",
+     "html": "<li class=\"splide__slide is-active is-visible\" id=\"splide01-slide01\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"1 of 73\" style=\"margin-right: 16px; w"
+    },
+    {
+     "target": "#splide01-slide02",
+     "html": "<li class=\"splide__slide is-visible is-next\" id=\"splide01-slide02\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"2 of 73\" style=\"margin-right: 16px; wid"
+    },
+    {
+     "target": "#splide01-slide03",
+     "html": "<li class=\"splide__slide is-visible\" id=\"splide01-slide03\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"3 of 73\" style=\"margin-right: 16px; width: calc"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "empty-heading",
+   "impact": "minor",
+   "help": "Headings should not be empty",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/empty-heading?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".homeAbout > .-title",
+     "html": "<h2 class=\"-title\">\n\t\t\t\t\t<picture>\n\t\t\t\t\t\t<source media=\"(max-width:767px)\" srcset=\"/kp2023/wp-content/uploads/2026/12/2027spring.svg\">\n\t\t\t\t\t\t<img src=\"/kp2023/w"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

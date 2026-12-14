@@ -1,0 +1,792 @@
+{
+ "id": "47b50c3c91c6",
+ "url": "https://ajike.co.jp/financial-communication/words",
+ "domain": "ajike.co.jp",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-14",
+ "date": "2026-12-14",
+ "auditedAt": "2026-12-14T08:43:50.716Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://ajike.co.jp/financial-communication/words",
+ "static": {
+  "title": "金融機関のための伝わる用語変換表｜株式会社アジケ",
+  "lang": "ja",
+  "h1Count": 13,
+  "h1Text": [
+   "その金融用語、利用者に伝わる言葉にできていますか？",
+   "正しい説明なのに、利用者には伝わりにくいことがあります",
+   "3ステップで伝わる表現を確認できます",
+   "よく使う金融用語を伝わる表現に言い換えてみましょう",
+   "よく使う金融用語を伝わる表現に言い換えましょう",
+   "言い換え例をまとめた用語変換表をご用意しています",
+   "用語変換表は利用頻度の高い多数の表現例を収録しています",
+   "「意味」ではなく、「伝え方」を意識してみませんか？",
+   "自社サイトやアプリの言葉づかい見直してみませんか？",
+   "Web、アプリ、FAQ、店頭POPなどの表現の見直しにご活用ください",
+   "Web、アプリ、FAQ、店頭POPなどの表現の見直しにご活用ください",
+   "さまざまな媒体の表現見直しにご活用ください",
+   "金融サービスのUXを考えてきたアジケだから言葉の使い方まで支援できます"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 41,
+  "imgNoAlt": 0,
+  "ogImage": "https://storage.googleapis.com/production-os-assets/assets/437bb35e-4560-4c74-8c11-0074faacf898",
+  "description": "銀行・金融機関でよく使う専門用語50語を「お客さま向けの説明」「短く補足する説明」「注意が必要な表現」に整理しました。Webで20語をお試しいただけます。50語版のExcelデータも配布中です。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 40,
+   "samples": [
+    {
+     "target": "._c268",
+     "html": "<p class=\"text _c268 _p1c _p25 _p2a _p30 _p3f _p61 _p6n _p7k\">FINANCIAL COMMUNICATION TOOL</p>"
+    },
+    {
+     "target": "._c272",
+     "html": "<p class=\"text _c272 _p1c _p25 _p2a _p30 _p3f _p61 _p6n _p7k\">ISSUES</p>"
+    },
+    {
+     "target": "._c274",
+     "html": "<p class=\"text _c274 _p1e _p1k _p26 _p2f _p31 _p3n _p58 _p5f _p5g _p62 _p68 _p6n _p72 _p7b\">金融機関の情報発信では、正確さと分かりやすさの両立が求められます。<br>次のようなお悩みはありませんか？</p>"
+    }
+   ]
+  },
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "help": "Heading levels should only increase by one",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axeAPI",
+   "wcag": [],
+   "count": 2,
+   "samples": [
+    {
+     "target": "._c312",
+     "html": "<h3 class=\"text _c312 _p1c _p23 _p2m _p30 _p3f _p62 _p6n\">伝わる用語変換表の内容</h3>"
+    },
+    {
+     "target": "._c381",
+     "html": "<h3 class=\"text _c381 _p1c _p23 _p2t _p30 _p3f _p62 _p6n\">Webサイトの金融商品ページ</h3>"
+    }
+   ]
+  },
+  {
+   "id": "label",
+   "impact": "critical",
+   "help": "Form elements must have labels",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 5,
+   "samples": [
+    {
+     "target": "#name",
+     "html": "<input class=\"input _c194 _p7 _pt _p1e _p23 _p30 _p34 _p5q _p5s _p6v _p77 _p7q _p7t\" name=\"名前\" placeholder=\" \" required=\"\" type=\"text\" id=\"name\">"
+    },
+    {
+     "target": "#company-name",
+     "html": "<input class=\"input _c198 _p7 _pt _pv _p1e _p23 _p30 _p34 _p5q _p6v _p77 _p7q _p7t\" name=\"会社名\" placeholder=\" \" required=\"\" type=\"text\" id=\"company-name\">"
+    },
+    {
+     "target": "#tel",
+     "html": "<input class=\"input _c202 _p7 _pt _pv _p1e _p23 _p30 _p34 _p5s _p77 _p7q _p7t\" name=\"電話番号\" placeholder=\" \" type=\"text\" id=\"tel\">"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": "._c123",
+     "html": "<a class=\"box _c123 _p8 _po _p34 _p3r _p6z _p7t\" href=\"/column/financial-wording\" target=\"_blank\">"
+    },
+    {
+     "target": "._c124",
+     "html": "<a class=\"box _c124 _p8 _po _p34 _p3r _p6z _p7t\" href=\"https://note.com/ajike/n/n6ad8f7ccc82d\" target=\"_blank\">"
+    }
+   ]
+  },
+  {
+   "id": "nested-interactive",
+   "impact": "serious",
+   "help": "Interactive controls must not be nested",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/nested-interactive?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "._c2",
+     "html": "<button class=\"box _c2 _p0 _ph _pz _p1a _p1m\" data-toggle-trigger=\"\" aria-expanded=\"false\" aria-controls=\"uid-821b19c9edc09f66c30e62602664b41f\" type=\"button\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 5,
+   "samples": [
+    {
+     "target": "._c261",
+     "html": "<p class=\"text _c261 _p47 _p4e _p4l _p4t _p50 _p66 _p6o\">金融機関のための伝わる用語変換表</p>"
+    },
+    {
+     "target": "._c262",
+     "html": "<p class=\"text _c262 _p47 _p4l _p4u _p50 _p56 _p58 _p5g _p61 _p69 _p6s _p7b\">Financial Communication, Designed for Users.</p>"
+    },
+    {
+     "target": "._c445",
+     "html": "<a class=\"text _c445 _p47 _p4l _p4u _p4z _p50 _p61 _p6s\" href=\"/\">運営: 株式会社アジケ（ajike Inc.）</a>"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 3,
+   "samples": [
+    {
+     "target": "._c6",
+     "html": "<a class=\"text _c6 _p1 _p4 _p1c _p23 _p28 _p30 _p5m _p5s _p61 _p6n\" href=\"#tool\">ツールを試す</a>"
+    },
+    {
+     "target": "._c7",
+     "html": "<a class=\"text _c7 _p1 _p4 _p1c _p23 _p28 _p30 _p5m _p5s _p61 _p6n\" href=\"#inside\">変換表の中身</a>"
+    },
+    {
+     "target": "._c8",
+     "html": "<a class=\"text _c8 _p1 _p4 _p1c _p23 _p28 _p30 _p5m _p5s _p61 _p6n\" href=\"#concept\">アジケの考え方</a>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 13,
+  "trapped": true,
+  "indicatorRatio": 0.7692307692307693,
+  "noIndicator": [
+   "iframe「埋め込みコンテンツ」",
+   "iframe「埋め込みコンテンツ」",
+   "iframe「埋め込みコンテンツ」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 109,
+  "passAA": 79,
+  "passAAA": 69,
+  "min": 1.39,
+  "fails": [
+   {
+    "text": "WHY AJIKE",
+    "ratio": 1.39,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(201,232,50)"
+   },
+   {
+    "text": "FINANCIAL COMMUNICATION TOOL",
+    "ratio": 2.53,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,116,91)"
+   },
+   {
+    "text": "HOW TO USE",
+    "ratio": 2.53,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,116,91)"
+   },
+   {
+    "text": "WHAT'S INSIDE",
+    "ratio": 2.53,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,116,91)"
+   },
+   {
+    "text": "USE CASES",
+    "ratio": 2.53,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,116,91)"
+   },
+   {
+    "text": "ISSUES",
+    "ratio": 2.66,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,116,91)"
+   },
+   {
+    "text": "01",
+    "ratio": 2.66,
+    "fs": 44,
+    "large": true,
+    "color": "rgb(255,116,91)"
+   },
+   {
+    "text": "02",
+    "ratio": 2.66,
+    "fs": 44,
+    "large": true,
+    "color": "rgb(255,116,91)"
+   },
+   {
+    "text": "03",
+    "ratio": 2.66,
+    "fs": 44,
+    "large": true,
+    "color": "rgb(255,116,91)"
+   },
+   {
+    "text": "Before",
+    "ratio": 3.51,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(129,129,129)"
+   },
+   {
+    "text": "より多くの用語と表現を一覧で確認したい方には、50語版のExcelデータをご用意",
+    "ratio": 3.71,
+    "fs": 18,
+    "large": false,
+    "color": "rgb(129,129,129)"
+   },
+   {
+    "text": "ご利用について",
+    "ratio": 3.71,
+    "fs": 18,
+    "large": false,
+    "color": "rgb(129,129,129)"
+   },
+   {
+    "text": "一瞬で意味が伝わる見出しや、相談につなげる表現を検討できます。",
+    "ratio": 3.71,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(129,129,129)"
+   },
+   {
+    "text": "表現の判断基準を共有することで、部署や制作会社ごとの表現のばらつきを減らせます。",
+    "ratio": 3.71,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(129,129,129)"
+   },
+   {
+    "text": "金融機関のための伝わる用語変換表50語版のExcelデータをご希望の方は、",
+    "ratio": 3.71,
+    "fs": 18,
+    "large": false,
+    "color": "rgb(129,129,129)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 39,
+   "samples": [
+    {
+     "target": "._c268",
+     "html": "<p class=\"text _c268 _p1c _p25 _p2a _p30 _p3f _p61 _p6n _p7k\">FINANCIAL COMMUNICATION TOOL</p>"
+    },
+    {
+     "target": "._c272",
+     "html": "<p class=\"text _c272 _p1c _p25 _p2a _p30 _p3f _p61 _p6n _p7k\">ISSUES</p>"
+    },
+    {
+     "target": "._c274",
+     "html": "<p class=\"text _c274 _p1e _p1k _p26 _p2f _p31 _p3n _p58 _p5f _p5g _p62 _p68 _p6n _p72 _p7b\">金融機関の情報発信では、正確さと分かりやすさの両立が求められます。<br>次のようなお悩みはありませんか？</p>"
+    }
+   ]
+  },
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "help": "Heading levels should only increase by one",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axeAPI",
+   "wcag": [],
+   "count": 2,
+   "samples": [
+    {
+     "target": "._c312",
+     "html": "<h3 class=\"text _c312 _p1c _p23 _p2m _p30 _p3f _p62 _p6n\">伝わる用語変換表の内容</h3>"
+    },
+    {
+     "target": "._c381",
+     "html": "<h3 class=\"text _c381 _p1c _p23 _p2t _p30 _p3f _p62 _p6n\">Webサイトの金融商品ページ</h3>"
+    }
+   ]
+  },
+  {
+   "id": "label",
+   "impact": "critical",
+   "help": "Form elements must have labels",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 5,
+   "samples": [
+    {
+     "target": "#name",
+     "html": "<input class=\"input _c194 _p7 _pt _p1e _p23 _p30 _p34 _p5q _p5s _p6v _p77 _p7q _p7t\" name=\"名前\" placeholder=\" \" required=\"\" type=\"text\" id=\"name\">"
+    },
+    {
+     "target": "#company-name",
+     "html": "<input class=\"input _c198 _p7 _pt _pv _p1e _p23 _p30 _p34 _p5q _p6v _p77 _p7q _p7t\" name=\"会社名\" placeholder=\" \" required=\"\" type=\"text\" id=\"company-name\">"
+    },
+    {
+     "target": "#tel",
+     "html": "<input class=\"input _c202 _p7 _pt _pv _p1e _p23 _p30 _p34 _p5s _p77 _p7q _p7t\" name=\"電話番号\" placeholder=\" \" type=\"text\" id=\"tel\">"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": "._c123",
+     "html": "<a class=\"box _c123 _p8 _po _p34 _p3r _p6z _p7t\" href=\"/column/financial-wording\" target=\"_blank\">"
+    },
+    {
+     "target": "._c124",
+     "html": "<a class=\"box _c124 _p8 _po _p34 _p3r _p6z _p7t\" href=\"https://note.com/ajike/n/n6ad8f7ccc82d\" target=\"_blank\">"
+    }
+   ]
+  },
+  {
+   "id": "nested-interactive",
+   "impact": "serious",
+   "help": "Interactive controls must not be nested",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/nested-interactive?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "._c2",
+     "html": "<button class=\"box _c2 _p0 _ph _pz _p1a _p1m\" data-toggle-trigger=\"\" aria-expanded=\"false\" aria-controls=\"uid-821b19c9edc09f66c30e62602664b41f\" type=\"button\" da"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 4,
+   "samples": [
+    {
+     "target": "._c261",
+     "html": "<p class=\"text _c261 _p47 _p4e _p4l _p4t _p50 _p66 _p6o\">金融機関のための伝わる用語変換表</p>"
+    },
+    {
+     "target": "._c445",
+     "html": "<a class=\"text _c445 _p47 _p4l _p4u _p4z _p50 _p61 _p6s\" href=\"/\">運営: 株式会社アジケ（ajike Inc.）</a>"
+    },
+    {
+     "target": "._c254",
+     "html": "<div class=\"box _c254 _p4a _p4d _p4j _p4k _p4l _p55 _p6a _p76\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "金融機関のための伝わる用語変換表",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": false,
+  "escCloses": false,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 0
+  },
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "maxArea": 0,
+    "intervals": 7
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 7
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 8,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3
+  },
+  "movingAfter5s": false,
+  "movingViews": [],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 51,
+ "score": 60,
+ "breakdown": {
+  "axe": 0,
+  "contrast": 72,
+  "keyboard": 64,
+  "structure": 92,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[致命的] Form elements must have labels（label・5か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・40か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Links must have discernible text（link-name・2か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Interactive controls must not be nested（nested-interactive・1か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] All touch targets must be 24px large, or leave sufficient space（target-size・3か所・PC）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 30/109 個のテキストがAA未満（例：「WHY AJIKE」1.39:1、「FINANCIAL COMM」2.53:1、「HOW TO USE」2.53:1）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 23%（例：iframe「埋め込みコンテンツ」、iframe「埋め込みコンテンツ」、iframe「埋め込みコンテンツ」）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスが同じ要素から抜け出せない（キーボードトラップ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Heading levels should only increase by one（heading-order・2か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・5か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューを開いたままTabを押すと、背後のページにフォーカスが移る"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escキーでメニューが閉じない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "h1 が 13 個ある"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "読み込み5秒後に動き続ける要素なし"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "label",
+   "impact": "critical",
+   "help": "Form elements must have labels",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label?application=axeAPI",
+   "count": 5,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#name",
+     "html": "<input class=\"input _c194 _p7 _pt _p1e _p23 _p30 _p34 _p5q _p5s _p6v _p77 _p7q _p7t\" name=\"名前\" placeholder=\" \" required=\"\" type=\"text\" id=\"name\">"
+    },
+    {
+     "target": "#company-name",
+     "html": "<input class=\"input _c198 _p7 _pt _pv _p1e _p23 _p30 _p34 _p5q _p6v _p77 _p7q _p7t\" name=\"会社名\" placeholder=\" \" required=\"\" type=\"text\" id=\"company-name\">"
+    },
+    {
+     "target": "#tel",
+     "html": "<input class=\"input _c202 _p7 _pt _pv _p1e _p23 _p30 _p34 _p5s _p77 _p7q _p7t\" name=\"電話番号\" placeholder=\" \" type=\"text\" id=\"tel\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 40,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "._c268",
+     "html": "<p class=\"text _c268 _p1c _p25 _p2a _p30 _p3f _p61 _p6n _p7k\">FINANCIAL COMMUNICATION TOOL</p>"
+    },
+    {
+     "target": "._c272",
+     "html": "<p class=\"text _c272 _p1c _p25 _p2a _p30 _p3f _p61 _p6n _p7k\">ISSUES</p>"
+    },
+    {
+     "target": "._c274",
+     "html": "<p class=\"text _c274 _p1e _p1k _p26 _p2f _p31 _p3n _p58 _p5f _p5g _p62 _p68 _p6n _p72 _p7b\">金融機関の情報発信では、正確さと分かりやすさの両立が求められます。<br>次のようなお悩みはありませんか？</p>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "._c123",
+     "html": "<a class=\"box _c123 _p8 _po _p34 _p3r _p6z _p7t\" href=\"/column/financial-wording\" target=\"_blank\">"
+    },
+    {
+     "target": "._c124",
+     "html": "<a class=\"box _c124 _p8 _po _p34 _p3r _p6z _p7t\" href=\"https://note.com/ajike/n/n6ad8f7ccc82d\" target=\"_blank\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "nested-interactive",
+   "impact": "serious",
+   "help": "Interactive controls must not be nested",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/nested-interactive?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "._c2",
+     "html": "<button class=\"box _c2 _p0 _ph _pz _p1a _p1m\" data-toggle-trigger=\"\" aria-expanded=\"false\" aria-controls=\"uid-821b19c9edc09f66c30e62602664b41f\" type=\"button\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "count": 3,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": "._c6",
+     "html": "<a class=\"text _c6 _p1 _p4 _p1c _p23 _p28 _p30 _p5m _p5s _p61 _p6n\" href=\"#tool\">ツールを試す</a>"
+    },
+    {
+     "target": "._c7",
+     "html": "<a class=\"text _c7 _p1 _p4 _p1c _p23 _p28 _p30 _p5m _p5s _p61 _p6n\" href=\"#inside\">変換表の中身</a>"
+    },
+    {
+     "target": "._c8",
+     "html": "<a class=\"text _c8 _p1 _p4 _p1c _p23 _p28 _p30 _p5m _p5s _p61 _p6n\" href=\"#concept\">アジケの考え方</a>"
+    }
+   ],
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ]
+  },
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "help": "Heading levels should only increase by one",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "._c312",
+     "html": "<h3 class=\"text _c312 _p1c _p23 _p2m _p30 _p3f _p62 _p6n\">伝わる用語変換表の内容</h3>"
+    },
+    {
+     "target": "._c381",
+     "html": "<h3 class=\"text _c381 _p1c _p23 _p2t _p30 _p3f _p62 _p6n\">Webサイトの金融商品ページ</h3>"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 5,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "._c261",
+     "html": "<p class=\"text _c261 _p47 _p4e _p4l _p4t _p50 _p66 _p6o\">金融機関のための伝わる用語変換表</p>"
+    },
+    {
+     "target": "._c262",
+     "html": "<p class=\"text _c262 _p47 _p4l _p4u _p50 _p56 _p58 _p5g _p61 _p69 _p6s _p7b\">Financial Communication, Designed for Users.</p>"
+    },
+    {
+     "target": "._c445",
+     "html": "<a class=\"text _c445 _p47 _p4l _p4u _p4z _p50 _p61 _p6s\" href=\"/\">運営: 株式会社アジケ（ajike Inc.）</a>"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}
