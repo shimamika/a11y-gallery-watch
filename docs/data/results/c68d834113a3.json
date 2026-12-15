@@ -1,0 +1,611 @@
+{
+ "id": "c68d834113a3",
+ "url": "https://nell.life/",
+ "domain": "nell.life",
+ "sources": [
+  "sankoudesign"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-15",
+ "date": "2026-12-15",
+ "auditedAt": "2026-12-15T14:45:20.541Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://nell.life/",
+ "static": {
+  "title": "NELL（ネル） マットレス｜【公式】寝返りを科学した、あたらしいマットレス",
+  "lang": "ja",
+  "h1Count": 0,
+  "h1Text": [],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 266,
+  "imgNoAlt": 4,
+  "ogImage": "https://nell.life/ogp_image_v2.png",
+  "description": "上質な寝心地を実現するために、寝返りに特化したNELL（ネル）マットレス。120日のトライアル期間で、まずは自宅でお試しください。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 24,
+   "samples": [
+    {
+     "target": ".styles_main_product__JV5n2[href$=\"mattress-original\"] > .styles_carousel_container__EjVRB > .styles_large__Ksg7w.styles_sale_ribbon__H3QSt[aria-label=\"セール中\"] > .styles_text__W_DpZ",
+     "html": "<span class=\"styles_text__W_DpZ\">SALE</span>"
+    },
+    {
+     "target": ".styles_main_product__JV5n2[href$=\"mattress-original\"] > .styles_contents_container__ZIXNf > .styles_price_container__9ZnBB > .styles_discount_price_container__1xgxZ > .styles_discounted_price__0Jbij",
+     "html": "<div class=\"styles_discounted_price__0Jbij\">67,915<span class=\"styles_currency__8o6s3\">円<!-- -->〜</span></div>"
+    },
+    {
+     "target": ".styles_main_product__JV5n2[href$=\"mattress-original\"] > .styles_contents_container__ZIXNf > .styles_price_container__9ZnBB > .styles_discount_price_container__1xgxZ > .styles_discounted_price__0Jbij > .styles_currency__8o6s3",
+     "html": "<span class=\"styles_currency__8o6s3\">円<!-- -->〜</span>"
+    }
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".styles_brand_renewal_band__hIYnC",
+     "html": "<a class=\"styles_brand_renewal_band__hIYnC\" data-event-click-tag=\"header_band_brand_renewal\" href=\"/brand-renewal\">NELLのロゴとパッケージが新しくなりました</a>"
+    },
+    {
+     "target": ".styles_sale_band__ppsHS",
+     "html": "<div class=\"styles_sale_band__ppsHS styles_normal___BAaq  styles_date_baked__b9VA_\" data-event-click-tag=\"campaign_band_sale\">"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".styles_pc___rbvd > .styles_controls__kFDVA > .styles_prev__lWmIO.styles_arrow__gYRYe[aria-label=\"前のスライド\"]",
+     "html": "<button type=\"button\" class=\"styles_arrow__gYRYe styles_prev__lWmIO\" aria-label=\"前のスライド\">"
+    },
+    {
+     "target": ".styles_pc___rbvd > .styles_controls__kFDVA > .styles_arrow__gYRYe[aria-label=\"次のスライド\"]",
+     "html": "<button type=\"button\" class=\"styles_arrow__gYRYe\" aria-label=\"次のスライド\">"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 1,
+  "intervals": 3,
+  "maxArea": 70
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 1,
+  "autoplayVideosReduced": 0,
+  "pauseControl": true
+ },
+ "keyboard": {
+  "stops": 63,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 170,
+  "passAA": 145,
+  "passAAA": 132,
+  "min": 1.32,
+  "fails": [
+   {
+    "text": "usa__hm",
+    "ratio": 1.32,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "yanachannel_since2020",
+    "ratio": 1.7,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "ずっと安心して",
+    "ratio": 2.39,
+    "fs": 20,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "安心サポート",
+    "ratio": 2.43,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "PR",
+    "ratio": 2.51,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(129,131,136)"
+   },
+   {
+    "text": "PR",
+    "ratio": 2.55,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(129,131,136)"
+   },
+   {
+    "text": "PR",
+    "ratio": 2.56,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(129,131,136)"
+   },
+   {
+    "text": "（",
+    "ratio": 2.64,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(95,165,225)"
+   },
+   {
+    "text": "2026.12.11",
+    "ratio": 2.64,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(95,165,225)"
+   },
+   {
+    "text": "（",
+    "ratio": 2.64,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(95,165,225)"
+   },
+   {
+    "text": "2026.12.10",
+    "ratio": 2.64,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(95,165,225)"
+   },
+   {
+    "text": "PR",
+    "ratio": 2.73,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(129,131,136)"
+   },
+   {
+    "text": "67,915",
+    "ratio": 3.03,
+    "fs": 18,
+    "large": false,
+    "color": "rgb(245,105,35)"
+   },
+   {
+    "text": "円",
+    "ratio": 3.03,
+    "fs": 18,
+    "large": false,
+    "color": "rgb(245,105,35)"
+   },
+   {
+    "text": "18,700",
+    "ratio": 3.03,
+    "fs": 18,
+    "large": false,
+    "color": "rgb(245,105,35)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "aria-dialog-name",
+   "impact": "serious",
+   "help": "ARIA dialog and alertdialog nodes should have an accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-dialog-name?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#ch-plugin-entry > div,.MobileBubblePopupLayer__Wrapper-ch-front__sc-13scx9p-0",
+     "html": "<div role=\"dialog\" class=\"MobileBubblePopupLayer__Wrapper-ch-front__sc-13scx9p-0 jLkayM\">"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 20,
+   "samples": [
+    {
+     "target": ".styles_main_product__JV5n2[href$=\"mattress-original\"] > .styles_carousel_container__EjVRB > .styles_large__Ksg7w.styles_sale_ribbon__H3QSt[aria-label=\"セール中\"] > .styles_text__W_DpZ",
+     "html": "<span class=\"styles_text__W_DpZ\">SALE</span>"
+    },
+    {
+     "target": ".styles_main_product__JV5n2[href$=\"mattress-original\"] > .styles_contents_container__ZIXNf > .styles_price_container__9ZnBB > .styles_discount_price_container__1xgxZ > .styles_discounted_price__0Jbij",
+     "html": "<div class=\"styles_discounted_price__0Jbij\">67,915<span class=\"styles_currency__8o6s3\">円<!-- -->〜</span></div>"
+    },
+    {
+     "target": ".styles_main_product__JV5n2[href$=\"mattress-original\"] > .styles_contents_container__ZIXNf > .styles_price_container__9ZnBB > .styles_discount_price_container__1xgxZ > .styles_discounted_price__0Jbij > .styles_currency__8o6s3",
+     "html": "<span class=\"styles_currency__8o6s3\">円<!-- -->〜</span>"
+    }
+   ]
+  },
+  {
+   "id": "nested-interactive",
+   "impact": "serious",
+   "help": "Interactive controls must not be nested",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/nested-interactive?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#ch-plugin-entry > div,.MobilePushMsgContentstyled__Wrapper-ch-front__sc-128rzn2-1",
+     "html": "<div role=\"button\" class=\"MobilePushMsgContentstyled__Wrapper-ch-front__sc-128rzn2-1 dWhuEL\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".styles_brand_renewal_band__hIYnC",
+     "html": "<a class=\"styles_brand_renewal_band__hIYnC\" data-event-click-tag=\"header_band_brand_renewal\" href=\"/brand-renewal\">NELLのロゴとパッケージが新しくなりました</a>"
+    },
+    {
+     "target": ".styles_sale_band__ppsHS",
+     "html": "<div class=\"styles_sale_band__ppsHS styles_normal___BAaq  styles_date_baked__b9VA_\" data-event-click-tag=\"campaign_band_sale\">"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".styles_mobile__CbTLh > .styles_controls__kFDVA > .styles_prev__lWmIO.styles_arrow__gYRYe[aria-label=\"前のスライド\"]",
+     "html": "<button type=\"button\" class=\"styles_arrow__gYRYe styles_prev__lWmIO\" aria-label=\"前のスライド\">"
+    },
+    {
+     "target": ".styles_mobile__CbTLh > .styles_controls__kFDVA > .styles_arrow__gYRYe[aria-label=\"次のスライド\"]",
+     "html": "<button type=\"button\" class=\"styles_arrow__gYRYe\" aria-label=\"次のスライド\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 2,
+   "cells": 0,
+   "fps": 22
+  },
+  "views": {
+   "first": {
+    "changedIntervals": 1,
+    "intervals": 7,
+    "maxArea": 80
+   },
+   "second": {
+    "changedIntervals": 0,
+    "maxArea": 0,
+    "intervals": 2
+   }
+  },
+  "moving": {
+   "changedIntervals": 1,
+   "intervals": 7,
+   "maxArea": 80
+  },
+  "videos": [
+   {
+    "autoplay": true,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": null,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": ""
+   }
+  ],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 54,
+  "infinite": 1,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 1,
+   "intervals": 3,
+   "maxArea": 70
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー"
+  ],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 94,
+ "score": 67,
+ "breakdown": {
+  "axe": 18,
+  "contrast": 85,
+  "keyboard": 91,
+  "structure": 78,
+  "motion": 75
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・24か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] All touch targets must be 24px large, or leave sufficient space（target-size・2か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] ARIA dialog and alertdialog nodes should have an accessible name（aria-dialog-name・1か所・スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Interactive controls must not be nested（nested-interactive・1か所・スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビューで5秒を過ぎても動き続ける領域（画面の約80%）があり、止めるボタンが見つからない（「動きを減らす」設定では止まる）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Page should contain a level-one heading（page-has-heading-one・1か所・PC）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・2か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 25/170 個のテキストがAA未満（例：「usa__hm」1.32:1、「yanachannel_si」1.7:1、「ずっと安心して」2.39:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "h1 がない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "alt 属性がない画像 4個"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 63 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 24,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".styles_main_product__JV5n2[href$=\"mattress-original\"] > .styles_carousel_container__EjVRB > .styles_large__Ksg7w.styles_sale_ribbon__H3QSt[aria-label=\"セール中\"] > .styles_text__W_DpZ",
+     "html": "<span class=\"styles_text__W_DpZ\">SALE</span>"
+    },
+    {
+     "target": ".styles_main_product__JV5n2[href$=\"mattress-original\"] > .styles_contents_container__ZIXNf > .styles_price_container__9ZnBB > .styles_discount_price_container__1xgxZ > .styles_discounted_price__0Jbij",
+     "html": "<div class=\"styles_discounted_price__0Jbij\">67,915<span class=\"styles_currency__8o6s3\">円<!-- -->〜</span></div>"
+    },
+    {
+     "target": ".styles_main_product__JV5n2[href$=\"mattress-original\"] > .styles_contents_container__ZIXNf > .styles_price_container__9ZnBB > .styles_discount_price_container__1xgxZ > .styles_discounted_price__0Jbij > .styles_currency__8o6s3",
+     "html": "<span class=\"styles_currency__8o6s3\">円<!-- -->〜</span>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".styles_pc___rbvd > .styles_controls__kFDVA > .styles_prev__lWmIO.styles_arrow__gYRYe[aria-label=\"前のスライド\"]",
+     "html": "<button type=\"button\" class=\"styles_arrow__gYRYe styles_prev__lWmIO\" aria-label=\"前のスライド\">"
+    },
+    {
+     "target": ".styles_pc___rbvd > .styles_controls__kFDVA > .styles_arrow__gYRYe[aria-label=\"次のスライド\"]",
+     "html": "<button type=\"button\" class=\"styles_arrow__gYRYe\" aria-label=\"次のスライド\">"
+    }
+   ],
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ]
+  },
+  {
+   "id": "aria-dialog-name",
+   "impact": "serious",
+   "help": "ARIA dialog and alertdialog nodes should have an accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-dialog-name?application=axeAPI",
+   "count": 1,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#ch-plugin-entry > div,.MobileBubblePopupLayer__Wrapper-ch-front__sc-13scx9p-0",
+     "html": "<div role=\"dialog\" class=\"MobileBubblePopupLayer__Wrapper-ch-front__sc-13scx9p-0 jLkayM\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "nested-interactive",
+   "impact": "serious",
+   "help": "Interactive controls must not be nested",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/nested-interactive?application=axeAPI",
+   "count": 1,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#ch-plugin-entry > div,.MobilePushMsgContentstyled__Wrapper-ch-front__sc-128rzn2-1",
+     "html": "<div role=\"button\" class=\"MobilePushMsgContentstyled__Wrapper-ch-front__sc-128rzn2-1 dWhuEL\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".styles_brand_renewal_band__hIYnC",
+     "html": "<a class=\"styles_brand_renewal_band__hIYnC\" data-event-click-tag=\"header_band_brand_renewal\" href=\"/brand-renewal\">NELLのロゴとパッケージが新しくなりました</a>"
+    },
+    {
+     "target": ".styles_sale_band__ppsHS",
+     "html": "<div class=\"styles_sale_band__ppsHS styles_normal___BAaq  styles_date_baked__b9VA_\" data-event-click-tag=\"campaign_band_sale\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

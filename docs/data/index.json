@@ -1,27 +1,27 @@
 {
- "generatedAt": "2026-12-14T08:47:10.286Z",
- "today": "2026-12-14",
+ "generatedAt": "2026-12-15T14:50:52.301Z",
+ "today": "2026-12-15",
  "nextThursday": "2026-12-17",
  "weekRange": {
   "from": "2026-12-11",
   "to": "2026-12-17"
  },
  "thisWeek": [
+  "45f6d6d312e6",
   "94e3b31ea078",
   "770f048a0000",
   "4033a5b51ba5",
-  "0a82ff3b28ce",
-  "3c81462d7714"
+  "0a82ff3b28ce"
  ],
  "queueLength": 0,
  "lastCollect": {
-  "date": "2026-12-14",
-  "at": "2026-12-14T08:36:16.170Z",
+  "date": "2026-12-15",
+  "at": "2026-12-15T14:40:49.305Z",
   "sources": [
    {
     "id": "good-web-design",
     "found": 24,
-    "added": 0
+    "added": 1
    },
    {
     "id": "minimal-gallery",
@@ -36,7 +36,7 @@
    {
     "id": "webdesigngarden",
     "found": 10,
-    "added": 0
+    "added": 1
    },
    {
     "id": "1guu",
@@ -45,18 +45,18 @@
    },
    {
     "id": "sankoudesign",
-    "found": 81,
-    "added": 4
+    "found": 80,
+    "added": 3
    },
    {
     "id": "brilliantdesign",
     "found": 84,
-    "added": 0
+    "added": 1
    },
    {
     "id": "s5-style",
     "found": 119,
-    "added": 0
+    "added": 2
    },
    {
     "id": "muuuuu",
@@ -70,9 +70,9 @@
    },
    {
     "id": "prtimes",
-    "found": 15,
-    "added": 10,
-    "note": "タイトル条件に合うリリース 15件 "
+    "found": 6,
+    "added": 2,
+    "note": "タイトル条件に合うリリース 6件 "
    }
   ]
  },
@@ -123,6 +123,347 @@
   }
  ],
  "sites": [
+  {
+   "id": "45f6d6d312e6",
+   "url": "https://chrishalaska.com/",
+   "domain": "chrishalaska.com",
+   "title": "Chris Halaska | Product designer and owner",
+   "ogImage": "https://chrishalaska.com/og.jpg",
+   "sources": [
+    "minimal-gallery"
+   ],
+   "manual": false,
+   "date": "2026-12-15",
+   "discoveredAt": "2026-12-15",
+   "ok": true,
+   "score": 99,
+   "breakdown": {
+    "axe": 100,
+    "contrast": 100,
+    "keyboard": 100,
+    "structure": 92,
+    "motion": 100
+   },
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 1
+  },
+  {
+   "id": "3a55084e5bb5",
+   "url": "https://ryodgie.com/",
+   "domain": "ryodgie.com",
+   "title": "Ryodgie Barnatia — Designer & Developer, Brand Identity, Websites & E-commerce",
+   "ogImage": "https://www.ryodgie.com/og-home.jpg",
+   "sources": [
+    "minimal-gallery"
+   ],
+   "manual": false,
+   "date": "2026-12-15",
+   "discoveredAt": "2026-12-15",
+   "ok": true,
+   "score": 92,
+   "breakdown": {
+    "axe": 77,
+    "contrast": 100,
+    "keyboard": 91,
+    "structure": 100,
+    "motion": 100
+   },
+   "axeSevere": 1,
+   "bad": 1,
+   "warn": 2
+  },
+  {
+   "id": "41e538bc2cb7",
+   "url": "https://www.wakachoku.com/",
+   "domain": "wakachoku.com",
+   "title": "株式会社ワカチョク｜高卒採用の冊子とWebで地域の若者と企業をつなぐ",
+   "ogImage": "https://www.wakachoku.com/static/img/ogp-default.png",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-15",
+   "discoveredAt": "2026-12-15",
+   "ok": true,
+   "score": 91,
+   "breakdown": {
+    "axe": 85,
+    "contrast": 100,
+    "keyboard": 91,
+    "structure": 100,
+    "motion": 75
+   },
+   "axeSevere": 1,
+   "bad": 4,
+   "warn": 1
+  },
+  {
+   "id": "0b9ffd7f12fd",
+   "url": "https://www.browserbase.com/",
+   "domain": "browserbase.com",
+   "title": "Browserbase",
+   "ogImage": "https://cdn.sanity.io/images/yd6zslid/production/150f4783739729cce34cd1a71ecbd63e0a4de5a9-1824x960.png?rect=0,4,1824,953&w=1200&h=627&fit=crop",
+   "sources": [
+    "io3000"
+   ],
+   "manual": false,
+   "date": "2026-12-15",
+   "discoveredAt": "2026-12-15",
+   "ok": true,
+   "score": 84,
+   "breakdown": {
+    "axe": 76,
+    "contrast": 92,
+    "keyboard": 92,
+    "structure": 82,
+    "motion": 75
+   },
+   "axeSevere": 1,
+   "bad": 2,
+   "warn": 5
+  },
+  {
+   "id": "43cea5431639",
+   "url": "https://thefold.news/",
+   "domain": "thefold.news",
+   "title": "The Fold. Every story true. None of it new.",
+   "ogImage": "https://thefold.news/og.jpg",
+   "sources": [
+    "good-web-design"
+   ],
+   "manual": false,
+   "date": "2026-12-15",
+   "discoveredAt": "2026-12-15",
+   "ok": true,
+   "score": 84,
+   "breakdown": {
+    "axe": 43,
+    "contrast": 100,
+    "keyboard": 97,
+    "structure": 92,
+    "motion": 100
+   },
+   "axeSevere": 3,
+   "bad": 3,
+   "warn": 3
+  },
+  {
+   "id": "8f2f98243462",
+   "url": "https://nell.life/brand-renewal",
+   "domain": "nell.life",
+   "title": "NELL ブランドリニューアル｜NELL マットレス （ネルマットレス）公式サイト",
+   "ogImage": "https://nell.life/ogp_image_brand_renewal.png",
+   "sources": [
+    "sankoudesign"
+   ],
+   "manual": false,
+   "date": "2026-12-15",
+   "discoveredAt": "2026-12-15",
+   "ok": true,
+   "score": 82,
+   "breakdown": {
+    "axe": 52,
+    "contrast": 98,
+    "keyboard": 91,
+    "structure": 98,
+    "motion": 75
+   },
+   "axeSevere": 3,
+   "bad": 4,
+   "warn": 3
+  },
+  {
+   "id": "3111124cabaf",
+   "url": "https://www.funtech.inc/ja/service",
+   "domain": "funtech.inc",
+   "title": "ファンテック｜企業の“ここぞ”に強いブランディングの企画技術チーム",
+   "ogImage": "https://www.funtech.inc/service/og/top.jpg",
+   "sources": [
+    "muuuuu"
+   ],
+   "manual": false,
+   "date": "2026-12-15",
+   "discoveredAt": "2026-12-15",
+   "ok": true,
+   "score": 81,
+   "breakdown": {
+    "axe": 47,
+    "contrast": 98,
+    "keyboard": 91,
+    "structure": 100,
+    "motion": 75
+   },
+   "axeSevere": 3,
+   "bad": 4,
+   "warn": 2
+  },
+  {
+   "id": "4499e9fcba7f",
+   "url": "https://aday.daikifujita.com/",
+   "domain": "aday.daikifujita.com",
+   "title": "A DAY — Seasons of Youth",
+   "ogImage": "https://aday.daikifujita.com/a-day-seasons-of-youth-spring.jpg",
+   "sources": [
+    "s5-style"
+   ],
+   "manual": false,
+   "date": "2026-12-15",
+   "discoveredAt": "2026-12-15",
+   "ok": true,
+   "score": 79,
+   "breakdown": {
+    "axe": 92,
+    "contrast": 50,
+    "keyboard": 91,
+    "structure": 71,
+    "motion": 100
+   },
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 5
+  },
+  {
+   "id": "8f608104f7d0",
+   "url": "https://radio.stans.jp/",
+   "domain": "radio.stans.jp",
+   "title": "スタンスラジオ｜福岡のデザイン会社スタンスのPodcast",
+   "ogImage": "https://radio.stans.jp/ogp.jpg",
+   "sources": [
+    "sankoudesign"
+   ],
+   "manual": false,
+   "date": "2026-12-15",
+   "discoveredAt": "2026-12-15",
+   "ok": true,
+   "score": 78,
+   "breakdown": {
+    "axe": 84,
+    "contrast": 50,
+    "keyboard": 91,
+    "structure": 100,
+    "motion": 75
+   },
+   "axeSevere": 1,
+   "bad": 2,
+   "warn": 2
+  },
+  {
+   "id": "a17637d49f64",
+   "url": "https://go-drive.co.jp/",
+   "domain": "go-drive.co.jp",
+   "title": "GOドライブ株式会社｜データと人をつなぐテクノロジーで、運転の進化をドライブする",
+   "ogImage": "https://go-drive.co.jp/images/common/ogp.png",
+   "sources": [
+    "webdesigngarden"
+   ],
+   "manual": false,
+   "date": "2026-12-15",
+   "discoveredAt": "2026-12-15",
+   "ok": true,
+   "score": 77,
+   "breakdown": {
+    "axe": 66,
+    "contrast": 100,
+    "keyboard": 80,
+    "structure": 82,
+    "motion": 45
+   },
+   "axeSevere": 2,
+   "bad": 5,
+   "warn": 4
+  },
+  {
+   "id": "a34bd47d31cf",
+   "url": "https://suetsugu.ch/",
+   "domain": "suetsugu.ch",
+   "title": "Japanische Futons & Tatami | Suetsugu",
+   "ogImage": "https://suetsugu.ch/wp-content/uploads/2026/11/ogp_Large.jpg",
+   "sources": [
+    "s5-style",
+    "muuuuu"
+   ],
+   "manual": false,
+   "date": "2026-12-15",
+   "discoveredAt": "2026-12-15",
+   "ok": true,
+   "score": 67,
+   "breakdown": {
+    "axe": 24,
+    "contrast": 90,
+    "keyboard": 83,
+    "structure": 100,
+    "motion": 45
+   },
+   "axeSevere": 3,
+   "bad": 4,
+   "warn": 6
+  },
+  {
+   "id": "c68d834113a3",
+   "url": "https://nell.life/",
+   "domain": "nell.life",
+   "title": "NELL（ネル） マットレス｜【公式】寝返りを科学した、あたらしいマットレス",
+   "ogImage": "https://nell.life/ogp_image_v2.png",
+   "sources": [
+    "sankoudesign"
+   ],
+   "manual": false,
+   "date": "2026-12-15",
+   "discoveredAt": "2026-12-15",
+   "ok": true,
+   "score": 67,
+   "breakdown": {
+    "axe": 18,
+    "contrast": 85,
+    "keyboard": 91,
+    "structure": 78,
+    "motion": 75
+   },
+   "axeSevere": 4,
+   "bad": 5,
+   "warn": 6
+  },
+  {
+   "id": "201ff248f059",
+   "url": "https://www.dh-realestate.co.jp/tsunagari/",
+   "domain": "dh-realestate.co.jp",
+   "title": "",
+   "ogImage": "",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-15",
+   "discoveredAt": "2026-12-15",
+   "ok": false,
+   "error": "HTTP 403",
+   "score": null,
+   "breakdown": null,
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 0
+  },
+  {
+   "id": "263a1882b6f7",
+   "url": "https://www.expedia.com/route66/detour/big-bear",
+   "domain": "expedia.com",
+   "title": "",
+   "ogImage": "",
+   "sources": [
+    "brilliantdesign"
+   ],
+   "manual": false,
+   "date": "2026-12-15",
+   "discoveredAt": "2026-12-15",
+   "ok": false,
+   "error": "HTTP 429",
+   "score": null,
+   "breakdown": null,
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 0
+  },
   {
    "id": "3c81462d7714",
    "url": "https://kurayasoba.com/",

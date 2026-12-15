@@ -1,0 +1,17 @@
+{
+ "id": "263a1882b6f7",
+ "url": "https://www.expedia.com/route66/detour/big-bear",
+ "domain": "expedia.com",
+ "sources": [
+  "brilliantdesign"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-15",
+ "date": "2026-12-15",
+ "auditedAt": "2026-12-15T14:46:34.387Z",
+ "ok": false,
+ "status": 429,
+ "finalUrl": "https://www.expedia.com/route66/detour/big-bear",
+ "error": "HTTP 429",
+ "durationSec": 3
+}

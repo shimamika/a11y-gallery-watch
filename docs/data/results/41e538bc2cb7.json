@@ -1,0 +1,227 @@
+{
+ "id": "41e538bc2cb7",
+ "url": "https://www.wakachoku.com/",
+ "domain": "wakachoku.com",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-15",
+ "date": "2026-12-15",
+ "auditedAt": "2026-12-15T14:49:49.030Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.wakachoku.com/",
+ "static": {
+  "title": "株式会社ワカチョク｜高卒採用の冊子とWebで地域の若者と企業をつなぐ",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "高卒採用の冊子とWebで地域の若者と企業をつなぐ 株式会社ワカチョク"
+  ],
+  "hasMain": true,
+  "skipLink": "本文へ移動",
+  "zoomBlocked": false,
+  "imgTotal": 25,
+  "imgNoAlt": 0,
+  "ogImage": "https://www.wakachoku.com/static/img/ogp-default.png",
+  "description": "株式会社ワカチョクは、高校生・専門学校生と地元の企業をつなぐ採用冊子とWebをつくり、フランチャイズで各地に広げている会社です。事業は、新卒採用メディア（採用冊子・Web）の企画・制作・運営と、高卒専門 就職支援事業FC の運営です。エリア診断と無料相談で、地域での開業をご案内します。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".cta__en",
+     "html": "<p class=\"cta__en\" aria-hidden=\"true\">CONTACT</p>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 2,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 37,
+  "trapped": false,
+  "indicatorRatio": 0.8611111111111112,
+  "noIndicator": [
+   "a「無料で相談する（お問い合わせ）→」",
+   "a「エリア診断を見る→」",
+   "a「ワカチョクについて→」",
+   "a「記事一覧へ→」",
+   "a「無料で相談する（お問い合わせ）→」"
+  ],
+  "weakOutline": [
+   "a「次の事業の柱を探している会社へ 地元企業と高校をつなぐ採用冊子ビジネス始める前に」(2.21:1)"
+  ],
+  "weakOutlineCount": 1,
+  "hiddenFocus": [
+   "section「」"
+  ],
+  "hiddenFocusCount": 1,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 112,
+  "passAA": 112,
+  "passAAA": 91,
+  "min": 4.83,
+  "fails": []
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".cta__en",
+     "html": "<p class=\"cta__en\" aria-hidden=\"true\">CONTACT</p>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 57
+  },
+  "views": {
+   "first": {
+    "changedIntervals": 7,
+    "intervals": 7,
+    "maxArea": 13.8
+   },
+   "second": {
+    "changedIntervals": 2,
+    "intervals": 2,
+    "maxArea": 17.5
+   }
+  },
+  "moving": {
+   "changedIntervals": 2,
+   "intervals": 2,
+   "maxArea": 17.5
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 2,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー",
+   "セカンドビュー"
+  ],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 63,
+ "score": 91,
+ "breakdown": {
+  "axe": 85,
+  "contrast": 100,
+  "keyboard": 91,
+  "structure": 100,
+  "motion": 75
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・1か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 14%（例：a「無料で相談する（お問い合わせ）→」、a「エリア診断を見る→」、a「ワカチョクについて→」）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 1か所（例：section「」）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビュー・セカンドビューで5秒を過ぎても動き続ける領域（画面の約17.5%）があり、止めるボタンが見つからない（「動きを減らす」設定では止まる）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカス枠と背景のコントラストが3:1未満 1か所（例：a「次の事業の柱を探している会社へ 地元企業と高校をつなぐ採用冊子ビジネス始める前に」(2.21:1)）"
+  },
+  {
+   "level": "good",
+   "area": "コントラスト",
+   "text": "実画面で測った 112 個のテキストがすべてAA合格（AAA合格 91個）"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".cta__en",
+     "html": "<p class=\"cta__en\" aria-hidden=\"true\">CONTACT</p>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  }
+ ]
+}

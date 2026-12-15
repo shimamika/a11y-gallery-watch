@@ -1,0 +1,402 @@
+{
+ "id": "3111124cabaf",
+ "url": "https://www.funtech.inc/ja/service",
+ "domain": "funtech.inc",
+ "sources": [
+  "muuuuu"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-15",
+ "date": "2026-12-15",
+ "auditedAt": "2026-12-15T14:48:42.543Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.funtech.inc/ja/service",
+ "static": {
+  "title": "ファンテック｜企業の“ここぞ”に強いブランディングの企画技術チーム",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "Designing Home Runs."
+  ],
+  "hasMain": true,
+  "skipLink": "本文へ移動",
+  "zoomBlocked": false,
+  "imgTotal": 235,
+  "imgNoAlt": 0,
+  "ogImage": "https://www.funtech.inc/service/og/top.jpg",
+  "description": "ファンテック（FunTech Inc.）は、企業の“ここぞ”の瞬間に強いブランディングの企画技術会社です。CI・ロゴなどのブランディングと、Webサイトや映像のデザイン制作を、採用・周年・サービスの転機に合わせて企画から実装まで手がけます。"
+ },
+ "axePC": [],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 5,
+  "autoplayVideosReduced": 0,
+  "pauseControl": true
+ },
+ "keyboard": {
+  "stops": 77,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [
+   "a「Goodpatch Inc. 代表取締役社長 土屋 様 の記事を note で読」(1.07:1)",
+   "a「Tokyu Corporation 新卒採用担当 古橋 様 URBANHACKS」(1.07:1)",
+   "a「Sunbelx Holdings Inc. 人事部 萬 様 吉岡 様 の記事を 」(1.07:1)",
+   "a「Penguin Capital Inc. 代表取締役社長 崎原 様 の記事を n」(1.07:1)",
+   "a「Digital Brand Book を新しいタブで開く」(1.16:1)",
+   "a「Immersive Experience を新しいタブで開く」(1.16:1)",
+   "a「Vibe Design Workflow を新しいタブで開く」(1.16:1)",
+   "a「01Corporate Branding企業成長や変革の起爆剤となる力強いCIデ」(1.16:1)",
+   "a「02Recruit Branding狙う人材に強烈に刺さる胸踊る採用ブランディン」(1.16:1)",
+   "a「03Anniversary Branding過去を礎に次の5年の空気を変える目を」(1.16:1)"
+  ],
+  "weakOutlineCount": 23,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 43,
+  "passAA": 42,
+  "passAAA": 42,
+  "min": 2.89,
+  "fails": [
+   {
+    "text": "/ EN",
+    "ratio": 2.89,
+    "fs": 24,
+    "large": true,
+    "color": "rgb(96,96,96)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 33,
+   "samples": [
+    {
+     "target": ".fw__media-link[aria-label=\"上場5年、創業15周年の変革の姿勢表現\"][href$=\"vupghw1oc1w\"] > .touch-tag[aria-hidden=\"true\"]",
+     "html": "<span class=\"touch-tag\" aria-hidden=\"true\" style=\"--tag-bg: #d44a00; --tag-fg: #fff;\">"
+    },
+    {
+     "target": "button[data-i=\"0-1\"]",
+     "html": "<button type=\"button\" class=\"fw__chip\" aria-pressed=\"false\" data-i=\"0-1\">15th Anniversary Site</button>"
+    },
+    {
+     "target": "button[data-i=\"0-2\"]",
+     "html": "<button type=\"button\" class=\"fw__chip\" aria-pressed=\"false\" data-i=\"0-2\">15th Anniversary Video</button>"
+    }
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 5,
+   "samples": [
+    {
+     "target": ".fw__media-link[aria-label=\"上場5年、創業15周年の変革の姿勢表現\"][href$=\"vupghw1oc1w\"]",
+     "html": "<a class=\"fw__media-link touch-tag-host\" aria-label=\"上場5年、創業15周年の変革の姿勢表現\" href=\"/ja/service/work/vupghw1oc1w\">"
+    },
+    {
+     "target": ".fw__media-link[aria-label=\"VC業界“コモディティ化”からの脱却\"][href$=\"ywryu66vib2\"]",
+     "html": "<a class=\"fw__media-link touch-tag-host\" aria-label=\"VC業界“コモディティ化”からの脱却\" href=\"/ja/service/work/ywryu66vib2\">"
+    },
+    {
+     "target": ".fw__media-link[aria-label=\"第二創業期の“金融機関らしさ”からの脱却\"][href$=\"1d5aui0eh\"]",
+     "html": "<a class=\"fw__media-link touch-tag-host\" aria-label=\"第二創業期の“金融機関らしさ”からの脱却\" href=\"/ja/service/work/1d5aui0eh\">"
+    }
+   ]
+  },
+  {
+   "id": "scrollable-region-focusable",
+   "impact": "serious",
+   "help": "Scrollable region must have keyboard access",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag211",
+    "wcag213"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".stories-row",
+     "html": "<ul class=\"t3-grid3 stories-row\" data-lenis-prevent-touch=\"true\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "Service Menu",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": true,
+  "focusReturns": true
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 1,
+   "cells": 0,
+   "fps": 10
+  },
+  "views": {
+   "first": {
+    "changedIntervals": 7,
+    "intervals": 7,
+    "maxArea": 30.6
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 7,
+   "intervals": 7,
+   "maxArea": 30.6
+  },
+  "videos": [
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": false,
+    "controls": false,
+    "duration": null,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://svc.ft-cdn.net/work/goodpatch/2.mp4"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": null,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://svc.ft-cdn.net/work/anri/1.mp4"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": false,
+    "controls": false,
+    "duration": null,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://svc.ft-cdn.net/work/penguin-capital/1.mp4"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": null,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://svc.ft-cdn.net/work/nissan/3.mp4"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": false,
+    "controls": false,
+    "duration": null,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://svc.ft-cdn.net/work/eight-design/6.mp4"
+   }
+  ],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 306,
+  "infinite": 8,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー"
+  ],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 118,
+ "score": 81,
+ "breakdown": {
+  "axe": 47,
+  "contrast": 98,
+  "keyboard": 91,
+  "structure": 100,
+  "motion": 75
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・33か所・スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must have their visible text as part of their accessible name（label-content-name-mismatch・5か所・スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Scrollable region must have keyboard access（scrollable-region-focusable・1か所・スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビューで5秒を過ぎても動き続ける領域（画面の約30.6%）があり、止めるボタンが見つからない（「動きを減らす」設定では止まる）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 1/43 個のテキストがAA未満（例：「/ EN」2.89:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカス枠と背景のコントラストが3:1未満 23か所（例：a「Goodpatch Inc. 代表取締役社長 土屋 様 の記事を note で読」(1.07:1)、a「Tokyu Corporation 新卒採用担当 古橋 様 URBANHACKS」(1.07:1)）"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 77 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "スマホメニュー",
+   "text": "メニューボタン「Service Menu」は開閉・フォーカス管理・Escまで正しく動く"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 33,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".fw__media-link[aria-label=\"上場5年、創業15周年の変革の姿勢表現\"][href$=\"vupghw1oc1w\"] > .touch-tag[aria-hidden=\"true\"]",
+     "html": "<span class=\"touch-tag\" aria-hidden=\"true\" style=\"--tag-bg: #d44a00; --tag-fg: #fff;\">"
+    },
+    {
+     "target": "button[data-i=\"0-1\"]",
+     "html": "<button type=\"button\" class=\"fw__chip\" aria-pressed=\"false\" data-i=\"0-1\">15th Anniversary Site</button>"
+    },
+    {
+     "target": "button[data-i=\"0-2\"]",
+     "html": "<button type=\"button\" class=\"fw__chip\" aria-pressed=\"false\" data-i=\"0-2\">15th Anniversary Video</button>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "count": 5,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".fw__media-link[aria-label=\"上場5年、創業15周年の変革の姿勢表現\"][href$=\"vupghw1oc1w\"]",
+     "html": "<a class=\"fw__media-link touch-tag-host\" aria-label=\"上場5年、創業15周年の変革の姿勢表現\" href=\"/ja/service/work/vupghw1oc1w\">"
+    },
+    {
+     "target": ".fw__media-link[aria-label=\"VC業界“コモディティ化”からの脱却\"][href$=\"ywryu66vib2\"]",
+     "html": "<a class=\"fw__media-link touch-tag-host\" aria-label=\"VC業界“コモディティ化”からの脱却\" href=\"/ja/service/work/ywryu66vib2\">"
+    },
+    {
+     "target": ".fw__media-link[aria-label=\"第二創業期の“金融機関らしさ”からの脱却\"][href$=\"1d5aui0eh\"]",
+     "html": "<a class=\"fw__media-link touch-tag-host\" aria-label=\"第二創業期の“金融機関らしさ”からの脱却\" href=\"/ja/service/work/1d5aui0eh\">"
+    }
+   ],
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ]
+  },
+  {
+   "id": "scrollable-region-focusable",
+   "impact": "serious",
+   "help": "Scrollable region must have keyboard access",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axeAPI",
+   "count": 1,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".stories-row",
+     "html": "<ul class=\"t3-grid3 stories-row\" data-lenis-prevent-touch=\"true\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag211",
+    "wcag213"
+   ]
+  }
+ ]
+}

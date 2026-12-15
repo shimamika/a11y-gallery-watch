@@ -1,0 +1,206 @@
+{
+ "id": "4499e9fcba7f",
+ "url": "https://aday.daikifujita.com/",
+ "domain": "aday.daikifujita.com",
+ "sources": [
+  "s5-style"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-15",
+ "date": "2026-12-15",
+ "auditedAt": "2026-12-15T14:46:37.617Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://aday.daikifujita.com/",
+ "static": {
+  "title": "A DAY — Seasons of Youth",
+  "lang": "ja",
+  "h1Count": 0,
+  "h1Text": [],
+  "hasMain": false,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 1,
+  "imgNoAlt": 0,
+  "ogImage": "https://aday.daikifujita.com/a-day-seasons-of-youth-spring.jpg",
+  "description": "One day in the lives of two young people. The same road, from dawn to dusk, through all four seasons."
+ },
+ "axePC": [
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 2,
+   "samples": [
+    {
+     "target": "#loading-count",
+     "html": "<span id=\"loading-count\" role=\"progressbar\" aria-label=\"読み込み\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"24\">24</span>"
+    },
+    {
+     "target": "#stage",
+     "html": "<canvas id=\"stage\" data-engine=\"three.js r187 webgpu\" width=\"128\" height=\"80\"></canvas>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "intervals": 3,
+  "maxArea": 0
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 1,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 0,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 1,
+  "passAA": 1,
+  "passAAA": 1,
+  "min": 14.54,
+  "fails": []
+ },
+ "axeSP": [
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 2,
+   "samples": [
+    {
+     "target": "#loading-count",
+     "html": "<span id=\"loading-count\" role=\"progressbar\" aria-label=\"読み込み\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"46\">46</span>"
+    },
+    {
+     "target": "#stage",
+     "html": "<canvas id=\"stage\" data-engine=\"three.js r187 webgpu\" width=\"59\" height=\"128\"></canvas>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 0
+  },
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "maxArea": 0,
+    "intervals": 7
+   },
+   "second": null
+  },
+  "moving": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 7
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 1,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "intervals": 3,
+   "maxArea": 0
+  },
+  "movingAfter5s": false,
+  "movingViews": [],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 189,
+ "score": 79,
+ "breakdown": {
+  "axe": 92,
+  "contrast": 50,
+  "keyboard": 91,
+  "structure": 71,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・2か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "測定できたテキストが 1 個だけでした（canvas・画像中心のサイトの可能性）。目視での確認を推奨"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "h1 がない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "main ランドマークがない"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "読み込み5秒後に動き続ける要素なし"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#loading-count",
+     "html": "<span id=\"loading-count\" role=\"progressbar\" aria-label=\"読み込み\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"24\">24</span>"
+    },
+    {
+     "target": "#stage",
+     "html": "<canvas id=\"stage\" data-engine=\"three.js r187 webgpu\" width=\"128\" height=\"80\"></canvas>"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

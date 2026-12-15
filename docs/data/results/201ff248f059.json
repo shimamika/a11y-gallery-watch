@@ -1,0 +1,17 @@
+{
+ "id": "201ff248f059",
+ "url": "https://www.dh-realestate.co.jp/tsunagari/",
+ "domain": "dh-realestate.co.jp",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-15",
+ "date": "2026-12-15",
+ "auditedAt": "2026-12-15T14:49:46.845Z",
+ "ok": false,
+ "status": 403,
+ "finalUrl": "https://www.dh-realestate.co.jp/tsunagari/",
+ "error": "HTTP 403",
+ "durationSec": 2
+}

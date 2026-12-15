@@ -422,20 +422,23 @@
   "firstSeen": "2026-12-09",
   "sources": [
    "webdesigngarden",
-   "s5-style"
+   "s5-style",
+   "sankoudesign"
   ]
  },
  "https://www.ntt-west.co.jp/challenged/": {
   "firstSeen": "2026-12-09",
   "sources": [
    "webdesigngarden",
-   "manual"
+   "manual",
+   "sankoudesign"
   ]
  },
  "https://www.shikishima-j.co.jp/65th-anniversary/": {
   "firstSeen": "2026-12-09",
   "sources": [
-   "webdesigngarden"
+   "webdesigngarden",
+   "sankoudesign"
   ]
  },
  "https://chromatica-design.com/": {
@@ -1496,7 +1499,8 @@
   "firstSeen": "2026-12-09",
   "sources": [
    "s5-style",
-   "901-design"
+   "901-design",
+   "sankoudesign"
   ]
  },
  "https://aohitsuji-fan.org/": {
@@ -2704,6 +2708,91 @@
  },
  "https://www.recruit.coprec.co.jp/": {
   "firstSeen": "2026-12-14",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://thefold.news/": {
+  "firstSeen": "2026-12-15",
+  "sources": [
+   "good-web-design"
+  ]
+ },
+ "https://ryodgie.com/": {
+  "firstSeen": "2026-12-15",
+  "sources": [
+   "minimal-gallery"
+  ]
+ },
+ "https://chrishalaska.com/": {
+  "firstSeen": "2026-12-15",
+  "sources": [
+   "minimal-gallery"
+  ]
+ },
+ "https://www.browserbase.com/": {
+  "firstSeen": "2026-12-15",
+  "sources": [
+   "io3000"
+  ]
+ },
+ "https://go-drive.co.jp/": {
+  "firstSeen": "2026-12-15",
+  "sources": [
+   "webdesigngarden"
+  ]
+ },
+ "https://radio.stans.jp/": {
+  "firstSeen": "2026-12-15",
+  "sources": [
+   "sankoudesign"
+  ]
+ },
+ "https://nell.life/brand-renewal": {
+  "firstSeen": "2026-12-15",
+  "sources": [
+   "sankoudesign"
+  ]
+ },
+ "https://nell.life/": {
+  "firstSeen": "2026-12-15",
+  "sources": [
+   "sankoudesign"
+  ]
+ },
+ "https://www.expedia.com/route66/detour/big-bear": {
+  "firstSeen": "2026-12-15",
+  "sources": [
+   "brilliantdesign"
+  ]
+ },
+ "https://aday.daikifujita.com/": {
+  "firstSeen": "2026-12-15",
+  "sources": [
+   "s5-style"
+  ]
+ },
+ "https://suetsugu.ch/": {
+  "firstSeen": "2026-12-15",
+  "sources": [
+   "s5-style",
+   "muuuuu"
+  ]
+ },
+ "https://www.funtech.inc/ja/service": {
+  "firstSeen": "2026-12-15",
+  "sources": [
+   "muuuuu"
+  ]
+ },
+ "https://www.dh-realestate.co.jp/tsunagari/": {
+  "firstSeen": "2026-12-15",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://www.wakachoku.com/": {
+  "firstSeen": "2026-12-15",
   "sources": [
    "prtimes"
   ]

@@ -1,0 +1,527 @@
+{
+ "id": "a34bd47d31cf",
+ "url": "https://suetsugu.ch/",
+ "domain": "suetsugu.ch",
+ "sources": [
+  "s5-style",
+  "muuuuu"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-15",
+ "date": "2026-12-15",
+ "auditedAt": "2026-12-15T14:46:54.780Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://suetsugu.ch/",
+ "static": {
+  "title": "Japanische Futons & Tatami | Suetsugu",
+  "lang": "de-CH",
+  "h1Count": 1,
+  "h1Text": [
+   "Suetsugu"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 32,
+  "imgNoAlt": 0,
+  "ogImage": "https://suetsugu.ch/wp-content/uploads/2026/11/ogp_Large.jpg",
+  "description": "Japanische Handwerkskunst für Ihr Zuhause: Massivholzmöbel, traditionelle Tatami-Matten und Futons aus Japan – kuratiert für die Schweiz."
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 19,
+   "samples": [
+    {
+     "target": "h1 > a[href=\"/\"]",
+     "html": "<a href=\"/\">Suetsugu</a>"
+    },
+    {
+     "target": "a[href=\"/\"] > .l-header_nav_list-inner",
+     "html": "<span class=\"l-header_nav_list-inner\">Home\n\t\t\t\t\t</span>"
+    },
+    {
+     "target": "a[href$=\"ueber-uns/\"] > .l-header_nav_list-inner",
+     "html": "<span class=\"l-header_nav_list-inner\">Über uns\n\t\t\t\t\t</span>"
+    }
+   ]
+  },
+  {
+   "id": "input-button-name",
+   "impact": "critical",
+   "help": "Input buttons must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/input-button-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".tnp-submit",
+     "html": "<input class=\"tnp-submit\" type=\"submit\" value=\" \" style=\"\">"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".l-header_nav",
+     "html": "<nav class=\"l-header_nav\">"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".cookie-statement[href$=\"suetsugu.ch/\"][data-relative_url=\"\"]",
+     "html": "<a class=\"cmplz-link cookie-statement\" href=\"https://suetsugu.ch/\" data-relative_url=\"\"></a>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 3,
+  "intervals": 3,
+  "maxArea": 86.9
+ },
+ "motion": {
+  "infiniteReduced": 1,
+  "infiniteNormal": 1,
+  "autoplayVideosReduced": 2,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 5,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 69,
+  "passAA": 62,
+  "passAAA": 56,
+  "min": 2.26,
+  "fails": [
+   {
+    "text": "Geschichte",
+    "ratio": 2.26,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "Kyotango,",
+    "ratio": 2.26,
+    "fs": 30,
+    "large": true,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "der",
+    "ratio": 2.26,
+    "fs": 30,
+    "large": true,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "Ort",
+    "ratio": 2.26,
+    "fs": 30,
+    "large": true,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "Wir bieten hochwertige, originale Japani",
+    "ratio": 3.8,
+    "fs": 18,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "Über den Showroom",
+    "ratio": 3.8,
+    "fs": 18,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "Jeden Samstag von 12:00 bis 16:00 Uhr ge",
+    "ratio": 3.8,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 12,
+   "samples": [
+    {
+     "target": "h1 > a[href=\"/\"]",
+     "html": "<a href=\"/\">Suetsugu</a>"
+    },
+    {
+     "target": ".l-kv_middletxt-inr--01",
+     "html": "<span class=\"l-kv_middletxt-inr l-kv_middletxt-inr--01\">Stille Natur, </span>"
+    },
+    {
+     "target": ".l-kv_middletxt-inr--02",
+     "html": "<span class=\"l-kv_middletxt-inr l-kv_middletxt-inr--02\">alltägliches Leben. </span>"
+    }
+   ]
+  },
+  {
+   "id": "input-button-name",
+   "impact": "critical",
+   "help": "Input buttons must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/input-button-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".tnp-submit",
+     "html": "<input class=\"tnp-submit\" type=\"submit\" value=\" \" style=\"\">"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".l-footer_nav-right",
+     "html": "<nav class=\"l-footer_nav-right\">"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".cookie-statement[href$=\"suetsugu.ch/\"][data-relative_url=\"\"]",
+     "html": "<a class=\"cmplz-link cookie-statement\" href=\"https://suetsugu.ch/\" data-relative_url=\"\"></a>"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".s-und_menu-cart",
+     "html": "<div class=\"s-und_menu-cart js-cart-button\"><a href=\"https://suetsugu.ch/warenkorb/\"><span class=\"s-und_menu-cart_fig\"></span><b>(<span class=\"my-cart-count\">0<"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "Menü",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": false,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 1,
+   "cells": 0,
+   "fps": 25
+  },
+  "views": {
+   "first": {
+    "changedIntervals": 7,
+    "intervals": 7,
+    "maxArea": 90.6
+   },
+   "second": {
+    "changedIntervals": 1,
+    "intervals": 2,
+    "maxArea": 93.8
+   }
+  },
+  "moving": {
+   "changedIntervals": 1,
+   "intervals": 2,
+   "maxArea": 93.8
+  },
+  "videos": [
+   {
+    "autoplay": true,
+    "playing": true,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 37,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 20,
+    "src": "https://d3e6aodifj8sip.cloudfront.net/video/pc_A.mp4"
+   }
+  ],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 1,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 3,
+   "intervals": 3,
+   "maxArea": 86.9
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー",
+   "セカンドビュー"
+  ],
+  "reducedStillMoving": true,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 108,
+ "score": 67,
+ "breakdown": {
+  "axe": 24,
+  "contrast": 90,
+  "keyboard": 83,
+  "structure": 100,
+  "motion": 45
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[致命的] Input buttons must have discernible text（input-button-name・1か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・19か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Links must have discernible text（link-name・1か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビュー・セカンドビューで5秒を過ぎても動き続ける領域（画面の約93.8%）があり、止めるボタンが見つからない"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Landmarks should have a unique role or role/label/title (i.e. accessible name) combination（landmark-unique・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・1か所・スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 7/69 個のテキストがAA未満（例：「Geschichte」2.26:1、「Kyotango,」2.26:1、「der」2.26:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escキーでメニューが閉じない"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも動き続ける"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 5 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "input-button-name",
+   "impact": "critical",
+   "help": "Input buttons must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/input-button-name?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".tnp-submit",
+     "html": "<input class=\"tnp-submit\" type=\"submit\" value=\" \" style=\"\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 19,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "h1 > a[href=\"/\"]",
+     "html": "<a href=\"/\">Suetsugu</a>"
+    },
+    {
+     "target": "a[href=\"/\"] > .l-header_nav_list-inner",
+     "html": "<span class=\"l-header_nav_list-inner\">Home\n\t\t\t\t\t</span>"
+    },
+    {
+     "target": "a[href$=\"ueber-uns/\"] > .l-header_nav_list-inner",
+     "html": "<span class=\"l-header_nav_list-inner\">Über uns\n\t\t\t\t\t</span>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".cookie-statement[href$=\"suetsugu.ch/\"][data-relative_url=\"\"]",
+     "html": "<a class=\"cmplz-link cookie-statement\" href=\"https://suetsugu.ch/\" data-relative_url=\"\"></a>"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".l-header_nav",
+     "html": "<nav class=\"l-header_nav\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 1,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".s-und_menu-cart",
+     "html": "<div class=\"s-und_menu-cart js-cart-button\"><a href=\"https://suetsugu.ch/warenkorb/\"><span class=\"s-und_menu-cart_fig\"></span><b>(<span class=\"my-cart-count\">0<"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

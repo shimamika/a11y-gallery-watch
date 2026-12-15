@@ -1,0 +1,417 @@
+{
+ "id": "43cea5431639",
+ "url": "https://thefold.news/",
+ "domain": "thefold.news",
+ "sources": [
+  "good-web-design"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-15",
+ "date": "2026-12-15",
+ "auditedAt": "2026-12-15T14:41:29.548Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://thefold.news/",
+ "static": {
+  "title": "The Fold. Every story true. None of it new.",
+  "lang": "en-GB",
+  "h1Count": 2,
+  "h1Text": [
+   "The FoldThe FoldThe Fold",
+   "Paper now arrives on the web"
+  ],
+  "hasMain": true,
+  "skipLink": "Skip to the stories",
+  "zoomBlocked": false,
+  "imgTotal": 13,
+  "imgNoAlt": 0,
+  "ogImage": "https://thefold.news/og.jpg",
+  "description": "A newspaper about the words the web took from print. Every story true. None of it new."
+ },
+ "axePC": [
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": "a[href$=\"#fold\"]",
+     "html": "<a href=\"#fold\" aria-label=\"Best stories move to the top half\">"
+    },
+    {
+     "target": ".slug__page",
+     "html": "<button type=\"button\" class=\"slug__page\" data-contents-toggle=\"\" aria-expanded=\"false\" aria-controls=\"contents\" aria-label=\"Contents. Now reading: Page 1, Fold\""
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".colour-bar--all",
+     "html": "<nav class=\"colour-bar colour-bar--all\" aria-label=\"Pages\">"
+    },
+    {
+     "target": "div[data-page=\"A1 Front page\"] > .sheet > nav[aria-label=\"Other pages\"]",
+     "html": "<nav class=\"band\" aria-label=\"Other pages\"><div class=\"span-6 turns agate\"><a href=\"/colophon/\">Last page: Colophon</a><a href=\"/web/\" data-next=\"page 2, Web\">P"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 6,
+   "samples": [
+    {
+     "target": "li:nth-child(1) > a[href$=\"#lead-turn\"]",
+     "html": "<a href=\"#lead-turn\">Fold</a>"
+    },
+    {
+     "target": ".index > li:nth-child(2) > a[href$=\"web/\"]",
+     "html": "<a href=\"/web/\">Web</a>"
+    },
+    {
+     "target": ".index > li:nth-child(3) > a[href$=\"markup/\"]",
+     "html": "<a href=\"/markup/\">Markup</a>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": true
+ },
+ "keyboard": {
+  "stops": 80,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [
+   "button「Between lines 1 and 2: no leads」(2.54:1)",
+   "button「Between lines 2 and 3: no leads」(2.54:1)",
+   "button「Between lines 3 and 4: no leads」(2.54:1)"
+  ],
+  "weakOutlineCount": 3,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 283,
+  "passAA": 283,
+  "passAAA": 227,
+  "min": 5.72,
+  "fails": []
+ },
+ "axeSP": [
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": "a[href$=\"#fold\"]",
+     "html": "<a href=\"#fold\" aria-label=\"Best stories move to the top half\">"
+    },
+    {
+     "target": ".slug__page",
+     "html": "<button type=\"button\" class=\"slug__page\" data-contents-toggle=\"\" aria-expanded=\"false\" aria-controls=\"contents\" aria-label=\"Contents. Now reading: Page 1, Fold\""
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".colour-bar--all",
+     "html": "<nav class=\"colour-bar colour-bar--all\" aria-label=\"Pages\">"
+    },
+    {
+     "target": "div[data-folded=\"\"] > nav[aria-label=\"Other pages\"]",
+     "html": "<nav class=\"band\" aria-label=\"Other pages\"><div class=\"span-6 turns agate\"><a href=\"/colophon/\">Last page: Colophon</a><a href=\"/web/\" data-next=\"page 2, Web\">P"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".puzzles__go",
+     "html": "<a class=\"puzzles__go\" href=\"/puzzles/\">"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 6,
+   "samples": [
+    {
+     "target": "li:nth-child(1) > a[href$=\"#lead-turn\"]",
+     "html": "<a href=\"#lead-turn\">Fold</a>"
+    },
+    {
+     "target": ".index > li:nth-child(2) > a[href$=\"web/\"]",
+     "html": "<a href=\"/web/\">Web</a>"
+    },
+    {
+     "target": ".index > li:nth-child(3) > a[href$=\"markup/\"]",
+     "html": "<a href=\"/markup/\">Markup</a>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 0
+  },
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "maxArea": 0,
+    "intervals": 7
+   },
+   "second": {
+    "changedIntervals": 1,
+    "intervals": 2,
+    "maxArea": 1.3
+   }
+  },
+  "moving": {
+   "changedIntervals": 1,
+   "intervals": 2,
+   "maxArea": 1.3
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": "Motion on",
+  "carousels": 0,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3
+  },
+  "movingAfter5s": false,
+  "movingViews": [],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 60,
+ "score": 84,
+ "breakdown": {
+  "axe": 43,
+  "contrast": 100,
+  "keyboard": 97,
+  "structure": 92,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must have their visible text as part of their accessible name（label-content-name-mismatch・2か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] All touch targets must be 24px large, or leave sufficient space（target-size・6か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Links must have discernible text（link-name・1か所・スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Landmarks should have a unique role or role/label/title (i.e. accessible name) combination（landmark-unique・2か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカス枠と背景のコントラストが3:1未満 3か所（例：button「Between lines 1 and 2: no leads」(2.54:1)、button「Between lines 2 and 3: no leads」(2.54:1)）"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "h1 が 2 個ある"
+  },
+  {
+   "level": "good",
+   "area": "コントラスト",
+   "text": "実画面で測った 283 個のテキストがすべてAA合格（AAA合格 227個）"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 80 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "読み込み5秒後に動き続ける要素なし"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "a[href$=\"#fold\"]",
+     "html": "<a href=\"#fold\" aria-label=\"Best stories move to the top half\">"
+    },
+    {
+     "target": ".slug__page",
+     "html": "<button type=\"button\" class=\"slug__page\" data-contents-toggle=\"\" aria-expanded=\"false\" aria-controls=\"contents\" aria-label=\"Contents. Now reading: Page 1, Fold\""
+    }
+   ],
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "count": 6,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "li:nth-child(1) > a[href$=\"#lead-turn\"]",
+     "html": "<a href=\"#lead-turn\">Fold</a>"
+    },
+    {
+     "target": ".index > li:nth-child(2) > a[href$=\"web/\"]",
+     "html": "<a href=\"/web/\">Web</a>"
+    },
+    {
+     "target": ".index > li:nth-child(3) > a[href$=\"markup/\"]",
+     "html": "<a href=\"/markup/\">Markup</a>"
+    }
+   ],
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "count": 1,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".puzzles__go",
+     "html": "<a class=\"puzzles__go\" href=\"/puzzles/\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".colour-bar--all",
+     "html": "<nav class=\"colour-bar colour-bar--all\" aria-label=\"Pages\">"
+    },
+    {
+     "target": "div[data-page=\"A1 Front page\"] > .sheet > nav[aria-label=\"Other pages\"]",
+     "html": "<nav class=\"band\" aria-label=\"Other pages\"><div class=\"span-6 turns agate\"><a href=\"/colophon/\">Last page: Colophon</a><a href=\"/web/\" data-next=\"page 2, Web\">P"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}
