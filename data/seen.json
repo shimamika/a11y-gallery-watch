@@ -415,7 +415,8 @@
    "webdesigngarden",
    "s5-style",
    "muuuuu",
-   "sankoudesign"
+   "sankoudesign",
+   "1guu"
   ]
  },
  "https://www.ntt-west.co.jp/newgrad/": {
@@ -723,7 +724,8 @@
  "https://mei-sis.com/": {
   "firstSeen": "2026-12-09",
   "sources": [
-   "sankoudesign"
+   "sankoudesign",
+   "io3000"
   ]
  },
  "https://albion.co.jp/site/p/ignis_pickup_nightwell_202611.aspx": {
@@ -835,7 +837,8 @@
   "firstSeen": "2026-12-09",
   "sources": [
    "sankoudesign",
-   "webdesigngarden"
+   "webdesigngarden",
+   "901-design"
   ]
  },
  "https://mobitect.jp/": {
@@ -1140,7 +1143,8 @@
   "firstSeen": "2026-12-09",
   "sources": [
    "brilliantdesign",
-   "s5-style"
+   "s5-style",
+   "minimal-gallery"
   ]
  },
  "https://www.fixchocolatier.com/": {
@@ -2793,6 +2797,84 @@
  },
  "https://www.wakachoku.com/": {
   "firstSeen": "2026-12-15",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://julierichoz.com/": {
+  "firstSeen": "2026-12-16",
+  "sources": [
+   "minimal-gallery"
+  ]
+ },
+ "https://new-grads.musashinobank.jp/": {
+  "firstSeen": "2026-12-16",
+  "sources": [
+   "webdesigngarden"
+  ]
+ },
+ "https://new-design.jp/": {
+  "firstSeen": "2026-12-16",
+  "sources": [
+   "sankoudesign"
+  ]
+ },
+ "https://planthink.jp/": {
+  "firstSeen": "2026-12-16",
+  "sources": [
+   "sankoudesign"
+  ]
+ },
+ "https://www.kyoei-lumber.co.jp/": {
+  "firstSeen": "2026-12-16",
+  "sources": [
+   "sankoudesign"
+  ]
+ },
+ "https://teaflex.jp/": {
+  "firstSeen": "2026-12-16",
+  "sources": [
+   "sankoudesign"
+  ]
+ },
+ "https://sumire-totalbeauty.jp/": {
+  "firstSeen": "2026-12-16",
+  "sources": [
+   "brilliantdesign"
+  ]
+ },
+ "https://iconicllc.jp/": {
+  "firstSeen": "2026-12-16",
+  "sources": [
+   "s5-style"
+  ]
+ },
+ "https://www.sawayaka-musen.net/": {
+  "firstSeen": "2026-12-16",
+  "sources": [
+   "s5-style"
+  ]
+ },
+ "https://oishiru-career.jp/": {
+  "firstSeen": "2026-12-16",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://sammy-oshi.sammy.co.jp/": {
+  "firstSeen": "2026-12-16",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://nurse-more.com/faq/": {
+  "firstSeen": "2026-12-16",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://www.solandhug.com/journal": {
+  "firstSeen": "2026-12-16",
   "sources": [
    "prtimes"
   ]

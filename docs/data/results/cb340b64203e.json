@@ -1,0 +1,371 @@
+{
+ "id": "cb340b64203e",
+ "url": "https://sumire-totalbeauty.jp/",
+ "domain": "sumire-totalbeauty.jp",
+ "sources": [
+  "brilliantdesign"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-16",
+ "date": "2026-12-16",
+ "auditedAt": "2026-12-16T09:00:12.851Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://sumire-totalbeauty.jp/",
+ "static": {
+  "title": "sumire | 神戸北野のウェディングドレス・和装・ヘアメイク | 神戸北野の異人館で叶える、自分と家族のためのウェディング。1960年の創業以来、流行を追うのではなく、あなた本来の輝きを引き出すヘアメイクと、ご家族へありがとうの想いを届ける洗練されたドレス・和装をご提案します。",
+  "lang": "ja",
+  "h1Count": 2,
+  "h1Text": [
+   "sumire",
+   "sumire"
+  ],
+  "hasMain": true,
+  "skipLink": "本文までスキップする",
+  "zoomBlocked": false,
+  "imgTotal": 15,
+  "imgNoAlt": 8,
+  "ogImage": "https://sumire-totalbeauty.jp/app/wp-content/uploads/2026/06/ogp.jpg",
+  "description": "神戸北野の異人館で叶える、自分と家族のためのウェディング。1960年の創業以来、流行を追うのではなく、あなた本来の輝きを引き出すヘアメイクと、ご家族へありがとうの想いを届ける洗練されたドレス・和装をご提案します。"
+ },
+ "axePC": [
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ],
+   "count": 8,
+   "samples": [
+    {
+     "target": "img[src$=\"costume.jpg\"]",
+     "html": "<img src=\"/assets/images/top/costume.jpg\">"
+    },
+    {
+     "target": "img[src$=\"dress.jpg\"]",
+     "html": "<img src=\"/assets/images/top/dress.jpg\">"
+    },
+    {
+     "target": ".top-hairmake__img > figure > picture > img",
+     "html": "<img src=\"/assets/images/top/hairmake.jpg\">"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#splide01",
+     "html": "<div class=\"top-salon__silder__sm splide splide--fade splide--ltr splide--draggable is-active is-overflow is-initialized\" data-scroll-trigger=\"mask\" id=\"splide0"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".l-header__gnav__link[target=\"_blank\"]",
+     "html": "<a href=\"https://www.instagram.com/sumire_wedding/\" class=\"l-header__gnav__link\" target=\"_blank\">"
+    },
+    {
+     "target": ".l-footer__nav__ul:nth-child(6) > .l-footer__nav__item > .l-footer__nav__link[target=\"_blank\"]",
+     "html": "<a href=\"https://www.instagram.com/sumire_wedding/\" class=\"l-footer__nav__link\" target=\"_blank\">"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 1,
+  "intervals": 3,
+  "maxArea": 100
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 40,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [
+   "a「view more」",
+   "a「view more」",
+   "a「view more」",
+   "a「view more」",
+   "a「view more」",
+   "a「map」",
+   "a「view more」"
+  ],
+  "hiddenFocusCount": 7,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 0,
+  "items": []
+ },
+ "axeSP": [
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ],
+   "count": 8,
+   "samples": [
+    {
+     "target": "img[src$=\"costume.jpg\"]",
+     "html": "<img src=\"/assets/images/top/costume.jpg\">"
+    },
+    {
+     "target": "img[src$=\"dress.jpg\"]",
+     "html": "<img src=\"/assets/images/top/dress.jpg\">"
+    },
+    {
+     "target": ".top-hairmake__img > figure > picture > img",
+     "html": "<img src=\"/assets/images/top/hairmake.jpg\">"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#splide01",
+     "html": "<div class=\"top-salon__silder__sm splide splide--fade splide--ltr splide--draggable is-active is-overflow is-initialized\" data-scroll-trigger=\"mask\" id=\"splide0"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "メニューを開閉する",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": true,
+  "focusReturns": true
+ },
+ "reflow": {
+  "width320": 375,
+  "overflow": 55
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 28
+  },
+  "views": {
+   "first": {
+    "changedIntervals": 1,
+    "intervals": 7,
+    "maxArea": 100
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 1,
+   "intervals": 7,
+   "maxArea": 100
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 2,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 1,
+   "intervals": 3,
+   "maxArea": 100
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー"
+  ],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 53,
+ "score": 64,
+ "breakdown": {
+  "axe": 48,
+  "contrast": 50,
+  "keyboard": 91,
+  "structure": 65,
+  "motion": 75
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[致命的] Images must have alternative text（image-alt・8か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Links must have discernible text（link-name・2か所・PC）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 7か所（例：a「view more」、a「view more」）"
+  },
+  {
+   "level": "bad",
+   "area": "構造",
+   "text": "幅320pxで横スクロールが発生（55pxはみ出し）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビューで5秒を過ぎても動き続ける領域（画面の約100%）があり、止めるボタンが見つからない（「動きを減らす」設定では止まる）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Landmarks should have a unique role or role/label/title (i.e. accessible name) combination（landmark-unique・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "テキストを測定できませんでした（ローディング画面や重なった要素で文字が隠れている可能性）。目視での確認を推奨"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "h1 が 2 個ある"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "alt 属性がない画像 8個"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 40 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "スマホメニュー",
+   "text": "メニューボタン「メニューを開閉する」は開閉・フォーカス管理・Escまで正しく動く"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "count": 8,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "img[src$=\"costume.jpg\"]",
+     "html": "<img src=\"/assets/images/top/costume.jpg\">"
+    },
+    {
+     "target": "img[src$=\"dress.jpg\"]",
+     "html": "<img src=\"/assets/images/top/dress.jpg\">"
+    },
+    {
+     "target": ".top-hairmake__img > figure > picture > img",
+     "html": "<img src=\"/assets/images/top/hairmake.jpg\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": ".l-header__gnav__link[target=\"_blank\"]",
+     "html": "<a href=\"https://www.instagram.com/sumire_wedding/\" class=\"l-header__gnav__link\" target=\"_blank\">"
+    },
+    {
+     "target": ".l-footer__nav__ul:nth-child(6) > .l-footer__nav__item > .l-footer__nav__link[target=\"_blank\"]",
+     "html": "<a href=\"https://www.instagram.com/sumire_wedding/\" class=\"l-footer__nav__link\" target=\"_blank\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#splide01",
+     "html": "<div class=\"top-salon__silder__sm splide splide--fade splide--ltr splide--draggable is-active is-overflow is-initialized\" data-scroll-trigger=\"mask\" id=\"splide0"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

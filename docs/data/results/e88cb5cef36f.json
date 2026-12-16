@@ -1,0 +1,376 @@
+{
+ "id": "e88cb5cef36f",
+ "url": "https://iconicllc.jp/",
+ "domain": "iconicllc.jp",
+ "sources": [
+  "s5-style"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-16",
+ "date": "2026-12-16",
+ "auditedAt": "2026-12-16T09:00:18.340Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://iconicllc.jp/",
+ "static": {
+  "title": "iconic LLC",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "iconic LLC"
+  ],
+  "hasMain": false,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 1,
+  "imgNoAlt": 0,
+  "ogImage": "https://iconicllc.jp/og.jpg",
+  "description": "iconic LLC は東京でアプリとゲームを作っています。PocketMemo などの自社プロダクトのほか 開発支援 プロダクト開発 受託開発のご相談を受け付けています。"
+ },
+ "axePC": [
+  {
+   "id": "aria-command-name",
+   "impact": "serious",
+   "help": "ARIA commands must have an accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-command-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".scr",
+     "html": "<div class=\"scr\" role=\"button\" tabindex=\"-1\" style=\"left: 578px; top: 278px; width: 504px; height: 378px; border-radius: 30px;\"><canvas width=\"504\" height=\"378\""
+    }
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".apps-mock > .w4c > .close[aria-label=\"閉じる\"][type=\"button\"]",
+     "html": "<button type=\"button\" class=\"close\" aria-label=\"閉じる\"><span class=\"lab\" data-t=\"CLOSE\"></span><span class=\"key\">ESC</span></button>"
+    },
+    {
+     "target": ".games-mock > .w4c > .close[aria-label=\"閉じる\"][type=\"button\"]",
+     "html": "<button type=\"button\" class=\"close\" aria-label=\"閉じる\"><span class=\"lab\" data-t=\"CLOSE\"></span><span class=\"key\">ESC</span></button>"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".go",
+     "html": "<a class=\"go\" href=\"https://pocketmemo.jp\" target=\"_blank\" rel=\"noopener\"><span class=\"lab\" data-t=\"OPEN\"></span><span class=\"url\" data-t=\"pocketmemo.jp ↗\"></sp"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 4,
+   "samples": [
+    {
+     "target": "h1",
+     "html": "<h1 class=\"vh\">iconic LLC</h1>"
+    },
+    {
+     "target": "#stage",
+     "html": "<canvas id=\"stage\" data-engine=\"three.js r170\" width=\"1440\" height=\"900\"></canvas>"
+    },
+    {
+     "target": ".apps-mock",
+     "html": "<div class=\"apps-mock\" aria-label=\"Apps\">"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 2,
+  "intervals": 3,
+  "maxArea": 6.9
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 1,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 10,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [
+   "button「Sun/Rain」(1.3:1)",
+   "button「Sound」(1.3:1)"
+  ],
+  "weakOutlineCount": 2,
+  "hiddenFocus": [
+   "input「音量」"
+  ],
+  "hiddenFocusCount": 1,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 0,
+  "items": []
+ },
+ "axeSP": [
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 2,
+   "samples": [
+    {
+     "target": "h1",
+     "html": "<h1 class=\"vh\">iconic LLC</h1>"
+    },
+    {
+     "target": "#stage",
+     "html": "<canvas id=\"stage\" data-engine=\"three.js r170\" width=\"390\" height=\"844\"></canvas>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 56
+  },
+  "views": {
+   "first": {
+    "changedIntervals": 4,
+    "intervals": 7,
+    "maxArea": 9.4
+   },
+   "second": null
+  },
+  "moving": {
+   "changedIntervals": 4,
+   "intervals": 7,
+   "maxArea": 9.4
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 1,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 2,
+   "intervals": 3,
+   "maxArea": 6.9
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー"
+  ],
+  "reducedStillMoving": true,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 60,
+ "score": 61,
+ "breakdown": {
+  "axe": 44,
+  "contrast": 50,
+  "keyboard": 87,
+  "structure": 88,
+  "motion": 45
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] ARIA commands must have an accessible name（aria-command-name・1か所・PC）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must have their visible text as part of their accessible name（label-content-name-mismatch・2か所・PC）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Links must have discernible text（link-name・1か所・PC）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 1か所（例：input「音量」）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビューで5秒を過ぎても動き続ける領域（画面の約9.4%）があり、止めるボタンが見つからない"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・4か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "テキストを測定できませんでした（ローディング画面や重なった要素で文字が隠れている可能性）。目視での確認を推奨"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカス枠と背景のコントラストが3:1未満 2か所（例：button「Sun/Rain」(1.3:1)、button「Sound」(1.3:1)）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "main ランドマークがない"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも動き続ける"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 10 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "aria-command-name",
+   "impact": "serious",
+   "help": "ARIA commands must have an accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-command-name?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": ".scr",
+     "html": "<div class=\"scr\" role=\"button\" tabindex=\"-1\" style=\"left: 578px; top: 278px; width: 504px; height: 378px; border-radius: 30px;\"><canvas width=\"504\" height=\"378\""
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": ".apps-mock > .w4c > .close[aria-label=\"閉じる\"][type=\"button\"]",
+     "html": "<button type=\"button\" class=\"close\" aria-label=\"閉じる\"><span class=\"lab\" data-t=\"CLOSE\"></span><span class=\"key\">ESC</span></button>"
+    },
+    {
+     "target": ".games-mock > .w4c > .close[aria-label=\"閉じる\"][type=\"button\"]",
+     "html": "<button type=\"button\" class=\"close\" aria-label=\"閉じる\"><span class=\"lab\" data-t=\"CLOSE\"></span><span class=\"key\">ESC</span></button>"
+    }
+   ],
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": ".go",
+     "html": "<a class=\"go\" href=\"https://pocketmemo.jp\" target=\"_blank\" rel=\"noopener\"><span class=\"lab\" data-t=\"OPEN\"></span><span class=\"url\" data-t=\"pocketmemo.jp ↗\"></sp"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 4,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "h1",
+     "html": "<h1 class=\"vh\">iconic LLC</h1>"
+    },
+    {
+     "target": "#stage",
+     "html": "<canvas id=\"stage\" data-engine=\"three.js r170\" width=\"1440\" height=\"900\"></canvas>"
+    },
+    {
+     "target": ".apps-mock",
+     "html": "<div class=\"apps-mock\" aria-label=\"Apps\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

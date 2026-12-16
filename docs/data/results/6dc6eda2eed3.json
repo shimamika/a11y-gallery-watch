@@ -1,0 +1,17 @@
+{
+ "id": "6dc6eda2eed3",
+ "url": "https://nurse-more.com/faq/",
+ "domain": "nurse-more.com",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-16",
+ "date": "2026-12-16",
+ "auditedAt": "2026-12-16T09:02:27.569Z",
+ "ok": false,
+ "status": 403,
+ "finalUrl": "https://nurse-more.com/faq/",
+ "error": "HTTP 403",
+ "durationSec": 3
+}

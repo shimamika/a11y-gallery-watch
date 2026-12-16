@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-15T14:50:52.301Z",
- "today": "2026-12-15",
+ "generatedAt": "2026-12-16T09:03:18.146Z",
+ "today": "2026-12-16",
  "nextThursday": "2026-12-17",
  "weekRange": {
   "from": "2026-12-11",
@@ -9,29 +9,29 @@
  "thisWeek": [
   "45f6d6d312e6",
   "94e3b31ea078",
+  "d2995e009a5e",
   "770f048a0000",
-  "4033a5b51ba5",
-  "0a82ff3b28ce"
+  "4033a5b51ba5"
  ],
  "queueLength": 0,
  "lastCollect": {
-  "date": "2026-12-15",
-  "at": "2026-12-15T14:40:49.305Z",
+  "date": "2026-12-16",
+  "at": "2026-12-16T08:56:11.909Z",
   "sources": [
    {
     "id": "good-web-design",
     "found": 24,
-    "added": 1
+    "added": 0
    },
    {
     "id": "minimal-gallery",
     "found": 23,
-    "added": 2
+    "added": 1
    },
    {
     "id": "io3000",
     "found": 12,
-    "added": 1
+    "added": 0
    },
    {
     "id": "webdesigngarden",
@@ -46,7 +46,7 @@
    {
     "id": "sankoudesign",
     "found": 80,
-    "added": 3
+    "added": 4
    },
    {
     "id": "brilliantdesign",
@@ -61,7 +61,7 @@
    {
     "id": "muuuuu",
     "found": 96,
-    "added": 1
+    "added": 0
    },
    {
     "id": "901-design",
@@ -70,9 +70,9 @@
    },
    {
     "id": "prtimes",
-    "found": 6,
-    "added": 2,
-    "note": "タイトル条件に合うリリース 6件 "
+    "found": 7,
+    "added": 4,
+    "note": "タイトル条件に合うリリース 7件 "
    }
   ]
  },
@@ -123,6 +123,326 @@
   }
  ],
  "sites": [
+  {
+   "id": "d2995e009a5e",
+   "url": "https://julierichoz.com/",
+   "domain": "julierichoz.com",
+   "title": "Julie Richoz",
+   "ogImage": "https://cdn.sanity.io/images/su2wuyof/production/09e4ef73bc8fe25242519721f15838e3dddfc550-1800x946.jpg?rect=0,1,1800,945&w=1200&h=630&fit=crop",
+   "sources": [
+    "minimal-gallery"
+   ],
+   "manual": false,
+   "date": "2026-12-16",
+   "discoveredAt": "2026-12-16",
+   "ok": true,
+   "score": 97,
+   "breakdown": {
+    "axe": 100,
+    "contrast": 100,
+    "keyboard": 91,
+    "structure": 92,
+    "motion": 100
+   },
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 2
+  },
+  {
+   "id": "a3efa33f0d38",
+   "url": "https://www.solandhug.com/journal",
+   "domain": "solandhug.com",
+   "title": "Journal | Sol & Hug",
+   "ogImage": "https://solandhug.com/images/og-default.jpg",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-16",
+   "discoveredAt": "2026-12-16",
+   "ok": true,
+   "score": 88,
+   "breakdown": {
+    "axe": 76,
+    "contrast": 95,
+    "keyboard": 76,
+    "structure": 100,
+    "motion": 100
+   },
+   "axeSevere": 1,
+   "bad": 1,
+   "warn": 6
+  },
+  {
+   "id": "da2d53253dc1",
+   "url": "https://planthink.jp/",
+   "domain": "planthink.jp",
+   "title": "札幌の植物ケア・植物の販売とレンタルを手がける植物専門店｜PLANTHINK(プランシンク)",
+   "ogImage": "https://planthink.jp/media/2026/05/ogp.jpg",
+   "sources": [
+    "sankoudesign"
+   ],
+   "manual": false,
+   "date": "2026-12-16",
+   "discoveredAt": "2026-12-16",
+   "ok": true,
+   "score": 86,
+   "breakdown": {
+    "axe": 61,
+    "contrast": 100,
+    "keyboard": 81,
+    "structure": 100,
+    "motion": 100
+   },
+   "axeSevere": 2,
+   "bad": 3,
+   "warn": 2
+  },
+  {
+   "id": "e6dd65cacca9",
+   "url": "https://www.sawayaka-musen.net/",
+   "domain": "sawayaka-musen.net",
+   "title": "さわやか無線センター（昭和グループ） - 札幌・千歳のタクシー・貸切観光・空港送迎",
+   "ogImage": "",
+   "sources": [
+    "s5-style"
+   ],
+   "manual": false,
+   "date": "2026-12-16",
+   "discoveredAt": "2026-12-16",
+   "ok": true,
+   "score": 78,
+   "breakdown": {
+    "axe": 74,
+    "contrast": 73,
+    "keyboard": 87,
+    "structure": 82,
+    "motion": 75
+   },
+   "axeSevere": 1,
+   "bad": 4,
+   "warn": 3
+  },
+  {
+   "id": "e11346bc3b45",
+   "url": "https://new-grads.musashinobank.jp/",
+   "domain": "new-grads.musashinobank.jp",
+   "title": "武蔵野銀行 新卒採用サイト",
+   "ogImage": "https://storage.googleapis.com/production-os-assets/assets/0e4f645f-d795-4574-8991-ca79d9785b09",
+   "sources": [
+    "webdesigngarden"
+   ],
+   "manual": false,
+   "date": "2026-12-16",
+   "discoveredAt": "2026-12-16",
+   "ok": true,
+   "score": 75,
+   "breakdown": {
+    "axe": 59,
+    "contrast": 98,
+    "keyboard": 81,
+    "structure": 82,
+    "motion": 45
+   },
+   "axeSevere": 2,
+   "bad": 4,
+   "warn": 7
+  },
+  {
+   "id": "bc4828cec935",
+   "url": "https://sammy-oshi.sammy.co.jp/",
+   "domain": "sammy-oshi.sammy.co.jp",
+   "title": "サミ推し｜サミー公式",
+   "ogImage": "https://sammy-oshi.sammy.co.jp/images/ogp-top.jpg",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-16",
+   "discoveredAt": "2026-12-16",
+   "ok": true,
+   "score": 73,
+   "breakdown": {
+    "axe": 39,
+    "contrast": 81,
+    "keyboard": 83,
+    "structure": 100,
+    "motion": 75
+   },
+   "axeSevere": 3,
+   "bad": 5,
+   "warn": 4
+  },
+  {
+   "id": "c6833d97c949",
+   "url": "https://www.kyoei-lumber.co.jp/",
+   "domain": "kyoei-lumber.co.jp",
+   "title": "共栄木材｜愛媛・焼杉・大スパン木造・ツーバイフォー・三秋ホール・アトリエ・YAKISUGI",
+   "ogImage": "/assets/image/common/ogp.jpg",
+   "sources": [
+    "sankoudesign"
+   ],
+   "manual": false,
+   "date": "2026-12-16",
+   "discoveredAt": "2026-12-16",
+   "ok": true,
+   "score": 71,
+   "breakdown": {
+    "axe": 55,
+    "contrast": 76,
+    "keyboard": 91,
+    "structure": 100,
+    "motion": 35
+   },
+   "axeSevere": 2,
+   "bad": 4,
+   "warn": 5
+  },
+  {
+   "id": "86042b0aa82a",
+   "url": "https://new-design.jp/",
+   "domain": "new-design.jp",
+   "title": "札幌 店舗デザイン・ブランディング | NEW inc.",
+   "ogImage": "https://new-design.jp/asset/themes/staffTemplate/imgs/common/ogp.jpg",
+   "sources": [
+    "sankoudesign"
+   ],
+   "manual": false,
+   "date": "2026-12-16",
+   "discoveredAt": "2026-12-16",
+   "ok": true,
+   "score": 69,
+   "breakdown": {
+    "axe": 80,
+    "contrast": 25,
+    "keyboard": 83,
+    "structure": 100,
+    "motion": 75
+   },
+   "axeSevere": 1,
+   "bad": 3,
+   "warn": 3
+  },
+  {
+   "id": "cb340b64203e",
+   "url": "https://sumire-totalbeauty.jp/",
+   "domain": "sumire-totalbeauty.jp",
+   "title": "sumire | 神戸北野のウェディングドレス・和装・ヘアメイク | 神戸北野の異人館で叶える、自分と家族のためのウェディング。1960年の創業以来、流行を追うのではなく、あなた本来の輝きを引き出すヘアメイクと、ご家族へありがとうの想いを届ける洗練されたドレス・和装をご提案します。",
+   "ogImage": "https://sumire-totalbeauty.jp/app/wp-content/uploads/2026/06/ogp.jpg",
+   "sources": [
+    "brilliantdesign"
+   ],
+   "manual": false,
+   "date": "2026-12-16",
+   "discoveredAt": "2026-12-16",
+   "ok": true,
+   "score": 64,
+   "breakdown": {
+    "axe": 48,
+    "contrast": 50,
+    "keyboard": 91,
+    "structure": 65,
+    "motion": 75
+   },
+   "axeSevere": 2,
+   "bad": 5,
+   "warn": 4
+  },
+  {
+   "id": "2f0623b28956",
+   "url": "https://oishiru-career.jp/",
+   "domain": "oishiru-career.jp",
+   "title": "スーパー・生鮮業界の転職・求人サイト｜オイシルキャリア",
+   "ogImage": "https://oishiru-career.jp/images/thumbnail.png",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-16",
+   "discoveredAt": "2026-12-16",
+   "ok": true,
+   "score": 61,
+   "breakdown": {
+    "axe": 0,
+    "contrast": 99,
+    "keyboard": 48,
+    "structure": 76,
+    "motion": 100
+   },
+   "axeSevere": 5,
+   "bad": 7,
+   "warn": 8
+  },
+  {
+   "id": "e88cb5cef36f",
+   "url": "https://iconicllc.jp/",
+   "domain": "iconicllc.jp",
+   "title": "iconic LLC",
+   "ogImage": "https://iconicllc.jp/og.jpg",
+   "sources": [
+    "s5-style"
+   ],
+   "manual": false,
+   "date": "2026-12-16",
+   "discoveredAt": "2026-12-16",
+   "ok": true,
+   "score": 61,
+   "breakdown": {
+    "axe": 44,
+    "contrast": 50,
+    "keyboard": 87,
+    "structure": 88,
+    "motion": 45
+   },
+   "axeSevere": 3,
+   "bad": 5,
+   "warn": 6
+  },
+  {
+   "id": "6b4cf5177ea7",
+   "url": "https://teaflex.jp/",
+   "domain": "teaflex.jp",
+   "title": "Teaflex 公式サイト｜機能性ウェルネスティー",
+   "ogImage": "https://teaflex.jp/wp-content/themes/teaflex2026redesign-column/assets/images/common/OGP.jpg",
+   "sources": [
+    "sankoudesign"
+   ],
+   "manual": false,
+   "date": "2026-12-16",
+   "discoveredAt": "2026-12-16",
+   "ok": true,
+   "score": 47,
+   "breakdown": {
+    "axe": 49,
+    "contrast": 2,
+    "keyboard": 38,
+    "structure": 100,
+    "motion": 75
+   },
+   "axeSevere": 2,
+   "bad": 6,
+   "warn": 6
+  },
+  {
+   "id": "6dc6eda2eed3",
+   "url": "https://nurse-more.com/faq/",
+   "domain": "nurse-more.com",
+   "title": "",
+   "ogImage": "",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-16",
+   "discoveredAt": "2026-12-16",
+   "ok": false,
+   "error": "HTTP 403",
+   "score": null,
+   "breakdown": null,
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 0
+  },
   {
    "id": "45f6d6d312e6",
    "url": "https://chrishalaska.com/",

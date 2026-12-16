@@ -1,0 +1,566 @@
+{
+ "id": "6b4cf5177ea7",
+ "url": "https://teaflex.jp/",
+ "domain": "teaflex.jp",
+ "sources": [
+  "sankoudesign"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-16",
+ "date": "2026-12-16",
+ "auditedAt": "2026-12-16T08:59:23.222Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://teaflex.jp/",
+ "static": {
+  "title": "Teaflex 公式サイト｜機能性ウェルネスティー",
+  "lang": "en-US",
+  "h1Count": 1,
+  "h1Text": [
+   "Teaflex"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 27,
+  "imgNoAlt": 0,
+  "ogImage": "https://teaflex.jp/wp-content/themes/teaflex2026redesign-column/assets/images/common/OGP.jpg",
+  "description": "１杯のお茶で、ごきげんな私。機能性ウェルネスティーブランド「Teaflex（ティーフレックス）」。今日の自分に合わせてお茶を選ぶ。香りを感じて、ゆっくりと味わう。さっきまでより、少しだけ前向きになれる、小さなウェルネスティータイム。"
+ },
+ "axePC": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#js-mv-pc-slide01",
+     "html": "<li class=\"splide__slide mv__slide mv__slide--01 is-active is-visible\" id=\"js-mv-pc-slide01\" role=\"tabpanel\" aria-roledescription=\"slide\" aria-label=\"1 of 3\" st"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 4,
+   "samples": [
+    {
+     "target": ".--green > li:nth-child(1)",
+     "html": "<li>内臓脂肪<sup>※1</sup></li>"
+    },
+    {
+     "target": ".--green > li:nth-child(1) > sup",
+     "html": "<sup>※1</sup>"
+    },
+    {
+     "target": ".--green > li:nth-child(2)",
+     "html": "<li>お通じ</li>"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".mypage-btn__text",
+     "html": "<div class=\"mypage-btn__text\">MY PAGE</div>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3
+ },
+ "motion": {
+  "infiniteReduced": 8,
+  "infiniteNormal": 8,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 19,
+  "trapped": false,
+  "indicatorRatio": 0,
+  "noIndicator": [
+   "button「Go to slide 1」",
+   "button「SLIM CLEANSE GREENTEA へ移動」",
+   "a「ご購入はこちら」",
+   "button「手軽な粉末タイプで 飲みたいときに、すぐ飲める Teaflexのお茶は、粉末タイ」",
+   "button「選び抜いた味と香りで、 お茶の魅力をしっかり堪能 製品それぞれの飲用シーンを想定」",
+   "button「悩みに合わせて選べる 機能性表示食品 Teaflexは、日々の忙しさや気になるお」",
+   "a「ご購入はこちら」",
+   "a「」",
+   "a「」",
+   "a「BRAND STORY」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [
+   "button「SLEEP NIGHT PEACH ROOIBOS TEA へ移動」",
+   "button「SLIM CLEANSE YOKAN 移動」"
+  ],
+  "hiddenFocusCount": 2,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 45,
+  "passAA": 1,
+  "passAAA": 1,
+  "min": 1.25,
+  "fails": [
+   {
+    "text": "スリムクレンズグリーンティー",
+    "ratio": 1.25,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(242,237,220)"
+   },
+   {
+    "text": "機能性表示食品",
+    "ratio": 1.25,
+    "fs": 20,
+    "large": false,
+    "color": "rgb(242,237,220)"
+   },
+   {
+    "text": "Powdered Tea",
+    "ratio": 1.38,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(242,237,220)"
+   },
+   {
+    "text": "SLIM CLEANSE",
+    "ratio": 1.38,
+    "fs": 35,
+    "large": true,
+    "color": "rgb(242,237,220)"
+   },
+   {
+    "text": "PRODUCTS",
+    "ratio": 1.47,
+    "fs": 26,
+    "large": true,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "scroll",
+    "ratio": 1.59,
+    "fs": 18,
+    "large": false,
+    "color": "rgb(184,168,134)"
+   },
+   {
+    "text": "A cup of tea.",
+    "ratio": 1.76,
+    "fs": 25,
+    "large": true,
+    "color": "rgb(184,168,134)"
+   },
+   {
+    "text": "SLIM CLEANSE",
+    "ratio": 1.77,
+    "fs": 37,
+    "large": true,
+    "color": "rgb(240,238,215)"
+   },
+   {
+    "text": "Choose a cup of tea just for yourself.",
+    "ratio": 1.77,
+    "fs": 20,
+    "large": false,
+    "color": "rgb(240,238,215)"
+   },
+   {
+    "text": "届出番号 K706",
+    "ratio": 1.92,
+    "fs": 20,
+    "large": false,
+    "color": "rgb(242,237,220)"
+   },
+   {
+    "text": "フレッシュグリーンティーの香り",
+    "ratio": 1.92,
+    "fs": 21,
+    "large": false,
+    "color": "rgb(242,237,220)"
+   },
+   {
+    "text": "【ノンスイート】  15回分",
+    "ratio": 1.92,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(242,237,220)"
+   },
+   {
+    "text": "(45g)",
+    "ratio": 1.92,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(242,237,220)"
+   },
+   {
+    "text": "(90g)",
+    "ratio": 1.92,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(242,237,220)"
+   },
+   {
+    "text": "※本品には3-(4-ヒドロキシ-3-メトキシフェニル)プロピオン酸(HMPA)、",
+    "ratio": 1.92,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(242,237,220)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#js-mv-slide01",
+     "html": "<li class=\"splide__slide mv__slide mv__slide--01 is-active is-visible\" id=\"js-mv-slide01\" role=\"tabpanel\" aria-roledescription=\"slide\" aria-label=\"1 of 3\" style"
+    }
+   ]
+  },
+  {
+   "id": "aria-hidden-focus",
+   "impact": "serious",
+   "help": "ARIA hidden element must not be focusable or contain focusable elements",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-hidden-focus?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".products-pagination__dot[data-scroll-step=\"2\"]",
+     "html": "<button data-scroll-step=\"2\" class=\"products-pagination__dot\" aria-label=\"SLEEP NIGHT PEACH ROOIBOS TEA へ移動\" aria-hidden=\"true\"></button>"
+    },
+    {
+     "target": "button[aria-label=\"SLIM CLEANSE YOKAN 移動\"]",
+     "html": "<button data-scroll-step=\"3\" class=\"products-pagination__dot\" aria-label=\"SLIM CLEANSE YOKAN 移動\" aria-hidden=\"true\"></button>"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 4,
+   "samples": [
+    {
+     "target": ".--green > li:nth-child(1)",
+     "html": "<li>内臓脂肪<sup>※1</sup></li>"
+    },
+    {
+     "target": ".--green > li:nth-child(1) > sup",
+     "html": "<sup>※1</sup>"
+    },
+    {
+     "target": ".--green > li:nth-child(2)",
+     "html": "<li>お通じ</li>"
+    }
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"en-US\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".mypage-btn__text",
+     "html": "<div class=\"mypage-btn__text\">MY PAGE</div>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "メニューを開く",
+  "hasExpanded": false,
+  "expandedToggles": false,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": true,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 1,
+   "cells": 0,
+   "fps": 18
+  },
+  "views": {
+   "first": {
+    "changedIntervals": 4,
+    "intervals": 7,
+    "maxArea": 90
+   },
+   "second": {
+    "changedIntervals": 2,
+    "intervals": 2,
+    "maxArea": 12.5
+   }
+  },
+  "moving": {
+   "changedIntervals": 4,
+   "intervals": 7,
+   "maxArea": 90
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 2,
+  "infinite": 8,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー",
+   "セカンドビュー"
+  ],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 55,
+ "score": 47,
+ "breakdown": {
+  "axe": 49,
+  "contrast": 2,
+  "keyboard": 38,
+  "structure": 100,
+  "motion": 75
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・4か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] ARIA hidden element must not be focusable or contain focusable elements（aria-hidden-focus・2か所・スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 44/45 個のテキストがAA未満（例：「スリムクレンズグリーンティー」1.25:1、「機能性表示食品」1.25:1、「Powdered Tea」1.38:1）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 100%（例：button「Go to slide 1」、button「SLIM CLEANSE GREENTEA へ移動」、a「ご購入はこちら」）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 2か所（例：button「SLEEP NIGHT PEACH ROOIBOS TEA へ移動」、button「SLIM CLEANSE YOKAN 移動」）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビュー・セカンドビューで5秒を過ぎても動き続ける領域（画面の約90%）があり、止めるボタンが見つからない（「動きを減らす」設定では止まる）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Page should contain a level-one heading（page-has-heading-one・1か所・スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[軽微] ARIA role should be appropriate for the element（aria-allowed-role・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューボタンに aria-expanded がない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escで閉じた後、フォーカスがメニューボタンに戻らない"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 4,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".--green > li:nth-child(1)",
+     "html": "<li>内臓脂肪<sup>※1</sup></li>"
+    },
+    {
+     "target": ".--green > li:nth-child(1) > sup",
+     "html": "<sup>※1</sup>"
+    },
+    {
+     "target": ".--green > li:nth-child(2)",
+     "html": "<li>お通じ</li>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "aria-hidden-focus",
+   "impact": "serious",
+   "help": "ARIA hidden element must not be focusable or contain focusable elements",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-hidden-focus?application=axeAPI",
+   "count": 2,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".products-pagination__dot[data-scroll-step=\"2\"]",
+     "html": "<button data-scroll-step=\"2\" class=\"products-pagination__dot\" aria-label=\"SLEEP NIGHT PEACH ROOIBOS TEA へ移動\" aria-hidden=\"true\"></button>"
+    },
+    {
+     "target": "button[aria-label=\"SLIM CLEANSE YOKAN 移動\"]",
+     "html": "<button data-scroll-step=\"3\" class=\"products-pagination__dot\" aria-label=\"SLIM CLEANSE YOKAN 移動\" aria-hidden=\"true\"></button>"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".mypage-btn__text",
+     "html": "<div class=\"mypage-btn__text\">MY PAGE</div>"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "count": 1,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"en-US\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#js-mv-pc-slide01",
+     "html": "<li class=\"splide__slide mv__slide mv__slide--01 is-active is-visible\" id=\"js-mv-pc-slide01\" role=\"tabpanel\" aria-roledescription=\"slide\" aria-label=\"1 of 3\" st"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}
