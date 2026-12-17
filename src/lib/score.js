@@ -106,8 +106,12 @@ export function score(r) {
     if (md.autoAudio) { motionScore -= 35; add('bad', '動き', '自動再生で音が鳴る（止める・音量を下げる手段の確認が必要）'); }
     if (md.movingAfter5s) {
       const big = md.moving.maxArea >= 2;
-      const reducedOk = md.reduced && !md.reduced.error && !md.reducedStillMoving;
-      if (md.pauseControl) add('good', '動き', `動き続ける要素があり、止めるボタン「${md.pauseControl.slice(0, 20)}」がある`);
+      const videoOnly = (md.movingViews || []).length > 0 && (md.movingViews || []).every((v) => v === 'スクロール先の動画');
+      // 動画だけが動く場合は、「動きを減らす」設定で動画を確かめた結果があるときだけ「止まる」とみなす
+      const reducedOk = md.reduced && !md.reduced.error && !md.reducedStillMoving && (!videoOnly || Array.isArray(md.reduced.videos));
+      const onlyVideos = (md.movingViews || []).every((v) => v === 'スクロール先の動画');
+      const videoControls = onlyVideos && (md.scrollVideos || []).filter((v) => v.stillPlaying).every((v) => v.controls);
+      if (md.pauseControl || videoControls) add('good', '動き', md.pauseControl ? `動き続ける要素があり、止めるボタン「${md.pauseControl.slice(0, 20)}」がある` : '動き続ける動画に再生コントロールがある');
       else {
         // 2.2.2（レベルA）は「止める手段」を求める。OSの「動きを減らす」設定は知らない人も多いので軽減は一部だけ
         let pen = big ? 40 : 15;

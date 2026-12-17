@@ -184,6 +184,35 @@ async function animatedImages(urls) {
   return out;
 }
 
+export async function scrollTriggeredVideos(page) {
+  const count = await page.evaluate(() => {
+    const vids = [...document.querySelectorAll('video')].filter((v) => { const r = v.getBoundingClientRect(); return r.width > 60 && r.height > 60; });
+    vids.forEach((v, i) => v.setAttribute('data-a11yw-video', i));
+    return vids.length;
+  });
+  const out = [];
+  for (let i = 0; i < Math.min(count, 4); i++) {
+    const sel = `[data-a11yw-video="${i}"]`;
+    const already = out.some((v) => v.stillPlaying);
+    try {
+      await page.evaluate((sel) => document.querySelector(sel)?.scrollIntoView({ block: 'center', behavior: 'instant' }), sel);
+      await sleep(1500);
+      const s1 = await page.evaluate((sel) => { const v = document.querySelector(sel); const r = v.getBoundingClientRect(); return { t: v.currentTime, paused: v.paused, loop: v.loop, dur: v.duration, controls: v.controls, area: Math.round((r.width * r.height) / (innerWidth * innerHeight) * 1000) / 10 }; }, sel);
+      const started = !s1.paused;
+      let stillPlaying = false;
+      // 1本目で「動き続ける」と確認できたら、残りは再生開始の有無だけ見る（時間短縮）
+      if (started && !already) {
+        await sleep(4500);
+        const s2 = await page.evaluate((sel) => { const v = document.querySelector(sel); return { t: v.currentTime, paused: v.paused }; }, sel);
+        stillPlaying = !s2.paused && (s2.t !== s1.t);
+      } else if (started) stillPlaying = s1.loop || (s1.dur || 0) > 5;
+      out.push({ started, stillPlaying, loop: s1.loop, controls: s1.controls, area: Math.min(100, s1.area) });
+    } catch { /* 動画が消えた等は無視 */ }
+  }
+  await page.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }));
+  return out;
+}
+
 // 「動きを減らす」設定のページ（すでに開いて5秒以上経っているもの）で、短く動きを確認
 export async function reducedMotionSample(page) {
   try {
@@ -220,6 +249,9 @@ export async function motionAudit(browser, url, open, reduced) {
       if (fl2.flashes > out.flash.flashes) out.flash = fl2;
       await page.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }));
     }
+    // スクロールして表示されたときに再生が始まる動画（ループ動画が多い）：
+    // 1本ずつ画面に入れて、再生が始まるか、表示から5秒を過ぎても再生が続くかを確かめる
+    out.scrollVideos = await scrollTriggeredVideos(page);
     out.views = { first, second };
     out.moving = second && second.maxArea > first.maxArea && second.changedIntervals ? second : first;
     Object.assign(out, inv);
@@ -230,9 +262,14 @@ export async function motionAudit(browser, url, open, reduced) {
     const hint = inv.infinite > 0 || inv.carousels > 0 || inv.videos.some((v) => v.playing && (v.loop || (v.duration || 0) > 5));
     const firstMoving = first.changedIntervals >= 2 || (first.changedIntervals >= 1 && hint);
     const secondMoving = !!(second && (second.changedIntervals >= 2 || (second.changedIntervals >= 1 && hint)));
-    out.movingAfter5s = firstMoving || secondMoving;
-    out.movingViews = [firstMoving && 'ファーストビュー', secondMoving && 'セカンドビュー'].filter(Boolean);
-    out.reducedStillMoving = !!(reduced && !reduced.error && reduced.changedIntervals >= 2);
+    const videoMoving = out.scrollVideos.some((v) => v.stillPlaying);
+    out.movingAfter5s = firstMoving || secondMoving || videoMoving;
+    out.movingViews = [firstMoving && 'ファーストビュー', secondMoving && 'セカンドビュー', videoMoving && 'スクロール先の動画'].filter(Boolean);
+    if (videoMoving && !firstMoving && !secondMoving) {
+      // 面積は動画の大きさ（ビューポート比）で代用
+      out.moving = { ...out.moving, maxArea: Math.max(...out.scrollVideos.filter((v) => v.stillPlaying).map((v) => v.area)) };
+    }
+    out.reducedStillMoving = !!(reduced && !reduced.error && (reduced.changedIntervals >= 2 || (videoMoving && (reduced.videos || []).some((v) => v.stillPlaying))));
     // ユーザー操作なしに、音声付き・ミュートなしで3秒以上再生されたもの（1.4.2）
     out.autoAudio = [...inv.videos, ...inv.audios].some((m) => !m.muted && m.playedSec >= 3 && m.audioBytes > 10000);
     out.flashFail = out.flash.flashes > 3;

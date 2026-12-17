@@ -6,7 +6,7 @@ import { createRequire } from 'node:module';
 import { PNG } from 'pngjs';
 import { limits } from '../config/sources.js';
 import { score } from './lib/score.js';
-import { motionAudit, reducedMotionSample } from './motion.js';
+import { motionAudit, reducedMotionSample, scrollTriggeredVideos } from './motion.js';
 
 const require = createRequire(import.meta.url);
 const AXE_SOURCE = fs.readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8');
@@ -355,6 +355,8 @@ export async function auditSite(browser, url) {
     const since = Date.now() - loadedAt;
     if (since < 5500) await sleep(5500 - since);
     result.motionReduced = await reducedMotionSample(page);
+    // 「動きを減らす」設定でも、スクロール先の動画が再生され続けるか
+    if (result.motionReduced && !result.motionReduced.error) result.motionReduced.videos = await scrollTriggeredVideos(page).catch(() => []);
     result.motion = await motionCheck(page).catch((e) => ({ error: String(e.message) }));
     result.keyboard = await keyboardCheck(page).catch((e) => ({ error: String(e.message) }));
     // キーボード操作でページ状態が変わるので読み込み直してからコントラスト

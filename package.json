@@ -9,8 +9,9 @@
     "audit": "node src/run-queue.js",
     "check": "node src/check-one.js",
     "build": "node src/build.js",
-    "weekly": "node src/weekly.js",
-    "daily": "node src/collect.js && node src/run-queue.js && node src/build.js"
+    "weekly": "node src/recheck-top.js && node src/weekly.js",
+    "daily": "node src/collect.js && node src/run-queue.js && node src/build.js",
+    "recheck": "node src/recheck-top.js"
   },
   "engines": {
     "node": ">=20"

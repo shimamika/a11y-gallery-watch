@@ -2,7 +2,8 @@
 //   npm run check -- https://example.com
 //   （GitHub Actions では Issue 本文や手動実行の入力から URL を受け取る）
 import fs from 'node:fs';
-import { normalizeUrl, readJSON, writeJSON, files, jstDate } from './lib/store.js';
+import path from 'node:path';
+import { normalizeUrl, readJSON, writeJSON, files, jstDate, RESULTS, idFor } from './lib/store.js';
 import { launch } from './lib/browser.js';
 import { auditAndSave } from './run-queue.js';
 
@@ -26,8 +27,14 @@ async function main() {
   else if (!seen[url].sources.includes('manual')) seen[url].sources.push('manual');
   writeJSON(files.seen, seen);
 
+  // すでにギャラリー経由で計測済みのサイトを測り直す場合は、ランキングから外れないよう
+  // 「手動」扱いにせず、元の掲載元・計測日を引き継ぐ
+  const prev = readJSON(path.join(RESULTS, `${idFor(url)}.json`), null);
+  const fromGallery = prev && !prev.manual;
   const browser = await launch();
-  const r = await auditAndSave(browser, { url, sources: seen[url].sources, manual: true, addedAt: jstDate() });
+  const r = await auditAndSave(browser, fromGallery
+    ? { url, sources: prev.sources, manual: false, addedAt: prev.discoveredAt, keepDate: prev.date }
+    : { url, sources: seen[url].sources, manual: true, addedAt: jstDate() });
   await browser.close();
 
   const pages = process.env.PAGES_URL ? `${process.env.PAGES_URL.replace(/\/$/, '')}/#site-${r.id}` : '';
@@ -37,6 +44,7 @@ async function main() {
         `## ${r.static?.title || r.domain}`,
         `${url}`,
         '',
+        fromGallery ? `（ギャラリー掲載サイトの再計測：ランキング上の計測日 ${r.date} のまま更新しました）\n` : '',
         `**総合 ${r.score} 点**（axe ${r.breakdown.axe} / コントラスト ${r.breakdown.contrast} / キーボード ${r.breakdown.keyboard} / 構造 ${r.breakdown.structure} / 動き ${r.breakdown.motion ?? '—'}）`,
         '',
         ...r.findings.map((f) => `- ${icon[f.level]} **${f.area}** ${f.text}`),

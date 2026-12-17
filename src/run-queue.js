@@ -10,7 +10,7 @@ export async function auditAndSave(browser, item) {
   const id = idFor(item.url);
   const record = {
     id, url: item.url, domain: domainOf(item.url), sources: item.sources || [], manual: !!item.manual,
-    discoveredAt: item.addedAt || jstDate(), date: jstDate(), ...r,
+    discoveredAt: item.addedAt || jstDate(), date: item.keepDate || jstDate(), ...r,
   };
   writeJSON(path.join(RESULTS, `${id}.json`), record);
   console.log(`[audit] ${record.ok ? record.score + '点' : '失敗'} ${item.url} (${r.durationSec}s)${record.error ? ' ' + record.error : ''}`);
