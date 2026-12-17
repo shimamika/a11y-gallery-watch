@@ -8,7 +8,7 @@
  "manual": false,
  "discoveredAt": "2026-12-11",
  "date": "2026-12-11",
- "auditedAt": "2026-12-17T02:33:07.435Z",
+ "auditedAt": "2026-12-17T02:54:02.858Z",
  "ok": true,
  "status": 200,
  "finalUrl": "https://www.cic.co.jp/",
@@ -95,7 +95,7 @@
   "flash": {
    "flashes": 1,
    "cells": 0,
-   "fps": 62
+   "fps": 61
   },
   "scrollVideos": [],
   "views": {
@@ -134,7 +134,7 @@
   "autoAudio": false,
   "flashFail": false
  },
- "durationSec": 58,
+ "durationSec": 61,
  "score": 95,
  "breakdown": {
   "axe": 85,

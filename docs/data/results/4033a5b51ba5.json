@@ -8,7 +8,7 @@
  "manual": false,
  "discoveredAt": "2026-12-11",
  "date": "2026-12-11",
- "auditedAt": "2026-12-17T02:34:05.480Z",
+ "auditedAt": "2026-12-17T02:55:04.297Z",
  "ok": true,
  "status": 200,
  "finalUrl": "https://www.washinmura.jp/",
@@ -22,7 +22,7 @@
   "hasMain": true,
   "skipLink": null,
   "zoomBlocked": false,
-  "imgTotal": 12,
+  "imgTotal": 11,
   "imgNoAlt": 0,
   "ogImage": "https://www.washinmura.jp/inner-photos/village-aerial.jpg",
   "description": "千葉県富津市にある、泊まれる里山の小さな村。猫たちが暮らす庭、古民家や北欧テント、BBQ、森の薪サウナ。自分のペースでお過ごしください。"
@@ -150,7 +150,7 @@
   "flash": {
    "flashes": 1,
    "cells": 0,
-   "fps": 61
+   "fps": 60
   },
   "scrollVideos": [],
   "views": {
@@ -189,7 +189,7 @@
   "autoAudio": false,
   "flashFail": false
  },
- "durationSec": 63,
+ "durationSec": 65,
  "score": 93,
  "breakdown": {
   "axe": 84,
