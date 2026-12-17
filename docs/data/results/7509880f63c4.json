@@ -1,0 +1,340 @@
+{
+ "id": "7509880f63c4",
+ "url": "https://gil.giftpad.jp/",
+ "domain": "gil.giftpad.jp",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-18",
+ "date": "2026-12-18",
+ "auditedAt": "2026-12-17T22:52:48.148Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://gil.giftpad.jp/",
+ "static": {
+  "title": "GIL — Gift Innovation Lab",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "人と人との関係性を少し良くする未来を発明する。"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 16,
+  "imgNoAlt": 0,
+  "ogImage": "https://gil.giftpad.jp/assets/img/ogp.jpg",
+  "description": "GIL（Gift Innovation Lab）は、Giftpad の研究開発組織です。ギフトを「人の想いが届き、関係性が動く体験」ととらえ、人と人の関係性を少し前に進める未来を発明しています。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 12,
+   "samples": [
+    {
+     "target": "article[data-step=\"1\"] > .step-no[aria-hidden=\"true\"] > .of",
+     "html": "<span class=\"of\">/ 03</span>"
+    },
+    {
+     "target": "article[data-step=\"1\"] > .en[lang=\"en\"]",
+     "html": "<p class=\"en\" lang=\"en\">Gift a feeling</p>"
+    },
+    {
+     "target": "article[data-step=\"1\"] > h3",
+     "html": "<h3>感情を贈ること</h3>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 8,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 32,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [
+   "a「お問い合わせ」(2.29:1)"
+  ],
+  "weakOutlineCount": 1,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 146,
+  "passAA": 135,
+  "passAAA": 94,
+  "min": 1.8,
+  "fails": [
+   {
+    "text": "Gift a feeling",
+    "ratio": 1.8,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(122,111,107)"
+   },
+   {
+    "text": "Move it a little forward",
+    "ratio": 1.8,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(122,111,107)"
+   },
+   {
+    "text": "Scene",
+    "ratio": 1.93,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(194,69,61)"
+   },
+   {
+    "text": "Scene",
+    "ratio": 1.93,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(194,69,61)"
+   },
+   {
+    "text": "感情を贈ること",
+    "ratio": 2.41,
+    "fs": 28,
+    "large": true,
+    "color": "rgb(65,54,52)"
+   },
+   {
+    "text": "モノに限らず、時間・記憶・体験もギフトになりうる。感動が生まれるなら、手段はモノ",
+    "ratio": 2.41,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(65,54,52)"
+   },
+   {
+    "text": "一緒に笑った夜も、ギフトになる。",
+    "ratio": 2.41,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(65,54,52)"
+   },
+   {
+    "text": "関係を少し前に",
+    "ratio": 2.41,
+    "fs": 28,
+    "large": true,
+    "color": "rgb(65,54,52)"
+   },
+   {
+    "text": "疎遠を近づけ、近い人とのつながりを強くする。ギフトは、関係性のアップデート。",
+    "ratio": 2.41,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(65,54,52)"
+   },
+   {
+    "text": "「ありがとう」のひと言から、また始まる。",
+    "ratio": 2.41,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(65,54,52)"
+   },
+   {
+    "text": "（新しいタブで開きます）",
+    "ratio": 4.46,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(122,111,107)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 15,
+   "samples": [
+    {
+     "target": ".w:nth-child(3)",
+     "html": "<span class=\"w\" style=\"--k: 2; --p: 0.000;\">is</span>"
+    },
+    {
+     "target": ".w:nth-child(5)",
+     "html": "<span class=\"w\" style=\"--k: 3; --p: 0.000;\">the</span>"
+    },
+    {
+     "target": ".w:nth-child(9)",
+     "html": "<span class=\"w\" style=\"--k: 6; --p: 0.000;\">relationship</span>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "メニューを開く",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": true,
+  "focusReturns": true
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 60
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 4,
+    "intervals": 7,
+    "maxArea": 2.5
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 4,
+   "intervals": 7,
+   "maxArea": 2.5
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": "Google Play（新しいタブで開きます）",
+  "carousels": 0,
+  "infinite": 8,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": []
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー"
+  ],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 53,
+ "score": 91,
+ "breakdown": {
+  "axe": 80,
+  "contrast": 92,
+  "keyboard": 90,
+  "structure": 100,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・15か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 11/146 個のテキストがAA未満（例：「Gift a feeling」1.8:1、「Move it a litt」1.8:1、「Scene」1.93:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカス枠と背景のコントラストが3:1未満 1か所（例：a「お問い合わせ」(2.29:1)）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 32 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "スマホメニュー",
+   "text": "メニューボタン「メニューを開く」は開閉・フォーカス管理・Escまで正しく動く"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "動き続ける要素があり、止めるボタン「Google Play（新しいタブで開き」がある"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "「動きを減らす」設定では動きが止まる"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 15,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "article[data-step=\"1\"] > .step-no[aria-hidden=\"true\"] > .of",
+     "html": "<span class=\"of\">/ 03</span>"
+    },
+    {
+     "target": "article[data-step=\"1\"] > .en[lang=\"en\"]",
+     "html": "<p class=\"en\" lang=\"en\">Gift a feeling</p>"
+    },
+    {
+     "target": "article[data-step=\"1\"] > h3",
+     "html": "<h3>感情を贈ること</h3>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  }
+ ]
+}

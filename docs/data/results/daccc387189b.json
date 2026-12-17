@@ -1,0 +1,348 @@
+{
+ "id": "daccc387189b",
+ "url": "http://www.jpnsport.go.jp/about_jsc/",
+ "domain": "jpnsport.go.jp",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-18",
+ "date": "2026-12-18",
+ "auditedAt": "2026-12-17T22:54:34.993Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.jpnsport.go.jp/about_jsc/",
+ "static": {
+  "title": "日本スポーツ振興センター | JAPAN SPORT COUNCIL",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "スポーツとともに、明日の景色を変えていく。"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 69,
+  "imgNoAlt": 0,
+  "ogImage": "https://www.jpnsport.go.jp/about_jsc/assets/image/common/ogp.png",
+  "description": "独立行政法人日本スポーツ振興センター（JSC）の法人紹介ページです。「スポーツとともに、明日の景色を変えていく。」スポーツの環境整備から、アスリート支援、子どもたちの安全まで。JSCの幅広い取り組みをご紹介します。"
+ },
+ "axePC": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "wcag": [],
+   "count": 3,
+   "samples": [
+    {
+     "target": "#splide01-slide02",
+     "html": "<li class=\"splide__slide is-visible is-prev\" id=\"splide01-slide02\" role=\"group\" aria-roledescription=\"スライド\" aria-label=\"2 / 12\" style=\"margin-right: var(--galle"
+    },
+    {
+     "target": "#splide01-slide03",
+     "html": "<li class=\"splide__slide is-active is-visible\" id=\"splide01-slide03\" role=\"group\" aria-roledescription=\"スライド\" aria-label=\"3 / 12\" style=\"margin-right: var(--gal"
+    },
+    {
+     "target": "#splide01-slide04",
+     "html": "<li class=\"splide__slide is-visible is-next\" id=\"splide01-slide04\" role=\"group\" aria-roledescription=\"スライド\" aria-label=\"4 / 12\" style=\"margin-right: var(--galle"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 3,
+   "samples": [
+    {
+     "target": ".lp-about__copy > p:nth-child(1)",
+     "html": "<p>日本スポーツ振興センター（JSC）は、<br>\n\t\t\t\t\t\tスポーツの振興及び児童生徒等の健康の保持増進を図り、<br>\n\t\t\t\t\t\t国民の心身の健全な発達に寄与することを目的に設立された独立行政法人です。</p>"
+    },
+    {
+     "target": ".lp-about__copy > p:nth-child(2)",
+     "html": "<p>スポーツは、体力の増進や心身の健康を育むだけでなく、<br>\n\t\t\t\t\t\t次世代の育成や地域振興、さらには共生社会の実現を導くなど、<br>\n\t\t\t\t\t\t私たちに多様な価値をもたらしてくれます。</p>"
+    },
+    {
+     "target": ".lp-about__copy > p:nth-child(3)",
+     "html": "<p>JSCは、スポーツに関わる人々と、それを支える社会全体を、<br>\n\t\t\t\t\t\t6つの役割に基づくさまざまな事業を通じて支えています。</p>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 4,
+  "trapped": true,
+  "indicatorRatio": 0.25,
+  "noIndicator": [
+   "iframe「YouTube video player」",
+   "iframe「YouTube video player」",
+   "iframe「YouTube video player」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 97,
+  "passAA": 94,
+  "passAAA": 90,
+  "min": 3.37,
+  "fails": [
+   {
+    "text": "日本スポーツ振興センター（JSC）は、",
+    "ratio": 4.48,
+    "fs": 18,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "スポーツは、体力の増進や心身の健康を育むだけでなく、",
+    "ratio": 4.48,
+    "fs": 18,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "JSCは、スポーツに関わる人々と、それを支える社会全体を、",
+    "ratio": 4.48,
+    "fs": 18,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#splide01-slide05",
+     "html": "<li class=\"splide__slide is-active\" id=\"splide01-slide05\" role=\"group\" aria-roledescription=\"スライド\" aria-label=\"5 / 12\" style=\"margin-right: var(--gallery-gap); "
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 6,
+   "samples": [
+    {
+     "target": "#lp-about-title > .lp-heading__en[lang=\"en\"]",
+     "html": "<span class=\"lp-heading__en\" lang=\"en\">About JSC</span>"
+    },
+    {
+     "target": ".lp-about__copy > p:nth-child(1)",
+     "html": "<p>日本スポーツ振興センター（JSC）は、<br>\n\t\t\t\t\t\tスポーツの振興及び児童生徒等の健康の保持増進を図り、<br>\n\t\t\t\t\t\t国民の心身の健全な発達に寄与することを目的に設立された独立行政法人です。</p>"
+    },
+    {
+     "target": ".lp-about__copy > p:nth-child(2)",
+     "html": "<p>スポーツは、体力の増進や心身の健康を育むだけでなく、<br>\n\t\t\t\t\t\t次世代の育成や地域振興、さらには共生社会の実現を導くなど、<br>\n\t\t\t\t\t\t私たちに多様な価値をもたらしてくれます。</p>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 0
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "maxArea": 0,
+    "intervals": 7
+   },
+   "second": {
+    "changedIntervals": 2,
+    "intervals": 2,
+    "maxArea": 15.6
+   }
+  },
+  "moving": {
+   "changedIntervals": 2,
+   "intervals": 2,
+   "maxArea": 15.6
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [
+   {
+    "host": "youtube",
+    "autoplay": false,
+    "muted": false,
+    "cc": false
+   }
+  ],
+  "pauseControl": null,
+  "carousels": 2,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": []
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "セカンドビュー"
+  ],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 59,
+ "score": 81,
+ "breakdown": {
+  "axe": 78,
+  "contrast": 97,
+  "keyboard": 54,
+  "structure": 100,
+  "motion": 75
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・6か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 75%（例：iframe「YouTube video player」、iframe「YouTube video player」、iframe「YouTube video player」）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスが同じ要素から抜け出せない（キーボードトラップ）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "セカンドビューで5秒を過ぎても動き続ける領域（画面の約15.6%）があり、止めるボタンが見つからない（「動きを減らす」設定では止まる）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[軽微] ARIA role should be appropriate for the element（aria-allowed-role・3か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 3/97 個のテキストがAA未満（例：「日本スポーツ振興センター（J」4.48:1、「スポーツは、体力の増進や心身」4.48:1、「JSCは、スポーツに関わる人」4.48:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "埋め込み動画 1本（youtube）：字幕の有無は目視で確認"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 6,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".lp-about__copy > p:nth-child(1)",
+     "html": "<p>日本スポーツ振興センター（JSC）は、<br>\n\t\t\t\t\t\tスポーツの振興及び児童生徒等の健康の保持増進を図り、<br>\n\t\t\t\t\t\t国民の心身の健全な発達に寄与することを目的に設立された独立行政法人です。</p>"
+    },
+    {
+     "target": ".lp-about__copy > p:nth-child(2)",
+     "html": "<p>スポーツは、体力の増進や心身の健康を育むだけでなく、<br>\n\t\t\t\t\t\t次世代の育成や地域振興、さらには共生社会の実現を導くなど、<br>\n\t\t\t\t\t\t私たちに多様な価値をもたらしてくれます。</p>"
+    },
+    {
+     "target": ".lp-about__copy > p:nth-child(3)",
+     "html": "<p>JSCは、スポーツに関わる人々と、それを支える社会全体を、<br>\n\t\t\t\t\t\t6つの役割に基づくさまざまな事業を通じて支えています。</p>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "count": 3,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#splide01-slide02",
+     "html": "<li class=\"splide__slide is-visible is-prev\" id=\"splide01-slide02\" role=\"group\" aria-roledescription=\"スライド\" aria-label=\"2 / 12\" style=\"margin-right: var(--galle"
+    },
+    {
+     "target": "#splide01-slide03",
+     "html": "<li class=\"splide__slide is-active is-visible\" id=\"splide01-slide03\" role=\"group\" aria-roledescription=\"スライド\" aria-label=\"3 / 12\" style=\"margin-right: var(--gal"
+    },
+    {
+     "target": "#splide01-slide04",
+     "html": "<li class=\"splide__slide is-visible is-next\" id=\"splide01-slide04\" role=\"group\" aria-roledescription=\"スライド\" aria-label=\"4 / 12\" style=\"margin-right: var(--galle"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

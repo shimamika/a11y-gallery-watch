@@ -1,0 +1,377 @@
+{
+ "id": "ce2a93860629",
+ "url": "https://www.florence-garden.com/",
+ "domain": "florence-garden.com",
+ "sources": [
+  "901-design"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-18",
+ "date": "2026-12-18",
+ "auditedAt": "2026-12-17T22:51:19.856Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.florence-garden.com/",
+ "static": {
+  "title": "横浜・東京の注文住宅・自由設計｜フローレンスガーデン【工藤建設】",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "横浜・東京の注文住宅・自由設計｜フローレンスガーデン【工藤建設】"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 69,
+  "imgNoAlt": 0,
+  "ogImage": "https://www.florence-garden.com/wp/wp-content/uploads/2026/10/ogp.png",
+  "description": "横浜・東京で高性能な注文住宅を建てるなら工藤建設のフローレンスガーデン。耐震性・断熱性に優れた住まいを基本に、地下室や高低差・狭小地を活かす自由設計で、安心・快適な暮らしを実現します。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 12,
+   "samples": [
+    {
+     "target": ".l-header__mainmenu-item:nth-child(1) > a > .c-rotate-text > .c-rotate-text__inner[data-text=\"注文住宅\"] > .c-rotate-text__face",
+     "html": "<span class=\"c-rotate-text__face\">注文住宅</span>"
+    },
+    {
+     "target": ".l-header__mainmenu-item:nth-child(2) > a > .c-rotate-text > .c-rotate-text__inner[data-text=\"地下室\"] > .c-rotate-text__face",
+     "html": "<span class=\"c-rotate-text__face\">地下室</span>"
+    },
+    {
+     "target": "span[data-text=\"賃貸住宅・土地活用\"] > .c-rotate-text__face",
+     "html": "<span class=\"c-rotate-text__face\">賃貸住宅・土地活用</span>"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 3,
+   "samples": [
+    {
+     "target": ".c-fixed-cta__button:nth-child(1)",
+     "html": "<a class=\"c-fixed-cta__button\" href=\"https://www.florence-garden.com/consulting/\"><span class=\"c-rotate-text\"><span class=\"c-rotate-text__inner\" data-text=\"ご相談\""
+    },
+    {
+     "target": ".c-fixed-cta__button:nth-child(3)",
+     "html": "<a class=\"c-fixed-cta__button\" href=\"https://www.florence-garden.com/shiryo/\"><span class=\"c-rotate-text\"><span class=\"c-rotate-text__inner\" data-text=\"資料請求\"><s"
+    },
+    {
+     "target": ".c-fixed-cta__button:nth-child(5)",
+     "html": "<a class=\"c-fixed-cta__button\" href=\"https://www.florence-garden.com/showroom/\"><span class=\"c-rotate-text\"><span class=\"c-rotate-text__inner\" data-text=\"ショールーム"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 3,
+  "intervals": 3,
+  "maxArea": 83.1,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 77,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 95,
+  "passAA": 88,
+  "passAAA": 80,
+  "min": 1.85,
+  "fails": [
+   {
+    "text": "Case 52",
+    "ratio": 1.85,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "注文住宅",
+    "ratio": 2.09,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "2026.09.24",
+    "ratio": 2.75,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(150,155,154)"
+   },
+   {
+    "text": "2026.01.13",
+    "ratio": 2.75,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(150,155,154)"
+   },
+   {
+    "text": "2025.11.20",
+    "ratio": 2.75,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(150,155,154)"
+   },
+   {
+    "text": "プライバシーポリシー",
+    "ratio": 2.75,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(150,155,154)"
+   },
+   {
+    "text": "Copyright © Kudo Construction Co., Ltd.",
+    "ratio": 2.75,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(150,155,154)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "span[data-text=\"プライバシーポリシー\"] > .c-rotate-text__face",
+     "html": "<span class=\"c-rotate-text__face\">プライバシーポリシー</span>"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 3,
+   "samples": [
+    {
+     "target": ".c-fixed-cta__button:nth-child(1)",
+     "html": "<a class=\"c-fixed-cta__button\" href=\"https://www.florence-garden.com/consulting/\"><span class=\"c-rotate-text\"><span class=\"c-rotate-text__inner\" data-text=\"ご相談\""
+    },
+    {
+     "target": ".c-fixed-cta__button:nth-child(3)",
+     "html": "<a class=\"c-fixed-cta__button\" href=\"https://www.florence-garden.com/shiryo/\"><span class=\"c-rotate-text\"><span class=\"c-rotate-text__inner\" data-text=\"資料請求\"><s"
+    },
+    {
+     "target": ".c-fixed-cta__button:nth-child(5)",
+     "html": "<a class=\"c-fixed-cta__button\" href=\"https://www.florence-garden.com/showroom/\"><span class=\"c-rotate-text\"><span class=\"c-rotate-text__inner\" data-text=\"ショールーム"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "メニューを開閉する",
+  "hasExpanded": true,
+  "expandedToggles": false,
+  "opened": true,
+  "focusStays": false,
+  "escCloses": true,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 1,
+   "cells": 0,
+   "fps": 59
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 7,
+    "intervals": 7,
+    "maxArea": 95
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 7,
+   "intervals": 7,
+   "maxArea": 95
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 42,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 3,
+   "intervals": 3,
+   "maxArea": 83.1,
+   "videos": []
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー"
+  ],
+  "reducedStillMoving": true,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 72,
+ "score": 80,
+ "breakdown": {
+  "axe": 72,
+  "contrast": 93,
+  "keyboard": 83,
+  "structure": 100,
+  "motion": 45
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・12か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビューで5秒を過ぎても動き続ける領域（画面の約95%）があり、止めるボタンが見つからない"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・3か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 7/95 個のテキストがAA未満（例：「Case 52」1.85:1、「注文住宅」2.09:1、「2026.09.24」2.75:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューを開いたままTabを押すと、背後のページにフォーカスが移る"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escで閉じた後、フォーカスがメニューボタンに戻らない"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも動き続ける"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 77 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 12,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".l-header__mainmenu-item:nth-child(1) > a > .c-rotate-text > .c-rotate-text__inner[data-text=\"注文住宅\"] > .c-rotate-text__face",
+     "html": "<span class=\"c-rotate-text__face\">注文住宅</span>"
+    },
+    {
+     "target": ".l-header__mainmenu-item:nth-child(2) > a > .c-rotate-text > .c-rotate-text__inner[data-text=\"地下室\"] > .c-rotate-text__face",
+     "html": "<span class=\"c-rotate-text__face\">地下室</span>"
+    },
+    {
+     "target": "span[data-text=\"賃貸住宅・土地活用\"] > .c-rotate-text__face",
+     "html": "<span class=\"c-rotate-text__face\">賃貸住宅・土地活用</span>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 3,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".c-fixed-cta__button:nth-child(1)",
+     "html": "<a class=\"c-fixed-cta__button\" href=\"https://www.florence-garden.com/consulting/\"><span class=\"c-rotate-text\"><span class=\"c-rotate-text__inner\" data-text=\"ご相談\""
+    },
+    {
+     "target": ".c-fixed-cta__button:nth-child(3)",
+     "html": "<a class=\"c-fixed-cta__button\" href=\"https://www.florence-garden.com/shiryo/\"><span class=\"c-rotate-text\"><span class=\"c-rotate-text__inner\" data-text=\"資料請求\"><s"
+    },
+    {
+     "target": ".c-fixed-cta__button:nth-child(5)",
+     "html": "<a class=\"c-fixed-cta__button\" href=\"https://www.florence-garden.com/showroom/\"><span class=\"c-rotate-text\"><span class=\"c-rotate-text__inner\" data-text=\"ショールーム"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

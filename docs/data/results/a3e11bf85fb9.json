@@ -1,0 +1,399 @@
+{
+ "id": "a3e11bf85fb9",
+ "url": "https://www.mamoru-kun.com/",
+ "domain": "mamoru-kun.com",
+ "sources": [
+  "io3000"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-18",
+ "date": "2026-12-18",
+ "auditedAt": "2026-12-17T22:50:09.659Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.mamoru-kun.com/",
+ "static": {
+  "title": "まもるくん | 日本パープル | 文書管理・書類保管・書類処分・パソコン廃棄",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "あなたの大切なものを“まもり”続けます"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 141,
+  "imgNoAlt": 0,
+  "ogImage": "https://www.mamoru-kun.com/img/ogp.png",
+  "description": "あなたの大切なものをまもり続けます。トップクラスの品質で情報管理セキュリティをまもる。オフィス課題を解決ワークスペースの快適さをまもる。機密書類・文書の廃棄や保管は、保護くん(まもるくん)の日本パープル。"
+ },
+ "axePC": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "wcag": [],
+   "count": 10,
+   "samples": [
+    {
+     "target": "li[aria-label=\"1 / 10\"]",
+     "html": "<li class=\"swiper-slide case-carousel__item swiper-slide-active\" aria-roledescription=\"スライド\" role=\"group\" aria-label=\"1 / 10\" style=\"margin-right: 40px;\">"
+    },
+    {
+     "target": "li[aria-label=\"2 / 10\"]",
+     "html": "<li class=\"swiper-slide case-carousel__item swiper-slide-next\" aria-roledescription=\"スライド\" role=\"group\" aria-label=\"2 / 10\" style=\"margin-right: 40px;\">"
+    },
+    {
+     "target": "li[aria-label=\"3 / 10\"]",
+     "html": "<li class=\"swiper-slide case-carousel__item\" aria-roledescription=\"スライド\" role=\"group\" aria-label=\"3 / 10\" style=\"margin-right: 40px;\">"
+    }
+   ]
+  },
+  {
+   "id": "list",
+   "impact": "serious",
+   "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag131"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#swiper-wrapper-aeddcf0a98283968",
+     "html": "<ul class=\"swiper-wrapper case-carousel__list\" id=\"swiper-wrapper-aeddcf0a98283968\" aria-live=\"polite\">"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 5,
+   "samples": [
+    {
+     "target": "span[aria-label=\"2 枚目のスライドへ\"]",
+     "html": "<span class=\"kv__nav-item\" tabindex=\"0\" role=\"button\" aria-label=\"2 枚目のスライドへ\"></span>"
+    },
+    {
+     "target": "span[aria-label=\"3 枚目のスライドへ\"]",
+     "html": "<span class=\"kv__nav-item\" tabindex=\"0\" role=\"button\" aria-label=\"3 枚目のスライドへ\"></span>"
+    },
+    {
+     "target": "span[aria-label=\"4 枚目のスライドへ\"]",
+     "html": "<span class=\"kv__nav-item\" tabindex=\"0\" role=\"button\" aria-label=\"4 枚目のスライドへ\"></span>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 15,
+  "trapped": true,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [
+   "a「」",
+   "a「」",
+   "a「」"
+  ],
+  "hiddenFocusCount": 3,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 302,
+  "passAA": 302,
+  "passAAA": 292,
+  "min": 6.11,
+  "fails": []
+ },
+ "axeSP": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "wcag": [],
+   "count": 10,
+   "samples": [
+    {
+     "target": "li[aria-label=\"9 / 10\"]",
+     "html": "<li class=\"swiper-slide case-carousel__item\" aria-roledescription=\"スライド\" role=\"group\" aria-label=\"9 / 10\" data-swiper-slide-index=\"8\" style=\"margin-right: 20px;"
+    },
+    {
+     "target": ".swiper-slide-prev",
+     "html": "<li class=\"swiper-slide case-carousel__item swiper-slide-prev\" aria-roledescription=\"スライド\" role=\"group\" aria-label=\"10 / 10\" data-swiper-slide-index=\"9\" style=\""
+    },
+    {
+     "target": "li[aria-label=\"1 / 10\"]",
+     "html": "<li class=\"swiper-slide case-carousel__item swiper-slide-active\" aria-roledescription=\"スライド\" role=\"group\" aria-label=\"1 / 10\" data-swiper-slide-index=\"0\" style="
+    }
+   ]
+  },
+  {
+   "id": "list",
+   "impact": "serious",
+   "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag131"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#swiper-wrapper-009de873cffce7d3",
+     "html": "<ul class=\"swiper-wrapper case-carousel__list\" style=\"transition-duration: 0ms; transition-delay: 0ms; transform: translate3d(-610px, 0px, 0px);\" id=\"swiper-wra"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 5,
+   "samples": [
+    {
+     "target": "span[aria-label=\"2 枚目のスライドへ\"]",
+     "html": "<span class=\"kv__nav-item\" tabindex=\"0\" role=\"button\" aria-label=\"2 枚目のスライドへ\"></span>"
+    },
+    {
+     "target": "span[aria-label=\"3 枚目のスライドへ\"]",
+     "html": "<span class=\"kv__nav-item\" tabindex=\"0\" role=\"button\" aria-label=\"3 枚目のスライドへ\"></span>"
+    },
+    {
+     "target": "span[aria-label=\"4 枚目のスライドへ\"]",
+     "html": "<span class=\"kv__nav-item\" tabindex=\"0\" role=\"button\" aria-label=\"4 枚目のスライドへ\"></span>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "メニューを開く",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": true,
+  "focusReturns": true
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 10
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 2,
+    "intervals": 7,
+    "maxArea": 35.6
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 2,
+   "intervals": 7,
+   "maxArea": 35.6
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 22,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": []
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー"
+  ],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 70,
+ "score": 82,
+ "breakdown": {
+  "axe": 59,
+  "contrast": 100,
+  "keyboard": 80,
+  "structure": 100,
+  "motion": 75
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] <ul> and <ol> must only directly contain <li>, <script> or <template> elements（list・1か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] All touch targets must be 24px large, or leave sufficient space（target-size・5か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 3か所（例：a「」、a「」）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスが同じ要素から抜け出せない（キーボードトラップ）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビューで5秒を過ぎても動き続ける領域（画面の約35.6%）があり、止めるボタンが見つからない（「動きを減らす」設定では止まる）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[軽微] ARIA role should be appropriate for the element（aria-allowed-role・10か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "good",
+   "area": "コントラスト",
+   "text": "実画面で測った 302 個のテキストがすべてAA合格（AAA合格 292個）"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 15 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "スマホメニュー",
+   "text": "メニューボタン「メニューを開く」は開閉・フォーカス管理・Escまで正しく動く"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "list",
+   "impact": "serious",
+   "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#swiper-wrapper-aeddcf0a98283968",
+     "html": "<ul class=\"swiper-wrapper case-carousel__list\" id=\"swiper-wrapper-aeddcf0a98283968\" aria-live=\"polite\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag131"
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "count": 5,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "span[aria-label=\"2 枚目のスライドへ\"]",
+     "html": "<span class=\"kv__nav-item\" tabindex=\"0\" role=\"button\" aria-label=\"2 枚目のスライドへ\"></span>"
+    },
+    {
+     "target": "span[aria-label=\"3 枚目のスライドへ\"]",
+     "html": "<span class=\"kv__nav-item\" tabindex=\"0\" role=\"button\" aria-label=\"3 枚目のスライドへ\"></span>"
+    },
+    {
+     "target": "span[aria-label=\"4 枚目のスライドへ\"]",
+     "html": "<span class=\"kv__nav-item\" tabindex=\"0\" role=\"button\" aria-label=\"4 枚目のスライドへ\"></span>"
+    }
+   ],
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ]
+  },
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "count": 10,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "li[aria-label=\"1 / 10\"]",
+     "html": "<li class=\"swiper-slide case-carousel__item swiper-slide-active\" aria-roledescription=\"スライド\" role=\"group\" aria-label=\"1 / 10\" style=\"margin-right: 40px;\">"
+    },
+    {
+     "target": "li[aria-label=\"2 / 10\"]",
+     "html": "<li class=\"swiper-slide case-carousel__item swiper-slide-next\" aria-roledescription=\"スライド\" role=\"group\" aria-label=\"2 / 10\" style=\"margin-right: 40px;\">"
+    },
+    {
+     "target": "li[aria-label=\"3 / 10\"]",
+     "html": "<li class=\"swiper-slide case-carousel__item\" aria-roledescription=\"スライド\" role=\"group\" aria-label=\"3 / 10\" style=\"margin-right: 40px;\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

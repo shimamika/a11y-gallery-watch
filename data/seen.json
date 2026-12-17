@@ -1769,7 +1769,8 @@
  "https://ffpfredrik.com/ja-jp": {
   "firstSeen": "2026-12-09",
   "sources": [
-   "s5-style"
+   "s5-style",
+   "webdesigngarden"
   ]
  },
  "https://www.rikoutaku.work/": {
@@ -2791,7 +2792,8 @@
   "firstSeen": "2026-12-15",
   "sources": [
    "muuuuu",
-   "webdesigngarden"
+   "webdesigngarden",
+   "s5-style"
   ]
  },
  "https://www.dh-realestate.co.jp/tsunagari/": {
@@ -2904,6 +2906,72 @@
  },
  "https://garden-gotenyama.com/": {
   "firstSeen": "2026-12-17",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://atmos.earth/": {
+  "firstSeen": "2026-12-18",
+  "sources": [
+   "minimal-gallery"
+  ]
+ },
+ "https://yanndo.com/": {
+  "firstSeen": "2026-12-18",
+  "sources": [
+   "minimal-gallery"
+  ]
+ },
+ "https://www.mamoru-kun.com/": {
+  "firstSeen": "2026-12-18",
+  "sources": [
+   "io3000"
+  ]
+ },
+ "https://sonywalkman.aiziza.com/": {
+  "firstSeen": "2026-12-18",
+  "sources": [
+   "s5-style"
+  ]
+ },
+ "https://www.florence-garden.com/": {
+  "firstSeen": "2026-12-18",
+  "sources": [
+   "901-design"
+  ]
+ },
+ "https://conf.create-group.co.jp/": {
+  "firstSeen": "2026-12-18",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://gil.giftpad.jp/": {
+  "firstSeen": "2026-12-18",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://www.gpol.co.jp/blog/315/": {
+  "firstSeen": "2026-12-18",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://corp.infomart.co.jp/5minutes/": {
+  "firstSeen": "2026-12-18",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://www.ec-zaiko.net/service/": {
+  "firstSeen": "2026-12-18",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "http://www.jpnsport.go.jp/about_jsc/": {
+  "firstSeen": "2026-12-18",
   "sources": [
    "prtimes"
   ]

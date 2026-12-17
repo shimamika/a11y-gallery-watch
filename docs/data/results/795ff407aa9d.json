@@ -1,0 +1,435 @@
+{
+ "id": "795ff407aa9d",
+ "url": "https://yanndo.com/",
+ "domain": "yanndo.com",
+ "sources": [
+  "minimal-gallery"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-18",
+ "date": "2026-12-18",
+ "auditedAt": "2026-12-17T22:49:18.524Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://yanndo.com/",
+ "static": {
+  "title": "JUNGLE — Studio Yann Do",
+  "lang": "en",
+  "h1Count": 0,
+  "h1Text": [],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 0,
+  "imgNoAlt": 0,
+  "ogImage": "https://yanndo.com/share.jpg",
+  "description": "JUNGLE · Studio Yann Do — independent graphic design and art direction studio in Neuchâtel, Switzerland. Small on purpose, no marketing bullshit."
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 11,
+   "samples": [
+    {
+     "target": "#sub > .chip.lite[data-f=\"artdirection\"] > .n",
+     "html": "<span class=\"n\">03</span>"
+    },
+    {
+     "target": "#sub > .chip.lite[data-f=\"branding\"] > .n",
+     "html": "<span class=\"n\">01</span>"
+    },
+    {
+     "target": "#sub > .chip.lite[data-f=\"webdesign\"] > .n",
+     "html": "<span class=\"n\">04</span>"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#sub",
+     "html": "<div class=\"sub\" id=\"sub\" role=\"group\" aria-label=\"Filter projects\" style=\"left: 50px;\">"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 3,
+  "intervals": 3,
+  "maxArea": 25.6,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": true
+ },
+ "keyboard": {
+  "stops": 50,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [
+   "button「Fig. 28 — Chanel」(2.19:1)",
+   "button「Fig. 16 — MindYo」(2.19:1)",
+   "button「Fig. 24 — La Distillerie」(2.19:1)",
+   "button「Fig. 15 — Sentier du Temps」(2.19:1)",
+   "button「Fig. 13 — La Maladière」(2.19:1)",
+   "button「Fig. 03 — Chanel」(2.19:1)",
+   "button「Fig. 29 — Histoires」(2.19:1)",
+   "button「Fig. 23 — Légende du temps」(2.19:1)",
+   "button「Fig. 01 — Platéosaure」(2.19:1)",
+   "button「Fig. 27 — Old Lady」(2.19:1)"
+  ],
+  "weakOutlineCount": 46,
+  "hiddenFocus": [
+   "a「Call」",
+   "a「Mail」",
+   "button「Sound on」",
+   "button「Night」"
+  ],
+  "hiddenFocusCount": 4,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 27,
+  "passAA": 16,
+  "passAAA": 14,
+  "min": 4.04,
+  "fails": [
+   {
+    "text": "03",
+    "ratio": 4.04,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(208,34,108)"
+   },
+   {
+    "text": "01",
+    "ratio": 4.04,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(208,34,108)"
+   },
+   {
+    "text": "04",
+    "ratio": 4.04,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(208,34,108)"
+   },
+   {
+    "text": "03",
+    "ratio": 4.04,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(208,34,108)"
+   },
+   {
+    "text": "04",
+    "ratio": 4.04,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(208,34,108)"
+   },
+   {
+    "text": "09",
+    "ratio": 4.04,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(208,34,108)"
+   },
+   {
+    "text": "06",
+    "ratio": 4.04,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(208,34,108)"
+   },
+   {
+    "text": "02",
+    "ratio": 4.04,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(208,34,108)"
+   },
+   {
+    "text": "01",
+    "ratio": 4.04,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(208,34,108)"
+   },
+   {
+    "text": "01",
+    "ratio": 4.04,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(208,34,108)"
+   },
+   {
+    "text": "02",
+    "ratio": 4.04,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(208,34,108)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".fig > .n",
+     "html": "<span class=\"n\">28</span>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 1,
+   "cells": 0,
+   "fps": 54
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 7,
+    "intervals": 7,
+    "maxArea": 86.9
+   },
+   "second": null
+  },
+  "moving": {
+   "changedIntervals": 7,
+   "intervals": 7,
+   "maxArea": 86.9
+  },
+  "videos": [
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 34,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://yanndo.com/work/Web-Design_and_dev-La_Distillerie.mp4#t=0.1"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 28,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://yanndo.com/work/Web-Website_and_eshop-Durhone.mp4#t=0.1"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 10,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://yanndo.com/work/Motion-Ars_longa_vita_brevis.mp4#t=0.1"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 33,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://yanndo.com/work/Motion-Oh%20ma%20Bichelouse-MyNameisFuzzy.mp4#t=0.1"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 9,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://yanndo.com/work/Web-UI_and_UX-Wowl.mp4#t=0.1"
+   }
+  ],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 3,
+   "intervals": 3,
+   "maxArea": 25.6,
+   "videos": []
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー"
+  ],
+  "reducedStillMoving": true,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 51,
+ "score": 67,
+ "breakdown": {
+  "axe": 73,
+  "contrast": 59,
+  "keyboard": 74,
+  "structure": 82,
+  "motion": 45
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・11か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 11/27 個のテキストがAA未満（例：「03」4.04:1、「01」4.04:1、「04」4.04:1）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 4か所（例：a「Call」、a「Mail」）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビューで5秒を過ぎても動き続ける領域（画面の約86.9%）があり、止めるボタンが見つからない"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・1か所・PC）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカス枠と背景のコントラストが3:1未満 46か所（例：button「Fig. 28 — Chanel」(2.19:1)、button「Fig. 16 — MindYo」(2.19:1)）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "h1 がない"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも動き続ける"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 50 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 11,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#sub > .chip.lite[data-f=\"artdirection\"] > .n",
+     "html": "<span class=\"n\">03</span>"
+    },
+    {
+     "target": "#sub > .chip.lite[data-f=\"branding\"] > .n",
+     "html": "<span class=\"n\">01</span>"
+    },
+    {
+     "target": "#sub > .chip.lite[data-f=\"webdesign\"] > .n",
+     "html": "<span class=\"n\">04</span>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": "#sub",
+     "html": "<div class=\"sub\" id=\"sub\" role=\"group\" aria-label=\"Filter projects\" style=\"left: 50px;\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

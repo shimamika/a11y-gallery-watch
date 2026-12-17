@@ -1,0 +1,381 @@
+{
+ "id": "4f57c3e2c299",
+ "url": "https://sonywalkman.aiziza.com/",
+ "domain": "sonywalkman.aiziza.com",
+ "sources": [
+  "s5-style"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-18",
+ "date": "2026-12-18",
+ "auditedAt": "2026-12-17T22:50:38.226Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://sonywalkman.aiziza.com/",
+ "static": {
+  "title": "Home · Sony Walkman",
+  "lang": "en",
+  "h1Count": 1,
+  "h1Text": [
+   "A tribute to the greatest rectangle ever made!"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 80,
+  "imgNoAlt": 0,
+  "ogImage": "https://sonywalkman.aiziza.com/logo512.png",
+  "description": "A tribute to the greatest small rectangle ever made."
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 15,
+   "samples": [
+    {
+     "target": "section[aria-labelledby=\"founder-ibuka\"] > .founder_content > .founder_story > .founder_lead[data-anim=\"lines\"]",
+     "html": "<p class=\"founder_lead\" data-anim=\"lines\">Masaru was tired of carrying a machine the size of a hardback book onto long flights just to hear opera. He didn't com"
+    },
+    {
+     "target": "section[aria-labelledby=\"founder-ibuka\"] > .founder_content > .founder_columns > .founder_column:nth-child(1) > p[data-anim=\"lines\"]:nth-child(1)",
+     "html": "<p data-anim=\"lines\">Before there was a Walkman, there was a co-founder who just wanted quiet on a long flight. Masaru Ibuka was tired of hauling Sony's own TC-"
+    },
+    {
+     "target": "section[aria-labelledby=\"founder-ibuka\"] > .founder_content > .founder_columns > .founder_column:nth-child(1) > p[data-anim=\"lines\"]:nth-child(2)",
+     "html": "<p data-anim=\"lines\">He didn't design the Walkman himself, and he didn't write the marketing plan either. His whole contribution was a complaint and a request. "
+    }
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 3,
+   "samples": [
+    {
+     "target": "a[aria-label=\"Story\"]",
+     "html": "<a aria-label=\"Story\" aria-current=\"page\" data-scramble-hover=\"link\" class=\"navbar_link\" href=\"/\">"
+    },
+    {
+     "target": ".carousel_button__prev",
+     "html": "<button type=\"button\" class=\"retro-button carousel_button carousel_button__prev\" aria-label=\"Previous photo\">"
+    },
+    {
+     "target": ".finale_button__prev",
+     "html": "<button type=\"button\" class=\"retro-button finale_button finale_button__prev\" data-spatial-slider-control=\"prev\" data-anim=\"control\" aria-label=\"Previous model\" "
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 2,
+  "autoplayVideosReduced": 0,
+  "pauseControl": true
+ },
+ "keyboard": {
+  "stops": 28,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [
+   "a「Sony Walkman home」(1.24:1)",
+   "a「Story」(1.24:1)",
+   "a「Gallery」(1.24:1)"
+  ],
+  "weakOutlineCount": 3,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 27,
+  "passAA": 27,
+  "passAAA": 26,
+  "min": 6.02,
+  "fails": []
+ },
+ "axeSP": [
+  {
+   "id": "aria-prohibited-attr",
+   "impact": "serious",
+   "help": "Elements must only use permitted ARIA attributes",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 20,
+   "samples": [
+    {
+     "target": ".details_story",
+     "html": "<p class=\"details_story\" data-anim=\"words\" aria-label=\"One tape deck, two AA batteries, and a stubborn co-founder who just wanted to hear opera on a plane. That"
+    },
+    {
+     "target": "figcaption",
+     "html": "<figcaption class=\"details_source\" data-anim=\"words\" aria-label=\"a commuter, sometime in the 90s\">"
+    },
+    {
+     "target": ".details_lead__close-up",
+     "html": "<p class=\"details_lead details_lead__close-up\" data-anim=\"words\" aria-label=\"No streaming. No app. No Bluetooth. Just a spinning reel of tape and a sound so per"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 25,
+   "samples": [
+    {
+     "target": "section[aria-labelledby=\"founder-ibuka\"] > .founder_content > .founder_story > .founder_lead[data-anim=\"lines\"] > .text-reveal_line-mask[aria-hidden=\"true\"]:nth-child(6) > .text-reveal_line[aria-hidden=\"true\"] > div[aria-hidden=\"true\"]:nth-child(2)",
+     "html": "<div aria-hidden=\"true\" style=\"position: relative; display: inline-block;\">problem</div>"
+    },
+    {
+     "target": "section[aria-labelledby=\"founder-ibuka\"] > .founder_content > .founder_story > .founder_lead[data-anim=\"lines\"] > .text-reveal_line-mask[aria-hidden=\"true\"]:nth-child(6) > .text-reveal_line[aria-hidden=\"true\"] > div[aria-hidden=\"true\"]:nth-child(3)",
+     "html": "<div aria-hidden=\"true\" style=\"position: relative; display: inline-block;\">to</div>"
+    },
+    {
+     "target": "section[aria-labelledby=\"founder-ibuka\"] > .founder_content > .founder_story > .founder_lead[data-anim=\"lines\"] > .text-reveal_line-mask[aria-hidden=\"true\"]:nth-child(6) > .text-reveal_line[aria-hidden=\"true\"] > div[aria-hidden=\"true\"]:nth-child(4)",
+     "html": "<div aria-hidden=\"true\" style=\"position: relative; display: inline-block;\">an</div>"
+    }
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "a[aria-label=\"Story\"]",
+     "html": "<a aria-label=\"Story\" aria-current=\"page\" data-scramble-hover=\"link\" class=\"navbar_link\" href=\"/\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 9
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 1,
+    "intervals": 7,
+    "maxArea": 95.6
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 1,
+   "intervals": 7,
+   "maxArea": 95.6
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 28,
+  "infinite": 2,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": []
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー"
+  ],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 130,
+ "score": 80,
+ "breakdown": {
+  "axe": 44,
+  "contrast": 100,
+  "keyboard": 88,
+  "structure": 100,
+  "motion": 75
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・25か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must have their visible text as part of their accessible name（label-content-name-mismatch・3か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must only use permitted ARIA attributes（aria-prohibited-attr・20か所・スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビューで5秒を過ぎても動き続ける領域（画面の約95.6%）があり、止めるボタンが見つからない（「動きを減らす」設定では止まる）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカス枠と背景のコントラストが3:1未満 3か所（例：a「Sony Walkman home」(1.24:1)、a「Story」(1.24:1)）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "good",
+   "area": "コントラスト",
+   "text": "実画面で測った 27 個のテキストがすべてAA合格（AAA合格 26個）"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 28 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 25,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "section[aria-labelledby=\"founder-ibuka\"] > .founder_content > .founder_story > .founder_lead[data-anim=\"lines\"]",
+     "html": "<p class=\"founder_lead\" data-anim=\"lines\">Masaru was tired of carrying a machine the size of a hardback book onto long flights just to hear opera. He didn't com"
+    },
+    {
+     "target": "section[aria-labelledby=\"founder-ibuka\"] > .founder_content > .founder_columns > .founder_column:nth-child(1) > p[data-anim=\"lines\"]:nth-child(1)",
+     "html": "<p data-anim=\"lines\">Before there was a Walkman, there was a co-founder who just wanted quiet on a long flight. Masaru Ibuka was tired of hauling Sony's own TC-"
+    },
+    {
+     "target": "section[aria-labelledby=\"founder-ibuka\"] > .founder_content > .founder_columns > .founder_column:nth-child(1) > p[data-anim=\"lines\"]:nth-child(2)",
+     "html": "<p data-anim=\"lines\">He didn't design the Walkman himself, and he didn't write the marketing plan either. His whole contribution was a complaint and a request. "
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "count": 3,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "a[aria-label=\"Story\"]",
+     "html": "<a aria-label=\"Story\" aria-current=\"page\" data-scramble-hover=\"link\" class=\"navbar_link\" href=\"/\">"
+    },
+    {
+     "target": ".carousel_button__prev",
+     "html": "<button type=\"button\" class=\"retro-button carousel_button carousel_button__prev\" aria-label=\"Previous photo\">"
+    },
+    {
+     "target": ".finale_button__prev",
+     "html": "<button type=\"button\" class=\"retro-button finale_button finale_button__prev\" data-spatial-slider-control=\"prev\" data-anim=\"control\" aria-label=\"Previous model\" "
+    }
+   ],
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ]
+  },
+  {
+   "id": "aria-prohibited-attr",
+   "impact": "serious",
+   "help": "Elements must only use permitted ARIA attributes",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axeAPI",
+   "count": 20,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".details_story",
+     "html": "<p class=\"details_story\" data-anim=\"words\" aria-label=\"One tape deck, two AA batteries, and a stubborn co-founder who just wanted to hear opera on a plane. That"
+    },
+    {
+     "target": "figcaption",
+     "html": "<figcaption class=\"details_source\" data-anim=\"words\" aria-label=\"a commuter, sometime in the 90s\">"
+    },
+    {
+     "target": ".details_lead__close-up",
+     "html": "<p class=\"details_lead details_lead__close-up\" data-anim=\"words\" aria-label=\"No streaming. No app. No Bluetooth. Just a spinning reel of tape and a sound so per"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  }
+ ]
+}

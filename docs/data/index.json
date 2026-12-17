@@ -1,22 +1,22 @@
 {
- "generatedAt": "2026-12-17T02:56:09.857Z",
- "today": "2026-12-17",
- "nextThursday": "2026-12-17",
+ "generatedAt": "2026-12-17T22:55:46.609Z",
+ "today": "2026-12-18",
+ "nextThursday": "2026-12-24",
  "weekRange": {
-  "from": "2026-12-11",
-  "to": "2026-12-17"
+  "from": "2026-12-18",
+  "to": "2026-12-24"
  },
  "thisWeek": [
-  "94e3b31ea078",
-  "d2995e009a5e",
-  "45f6d6d312e6",
-  "770f048a0000",
-  "4033a5b51ba5"
+  "db4c2f5aa58f",
+  "7509880f63c4",
+  "a61f75bd7587",
+  "a3e11bf85fb9",
+  "daccc387189b"
  ],
  "queueLength": 0,
  "lastCollect": {
-  "date": "2026-12-17",
-  "at": "2026-12-17T00:55:51.091Z",
+  "date": "2026-12-18",
+  "at": "2026-12-17T22:48:30.632Z",
   "sources": [
    {
     "id": "good-web-design",
@@ -26,12 +26,12 @@
    {
     "id": "minimal-gallery",
     "found": 23,
-    "added": 0
+    "added": 2
    },
    {
     "id": "io3000",
     "found": 12,
-    "added": 0
+    "added": 1
    },
    {
     "id": "webdesigngarden",
@@ -45,8 +45,7 @@
    },
    {
     "id": "sankoudesign",
-    "found": 80,
-    "added": 2
+    "error": "HTTP 403"
    },
    {
     "id": "brilliantdesign",
@@ -56,22 +55,22 @@
    {
     "id": "s5-style",
     "found": 119,
-    "added": 0
+    "added": 1
    },
    {
     "id": "muuuuu",
-    "found": 96,
+    "found": 95,
     "added": 0
    },
    {
     "id": "901-design",
     "found": 12,
-    "added": 0
+    "added": 1
    },
    {
     "id": "prtimes",
     "found": 7,
-    "added": 2,
+    "added": 6,
     "note": "タイトル条件に合うリリース 7件 "
    }
   ]
@@ -123,6 +122,281 @@
   }
  ],
  "sites": [
+  {
+   "id": "db4c2f5aa58f",
+   "url": "https://www.ec-zaiko.net/service/",
+   "domain": "ec-zaiko.net",
+   "title": "機能一覧｜エアロジでできること｜クラウドWMSエアロジ（Air Logi）",
+   "ogImage": "https://www.ec-zaiko.net/wp-content/themes/airlogi/v2/img/ogp/default.jpg",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-18",
+   "discoveredAt": "2026-12-18",
+   "ok": true,
+   "score": 96,
+   "breakdown": {
+    "axe": 100,
+    "contrast": 100,
+    "keyboard": 91,
+    "structure": 86,
+    "motion": 100
+   },
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 3
+  },
+  {
+   "id": "7509880f63c4",
+   "url": "https://gil.giftpad.jp/",
+   "domain": "gil.giftpad.jp",
+   "title": "GIL — Gift Innovation Lab",
+   "ogImage": "https://gil.giftpad.jp/assets/img/ogp.jpg",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-18",
+   "discoveredAt": "2026-12-18",
+   "ok": true,
+   "score": 91,
+   "breakdown": {
+    "axe": 80,
+    "contrast": 92,
+    "keyboard": 90,
+    "structure": 100,
+    "motion": 100
+   },
+   "axeSevere": 1,
+   "bad": 1,
+   "warn": 3
+  },
+  {
+   "id": "a61f75bd7587",
+   "url": "https://www.gpol.co.jp/blog/315/",
+   "domain": "gpol.co.jp",
+   "title": "「良いことばかりの発信」は逆効果？採用サイト意識調査2026｜東京・大阪のホームページ・Web制作会社ジーピーオンライン",
+   "ogImage": "https://www.gpol.co.jp/blog/thumbnail/315/",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-18",
+   "discoveredAt": "2026-12-18",
+   "ok": true,
+   "score": 89,
+   "breakdown": {
+    "axe": 69,
+    "contrast": 95,
+    "keyboard": 91,
+    "structure": 98,
+    "motion": 100
+   },
+   "axeSevere": 1,
+   "bad": 1,
+   "warn": 5
+  },
+  {
+   "id": "a3e11bf85fb9",
+   "url": "https://www.mamoru-kun.com/",
+   "domain": "mamoru-kun.com",
+   "title": "まもるくん | 日本パープル | 文書管理・書類保管・書類処分・パソコン廃棄",
+   "ogImage": "https://www.mamoru-kun.com/img/ogp.png",
+   "sources": [
+    "io3000"
+   ],
+   "manual": false,
+   "date": "2026-12-18",
+   "discoveredAt": "2026-12-18",
+   "ok": true,
+   "score": 82,
+   "breakdown": {
+    "axe": 59,
+    "contrast": 100,
+    "keyboard": 80,
+    "structure": 100,
+    "motion": 75
+   },
+   "axeSevere": 2,
+   "bad": 5,
+   "warn": 2
+  },
+  {
+   "id": "daccc387189b",
+   "url": "http://www.jpnsport.go.jp/about_jsc/",
+   "domain": "jpnsport.go.jp",
+   "title": "日本スポーツ振興センター | JAPAN SPORT COUNCIL",
+   "ogImage": "https://www.jpnsport.go.jp/about_jsc/assets/image/common/ogp.png",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-18",
+   "discoveredAt": "2026-12-18",
+   "ok": true,
+   "score": 81,
+   "breakdown": {
+    "axe": 78,
+    "contrast": 97,
+    "keyboard": 54,
+    "structure": 100,
+    "motion": 75
+   },
+   "axeSevere": 1,
+   "bad": 4,
+   "warn": 4
+  },
+  {
+   "id": "4f57c3e2c299",
+   "url": "https://sonywalkman.aiziza.com/",
+   "domain": "sonywalkman.aiziza.com",
+   "title": "Home · Sony Walkman",
+   "ogImage": "https://sonywalkman.aiziza.com/logo512.png",
+   "sources": [
+    "s5-style"
+   ],
+   "manual": false,
+   "date": "2026-12-18",
+   "discoveredAt": "2026-12-18",
+   "ok": true,
+   "score": 80,
+   "breakdown": {
+    "axe": 44,
+    "contrast": 100,
+    "keyboard": 88,
+    "structure": 100,
+    "motion": 75
+   },
+   "axeSevere": 3,
+   "bad": 4,
+   "warn": 2
+  },
+  {
+   "id": "ce2a93860629",
+   "url": "https://www.florence-garden.com/",
+   "domain": "florence-garden.com",
+   "title": "横浜・東京の注文住宅・自由設計｜フローレンスガーデン【工藤建設】",
+   "ogImage": "https://www.florence-garden.com/wp/wp-content/uploads/2026/10/ogp.png",
+   "sources": [
+    "901-design"
+   ],
+   "manual": false,
+   "date": "2026-12-18",
+   "discoveredAt": "2026-12-18",
+   "ok": true,
+   "score": 80,
+   "breakdown": {
+    "axe": 72,
+    "contrast": 93,
+    "keyboard": 83,
+    "structure": 100,
+    "motion": 45
+   },
+   "axeSevere": 1,
+   "bad": 2,
+   "warn": 6
+  },
+  {
+   "id": "00661e03771e",
+   "url": "https://atmos.earth/",
+   "domain": "atmos.earth",
+   "title": "Atmos",
+   "ogImage": "",
+   "sources": [
+    "minimal-gallery"
+   ],
+   "manual": false,
+   "date": "2026-12-18",
+   "discoveredAt": "2026-12-18",
+   "ok": true,
+   "score": 79,
+   "breakdown": {
+    "axe": 39,
+    "contrast": 86,
+    "keyboard": 87,
+    "structure": 100,
+    "motion": 100
+   },
+   "axeSevere": 3,
+   "bad": 3,
+   "warn": 4
+  },
+  {
+   "id": "62c41359090a",
+   "url": "https://corp.infomart.co.jp/5minutes/",
+   "domain": "corp.infomart.co.jp",
+   "title": "5分でわかるインフォマート｜株式会社インフォマート",
+   "ogImage": "https://corp.infomart.co.jp/assets/img/og.png",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-18",
+   "discoveredAt": "2026-12-18",
+   "ok": true,
+   "score": 79,
+   "breakdown": {
+    "axe": 57,
+    "contrast": 81,
+    "keyboard": 73,
+    "structure": 100,
+    "motion": 100
+   },
+   "axeSevere": 2,
+   "bad": 4,
+   "warn": 2
+  },
+  {
+   "id": "795ff407aa9d",
+   "url": "https://yanndo.com/",
+   "domain": "yanndo.com",
+   "title": "JUNGLE — Studio Yann Do",
+   "ogImage": "https://yanndo.com/share.jpg",
+   "sources": [
+    "minimal-gallery"
+   ],
+   "manual": false,
+   "date": "2026-12-18",
+   "discoveredAt": "2026-12-18",
+   "ok": true,
+   "score": 67,
+   "breakdown": {
+    "axe": 73,
+    "contrast": 59,
+    "keyboard": 74,
+    "structure": 82,
+    "motion": 45
+   },
+   "axeSevere": 1,
+   "bad": 4,
+   "warn": 5
+  },
+  {
+   "id": "71e5000c4953",
+   "url": "https://conf.create-group.co.jp/",
+   "domain": "conf.create-group.co.jp",
+   "title": "神田駅から徒歩5分の貸し会議室｜クリエイトの貸会議室",
+   "ogImage": "",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-18",
+   "discoveredAt": "2026-12-18",
+   "ok": true,
+   "score": 65,
+   "breakdown": {
+    "axe": 5,
+    "contrast": 89,
+    "keyboard": 91,
+    "structure": 52,
+    "motion": 100
+   },
+   "axeSevere": 3,
+   "bad": 4,
+   "warn": 9
+  },
   {
    "id": "40ee83bedc48",
    "url": "https://www.eijudo.co.jp/lp/standard/",

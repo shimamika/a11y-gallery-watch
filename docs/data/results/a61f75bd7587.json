@@ -1,0 +1,376 @@
+{
+ "id": "a61f75bd7587",
+ "url": "https://www.gpol.co.jp/blog/315/",
+ "domain": "gpol.co.jp",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-18",
+ "date": "2026-12-18",
+ "auditedAt": "2026-12-17T22:53:25.817Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.gpol.co.jp/blog/315/",
+ "static": {
+  "title": "「良いことばかりの発信」は逆効果？採用サイト意識調査2026｜東京・大阪のホームページ・Web制作会社ジーピーオンライン",
+  "lang": "ja-JP",
+  "h1Count": 1,
+  "h1Text": [
+   "「良いことばかりの発信」は逆効果？採用サイト意識調査2026"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 46,
+  "imgNoAlt": 2,
+  "ogImage": "https://www.gpol.co.jp/blog/thumbnail/315/",
+  "description": "転職活動者300名に、共感型採用に関する採用サイトの見方を調査。応募意欲を下げる二大要因のひとつは「良いことばかりしか書かれていない」43.7%、本音が伝われば入社後のギャップは減ると答えた人は83.0%でした。グラフは引用・転載可能です。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 5,
+   "samples": [
+    {
+     "target": ".writerAreaAuthor > div > p > span",
+     "html": "<span>WRITER</span>"
+    },
+    {
+     "target": "time[datetime=\"2026-07-24\"]",
+     "html": "<time class=\"date\" datetime=\"2026-07-24\">2026-07-24</time>"
+    },
+    {
+     "target": "time[datetime=\"2026-07-10\"]",
+     "html": "<time class=\"date\" datetime=\"2026-07-10\">2026-07-10</time>"
+    }
+   ]
+  },
+  {
+   "id": "image-redundant-alt",
+   "impact": "minor",
+   "help": "Alternative text of images should not be repeated as text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=axeAPI",
+   "wcag": [],
+   "count": 7,
+   "samples": [
+    {
+     "target": "a[href=\"https://www.gpol.co.jp/blog/5/\"] > figure > picture > img[width=\"64\"][height=\"40\"]",
+     "html": "<img src=\"https://www.gpol.co.jp/blog/thumbnail/5/?1732244536\" srcset=\"https://www.gpol.co.jp/blog/thumbnail/5/?1732244536 1x, https://www.gpol.co.jp/blog/thumb"
+    },
+    {
+     "target": "a[href=\"https://www.gpol.co.jp/blog/2/\"] > figure > picture > img[width=\"64\"][height=\"40\"]",
+     "html": "<img src=\"https://www.gpol.co.jp/blog/thumbnail/2/?1751279030\" srcset=\"https://www.gpol.co.jp/blog/thumbnail/2/?1751279030 1x, https://www.gpol.co.jp/blog/thumb"
+    },
+    {
+     "target": "img[alt=\"採用サイトに必要なコンテンツとは？成功事例とポイントを紹介\"]",
+     "html": "<img src=\"https://www.gpol.co.jp/blog/thumbnail/3/?1738918272\" srcset=\"https://www.gpol.co.jp/blog/thumbnail/3/?1738918272 1x, https://www.gpol.co.jp/blog/thumb"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".l-header__nav",
+     "html": "<nav class=\"l-header__nav js-menu-target\">"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 80,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 87,
+  "passAA": 83,
+  "passAAA": 73,
+  "min": 2.24,
+  "fails": [
+   {
+    "text": "資料一覧",
+    "ratio": 2.24,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "Web制作ノウハウ",
+    "ratio": 4.08,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(118,118,118)"
+   },
+   {
+    "text": "公開日：2026-10-16",
+    "ratio": 4.08,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(118,118,118)"
+   },
+   {
+    "text": "WRITER",
+    "ratio": 4.16,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(118,118,118)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 5,
+   "samples": [
+    {
+     "target": ".writerAreaAuthor > div > p > span",
+     "html": "<span>WRITER</span>"
+    },
+    {
+     "target": "time[datetime=\"2026-07-24\"]",
+     "html": "<time class=\"date\" datetime=\"2026-07-24\">2026-07-24</time>"
+    },
+    {
+     "target": "time[datetime=\"2026-07-10\"]",
+     "html": "<time class=\"date\" datetime=\"2026-07-10\">2026-07-10</time>"
+    }
+   ]
+  },
+  {
+   "id": "image-redundant-alt",
+   "impact": "minor",
+   "help": "Alternative text of images should not be repeated as text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=axeAPI",
+   "wcag": [],
+   "count": 7,
+   "samples": [
+    {
+     "target": "a[href=\"https://www.gpol.co.jp/blog/5/\"] > figure > picture > img[width=\"64\"][height=\"40\"]",
+     "html": "<img src=\"https://www.gpol.co.jp/blog/thumbnail/5/?1732244536\" srcset=\"https://www.gpol.co.jp/blog/thumbnail/5/?1732244536 1x, https://www.gpol.co.jp/blog/thumb"
+    },
+    {
+     "target": "a[href=\"https://www.gpol.co.jp/blog/2/\"] > figure > picture > img[width=\"64\"][height=\"40\"]",
+     "html": "<img src=\"https://www.gpol.co.jp/blog/thumbnail/2/?1751279030\" srcset=\"https://www.gpol.co.jp/blog/thumbnail/2/?1751279030 1x, https://www.gpol.co.jp/blog/thumb"
+    },
+    {
+     "target": "img[alt=\"採用サイトに必要なコンテンツとは？成功事例とポイントを紹介\"]",
+     "html": "<img src=\"https://www.gpol.co.jp/blog/thumbnail/3/?1738918272\" srcset=\"https://www.gpol.co.jp/blog/thumbnail/3/?1738918272 1x, https://www.gpol.co.jp/blog/thumb"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 0
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "maxArea": 0,
+    "intervals": 7
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 7
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 2,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": []
+  },
+  "movingAfter5s": false,
+  "movingViews": [],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 69,
+ "score": 89,
+ "breakdown": {
+  "axe": 69,
+  "contrast": 95,
+  "keyboard": 91,
+  "structure": 98,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・5か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Landmarks should have a unique role or role/label/title (i.e. accessible name) combination（landmark-unique・1か所・PC）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[軽微] Alternative text of images should not be repeated as text（image-redundant-alt・7か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 4/87 個のテキストがAA未満（例：「資料一覧」2.24:1、「Web制作ノウハウ」4.08:1、「公開日：2026-10-16」4.08:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "alt 属性がない画像 2個"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 80 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "読み込み5秒後に動き続ける要素なし"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 5,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".writerAreaAuthor > div > p > span",
+     "html": "<span>WRITER</span>"
+    },
+    {
+     "target": "time[datetime=\"2026-07-24\"]",
+     "html": "<time class=\"date\" datetime=\"2026-07-24\">2026-07-24</time>"
+    },
+    {
+     "target": "time[datetime=\"2026-07-10\"]",
+     "html": "<time class=\"date\" datetime=\"2026-07-10\">2026-07-10</time>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": ".l-header__nav",
+     "html": "<nav class=\"l-header__nav js-menu-target\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "image-redundant-alt",
+   "impact": "minor",
+   "help": "Alternative text of images should not be repeated as text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=axeAPI",
+   "count": 7,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "a[href=\"https://www.gpol.co.jp/blog/5/\"] > figure > picture > img[width=\"64\"][height=\"40\"]",
+     "html": "<img src=\"https://www.gpol.co.jp/blog/thumbnail/5/?1732244536\" srcset=\"https://www.gpol.co.jp/blog/thumbnail/5/?1732244536 1x, https://www.gpol.co.jp/blog/thumb"
+    },
+    {
+     "target": "a[href=\"https://www.gpol.co.jp/blog/2/\"] > figure > picture > img[width=\"64\"][height=\"40\"]",
+     "html": "<img src=\"https://www.gpol.co.jp/blog/thumbnail/2/?1751279030\" srcset=\"https://www.gpol.co.jp/blog/thumbnail/2/?1751279030 1x, https://www.gpol.co.jp/blog/thumb"
+    },
+    {
+     "target": "img[alt=\"採用サイトに必要なコンテンツとは？成功事例とポイントを紹介\"]",
+     "html": "<img src=\"https://www.gpol.co.jp/blog/thumbnail/3/?1738918272\" srcset=\"https://www.gpol.co.jp/blog/thumbnail/3/?1738918272 1x, https://www.gpol.co.jp/blog/thumb"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

@@ -1,0 +1,607 @@
+{
+ "id": "71e5000c4953",
+ "url": "https://conf.create-group.co.jp/",
+ "domain": "conf.create-group.co.jp",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-18",
+ "date": "2026-12-18",
+ "auditedAt": "2026-12-17T22:52:31.456Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://conf.create-group.co.jp/",
+ "static": {
+  "title": "神田駅から徒歩5分の貸し会議室｜クリエイトの貸会議室",
+  "lang": "",
+  "h1Count": 0,
+  "h1Text": [],
+  "hasMain": false,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 8,
+  "imgNoAlt": 1,
+  "ogImage": "",
+  "description": "神田駅・淡路町駅・小川町駅から徒歩5分の貸し会議室。約30〜60名収容可能。インターネット環境（Wi-Fi）完備。ニーズに合わせた便利な備品も多数。クリエイトの貸会議室は、会議・研修・セミナーなどに最適な環境です。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 6,
+   "samples": [
+    {
+     "target": ".po-r > .contact > .btn[href$=\"reserve\"]",
+     "html": "<a href=\"/reserve\" class=\"btn\" onclick=\"gtag('event', 'booking', {'event_label': 'header_btn'});\">空室確認・仮予約</a>"
+    },
+    {
+     "target": "li:nth-child(1) > .body > p > strong",
+     "html": "<strong>防音仕様の壁を採用し、周囲への音漏れや外部の音に配慮</strong>"
+    },
+    {
+     "target": "li:nth-child(2) > .body > p > strong",
+     "html": "<strong>Wi-Fi、演台、テーブル、椅子、ホワイトボード、マイク、プロジェクター・スクリーンセット、98型大型モニターは無料</strong>"
+    }
+   ]
+  },
+  {
+   "id": "html-has-lang",
+   "impact": "serious",
+   "help": "<html> element must have a lang attribute",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag311"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html>"
+    }
+   ]
+  },
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "help": "Document should have one main landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html>"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".po-r > .nav-list",
+     "html": "<nav class=\"nav-list\">"
+    }
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html>"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 11,
+   "samples": [
+    {
+     "target": "section:nth-child(3)",
+     "html": "<section class=\"block\">"
+    },
+    {
+     "target": ".sample-layout > .pc",
+     "html": "<div class=\"pc\">\n            <img src=\"/asset/img/img-floor-index.png\" alt=\"周囲に気兼ねなく集中できる環境、Wi-Fi完備、最大45名まで収容可能\">\n          </div>"
+    },
+    {
+     "target": ".btn-wrap",
+     "html": "<div class=\"btn-wrap\">\n          <a class=\"btn\" href=\"/room\" onclick=\"gtag('event', 'click', {'event_label': 'room_detail'});\">会議室の詳細を見る</a>\n        </div>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 29,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 56,
+  "passAA": 50,
+  "passAAA": 35,
+  "min": 3.02,
+  "fails": [
+   {
+    "text": "会議室の詳細を見る",
+    "ratio": 3.02,
+    "fs": 20,
+    "large": false,
+    "color": "rgb(0,156,234)"
+   },
+   {
+    "text": "防音仕様の壁を採用し、周囲への音漏れや外部の音に配慮",
+    "ratio": 4.01,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(244,46,0)"
+   },
+   {
+    "text": "Wi-Fi、演台、テーブル、椅子、ホワイトボード、マイク、プロジェクター・スクリ",
+    "ratio": 4.01,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(244,46,0)"
+   },
+   {
+    "text": "神田駅・淡路町駅・小川町駅から徒歩5分。",
+    "ratio": 4.01,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(244,46,0)"
+   },
+   {
+    "text": "用途に合わせてレイアウトを変更。",
+    "ratio": 4.01,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(244,46,0)"
+   },
+   {
+    "text": "空室確認・仮予約",
+    "ratio": 4.31,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 18,
+   "samples": [
+    {
+     "target": "li:nth-child(1) > .body > p > strong",
+     "html": "<strong>防音仕様の壁を採用し、周囲への音漏れや外部の音に配慮</strong>"
+    },
+    {
+     "target": "li:nth-child(2) > .body > p > strong",
+     "html": "<strong>Wi-Fi、演台、テーブル、椅子、ホワイトボード、マイク、プロジェクター・スクリーンセット、98型大型モニターは無料</strong>"
+    },
+    {
+     "target": "li:nth-child(3) > .body > p > strong",
+     "html": "<strong>神田駅・淡路町駅・小川町駅から徒歩5分。</strong>"
+    }
+   ]
+  },
+  {
+   "id": "html-has-lang",
+   "impact": "serious",
+   "help": "<html> element must have a lang attribute",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag311"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html>"
+    }
+   ]
+  },
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "li > img",
+     "html": "<img src=\"/asset/img/img-sample-layout.png\">"
+    }
+   ]
+  },
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "help": "Document should have one main landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html>"
+    }
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html>"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 11,
+   "samples": [
+    {
+     "target": "section:nth-child(3)",
+     "html": "<section class=\"block\">"
+    },
+    {
+     "target": ".sample-layout > .sp",
+     "html": "<div class=\"sp\">"
+    },
+    {
+     "target": ".btn-wrap",
+     "html": "<div class=\"btn-wrap\">\n          <a class=\"btn\" href=\"/room\" onclick=\"gtag('event', 'click', {'event_label': 'room_detail'});\">会議室の詳細を見る</a>\n        </div>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 0
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "maxArea": 0,
+    "intervals": 7
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 7
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": []
+  },
+  "movingAfter5s": false,
+  "movingViews": [],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 54,
+ "score": 65,
+ "breakdown": {
+  "axe": 5,
+  "contrast": 89,
+  "keyboard": 91,
+  "structure": 52,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[致命的] Images must have alternative text（image-alt・1か所・スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・18か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] <html> element must have a lang attribute（html-has-lang・1か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "構造",
+   "text": "html要素に lang 属性がない"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Document should have one main landmark（landmark-one-main・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Landmarks should have a unique role or role/label/title (i.e. accessible name) combination（landmark-unique・1か所・PC）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Page should contain a level-one heading（page-has-heading-one・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・11か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 6/56 個のテキストがAA未満（例：「会議室の詳細を見る」3.02:1、「防音仕様の壁を採用し、周囲へ」4.01:1、「Wi-Fi、演台、テーブル、」4.01:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "h1 がない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "main ランドマークがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "alt 属性がない画像 1個"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 29 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "読み込み5秒後に動き続ける要素なし"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "count": 1,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "li > img",
+     "html": "<img src=\"/asset/img/img-sample-layout.png\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 18,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".po-r > .contact > .btn[href$=\"reserve\"]",
+     "html": "<a href=\"/reserve\" class=\"btn\" onclick=\"gtag('event', 'booking', {'event_label': 'header_btn'});\">空室確認・仮予約</a>"
+    },
+    {
+     "target": "li:nth-child(1) > .body > p > strong",
+     "html": "<strong>防音仕様の壁を採用し、周囲への音漏れや外部の音に配慮</strong>"
+    },
+    {
+     "target": "li:nth-child(2) > .body > p > strong",
+     "html": "<strong>Wi-Fi、演台、テーブル、椅子、ホワイトボード、マイク、プロジェクター・スクリーンセット、98型大型モニターは無料</strong>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "html-has-lang",
+   "impact": "serious",
+   "help": "<html> element must have a lang attribute",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html>"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag311"
+   ]
+  },
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "help": "Document should have one main landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html>"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": ".po-r > .nav-list",
+     "html": "<nav class=\"nav-list\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html>"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 11,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "section:nth-child(3)",
+     "html": "<section class=\"block\">"
+    },
+    {
+     "target": ".sample-layout > .pc",
+     "html": "<div class=\"pc\">\n            <img src=\"/asset/img/img-floor-index.png\" alt=\"周囲に気兼ねなく集中できる環境、Wi-Fi完備、最大45名まで収容可能\">\n          </div>"
+    },
+    {
+     "target": ".btn-wrap",
+     "html": "<div class=\"btn-wrap\">\n          <a class=\"btn\" href=\"/room\" onclick=\"gtag('event', 'click', {'event_label': 'room_detail'});\">会議室の詳細を見る</a>\n        </div>"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

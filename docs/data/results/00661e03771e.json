@@ -1,0 +1,476 @@
+{
+ "id": "00661e03771e",
+ "url": "https://atmos.earth/",
+ "domain": "atmos.earth",
+ "sources": [
+  "minimal-gallery"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-18",
+ "date": "2026-12-18",
+ "auditedAt": "2026-12-17T22:49:18.523Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://atmos.earth/",
+ "static": {
+  "title": "Atmos",
+  "lang": "en",
+  "h1Count": 1,
+  "h1Text": [
+   "Zoë Schlanger on the Coevolution of Species"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 64,
+  "imgNoAlt": 0,
+  "ogImage": "",
+  "description": "Atmos is a nonprofit media organization focused on the cross-pollination of climate and culture, delivering award-winning journalism and creative storytelling."
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 21,
+   "samples": [
+    {
+     "target": "#footer-information",
+     "html": "<h2 id=\"footer-information\" class=\"type-caption opacity-30\">Information</h2>"
+    },
+    {
+     "target": ".touch\\:py-10.hover\\:opacity-100[href$=\"stories\"]",
+     "html": "<a class=\"type-link cursor-pointer text-inherit opacity-30 transition-opacity hover:opacity-100 block touch:py-10\" href=\"/stories\">Stories</a>"
+    },
+    {
+     "target": ".touch\\:py-10.hover\\:opacity-100[href$=\"podcast\"]",
+     "html": "<a class=\"type-link cursor-pointer text-inherit opacity-30 transition-opacity hover:opacity-100 block touch:py-10\" href=\"/podcast\">Podcast</a>"
+    }
+   ]
+  },
+  {
+   "id": "link-in-text-block",
+   "impact": "serious",
+   "help": "Links must be distinguishable without relying on color",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag141"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "a[href$=\"27-b.com/\"]",
+     "html": "<a class=\"cursor-pointer text-foreground opacity-30 transition-opacity hover:opacity-100\" target=\"_blank\" rel=\"noreferrer\" href=\"https://27-b.com/\">27b</a>"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "a[href=\"/\"]",
+     "html": "<a aria-label=\"Atmos\" class=\"pointer-events-auto\" href=\"/\">"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 6,
+   "samples": [
+    {
+     "target": ".touch\\:py-10.hover\\:opacity-100[href$=\"stories\"]",
+     "html": "<a class=\"type-link cursor-pointer text-inherit opacity-30 transition-opacity hover:opacity-100 block touch:py-10\" href=\"/stories\">Stories</a>"
+    },
+    {
+     "target": ".touch\\:py-10.hover\\:opacity-100[href$=\"podcast\"]",
+     "html": "<a class=\"type-link cursor-pointer text-inherit opacity-30 transition-opacity hover:opacity-100 block touch:py-10\" href=\"/podcast\">Podcast</a>"
+    },
+    {
+     "target": ".touch\\:py-10.hover\\:opacity-100[href$=\"biome\"]",
+     "html": "<a class=\"type-link cursor-pointer text-inherit opacity-30 transition-opacity hover:opacity-100 block touch:py-10\" href=\"/biome\">Support Us</a>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 42,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 66,
+  "passAA": 57,
+  "passAAA": 56,
+  "min": 2.26,
+  "fails": [
+   {
+    "text": "Join Us",
+    "ratio": 2.26,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "Magazine",
+    "ratio": 2.35,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "Search",
+    "ratio": 2.53,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "My Account",
+    "ratio": 2.69,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "Bag",
+    "ratio": 2.99,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "Stories",
+    "ratio": 3.27,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "Photography",
+    "ratio": 3.41,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "Biodiversity",
+    "ratio": 3.46,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "Podcast",
+    "ratio": 4.12,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 22,
+   "samples": [
+    {
+     "target": "#footer-information",
+     "html": "<h2 id=\"footer-information\" class=\"type-caption opacity-30\">Information</h2>"
+    },
+    {
+     "target": ".touch\\:py-10.hover\\:opacity-100[href$=\"stories\"]",
+     "html": "<a class=\"type-link cursor-pointer text-inherit opacity-30 transition-opacity hover:opacity-100 block touch:py-10\" href=\"/stories\">Stories</a>"
+    },
+    {
+     "target": ".touch\\:py-10.hover\\:opacity-100[href$=\"podcast\"]",
+     "html": "<a class=\"type-link cursor-pointer text-inherit opacity-30 transition-opacity hover:opacity-100 block touch:py-10\" href=\"/podcast\">Podcast</a>"
+    }
+   ]
+  },
+  {
+   "id": "link-in-text-block",
+   "impact": "serious",
+   "help": "Links must be distinguishable without relying on color",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag141"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "a[href$=\"27-b.com/\"]",
+     "html": "<a class=\"cursor-pointer text-foreground opacity-30 transition-opacity hover:opacity-100\" target=\"_blank\" rel=\"noreferrer\" href=\"https://27-b.com/\">27b</a>"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "a[href=\"/\"]",
+     "html": "<a aria-label=\"Atmos\" class=\"pointer-events-auto\" href=\"/\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "Menu",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": false,
+  "escCloses": true,
+  "focusReturns": true
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 1,
+   "cells": 0,
+   "fps": 60
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "maxArea": 0,
+    "intervals": 7
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 7
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 4,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": []
+  },
+  "movingAfter5s": false,
+  "movingViews": [],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 80,
+ "score": 79,
+ "breakdown": {
+  "axe": 39,
+  "contrast": 86,
+  "keyboard": 87,
+  "structure": 100,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・22か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Links must be distinguishable without relying on color（link-in-text-block・1か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] All touch targets must be 24px large, or leave sufficient space（target-size・6か所・PC）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 9/66 個のテキストがAA未満（例：「Join Us」2.26:1、「Magazine」2.35:1、「Search」2.53:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューを開いたままTabを押すと、背後のページにフォーカスが移る"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 42 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "読み込み5秒後に動き続ける要素なし"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 22,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#footer-information",
+     "html": "<h2 id=\"footer-information\" class=\"type-caption opacity-30\">Information</h2>"
+    },
+    {
+     "target": ".touch\\:py-10.hover\\:opacity-100[href$=\"stories\"]",
+     "html": "<a class=\"type-link cursor-pointer text-inherit opacity-30 transition-opacity hover:opacity-100 block touch:py-10\" href=\"/stories\">Stories</a>"
+    },
+    {
+     "target": ".touch\\:py-10.hover\\:opacity-100[href$=\"podcast\"]",
+     "html": "<a class=\"type-link cursor-pointer text-inherit opacity-30 transition-opacity hover:opacity-100 block touch:py-10\" href=\"/podcast\">Podcast</a>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "link-in-text-block",
+   "impact": "serious",
+   "help": "Links must be distinguishable without relying on color",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "a[href$=\"27-b.com/\"]",
+     "html": "<a class=\"cursor-pointer text-foreground opacity-30 transition-opacity hover:opacity-100\" target=\"_blank\" rel=\"noreferrer\" href=\"https://27-b.com/\">27b</a>"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag141"
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "count": 6,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": ".touch\\:py-10.hover\\:opacity-100[href$=\"stories\"]",
+     "html": "<a class=\"type-link cursor-pointer text-inherit opacity-30 transition-opacity hover:opacity-100 block touch:py-10\" href=\"/stories\">Stories</a>"
+    },
+    {
+     "target": ".touch\\:py-10.hover\\:opacity-100[href$=\"podcast\"]",
+     "html": "<a class=\"type-link cursor-pointer text-inherit opacity-30 transition-opacity hover:opacity-100 block touch:py-10\" href=\"/podcast\">Podcast</a>"
+    },
+    {
+     "target": ".touch\\:py-10.hover\\:opacity-100[href$=\"biome\"]",
+     "html": "<a class=\"type-link cursor-pointer text-inherit opacity-30 transition-opacity hover:opacity-100 block touch:py-10\" href=\"/biome\">Support Us</a>"
+    }
+   ],
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "a[href=\"/\"]",
+     "html": "<a aria-label=\"Atmos\" class=\"pointer-events-auto\" href=\"/\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}
