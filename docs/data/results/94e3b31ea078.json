@@ -8,7 +8,7 @@
  "manual": false,
  "discoveredAt": "2026-12-12",
  "date": "2026-12-12",
- "auditedAt": "2026-12-12T10:09:16.153Z",
+ "auditedAt": "2026-12-17T02:31:22.562Z",
  "ok": true,
  "status": 200,
  "finalUrl": "https://threeequalone.com/",
@@ -31,7 +31,8 @@
  "motionReduced": {
   "changedIntervals": 0,
   "maxArea": 0,
-  "intervals": 3
+  "intervals": 3,
+  "videos": []
  },
  "motion": {
   "infiniteReduced": 0,
@@ -75,6 +76,7 @@
    "cells": 0,
    "fps": 0
   },
+  "scrollVideos": [],
   "views": {
    "first": {
     "changedIntervals": 0,
@@ -102,7 +104,8 @@
   "reduced": {
    "changedIntervals": 0,
    "maxArea": 0,
-   "intervals": 3
+   "intervals": 3,
+   "videos": []
   },
   "movingAfter5s": false,
   "movingViews": [],
@@ -110,7 +113,7 @@
   "autoAudio": false,
   "flashFail": false
  },
- "durationSec": 53,
+ "durationSec": 50,
  "score": 99,
  "breakdown": {
   "axe": 100,

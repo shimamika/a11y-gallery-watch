@@ -8,7 +8,7 @@
  "manual": false,
  "discoveredAt": "2026-12-11",
  "date": "2026-12-11",
- "auditedAt": "2026-12-11T09:49:48.274Z",
+ "auditedAt": "2026-12-17T02:34:05.480Z",
  "ok": true,
  "status": 200,
  "finalUrl": "https://www.washinmura.jp/",
@@ -22,7 +22,7 @@
   "hasMain": true,
   "skipLink": null,
   "zoomBlocked": false,
-  "imgTotal": 11,
+  "imgTotal": 12,
   "imgNoAlt": 0,
   "ogImage": "https://www.washinmura.jp/inner-photos/village-aerial.jpg",
   "description": "千葉県富津市にある、泊まれる里山の小さな村。猫たちが暮らす庭、古民家や北欧テント、BBQ、森の薪サウナ。自分のペースでお過ごしください。"
@@ -53,7 +53,8 @@
  "motionReduced": {
   "changedIntervals": 0,
   "maxArea": 0,
-  "intervals": 3
+  "intervals": 3,
+  "videos": []
  },
  "motion": {
   "infiniteReduced": 0,
@@ -73,21 +74,21 @@
   "skipLinkFirst": false
  },
  "contrast": {
-  "measured": 167,
-  "passAA": 162,
-  "passAAA": 143,
-  "min": 3.36,
+  "measured": 174,
+  "passAA": 169,
+  "passAAA": 151,
+  "min": 3.38,
   "fails": [
    {
     "text": "NEWS & STORIES",
-    "ratio": 3.36,
+    "ratio": 3.38,
     "fs": 11,
     "large": false,
     "color": "rgb(124,136,125)"
    },
    {
     "text": "INFORMATION",
-    "ratio": 3.44,
+    "ratio": 3.46,
     "fs": 11,
     "large": false,
     "color": "rgb(124,136,125)"
@@ -149,8 +150,9 @@
   "flash": {
    "flashes": 1,
    "cells": 0,
-   "fps": 59
+   "fps": 61
   },
+  "scrollVideos": [],
   "views": {
    "first": {
     "changedIntervals": 0,
@@ -178,7 +180,8 @@
   "reduced": {
    "changedIntervals": 0,
    "maxArea": 0,
-   "intervals": 3
+   "intervals": 3,
+   "videos": []
   },
   "movingAfter5s": false,
   "movingViews": [],
@@ -186,7 +189,7 @@
   "autoAudio": false,
   "flashFail": false
  },
- "durationSec": 67,
+ "durationSec": 63,
  "score": 93,
  "breakdown": {
   "axe": 84,
@@ -204,7 +207,7 @@
   {
    "level": "warn",
    "area": "コントラスト",
-   "text": "実画面で 5/167 個のテキストがAA未満（例：「NEWS & STORIES」3.36:1、「INFORMATION」3.44:1、「日本語」4.03:1）"
+   "text": "実画面で 5/174 個のテキストがAA未満（例：「NEWS & STORIES」3.38:1、「INFORMATION」3.46:1、「日本語」4.03:1）"
   },
   {
    "level": "warn",

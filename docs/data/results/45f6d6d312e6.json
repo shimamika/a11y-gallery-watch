@@ -8,7 +8,7 @@
  "manual": false,
  "discoveredAt": "2026-12-15",
  "date": "2026-12-15",
- "auditedAt": "2026-12-15T14:42:21.541Z",
+ "auditedAt": "2026-12-17T02:30:13.726Z",
  "ok": true,
  "status": 200,
  "finalUrl": "https://chrishalaska.com/",
@@ -34,7 +34,30 @@
  "motionReduced": {
   "changedIntervals": 0,
   "maxArea": 0,
-  "intervals": 3
+  "intervals": 3,
+  "videos": [
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": true,
+    "controls": false,
+    "area": 28.7
+   },
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": true,
+    "controls": false,
+    "area": 28.7
+   },
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": true,
+    "controls": false,
+    "area": 28.7
+   }
+  ]
  },
  "motion": {
   "infiniteReduced": 0,
@@ -74,6 +97,29 @@
    "cells": 0,
    "fps": 0
   },
+  "scrollVideos": [
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 36.3
+   },
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 36.3
+   },
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 36.3
+   }
+  ],
   "views": {
    "first": {
     "changedIntervals": 0,
@@ -88,7 +134,7 @@
   },
   "moving": {
    "changedIntervals": 0,
-   "maxArea": 0,
+   "maxArea": 36.3,
    "intervals": 7
   },
   "videos": [
@@ -138,24 +184,54 @@
   "reduced": {
    "changedIntervals": 0,
    "maxArea": 0,
-   "intervals": 3
+   "intervals": 3,
+   "videos": [
+    {
+     "started": false,
+     "stillPlaying": false,
+     "loop": true,
+     "controls": false,
+     "area": 28.7
+    },
+    {
+     "started": false,
+     "stillPlaying": false,
+     "loop": true,
+     "controls": false,
+     "area": 28.7
+    },
+    {
+     "started": false,
+     "stillPlaying": false,
+     "loop": true,
+     "controls": false,
+     "area": 28.7
+    }
+   ]
   },
-  "movingAfter5s": false,
-  "movingViews": [],
+  "movingAfter5s": true,
+  "movingViews": [
+   "スクロール先の動画"
+  ],
   "reducedStillMoving": false,
   "autoAudio": false,
   "flashFail": false
  },
- "durationSec": 56,
- "score": 99,
+ "durationSec": 69,
+ "score": 95,
  "breakdown": {
   "axe": 100,
   "contrast": 100,
   "keyboard": 100,
   "structure": 92,
-  "motion": 100
+  "motion": 75
  },
  "findings": [
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "スクロール先の動画で5秒を過ぎても動き続ける領域（画面の約36.3%）があり、止めるボタンが見つからない（「動きを減らす」設定では止まる）"
+  },
   {
    "level": "warn",
    "area": "構造",
@@ -179,7 +255,7 @@
   {
    "level": "good",
    "area": "動き",
-   "text": "読み込み5秒後に動き続ける要素なし"
+   "text": "危険な点滅は検出されなかった"
   }
  ],
  "axeMerged": []

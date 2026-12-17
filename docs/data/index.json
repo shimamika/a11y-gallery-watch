@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T00:59:19.131Z",
+ "generatedAt": "2026-12-17T02:35:08.880Z",
  "today": "2026-12-17",
  "nextThursday": "2026-12-17",
  "weekRange": {
@@ -7,9 +7,9 @@
   "to": "2026-12-17"
  },
  "thisWeek": [
-  "45f6d6d312e6",
   "94e3b31ea078",
   "d2995e009a5e",
+  "45f6d6d312e6",
   "770f048a0000",
   "4033a5b51ba5"
  ],
@@ -556,16 +556,16 @@
    "date": "2026-12-15",
    "discoveredAt": "2026-12-15",
    "ok": true,
-   "score": 99,
+   "score": 95,
    "breakdown": {
     "axe": 100,
     "contrast": 100,
     "keyboard": 100,
     "structure": 92,
-    "motion": 100
+    "motion": 75
    },
    "axeSevere": 0,
-   "bad": 0,
+   "bad": 1,
    "warn": 1
   },
   {

@@ -1,5 +1,95 @@
 [
  {
+  "week": "2026-12-17",
+  "range": {
+   "from": "2026-12-11",
+   "to": "2026-12-17"
+  },
+  "measured": 68,
+  "pick": {
+   "id": "94e3b31ea078",
+   "url": "https://threeequalone.com/",
+   "title": "株式会社THREE EQUAL ONE｜東京・関東の店舗内装・外装・開店支援",
+   "score": 99,
+   "breakdown": {
+    "axe": 100,
+    "contrast": 100,
+    "keyboard": 97,
+    "structure": 100,
+    "motion": 100
+   },
+   "sources": [
+    "prtimes"
+   ]
+  },
+  "runnersUp": [
+   {
+    "id": "d2995e009a5e",
+    "url": "https://julierichoz.com/",
+    "title": "Julie Richoz",
+    "score": 97,
+    "breakdown": {
+     "axe": 100,
+     "contrast": 100,
+     "keyboard": 91,
+     "structure": 92,
+     "motion": 100
+    },
+    "sources": [
+     "minimal-gallery"
+    ]
+   },
+   {
+    "id": "45f6d6d312e6",
+    "url": "https://chrishalaska.com/",
+    "title": "Chris Halaska | Product designer and owner",
+    "score": 95,
+    "breakdown": {
+     "axe": 100,
+     "contrast": 100,
+     "keyboard": 100,
+     "structure": 92,
+     "motion": 75
+    },
+    "sources": [
+     "minimal-gallery"
+    ]
+   },
+   {
+    "id": "770f048a0000",
+    "url": "https://www.cic.co.jp/",
+    "title": "指定信用情報機関のCIC",
+    "score": 95,
+    "breakdown": {
+     "axe": 85,
+     "contrast": 100,
+     "keyboard": 92,
+     "structure": 100,
+     "motion": 100
+    },
+    "sources": [
+     "sankoudesign"
+    ]
+   },
+   {
+    "id": "4033a5b51ba5",
+    "url": "https://www.washinmura.jp/",
+    "title": "和心村｜千葉・富津、猫と過ごす里山の宿・古民家グランピング",
+    "score": 93,
+    "breakdown": {
+     "axe": 84,
+     "contrast": 97,
+     "keyboard": 91,
+     "structure": 100,
+     "motion": 100
+    },
+    "sources": [
+     "prtimes"
+    ]
+   }
+  ]
+ },
+ {
   "week": "2026-12-10",
   "range": {
    "from": "2026-12-04",

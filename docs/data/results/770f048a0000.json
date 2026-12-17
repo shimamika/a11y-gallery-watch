@@ -8,7 +8,7 @@
  "manual": false,
  "discoveredAt": "2026-12-11",
  "date": "2026-12-11",
- "auditedAt": "2026-12-11T09:47:57.022Z",
+ "auditedAt": "2026-12-17T02:33:07.435Z",
  "ok": true,
  "status": 200,
  "finalUrl": "https://www.cic.co.jp/",
@@ -49,7 +49,8 @@
  "motionReduced": {
   "changedIntervals": 0,
   "maxArea": 0,
-  "intervals": 3
+  "intervals": 3,
+  "videos": []
  },
  "motion": {
   "infiniteReduced": 0,
@@ -92,10 +93,11 @@
  },
  "media": {
   "flash": {
-   "flashes": 0,
+   "flashes": 1,
    "cells": 0,
-   "fps": 0
+   "fps": 62
   },
+  "scrollVideos": [],
   "views": {
    "first": {
     "changedIntervals": 0,
@@ -123,7 +125,8 @@
   "reduced": {
    "changedIntervals": 0,
    "maxArea": 0,
-   "intervals": 3
+   "intervals": 3,
+   "videos": []
   },
   "movingAfter5s": false,
   "movingViews": [],
@@ -131,7 +134,7 @@
   "autoAudio": false,
   "flashFail": false
  },
- "durationSec": 67,
+ "durationSec": 58,
  "score": 95,
  "breakdown": {
   "axe": 85,
