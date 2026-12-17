@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-16T09:03:18.146Z",
- "today": "2026-12-16",
+ "generatedAt": "2026-12-17T00:59:19.131Z",
+ "today": "2026-12-17",
  "nextThursday": "2026-12-17",
  "weekRange": {
   "from": "2026-12-11",
@@ -15,8 +15,8 @@
  ],
  "queueLength": 0,
  "lastCollect": {
-  "date": "2026-12-16",
-  "at": "2026-12-16T08:56:11.909Z",
+  "date": "2026-12-17",
+  "at": "2026-12-17T00:55:51.091Z",
   "sources": [
    {
     "id": "good-web-design",
@@ -26,7 +26,7 @@
    {
     "id": "minimal-gallery",
     "found": 23,
-    "added": 1
+    "added": 0
    },
    {
     "id": "io3000",
@@ -36,7 +36,7 @@
    {
     "id": "webdesigngarden",
     "found": 10,
-    "added": 1
+    "added": 0
    },
    {
     "id": "1guu",
@@ -46,17 +46,17 @@
    {
     "id": "sankoudesign",
     "found": 80,
-    "added": 4
+    "added": 2
    },
    {
     "id": "brilliantdesign",
     "found": 84,
-    "added": 1
+    "added": 0
    },
    {
     "id": "s5-style",
     "found": 119,
-    "added": 2
+    "added": 0
    },
    {
     "id": "muuuuu",
@@ -71,7 +71,7 @@
    {
     "id": "prtimes",
     "found": 7,
-    "added": 4,
+    "added": 2,
     "note": "タイトル条件に合うリリース 7件 "
    }
   ]
@@ -123,6 +123,106 @@
   }
  ],
  "sites": [
+  {
+   "id": "40ee83bedc48",
+   "url": "https://www.eijudo.co.jp/lp/standard/",
+   "domain": "eijudo.co.jp",
+   "title": "開けて楽しい、食べておいしい。｜きびだんごの山方永寿堂",
+   "ogImage": "https://www.eijudo.co.jp/lp/standard/images/ogp_standard.jpg",
+   "sources": [
+    "sankoudesign"
+   ],
+   "manual": false,
+   "date": "2026-12-17",
+   "discoveredAt": "2026-12-17",
+   "ok": true,
+   "score": 86,
+   "breakdown": {
+    "axe": 67,
+    "contrast": 100,
+    "keyboard": 89,
+    "structure": 82,
+    "motion": 92
+   },
+   "axeSevere": 1,
+   "bad": 2,
+   "warn": 4
+  },
+  {
+   "id": "d1f6d1d29e7d",
+   "url": "https://garden-gotenyama.com/",
+   "domain": "garden-gotenyama.com",
+   "title": "ガーデン御殿山（ごてんやま）｜北品川の緑の丘に建つ33戸の賃貸マンション｜北品川駅徒歩6分",
+   "ogImage": "https://garden-gotenyama.com/img/u/306/037.jpg",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-17",
+   "discoveredAt": "2026-12-17",
+   "ok": true,
+   "score": 83,
+   "breakdown": {
+    "axe": 53,
+    "contrast": 90,
+    "keyboard": 87,
+    "structure": 100,
+    "motion": 100
+   },
+   "axeSevere": 2,
+   "bad": 2,
+   "warn": 5
+  },
+  {
+   "id": "b079b3f598ae",
+   "url": "https://brand.saninsaen.com/",
+   "domain": "brand.saninsaen.com",
+   "title": "整え時間のための養生茶 茶仁颯燕（サニンサエン）茶仁颯燕ブランドサイト",
+   "ogImage": "https://brand.saninsaen.com/ogimage.png",
+   "sources": [
+    "sankoudesign"
+   ],
+   "manual": false,
+   "date": "2026-12-17",
+   "discoveredAt": "2026-12-17",
+   "ok": true,
+   "score": 76,
+   "breakdown": {
+    "axe": 34,
+    "contrast": 100,
+    "keyboard": 71,
+    "structure": 100,
+    "motion": 90
+   },
+   "axeSevere": 3,
+   "bad": 5,
+   "warn": 2
+  },
+  {
+   "id": "84a91006995c",
+   "url": "https://ceres-inc.jp/",
+   "domain": "ceres-inc.jp",
+   "title": "株式会社セレス",
+   "ogImage": "/assets/images/common/logo_og.png",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-17",
+   "discoveredAt": "2026-12-17",
+   "ok": true,
+   "score": 67,
+   "breakdown": {
+    "axe": 25,
+    "contrast": 98,
+    "keyboard": 89,
+    "structure": 76,
+    "motion": 45
+   },
+   "axeSevere": 3,
+   "bad": 4,
+   "warn": 7
+  },
   {
    "id": "d2995e009a5e",
    "url": "https://julierichoz.com/",

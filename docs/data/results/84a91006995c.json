@@ -1,0 +1,489 @@
+{
+ "id": "84a91006995c",
+ "url": "https://ceres-inc.jp/",
+ "domain": "ceres-inc.jp",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-17",
+ "date": "2026-12-17",
+ "auditedAt": "2026-12-17T00:58:02.679Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://ceres-inc.jp/",
+ "static": {
+  "title": "株式会社セレス",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "株式会社セレス"
+  ],
+  "hasMain": false,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 54,
+  "imgNoAlt": 16,
+  "ogImage": "/assets/images/common/logo_og.png",
+  "description": "セレスは、モバイルサービス領域とフィナンシャルサービス領域を軸に多角的に事業展開する企業です。多様な人材とともに、新たな価値創出と持続的な成長を実現しています。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 4,
+   "samples": [
+    {
+     "target": ".top__ceres__msg__wrapper.js-topSectionMsg:nth-child(1) > .top__ceres__msg__text:nth-child(1)",
+     "html": "<span class=\"top__ceres__msg__text\">WE ARE CERES</span>"
+    },
+    {
+     "target": ".top__ceres__msg__wrapper.js-topSectionMsg:nth-child(2) > .top__ceres__msg__text:nth-child(1)",
+     "html": "<span class=\"top__ceres__msg__text\">WE ARE CERES</span>"
+    },
+    {
+     "target": ".top__ceres__msg__wrapper.js-topSectionMsg:nth-child(2) > .top__ceres__msg__text:nth-child(3)",
+     "html": "<span class=\"top__ceres__msg__text\">WE ARE CERES</span>"
+    }
+   ]
+  },
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ],
+   "count": 12,
+   "samples": [
+    {
+     "target": ".swiper-slide-visible.swiper-slide-active[aria-label=\"1 / 6\"] > img[width=\"100%\"][decoding=\"async\"]",
+     "html": "<img decoding=\"async\" src=\"/assets/images/top/img_mainvisual01.webp\" width=\"100%\">"
+    },
+    {
+     "target": ".swiper-slide-next[aria-label=\"2 / 6\"][data-swiper-slide-index=\"1\"] > img[width=\"100%\"][decoding=\"async\"]",
+     "html": "<img decoding=\"async\" src=\"/assets/images/top/img_mainvisual02.webp\" width=\"100%\">"
+    },
+    {
+     "target": ".swiper-slide[aria-label=\"3 / 6\"][data-swiper-slide-index=\"2\"] > img[width=\"100%\"][decoding=\"async\"]",
+     "html": "<img decoding=\"async\" src=\"/assets/images/top/img_mainvisual03.webp\" width=\"100%\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 16,
+   "samples": [
+    {
+     "target": "#swiper-wrapper-c77398b2ffd35ed5",
+     "html": "<div class=\"swiper-wrapper\" id=\"swiper-wrapper-c77398b2ffd35ed5\" aria-live=\"off\">"
+    },
+    {
+     "target": ".top__mainvisual__msg",
+     "html": "<div class=\"top__mainvisual__msg\">\n\t\t<div class=\"top__mainvisual__msg__wrapper\">\n\t\t\t<span class=\"top__mainvisual__msg__text\">Blossoming Value, Abundant Future.<"
+    },
+    {
+     "target": ".top__news > h2",
+     "html": "<h2 class=\"top__heading\">NEWS</h2>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 3,
+  "intervals": 3,
+  "maxArea": 92.5
+ },
+ "motion": {
+  "infiniteReduced": 6,
+  "infiniteNormal": 6,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 48,
+  "trapped": false,
+  "indicatorRatio": 0.9583333333333334,
+  "noIndicator": [
+   "div「Previous slide」",
+   "div「Next slide」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 128,
+  "passAA": 126,
+  "passAAA": 102,
+  "min": 2.18,
+  "fails": [
+   {
+    "text": "ESSENCE",
+    "ratio": 2.18,
+    "fs": 28,
+    "large": true,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "セレスは、創業以来「インターネットマーケティングを通じて豊かな世界を実現する」と",
+    "ratio": 4,
+    "fs": 20,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 3,
+   "samples": [
+    {
+     "target": ".top__ceres__msg__wrapper.js-topSectionMsg:nth-child(1) > .top__ceres__msg__text:nth-child(1)",
+     "html": "<span class=\"top__ceres__msg__text\">WE ARE CERES</span>"
+    },
+    {
+     "target": ".top__ceres__msg__wrapper.js-topSectionMsg:nth-child(2) > .top__ceres__msg__text:nth-child(3)",
+     "html": "<span class=\"top__ceres__msg__text\">WE ARE CERES</span>"
+    },
+    {
+     "target": ".top__ceres__msg__text:nth-child(2)",
+     "html": "<span class=\"top__ceres__msg__text\">WE ARE CERES</span>"
+    }
+   ]
+  },
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ],
+   "count": 12,
+   "samples": [
+    {
+     "target": ".swiper-slide-visible.swiper-slide-active[aria-label=\"1 / 6\"] > img[width=\"100%\"][decoding=\"async\"]",
+     "html": "<img decoding=\"async\" src=\"/assets/images/top/img_mainvisual01.webp\" width=\"100%\">"
+    },
+    {
+     "target": ".swiper-slide-next[aria-label=\"2 / 6\"][data-swiper-slide-index=\"1\"] > img[width=\"100%\"][decoding=\"async\"]",
+     "html": "<img decoding=\"async\" src=\"/assets/images/top/img_mainvisual02.webp\" width=\"100%\">"
+    },
+    {
+     "target": ".swiper-slide[aria-label=\"3 / 6\"][data-swiper-slide-index=\"2\"] > img[width=\"100%\"][decoding=\"async\"]",
+     "html": "<img decoding=\"async\" src=\"/assets/images/top/img_mainvisual03.webp\" width=\"100%\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 16,
+   "samples": [
+    {
+     "target": "#swiper-wrapper-41ac810399984e5da",
+     "html": "<div class=\"swiper-wrapper\" id=\"swiper-wrapper-41ac810399984e5da\" aria-live=\"off\">"
+    },
+    {
+     "target": ".top__mainvisual__msg",
+     "html": "<div class=\"top__mainvisual__msg\">\n\t\t<div class=\"top__mainvisual__msg__wrapper\">\n\t\t\t<span class=\"top__mainvisual__msg__text\">Blossoming Value, Abundant Future.<"
+    },
+    {
+     "target": ".top__news > h2",
+     "html": "<h2 class=\"top__heading\">NEWS</h2>"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": "li:nth-child(1) > a[href=\"/\"]",
+     "html": "<a href=\"/\">トップ</a>"
+    },
+    {
+     "target": "a[href$=\"policy\"]",
+     "html": "<a href=\"/index/policy\">個人情報保護方針</a>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "メニュー",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": true,
+  "focusReturns": true
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 1,
+   "cells": 0,
+   "fps": 29
+  },
+  "views": {
+   "first": {
+    "changedIntervals": 7,
+    "intervals": 7,
+    "maxArea": 90
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 7,
+   "intervals": 7,
+   "maxArea": 90
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 1,
+  "infinite": 6,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 3,
+   "intervals": 3,
+   "maxArea": 92.5
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー"
+  ],
+  "reducedStillMoving": true,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 76,
+ "score": 67,
+ "breakdown": {
+  "axe": 25,
+  "contrast": 98,
+  "keyboard": 89,
+  "structure": 76,
+  "motion": 45
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[致命的] Images must have alternative text（image-alt・12か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・4か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] All touch targets must be 24px large, or leave sufficient space（target-size・2か所・スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビューで5秒を過ぎても動き続ける領域（画面の約90%）があり、止めるボタンが見つからない"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・16か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 2/128 個のテキストがAA未満（例：「ESSENCE」2.18:1、「セレスは、創業以来「インター」4:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 4%（例：div「Previous slide」、div「Next slide」）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "main ランドマークがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "alt 属性がない画像 16個"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも動き続ける"
+  },
+  {
+   "level": "good",
+   "area": "スマホメニュー",
+   "text": "メニューボタン「メニュー」は開閉・フォーカス管理・Escまで正しく動く"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "count": 12,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".swiper-slide-visible.swiper-slide-active[aria-label=\"1 / 6\"] > img[width=\"100%\"][decoding=\"async\"]",
+     "html": "<img decoding=\"async\" src=\"/assets/images/top/img_mainvisual01.webp\" width=\"100%\">"
+    },
+    {
+     "target": ".swiper-slide-next[aria-label=\"2 / 6\"][data-swiper-slide-index=\"1\"] > img[width=\"100%\"][decoding=\"async\"]",
+     "html": "<img decoding=\"async\" src=\"/assets/images/top/img_mainvisual02.webp\" width=\"100%\">"
+    },
+    {
+     "target": ".swiper-slide[aria-label=\"3 / 6\"][data-swiper-slide-index=\"2\"] > img[width=\"100%\"][decoding=\"async\"]",
+     "html": "<img decoding=\"async\" src=\"/assets/images/top/img_mainvisual03.webp\" width=\"100%\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 4,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".top__ceres__msg__wrapper.js-topSectionMsg:nth-child(1) > .top__ceres__msg__text:nth-child(1)",
+     "html": "<span class=\"top__ceres__msg__text\">WE ARE CERES</span>"
+    },
+    {
+     "target": ".top__ceres__msg__wrapper.js-topSectionMsg:nth-child(2) > .top__ceres__msg__text:nth-child(1)",
+     "html": "<span class=\"top__ceres__msg__text\">WE ARE CERES</span>"
+    },
+    {
+     "target": ".top__ceres__msg__wrapper.js-topSectionMsg:nth-child(2) > .top__ceres__msg__text:nth-child(3)",
+     "html": "<span class=\"top__ceres__msg__text\">WE ARE CERES</span>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "count": 2,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "li:nth-child(1) > a[href=\"/\"]",
+     "html": "<a href=\"/\">トップ</a>"
+    },
+    {
+     "target": "a[href$=\"policy\"]",
+     "html": "<a href=\"/index/policy\">個人情報保護方針</a>"
+    }
+   ],
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 16,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#swiper-wrapper-c77398b2ffd35ed5",
+     "html": "<div class=\"swiper-wrapper\" id=\"swiper-wrapper-c77398b2ffd35ed5\" aria-live=\"off\">"
+    },
+    {
+     "target": ".top__mainvisual__msg",
+     "html": "<div class=\"top__mainvisual__msg\">\n\t\t<div class=\"top__mainvisual__msg__wrapper\">\n\t\t\t<span class=\"top__mainvisual__msg__text\">Blossoming Value, Abundant Future.<"
+    },
+    {
+     "target": ".top__news > h2",
+     "html": "<h2 class=\"top__heading\">NEWS</h2>"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

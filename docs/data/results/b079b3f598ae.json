@@ -1,0 +1,431 @@
+{
+ "id": "b079b3f598ae",
+ "url": "https://brand.saninsaen.com/",
+ "domain": "brand.saninsaen.com",
+ "sources": [
+  "sankoudesign"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-17",
+ "date": "2026-12-17",
+ "auditedAt": "2026-12-17T00:56:40.362Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://brand.saninsaen.com/",
+ "static": {
+  "title": "整え時間のための養生茶 茶仁颯燕（サニンサエン）茶仁颯燕ブランドサイト",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "茶仁颯燕（サニンサエン）"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 51,
+  "imgNoAlt": 0,
+  "ogImage": "https://brand.saninsaen.com/ogimage.png",
+  "description": "毎日忙しく頑張っているあなたへ。東洋医学の考え方をヒントに保健師がブレンドした養生茶「茶仁颯燕（サニンサエン）」で、自分のための整え時間を。"
+ },
+ "axePC": [
+  {
+   "id": "aria-prohibited-attr",
+   "impact": "serious",
+   "help": "Elements must only use permitted ARIA attributes",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 35,
+   "samples": [
+    {
+     "target": ".js-header-time-text",
+     "html": "<span class=\"uPcOnly js-header-time-text lHeader__time_text\" aria-label=\"This time\" style=\"opacity: 1; overflow: hidden;\">"
+    },
+    {
+     "target": ".--jp",
+     "html": "<p class=\"lHeader__copy_text --jp js-header-copy-jp\" aria-label=\"今日も一日、おつかれさまでした。ゆっくり、休めそうですか？\" style=\"opacity: 1;\">"
+    },
+    {
+     "target": ".--en",
+     "html": "<p class=\"lHeader__copy_text --en js-header-copy-en\" aria-label=\"Good night.Can you let the day go now?\" style=\"opacity: 1;\">"
+    }
+   ]
+  },
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 4,
+   "samples": [
+    {
+     "target": ".js-blend-item-slider.js-product-modal-open[data-blend=\"6\"]",
+     "html": "<button class=\"js-cursor-arrow js-blend-item-slider js-product-modal-open pHomeBlendItem__slider\" data-blend=\"6\">"
+    },
+    {
+     "target": ".js-blend-item-slider.js-product-modal-open[data-blend=\"13\"]",
+     "html": "<button class=\"js-cursor-arrow js-blend-item-slider js-product-modal-open pHomeBlendItem__slider\" data-blend=\"13\">"
+    },
+    {
+     "target": ".js-blend-item-slider.js-product-modal-open[data-blend=\"16\"]",
+     "html": "<button class=\"js-cursor-arrow js-blend-item-slider js-product-modal-open pHomeBlendItem__slider\" data-blend=\"16\">"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 9,
+   "samples": [
+    {
+     "target": ".js-fv-nav-link.pHomeFv__nav_item_link[href$=\"#philosophy\"]",
+     "html": "<a class=\"js-fv-nav-link pHomeFv__nav_item_link\" href=\"#philosophy\" data-no-swup=\"\">"
+    },
+    {
+     "target": ".js-fv-nav-link.pHomeFv__nav_item_link[href$=\"#product\"]",
+     "html": "<a class=\"js-fv-nav-link pHomeFv__nav_item_link\" href=\"#product\" data-no-swup=\"\">"
+    },
+    {
+     "target": ".js-fv-nav-link.pHomeFv__nav_item_link[href$=\"#shop-list\"]",
+     "html": "<a class=\"js-fv-nav-link pHomeFv__nav_item_link\" href=\"#shop-list\" data-no-swup=\"\">"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "intervals": 3,
+  "maxArea": 0
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 20,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [
+   "button「メニューを開く」"
+  ],
+  "hiddenFocusCount": 1,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 7,
+  "passAA": 7,
+  "passAAA": 7,
+  "min": 19.69,
+  "fails": []
+ },
+ "axeSP": [
+  {
+   "id": "aria-prohibited-attr",
+   "impact": "serious",
+   "help": "Elements must only use permitted ARIA attributes",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 34,
+   "samples": [
+    {
+     "target": ".--jp",
+     "html": "<p class=\"lHeader__copy_text --jp js-header-copy-jp\" aria-label=\"今日も一日、おつかれさまでした。ゆっくり、休めそうですか？\" style=\"opacity: 1;\">"
+    },
+    {
+     "target": ".--en",
+     "html": "<p class=\"lHeader__copy_text --en js-header-copy-en\" aria-label=\"Good night.Can you let the day go now?\" style=\"opacity: 1;\">"
+    },
+    {
+     "target": ".js-fv-copy-en",
+     "html": "<p class=\"js-fv-copy-en pHomeFv__copy_en\" aria-label=\"Kampo-inspired herbal teafor the time that's yours\" style=\"opacity: 1;\">"
+    }
+   ]
+  },
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 4,
+   "samples": [
+    {
+     "target": ".js-blend-item-slider.js-product-modal-open[data-blend=\"6\"]",
+     "html": "<button class=\"js-cursor-arrow js-blend-item-slider js-product-modal-open pHomeBlendItem__slider\" data-blend=\"6\">"
+    },
+    {
+     "target": ".js-blend-item-slider.js-product-modal-open[data-blend=\"13\"]",
+     "html": "<button class=\"js-cursor-arrow js-blend-item-slider js-product-modal-open pHomeBlendItem__slider\" data-blend=\"13\">"
+    },
+    {
+     "target": ".js-blend-item-slider.js-product-modal-open[data-blend=\"16\"]",
+     "html": "<button class=\"js-cursor-arrow js-blend-item-slider js-product-modal-open pHomeBlendItem__slider\" data-blend=\"16\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "メニューを開く",
+  "hasExpanded": false,
+  "expandedToggles": false,
+  "opened": false,
+  "focusStays": null,
+  "escCloses": null,
+  "focusReturns": null
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 1,
+   "cells": 0,
+   "fps": 36
+  },
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "intervals": 7,
+    "maxArea": 0
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 0,
+   "intervals": 7,
+   "maxArea": 0
+  },
+  "videos": [
+   {
+    "autoplay": true,
+    "playing": true,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 32,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 18,
+    "src": "https://brand.saninsaen.com/assets/videos/concept-video.mp4"
+   },
+   {
+    "autoplay": true,
+    "playing": true,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 30,
+    "captions": false,
+    "audioBytes": 733014,
+    "playedSec": 18,
+    "src": "https://brand.saninsaen.com/assets/videos/blend-video.mp4"
+   },
+   {
+    "autoplay": true,
+    "playing": true,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 25,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 18,
+    "src": "https://brand.saninsaen.com/assets/videos/footer-video.mp4"
+   }
+  ],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 48,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "intervals": 3,
+   "maxArea": 0
+  },
+  "movingAfter5s": false,
+  "movingViews": [],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 82,
+ "score": 76,
+ "breakdown": {
+  "axe": 34,
+  "contrast": 100,
+  "keyboard": 71,
+  "structure": 100,
+  "motion": 90
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[致命的] Buttons must have discernible text（button-name・4か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must only use permitted ARIA attributes（aria-prohibited-attr・35か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] All touch targets must be 24px large, or leave sufficient space（target-size・9か所・PC）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 1か所（例：button「メニューを開く」）"
+  },
+  {
+   "level": "bad",
+   "area": "スマホメニュー",
+   "text": "Enterキーでメニューが開かない"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "音声付きの可能性がある動画 1本に字幕トラックがない（内容により必要）"
+  },
+  {
+   "level": "good",
+   "area": "コントラスト",
+   "text": "実画面で測った 7 個のテキストがすべてAA合格（AAA合格 7個）"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 20 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "読み込み5秒後に動き続ける要素なし"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+   "count": 4,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".js-blend-item-slider.js-product-modal-open[data-blend=\"6\"]",
+     "html": "<button class=\"js-cursor-arrow js-blend-item-slider js-product-modal-open pHomeBlendItem__slider\" data-blend=\"6\">"
+    },
+    {
+     "target": ".js-blend-item-slider.js-product-modal-open[data-blend=\"13\"]",
+     "html": "<button class=\"js-cursor-arrow js-blend-item-slider js-product-modal-open pHomeBlendItem__slider\" data-blend=\"13\">"
+    },
+    {
+     "target": ".js-blend-item-slider.js-product-modal-open[data-blend=\"16\"]",
+     "html": "<button class=\"js-cursor-arrow js-blend-item-slider js-product-modal-open pHomeBlendItem__slider\" data-blend=\"16\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "aria-prohibited-attr",
+   "impact": "serious",
+   "help": "Elements must only use permitted ARIA attributes",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axeAPI",
+   "count": 35,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".js-header-time-text",
+     "html": "<span class=\"uPcOnly js-header-time-text lHeader__time_text\" aria-label=\"This time\" style=\"opacity: 1; overflow: hidden;\">"
+    },
+    {
+     "target": ".--jp",
+     "html": "<p class=\"lHeader__copy_text --jp js-header-copy-jp\" aria-label=\"今日も一日、おつかれさまでした。ゆっくり、休めそうですか？\" style=\"opacity: 1;\">"
+    },
+    {
+     "target": ".--en",
+     "html": "<p class=\"lHeader__copy_text --en js-header-copy-en\" aria-label=\"Good night.Can you let the day go now?\" style=\"opacity: 1;\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "count": 9,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": ".js-fv-nav-link.pHomeFv__nav_item_link[href$=\"#philosophy\"]",
+     "html": "<a class=\"js-fv-nav-link pHomeFv__nav_item_link\" href=\"#philosophy\" data-no-swup=\"\">"
+    },
+    {
+     "target": ".js-fv-nav-link.pHomeFv__nav_item_link[href$=\"#product\"]",
+     "html": "<a class=\"js-fv-nav-link pHomeFv__nav_item_link\" href=\"#product\" data-no-swup=\"\">"
+    },
+    {
+     "target": ".js-fv-nav-link.pHomeFv__nav_item_link[href$=\"#shop-list\"]",
+     "html": "<a class=\"js-fv-nav-link pHomeFv__nav_item_link\" href=\"#shop-list\" data-no-swup=\"\">"
+    }
+   ],
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,476 @@
+{
+ "id": "d1f6d1d29e7d",
+ "url": "https://garden-gotenyama.com/",
+ "domain": "garden-gotenyama.com",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-17",
+ "date": "2026-12-17",
+ "auditedAt": "2026-12-17T00:58:05.235Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://garden-gotenyama.com/",
+ "static": {
+  "title": "ガーデン御殿山（ごてんやま）｜北品川の緑の丘に建つ33戸の賃貸マンション｜北品川駅徒歩6分",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "GardenGotenyamaガーデン御殿山｜品川区北品川3丁目・北品川駅 徒歩6分"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 38,
+  "imgNoAlt": 0,
+  "ogImage": "https://garden-gotenyama.com/img/u/306/037.jpg",
+  "description": "ガーデン御殿山（ごてんやま）の賃貸・空室情報。高輪台地の南端、御殿山に建つ総戸数33戸のガーデンシリーズ。53〜112㎡の1LDK〜3LDK、募集中の部屋はすべて角部屋。2026年撮影の室内写真と360°、空室は毎日更新。京急「北品川」駅徒歩6分、ペット相談可。取扱は恵比寿不動産。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 16,
+   "samples": [
+    {
+     "target": "li:nth-child(1) > div > .no",
+     "html": "<p class=\"no\">01</p>"
+    },
+    {
+     "target": "li:nth-child(2) > div > .no",
+     "html": "<p class=\"no\">02</p>"
+    },
+    {
+     "target": "li:nth-child(3) > div > .no",
+     "html": "<p class=\"no\">03</p>"
+    }
+   ]
+  },
+  {
+   "id": "empty-table-header",
+   "impact": "minor",
+   "help": "Table header text should not be empty",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/empty-table-header?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "th:nth-child(9)",
+     "html": "<th></th>"
+    }
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".start",
+     "html": "<button class=\"start\" aria-label=\"道から306号室までの360°を読み込む\"><img src=\"/img/pano/306/t-ext.jpg\" alt=\"\"><span><b>360°</b>押して歩きはじめる</span></button>"
+    },
+    {
+     "target": ".phone",
+     "html": "<a class=\"phone\" href=\"https://www.instagram.com/ebisu_fudousan/\" target=\"_blank\" rel=\"noopener\" aria-label=\"Instagram @ebisu_fudousan を開く\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#dw",
+     "html": "<div class=\"drawer\" id=\"dw\">"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 1,
+  "intervals": 3,
+  "maxArea": 94.4
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 80,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 239,
+  "passAA": 216,
+  "passAAA": 182,
+  "min": 2.55,
+  "fails": [
+   {
+    "text": "01",
+    "ratio": 2.55,
+    "fs": 46,
+    "large": true,
+    "color": "rgb(201,154,82)"
+   },
+   {
+    "text": "02",
+    "ratio": 2.55,
+    "fs": 46,
+    "large": true,
+    "color": "rgb(201,154,82)"
+   },
+   {
+    "text": "03",
+    "ratio": 2.55,
+    "fs": 46,
+    "large": true,
+    "color": "rgb(201,154,82)"
+   },
+   {
+    "text": "04",
+    "ratio": 2.55,
+    "fs": 46,
+    "large": true,
+    "color": "rgb(201,154,82)"
+   },
+   {
+    "text": "05",
+    "ratio": 2.55,
+    "fs": 46,
+    "large": true,
+    "color": "rgb(201,154,82)"
+   },
+   {
+    "text": "｜",
+    "ratio": 2.57,
+    "fs": 10,
+    "large": false,
+    "color": "rgb(68,68,68)"
+   },
+   {
+    "text": "203号室・北",
+    "ratio": 2.91,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "フォロー",
+    "ratio": 3.17,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "Light and wind",
+    "ratio": 3.31,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(239,220,177)"
+   },
+   {
+    "text": "万円",
+    "ratio": 3.47,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "2LDK",
+    "ratio": 3.85,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "3LDK・3LDKタイプ",
+    "ratio": 3.85,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "1LDK・1LDKタイプ",
+    "ratio": 3.85,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "万円",
+    "ratio": 3.9,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "3室をくわしくくらべる",
+    "ratio": 4.1,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(154,107,52)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "empty-table-header",
+   "impact": "minor",
+   "help": "Table header text should not be empty",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/empty-table-header?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "th:nth-child(9)",
+     "html": "<th></th>"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 2,
+   "samples": [
+    {
+     "target": "#dw",
+     "html": "<div class=\"drawer\" id=\"dw\">"
+    },
+    {
+     "target": ".sb",
+     "html": "<div class=\"sb\"><a class=\"a0\" href=\"tel:05075623325\"><svg class=\"ico\"><use href=\"#i-tel\"></use></svg>電話</a><a class=\"a1\" href=\"/vacancy/\">空室3室・24.0万円〜</a><a cla"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "メニュー",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": true,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 27
+  },
+  "views": {
+   "first": {
+    "changedIntervals": 1,
+    "intervals": 7,
+    "maxArea": 78.8
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 1,
+   "intervals": 7,
+   "maxArea": 78.8
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 1,
+   "intervals": 3,
+   "maxArea": 94.4
+  },
+  "movingAfter5s": false,
+  "movingViews": [],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 65,
+ "score": 83,
+ "breakdown": {
+  "axe": 53,
+  "contrast": 90,
+  "keyboard": 87,
+  "structure": 100,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・16か所・PC）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must have their visible text as part of their accessible name（label-content-name-mismatch・2か所・PC）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・2か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[軽微] Table header text should not be empty（empty-table-header・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 23/239 個のテキストがAA未満（例：「01」2.55:1、「02」2.55:1、「03」2.55:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escで閉じた後、フォーカスがメニューボタンに戻らない"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 80 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "読み込み5秒後に動き続ける要素なし"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 16,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": "li:nth-child(1) > div > .no",
+     "html": "<p class=\"no\">01</p>"
+    },
+    {
+     "target": "li:nth-child(2) > div > .no",
+     "html": "<p class=\"no\">02</p>"
+    },
+    {
+     "target": "li:nth-child(3) > div > .no",
+     "html": "<p class=\"no\">03</p>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": ".start",
+     "html": "<button class=\"start\" aria-label=\"道から306号室までの360°を読み込む\"><img src=\"/img/pano/306/t-ext.jpg\" alt=\"\"><span><b>360°</b>押して歩きはじめる</span></button>"
+    },
+    {
+     "target": ".phone",
+     "html": "<a class=\"phone\" href=\"https://www.instagram.com/ebisu_fudousan/\" target=\"_blank\" rel=\"noopener\" aria-label=\"Instagram @ebisu_fudousan を開く\">"
+    }
+   ],
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#dw",
+     "html": "<div class=\"drawer\" id=\"dw\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "empty-table-header",
+   "impact": "minor",
+   "help": "Table header text should not be empty",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/empty-table-header?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "th:nth-child(9)",
+     "html": "<th></th>"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}
