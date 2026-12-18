@@ -1,0 +1,428 @@
+{
+ "id": "cd86dc4acb32",
+ "url": "https://wakaayukodomoen.ed.jp/",
+ "domain": "wakaayukodomoen.ed.jp",
+ "sources": [
+  "io3000"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-19",
+ "date": "2026-12-19",
+ "auditedAt": "2026-12-18T22:47:07.112Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://wakaayukodomoen.ed.jp/",
+ "static": {
+  "title": "社会福祉法人　守山向日葵会 若鮎こども園",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "社会福祉法人 守山向日葵会 若鮎こども園"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 21,
+  "imgNoAlt": 0,
+  "ogImage": "http://wakaayukodomoen.ed.jp/wpw/wp-content/uploads/2026/10/ogp.jpg",
+  "description": "滋賀県守山市の認定こども園「若鮎こども園」公式ホームページです。豊かな自然環境の中で子ども一人一人の個性と生きる力を育む保育を行っています。園の教育理念や独自の取り組み、年齢別の保育方針、自園調理の食育、施設概要、入園案内、最新の採用・求人情報まで園の魅力を包括的にお届けします。"
+ },
+ "axePC": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "wcag": [],
+   "count": 4,
+   "samples": [
+    {
+     "target": ".swiper-slide-visible",
+     "html": "<li class=\"p-top-mv__item swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active\" style=\"width: 928px; opacity: 1; transform: translat"
+    },
+    {
+     "target": ".swiper-slide-next",
+     "html": "<li class=\"p-top-mv__item swiper-slide swiper-slide-next\" style=\"width: 928px; opacity: 0; transform: translate3d(-928px, 0px, 0px);\" role=\"group\" aria-label=\"2"
+    },
+    {
+     "target": "li[aria-label=\"3 / 4\"]",
+     "html": "<li class=\"p-top-mv__item swiper-slide\" style=\"width: 928px; opacity: 0; transform: translate3d(-1856px, 0px, 0px);\" role=\"group\" aria-label=\"3 / 4\" data-swiper"
+    }
+   ]
+  },
+  {
+   "id": "aria-hidden-focus",
+   "impact": "serious",
+   "help": "ARIA hidden element must not be focusable or contain focusable elements",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-hidden-focus?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#drawer-content1",
+     "html": "<div class=\"p-drawer__content for-drawer\" id=\"drawer-content1\" aria-hidden=\"true\">"
+    }
+   ]
+  },
+  {
+   "id": "list",
+   "impact": "serious",
+   "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag131"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#swiper-wrapper-e3a3733f2ae10a1087",
+     "html": "<ul class=\"p-top-mv__list swiper-wrapper\" id=\"swiper-wrapper-e3a3733f2ae10a1087\" aria-live=\"off\">"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 2,
+  "intervals": 3,
+  "maxArea": 65.6,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 1,
+  "infiniteNormal": 1,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 48,
+  "trapped": false,
+  "indicatorRatio": 0.9666666666666667,
+  "noIndicator": [
+   "iframe「若鮎こども園 地図」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [
+   "a「Happy Day Home」",
+   "a「保育について」",
+   "a「園について」",
+   "a「給食・食育」",
+   "a「園の1日・年間行事」",
+   "a「子育て支援」",
+   "a「入園案内」",
+   "a「採用情報」",
+   "a「お知らせ」",
+   "a「プライバシーポリシー」"
+  ],
+  "hiddenFocusCount": 18,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 114,
+  "passAA": 114,
+  "passAAA": 110,
+  "min": 6.95,
+  "fails": []
+ },
+ "axeSP": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "wcag": [],
+   "count": 4,
+   "samples": [
+    {
+     "target": ".swiper-slide-visible",
+     "html": "<li class=\"p-top-mv__item swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active\" style=\"width: 354px; opacity: 1; transform: translat"
+    },
+    {
+     "target": ".swiper-slide-next",
+     "html": "<li class=\"p-top-mv__item swiper-slide swiper-slide-next\" style=\"width: 354px; opacity: 0; transform: translate3d(-354px, 0px, 0px);\" role=\"group\" aria-label=\"2"
+    },
+    {
+     "target": "li[aria-label=\"3 / 4\"]",
+     "html": "<li class=\"p-top-mv__item swiper-slide\" style=\"width: 354px; opacity: 0; transform: translate3d(-708px, 0px, 0px);\" role=\"group\" aria-label=\"3 / 4\" data-swiper-"
+    }
+   ]
+  },
+  {
+   "id": "aria-hidden-focus",
+   "impact": "serious",
+   "help": "ARIA hidden element must not be focusable or contain focusable elements",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-hidden-focus?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#drawer-content1",
+     "html": "<div class=\"p-drawer__content for-drawer\" id=\"drawer-content1\" aria-hidden=\"true\">"
+    }
+   ]
+  },
+  {
+   "id": "list",
+   "impact": "serious",
+   "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag131"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#swiper-wrapper-331d39cd2e4b4370",
+     "html": "<ul class=\"p-top-mv__list swiper-wrapper\" id=\"swiper-wrapper-331d39cd2e4b4370\" aria-live=\"off\">"
+    }
+   ]
+  },
+  {
+   "id": "scrollable-region-focusable",
+   "impact": "serious",
+   "help": "Scrollable region must have keyboard access",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag211",
+    "wcag213"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".p-top-guidance__table-scroll",
+     "html": "<div class=\"p-top-guidance__table-scroll c-table js-scroll-hint scroll-hint is-scrollable\" style=\"position: relative; overflow: auto;\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "メニューを開く",
+  "hasExpanded": true,
+  "expandedToggles": false,
+  "opened": false,
+  "focusStays": null,
+  "escCloses": null,
+  "focusReturns": null
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 25
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 4,
+    "intervals": 7,
+    "maxArea": 68.8
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 4,
+   "intervals": 7,
+   "maxArea": 68.8
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 9,
+  "infinite": 1,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 2,
+   "intervals": 3,
+   "maxArea": 65.6,
+   "videos": []
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー"
+  ],
+  "reducedStillMoving": true,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 64,
+ "score": 72,
+ "breakdown": {
+  "axe": 49,
+  "contrast": 100,
+  "keyboard": 65,
+  "structure": 100,
+  "motion": 45
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] ARIA hidden element must not be focusable or contain focusable elements（aria-hidden-focus・1か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] <ul> and <ol> must only directly contain <li>, <script> or <template> elements（list・1か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Scrollable region must have keyboard access（scrollable-region-focusable・1か所・スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 18か所（例：a「Happy Day Home」、a「保育について」）"
+  },
+  {
+   "level": "bad",
+   "area": "スマホメニュー",
+   "text": "Enterキーでメニューが開かない"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビューで5秒を過ぎても動き続ける領域（画面の約68.8%）があり、止めるボタンが見つからない"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[軽微] ARIA role should be appropriate for the element（aria-allowed-role・4か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 3%（例：iframe「若鮎こども園 地図」）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも動き続ける"
+  },
+  {
+   "level": "good",
+   "area": "コントラスト",
+   "text": "実画面で測った 114 個のテキストがすべてAA合格（AAA合格 110個）"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "aria-hidden-focus",
+   "impact": "serious",
+   "help": "ARIA hidden element must not be focusable or contain focusable elements",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-hidden-focus?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#drawer-content1",
+     "html": "<div class=\"p-drawer__content for-drawer\" id=\"drawer-content1\" aria-hidden=\"true\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "list",
+   "impact": "serious",
+   "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#swiper-wrapper-e3a3733f2ae10a1087",
+     "html": "<ul class=\"p-top-mv__list swiper-wrapper\" id=\"swiper-wrapper-e3a3733f2ae10a1087\" aria-live=\"off\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag131"
+   ]
+  },
+  {
+   "id": "scrollable-region-focusable",
+   "impact": "serious",
+   "help": "Scrollable region must have keyboard access",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axeAPI",
+   "count": 1,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".p-top-guidance__table-scroll",
+     "html": "<div class=\"p-top-guidance__table-scroll c-table js-scroll-hint scroll-hint is-scrollable\" style=\"position: relative; overflow: auto;\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag211",
+    "wcag213"
+   ]
+  },
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "count": 4,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".swiper-slide-visible",
+     "html": "<li class=\"p-top-mv__item swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active\" style=\"width: 928px; opacity: 1; transform: translat"
+    },
+    {
+     "target": ".swiper-slide-next",
+     "html": "<li class=\"p-top-mv__item swiper-slide swiper-slide-next\" style=\"width: 928px; opacity: 0; transform: translate3d(-928px, 0px, 0px);\" role=\"group\" aria-label=\"2"
+    },
+    {
+     "target": "li[aria-label=\"3 / 4\"]",
+     "html": "<li class=\"p-top-mv__item swiper-slide\" style=\"width: 928px; opacity: 0; transform: translate3d(-1856px, 0px, 0px);\" role=\"group\" aria-label=\"3 / 4\" data-swiper"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

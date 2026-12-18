@@ -1,0 +1,320 @@
+{
+ "id": "4043efcb145d",
+ "url": "https://takikawa-vsn.com/",
+ "domain": "takikawa-vsn.com",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-19",
+ "date": "2026-12-19",
+ "auditedAt": "2026-12-18T22:48:15.289Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://takikawa-vsn.com/",
+ "static": {
+  "title": "株式会社タキカワビジョン｜外径測定器・凹凸検出器・欠陥検出器メーカー",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "視る技術で、品質を支える。"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 35,
+  "imgNoAlt": 0,
+  "ogImage": "https://takikawa-vsn.com/wp-content/plugins/takikawa-vision-seo/assets/ogp.png",
+  "description": "株式会社タキカワビジョン（旧タキカワエンジニアリング）は、外径測定器・凹凸検出器・欠陥検出器の専門メーカーです。電線・ケーブル・チューブの外径、コブ・へこみ、キズを、非接触・インラインで検査。視る技術で、品質を支えます。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 4,
+   "samples": [
+    {
+     "target": ".first-view__news-date",
+     "html": "<time class=\"first-view__news-date\" datetime=\"2026-12-14T18:00:00+09:00\">2026/12/14</time>"
+    },
+    {
+     "target": ".news__date[datetime=\"2026-12-14T18:00:00+09:00\"]",
+     "html": "<time class=\"news__date\" datetime=\"2026-12-14T18:00:00+09:00\">2026/12/14</time>"
+    },
+    {
+     "target": "time[datetime=\"2026-06-01T19:24:32+09:00\"]",
+     "html": "<time class=\"news__date\" datetime=\"2026-06-01T19:24:32+09:00\">2026/06/01</time>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 67,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 111,
+  "passAA": 105,
+  "passAAA": 87,
+  "min": 2.31,
+  "fails": [
+   {
+    "text": "2026/12/14",
+    "ratio": 2.31,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(160,172,186)"
+   },
+   {
+    "text": "2026/12/14",
+    "ratio": 2.31,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(160,172,186)"
+   },
+   {
+    "text": "2026/06/01",
+    "ratio": 2.31,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(160,172,186)"
+   },
+   {
+    "text": "お知らせ",
+    "ratio": 3.59,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "サポート",
+    "ratio": 4.02,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "EN",
+    "ratio": 4.45,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".site-footer__lang > a[href$=\"en/\"][lang=\"en\"][hreflang=\"en\"]",
+     "html": "<a href=\"https://takikawa-vsn.com/en/\" lang=\"en\" hreflang=\"en\">EN</a>"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".site-footer__list:nth-child(4) > .site-footer__item:nth-child(3) > a",
+     "html": "<a href=\"https://takikawa-vsn.com/contact/brochures/\">カタログダウンロード</a>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "メニュー",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": true,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 36
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 1,
+    "intervals": 7,
+    "maxArea": 5
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 1,
+   "intervals": 7,
+   "maxArea": 5
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": []
+  },
+  "movingAfter5s": false,
+  "movingViews": [],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 60,
+ "score": 88,
+ "breakdown": {
+  "axe": 68,
+  "contrast": 95,
+  "keyboard": 87,
+  "structure": 100,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・4か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] All touch targets must be 24px large, or leave sufficient space（target-size・1か所・スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 6/111 個のテキストがAA未満（例：「2026/12/14」2.31:1、「2026/12/14」2.31:1、「2026/06/01」2.31:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escで閉じた後、フォーカスがメニューボタンに戻らない"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 67 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "読み込み5秒後に動き続ける要素なし"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 4,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".first-view__news-date",
+     "html": "<time class=\"first-view__news-date\" datetime=\"2026-12-14T18:00:00+09:00\">2026/12/14</time>"
+    },
+    {
+     "target": ".news__date[datetime=\"2026-12-14T18:00:00+09:00\"]",
+     "html": "<time class=\"news__date\" datetime=\"2026-12-14T18:00:00+09:00\">2026/12/14</time>"
+    },
+    {
+     "target": "time[datetime=\"2026-06-01T19:24:32+09:00\"]",
+     "html": "<time class=\"news__date\" datetime=\"2026-06-01T19:24:32+09:00\">2026/06/01</time>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "count": 1,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".site-footer__list:nth-child(4) > .site-footer__item:nth-child(3) > a",
+     "html": "<a href=\"https://takikawa-vsn.com/contact/brochures/\">カタログダウンロード</a>"
+    }
+   ],
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ]
+  }
+ ]
+}

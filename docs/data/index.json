@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-17T22:55:46.609Z",
- "today": "2026-12-18",
+ "generatedAt": "2026-12-18T22:55:37.971Z",
+ "today": "2026-12-19",
  "nextThursday": "2026-12-24",
  "weekRange": {
   "from": "2026-12-18",
@@ -10,13 +10,13 @@
   "db4c2f5aa58f",
   "7509880f63c4",
   "a61f75bd7587",
-  "a3e11bf85fb9",
-  "daccc387189b"
+  "4043efcb145d",
+  "b9aac6e8cbe4"
  ],
  "queueLength": 0,
  "lastCollect": {
-  "date": "2026-12-18",
-  "at": "2026-12-17T22:48:30.632Z",
+  "date": "2026-12-19",
+  "at": "2026-12-18T22:45:34.450Z",
   "sources": [
    {
     "id": "good-web-design",
@@ -55,7 +55,7 @@
    {
     "id": "s5-style",
     "found": 119,
-    "added": 1
+    "added": 0
    },
    {
     "id": "muuuuu",
@@ -65,13 +65,13 @@
    {
     "id": "901-design",
     "found": 12,
-    "added": 1
+    "added": 0
    },
    {
     "id": "prtimes",
-    "found": 7,
-    "added": 6,
-    "note": "タイトル条件に合うリリース 7件 "
+    "found": 6,
+    "added": 4,
+    "note": "タイトル条件に合うリリース 6件 "
    }
   ]
  },
@@ -122,6 +122,176 @@
   }
  ],
  "sites": [
+  {
+   "id": "4043efcb145d",
+   "url": "https://takikawa-vsn.com/",
+   "domain": "takikawa-vsn.com",
+   "title": "株式会社タキカワビジョン｜外径測定器・凹凸検出器・欠陥検出器メーカー",
+   "ogImage": "https://takikawa-vsn.com/wp-content/plugins/takikawa-vision-seo/assets/ogp.png",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-19",
+   "discoveredAt": "2026-12-19",
+   "ok": true,
+   "score": 88,
+   "breakdown": {
+    "axe": 68,
+    "contrast": 95,
+    "keyboard": 87,
+    "structure": 100,
+    "motion": 100
+   },
+   "axeSevere": 2,
+   "bad": 2,
+   "warn": 3
+  },
+  {
+   "id": "b9aac6e8cbe4",
+   "url": "https://kuruma.space/",
+   "domain": "kuruma.space",
+   "title": "くるま（髙比良くるま）オフィシャルウェブサイト | KURUMA OFFICIAL WEBSITE",
+   "ogImage": "https://kuruma.space/ogp.jpg",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-19",
+   "discoveredAt": "2026-12-19",
+   "ok": true,
+   "score": 87,
+   "breakdown": {
+    "axe": 92,
+    "contrast": 100,
+    "keyboard": 63,
+    "structure": 100,
+    "motion": 75
+   },
+   "axeSevere": 0,
+   "bad": 3,
+   "warn": 2
+  },
+  {
+   "id": "783eb5708a69",
+   "url": "https://www.thatsjimmy.com/",
+   "domain": "thatsjimmy.com",
+   "title": "JIMMY",
+   "ogImage": "https://cdn.sanity.io/images/k92i8wi6/production/4d2ffae52779e08be9f0f2e0f8519b50457505d6-1920x1080.jpg",
+   "sources": [
+    "minimal-gallery"
+   ],
+   "manual": false,
+   "date": "2026-12-19",
+   "discoveredAt": "2026-12-19",
+   "ok": true,
+   "score": 82,
+   "breakdown": {
+    "axe": 92,
+    "contrast": 50,
+    "keyboard": 96,
+    "structure": 100,
+    "motion": 85
+   },
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 4
+  },
+  {
+   "id": "97a1f0165ff3",
+   "url": "https://shimadahouse.co.jp/",
+   "domain": "shimadahouse.co.jp",
+   "title": "シマダグループ｜いい時間（とき）をつくる会社",
+   "ogImage": "https://shimadahouse.co.jp/shimadagroup/wp-content/uploads/2021/09/simada_group_ogp.jpg",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-19",
+   "discoveredAt": "2026-12-19",
+   "ok": true,
+   "score": 73,
+   "breakdown": {
+    "axe": 80,
+    "contrast": 100,
+    "keyboard": 39,
+    "structure": 88,
+    "motion": 45
+   },
+   "axeSevere": 0,
+   "bad": 3,
+   "warn": 5
+  },
+  {
+   "id": "cd86dc4acb32",
+   "url": "https://wakaayukodomoen.ed.jp/",
+   "domain": "wakaayukodomoen.ed.jp",
+   "title": "社会福祉法人　守山向日葵会 若鮎こども園",
+   "ogImage": "http://wakaayukodomoen.ed.jp/wpw/wp-content/uploads/2026/10/ogp.jpg",
+   "sources": [
+    "io3000"
+   ],
+   "manual": false,
+   "date": "2026-12-19",
+   "discoveredAt": "2026-12-19",
+   "ok": true,
+   "score": 72,
+   "breakdown": {
+    "axe": 49,
+    "contrast": 100,
+    "keyboard": 65,
+    "structure": 100,
+    "motion": 45
+   },
+   "axeSevere": 3,
+   "bad": 6,
+   "warn": 4
+  },
+  {
+   "id": "9f0acd096df0",
+   "url": "https://nickfouquet.com/",
+   "domain": "nickfouquet.com",
+   "title": "Nick Fouquet",
+   "ogImage": "https://cdn.shopify.com/s/files/1/1192/2392/files/nf-social-share-102126.jpg?v=1792783910",
+   "sources": [
+    "minimal-gallery"
+   ],
+   "manual": false,
+   "date": "2026-12-19",
+   "discoveredAt": "2026-12-19",
+   "ok": true,
+   "score": 59,
+   "breakdown": {
+    "axe": 0,
+    "contrast": 85,
+    "keyboard": 97,
+    "structure": 74,
+    "motion": 45
+   },
+   "axeSevere": 5,
+   "bad": 7,
+   "warn": 8
+  },
+  {
+   "id": "bde821ff8777",
+   "url": "https://onevintage-auction.com/",
+   "domain": "onevintage-auction.com",
+   "title": "01:00ne AUCTION",
+   "ogImage": "https://onevintage-auction.com/icon-512.png",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-19",
+   "discoveredAt": "2026-12-19",
+   "ok": false,
+   "error": "page.addScriptTag: Executing inline script violates the following Content Security Policy directive 'script-src 'self' 'sha256-ltJVD9ALT2b7TZ/DaLhMgSNVatLVMwq57S+qjasBPgU=' 'report-sample' https://www.google.com/recaptcha/ https://www.gstatic.com/recaptcha/ https://apis.google.com https://challenges",
+   "score": null,
+   "breakdown": null,
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 0
+  },
   {
    "id": "db4c2f5aa58f",
    "url": "https://www.ec-zaiko.net/service/",

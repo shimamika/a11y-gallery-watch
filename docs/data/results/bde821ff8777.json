@@ -1,0 +1,32 @@
+{
+ "id": "bde821ff8777",
+ "url": "https://onevintage-auction.com/",
+ "domain": "onevintage-auction.com",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-19",
+ "date": "2026-12-19",
+ "auditedAt": "2026-12-18T22:49:15.157Z",
+ "ok": false,
+ "status": 200,
+ "finalUrl": "https://onevintage-auction.com/",
+ "static": {
+  "title": "01:00ne AUCTION",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "開催中のオークション"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 23,
+  "imgNoAlt": 0,
+  "ogImage": "https://onevintage-auction.com/icon-512.png",
+  "description": "原宿のヴィンテージTシャツ・オールドクロムハーツ専門店 01:00ne（ワン）のオークションです。"
+ },
+ "error": "page.addScriptTag: Executing inline script violates the following Content Security Policy directive 'script-src 'self' 'sha256-ltJVD9ALT2b7TZ/DaLhMgSNVatLVMwq57S+qjasBPgU=' 'report-sample' https://www.google.com/recaptcha/ https://www.gstatic.com/recaptcha/ https://apis.google.com https://challenges",
+ "durationSec": 10
+}

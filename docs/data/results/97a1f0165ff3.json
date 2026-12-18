@@ -1,0 +1,478 @@
+{
+ "id": "97a1f0165ff3",
+ "url": "https://shimadahouse.co.jp/",
+ "domain": "shimadahouse.co.jp",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-19",
+ "date": "2026-12-19",
+ "auditedAt": "2026-12-18T22:48:10.991Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://shimadahouse.co.jp/",
+ "static": {
+  "title": "シマダグループ｜いい時間（とき）をつくる会社",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "SHIMADA シマダグループ"
+  ],
+  "hasMain": false,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 36,
+  "imgNoAlt": 0,
+  "ogImage": "https://shimadahouse.co.jp/shimadagroup/wp-content/uploads/2021/09/simada_group_ogp.jpg",
+  "description": "シマダグループは設立から半世紀、「いい時間（とき）」を創造しています。常に変化する課題やニーズに対し、不動産開発・管理、ホテル事業、介護事業、保育事業、旅行事業。人生のシーンは、さまざまな時間軸で織り成されています。私たちシマダグルーブの使命は、そんな誰かが過ごす「いい時間（とき）」を創造すること。"
+ },
+ "axePC": [
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 2,
+   "samples": [
+    {
+     "target": "#global > .inner > nav",
+     "html": "<nav class=\"menu\">"
+    },
+    {
+     "target": "#movie01",
+     "html": "<div loop=\"true\" playsinline=\"true\" id=\"movie01\" class=\"video-js vjs-paused vjs-controls-disabled vjs-workinghover vjs-v7 vjs-user-active movie01-dimensions\" ta"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 17,
+   "samples": [
+    {
+     "target": "h1",
+     "html": "<h1 class=\"logo\"><a href=\"https://shimadahouse.co.jp\"><img src=\"https://shimadahouse.co.jp/shimadagroup/wp-content/themes/shimadahouse/assets/images/logo01.svg\""
+    },
+    {
+     "target": ".btn-menu",
+     "html": "<label class=\"btn-menu\" for=\"switch-global\"><span>menu</span></label>"
+    },
+    {
+     "target": ".hero-inner",
+     "html": "<div class=\"hero-inner inner\">"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 3,
+  "intervals": 3,
+  "maxArea": 55.6,
+  "videos": [
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 14.8
+   },
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 14.8
+   },
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 14.8
+   },
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 14.8
+   }
+  ]
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 73,
+  "trapped": false,
+  "indicatorRatio": 0,
+  "noIndicator": [
+   "a「SHIMADA シマダグループ」",
+   "a「事業一覧」",
+   "a「グループ概要」",
+   "a「ニュース」",
+   "a「採用情報」",
+   "a「News 2026.12.18 「たびのわプロジェクト」公式Xにて介護事業のVR」",
+   "a「Video Player is loading.Play VideoPauseU」",
+   "a「Moments ひととき おいしい食事、癒やしの温浴、 夢だった旅行…… 心地よ」",
+   "a「Video Player is loading.Play VideoPauseU」",
+   "a「Days 数日 一泊でも、連泊でも、 一生の思い出になるように。 企画から運営ま」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [
+   "a「不動産事業」",
+   "a「ホテル事業」",
+   "a「介護事業」",
+   "a「米・飲食事業」",
+   "a「保育事業」",
+   "a「旅行事業」",
+   "a「メッセージ」",
+   "a「歴史と沿革」",
+   "a「私たちのこと」",
+   "a「メディア掲載」"
+  ],
+  "hiddenFocusCount": 11,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 97,
+  "passAA": 97,
+  "passAAA": 95,
+  "min": 5.29,
+  "fails": []
+ },
+ "axeSP": [
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 2,
+   "samples": [
+    {
+     "target": "#global > .inner > nav",
+     "html": "<nav class=\"menu\">"
+    },
+    {
+     "target": "#movie01",
+     "html": "<div loop=\"true\" playsinline=\"true\" id=\"movie01\" class=\"video-js vjs-paused vjs-controls-disabled vjs-touch-enabled vjs-v7 vjs-user-active movie01-dimensions\" t"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 16,
+   "samples": [
+    {
+     "target": "h1",
+     "html": "<h1 class=\"logo\"><a href=\"https://shimadahouse.co.jp\"><img src=\"https://shimadahouse.co.jp/shimadagroup/wp-content/themes/shimadahouse/assets/images/logo01.svg\""
+    },
+    {
+     "target": ".btn-menu",
+     "html": "<label class=\"btn-menu\" for=\"switch-global\"><span>menu</span></label>"
+    },
+    {
+     "target": ".hero",
+     "html": "<div class=\"hero\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 60
+  },
+  "scrollVideos": [
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": true,
+    "controls": false,
+    "area": 18.8
+   },
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": true,
+    "controls": false,
+    "area": 18.8
+   },
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 18.8
+   },
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 18.8
+   }
+  ],
+  "views": {
+   "first": {
+    "changedIntervals": 5,
+    "intervals": 7,
+    "maxArea": 67.5
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 5,
+   "intervals": 7,
+   "maxArea": 67.5
+  },
+  "videos": [
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 6,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://shimadahouse.co.jp/shimadagroup/wp-content/themes/shimadahouse/assets/movie/top_mv01.webm"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 6,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://shimadahouse.co.jp/shimadagroup/wp-content/themes/shimadahouse/assets/movie/top_mv02.webm"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 6,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://shimadahouse.co.jp/shimadagroup/wp-content/themes/shimadahouse/assets/movie/top_mv03.webm"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 6,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://shimadahouse.co.jp/shimadagroup/wp-content/themes/shimadahouse/assets/movie/top_mv05.webm"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 6,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://shimadahouse.co.jp/shimadagroup/wp-content/themes/shimadahouse/assets/movie/top_mv06.webm"
+   }
+  ],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 15,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 3,
+   "intervals": 3,
+   "maxArea": 55.6,
+   "videos": [
+    {
+     "started": true,
+     "stillPlaying": true,
+     "loop": true,
+     "controls": false,
+     "area": 14.8
+    },
+    {
+     "started": true,
+     "stillPlaying": true,
+     "loop": true,
+     "controls": false,
+     "area": 14.8
+    },
+    {
+     "started": true,
+     "stillPlaying": true,
+     "loop": true,
+     "controls": false,
+     "area": 14.8
+    },
+    {
+     "started": true,
+     "stillPlaying": true,
+     "loop": true,
+     "controls": false,
+     "area": 14.8
+    }
+   ]
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー",
+   "スクロール先の動画"
+  ],
+  "reducedStillMoving": true,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 92,
+ "score": 73,
+ "breakdown": {
+  "axe": 80,
+  "contrast": 100,
+  "keyboard": 39,
+  "structure": 88,
+  "motion": 45
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 100%（例：a「SHIMADA シマダグループ」、a「事業一覧」、a「グループ概要」）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 11か所（例：a「不動産事業」、a「ホテル事業」）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビュー・スクロール先の動画で5秒を過ぎても動き続ける領域（画面の約67.5%）があり、止めるボタンが見つからない"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Landmarks should have a unique role or role/label/title (i.e. accessible name) combination（landmark-unique・2か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・17か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "main ランドマークがない"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも動き続ける"
+  },
+  {
+   "level": "good",
+   "area": "コントラスト",
+   "text": "実画面で測った 97 個のテキストがすべてAA合格（AAA合格 95個）"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#global > .inner > nav",
+     "html": "<nav class=\"menu\">"
+    },
+    {
+     "target": "#movie01",
+     "html": "<div loop=\"true\" playsinline=\"true\" id=\"movie01\" class=\"video-js vjs-paused vjs-controls-disabled vjs-workinghover vjs-v7 vjs-user-active movie01-dimensions\" ta"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 17,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "h1",
+     "html": "<h1 class=\"logo\"><a href=\"https://shimadahouse.co.jp\"><img src=\"https://shimadahouse.co.jp/shimadagroup/wp-content/themes/shimadahouse/assets/images/logo01.svg\""
+    },
+    {
+     "target": ".btn-menu",
+     "html": "<label class=\"btn-menu\" for=\"switch-global\"><span>menu</span></label>"
+    },
+    {
+     "target": ".hero-inner",
+     "html": "<div class=\"hero-inner inner\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

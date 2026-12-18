@@ -1,0 +1,241 @@
+{
+ "id": "b9aac6e8cbe4",
+ "url": "https://kuruma.space/",
+ "domain": "kuruma.space",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-19",
+ "date": "2026-12-19",
+ "auditedAt": "2026-12-18T22:49:25.359Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://kuruma.space/",
+ "static": {
+  "title": "くるま（髙比良くるま）オフィシャルウェブサイト | KURUMA OFFICIAL WEBSITE",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "KURUMA OFFICIAL WEBSITE"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 16,
+  "imgNoAlt": 0,
+  "ogImage": "https://kuruma.space/ogp.jpg",
+  "description": "お笑い芸人・くるま（令和ロマン 髙比良くるま）のオフィシャルウェブサイト。出演作・監督作・著書などのWORK、NEWS、プロフィール、掲載用素材、お問い合わせ。"
+ },
+ "axePC": [
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 2,
+   "samples": [
+    {
+     "target": "#sitetitle",
+     "html": "<a id=\"sitetitle\" class=\"logo\" aria-label=\"KURUMA OFFICIAL WEBSITE\" href=\"/\" draggable=\"false\">"
+    },
+    {
+     "target": "#arealoc",
+     "html": "<div id=\"arealoc\" class=\"on a-main\"><span class=\"ja\">宇宙</span></div>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "intervals": 3,
+  "maxArea": 0,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": true
+ },
+ "keyboard": {
+  "stops": 29,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [
+   "button「短編映画『BREAK SHOT』」",
+   "button「「くるまの助手席」」",
+   "button「「3003 -サンゼロゼロサン-」」",
+   "button「KURUMADE」",
+   "button「『チルド』」",
+   "button「『リリリ・リスポーン（Re:Re:Re:Respawn）』」",
+   "button「『漫才過剰考察』」",
+   "button「「世界の果てに、くるま置いてきた」（ABEMA）」",
+   "button「ツーマン企画展『補完』」",
+   "button「「永野&くるまのひっかかりニーチェ」（テレビ朝日）」"
+  ],
+  "hiddenFocusCount": 26,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 7,
+  "passAA": 7,
+  "passAAA": 6,
+  "min": 5.96,
+  "fails": []
+ },
+ "axeSP": [
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 2,
+   "samples": [
+    {
+     "target": "#sitetitle",
+     "html": "<a id=\"sitetitle\" class=\"logo\" aria-label=\"KURUMA OFFICIAL WEBSITE\" href=\"/\" draggable=\"false\">"
+    },
+    {
+     "target": "#arealoc",
+     "html": "<div id=\"arealoc\" class=\"on a-main\"><span class=\"ja\">宇宙</span></div>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "MENU",
+  "hasExpanded": false,
+  "expandedToggles": false,
+  "opened": false,
+  "focusStays": null,
+  "escCloses": null,
+  "focusReturns": null
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 5
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 1,
+    "intervals": 7,
+    "maxArea": 3.1
+   },
+   "second": null
+  },
+  "moving": {
+   "changedIntervals": 1,
+   "intervals": 7,
+   "maxArea": 3.1
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 1,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "intervals": 3,
+   "maxArea": 0,
+   "videos": []
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー"
+  ],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 372,
+ "score": 87,
+ "breakdown": {
+  "axe": 92,
+  "contrast": 100,
+  "keyboard": 63,
+  "structure": 100,
+  "motion": 75
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 26か所（例：button「短編映画『BREAK SHOT』」、button「「くるまの助手席」」）"
+  },
+  {
+   "level": "bad",
+   "area": "スマホメニュー",
+   "text": "Enterキーでメニューが開かない"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビューで5秒を過ぎても動き続ける領域（画面の約3.1%）があり、止めるボタンが見つからない（「動きを減らす」設定では止まる）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・2か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "good",
+   "area": "コントラスト",
+   "text": "実画面で測った 7 個のテキストがすべてAA合格（AAA合格 6個）"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 29 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#sitetitle",
+     "html": "<a id=\"sitetitle\" class=\"logo\" aria-label=\"KURUMA OFFICIAL WEBSITE\" href=\"/\" draggable=\"false\">"
+    },
+    {
+     "target": "#arealoc",
+     "html": "<div id=\"arealoc\" class=\"on a-main\"><span class=\"ja\">宇宙</span></div>"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}
