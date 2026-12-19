@@ -1,0 +1,17 @@
+{
+ "id": "a96624ed645e",
+ "url": "https://ima-create.com/",
+ "domain": "ima-create.com",
+ "sources": [
+  "s5-style"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-20",
+ "date": "2026-12-20",
+ "auditedAt": "2026-12-19T22:08:56.972Z",
+ "ok": false,
+ "status": 403,
+ "finalUrl": "https://ima-create.com/",
+ "error": "HTTP 403",
+ "durationSec": 11
+}

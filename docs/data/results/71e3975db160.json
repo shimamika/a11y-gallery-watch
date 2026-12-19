@@ -1,0 +1,486 @@
+{
+ "id": "71e3975db160",
+ "url": "https://zapenergy.com/",
+ "domain": "zapenergy.com",
+ "sources": [
+  "muuuuu"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-20",
+ "date": "2026-12-20",
+ "auditedAt": "2026-12-19T22:09:11.896Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://zapenergy.com/",
+ "static": {
+  "title": "Zap Energy: The atom, twice unlocked.",
+  "lang": "en",
+  "h1Count": 1,
+  "h1Text": [
+   "The atom, twice unlocked."
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 39,
+  "imgNoAlt": 0,
+  "ogImage": "https://www.zapenergy.com/uploads/_transforms/_1200x630_crop_center-center_none/MetaOG.jpg",
+  "description": "Zap Energy is an integrated nuclear energy company building fission, fusion, and hybrid technologies to deliver on-demand, carbon-free power at scale."
+ },
+ "axePC": [
+  {
+   "id": "aria-required-children",
+   "impact": "critical",
+   "help": "Certain ARIA roles must contain particular children",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-required-children?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag131"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#swiper-wrapper-f43376e1108407fe10",
+     "html": "<div class=\"swiper-wrapper\" role=\"list\" id=\"swiper-wrapper-f43376e1108407fe10\" aria-live=\"polite\" style=\"cursor: grab; transform: translate3d(0px, 0px, 0px);\">"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 6,
+   "samples": [
+    {
+     "target": ".bg-aluminum.c-scrolling-features_feature[data-key=\"1\"] > .mt-auto.opacity-50.max-sm\\:text-\\[16px\\]",
+     "html": "<p class=\"mt-auto p-fluid-xs text-body-md opacity-50 max-sm:text-[16px]\">\n                Shared liquid metal cooling, heat transfer, and power conversion syste"
+    },
+    {
+     "target": ".bg-aluminum.c-scrolling-features_feature[data-key=\"2\"] > .mt-auto.opacity-50.max-sm\\:text-\\[16px\\]",
+     "html": "<p class=\"mt-auto p-fluid-xs text-body-md opacity-50 max-sm:text-[16px]\">\n                By harnessing the energy stored within the atom, fission and fusion ge"
+    },
+    {
+     "target": ".text-display-lg > .text-titanium.block",
+     "html": "<span class=\"block text-titanium\">for power.</span>"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".c-header_nav",
+     "html": "<nav class=\"c-header_nav\">"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 3,
+  "intervals": 3,
+  "maxArea": 82.5,
+  "videos": [
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 1.9
+   },
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 100
+   }
+  ]
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 2,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 23,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 37,
+  "passAA": 31,
+  "passAAA": 31,
+  "min": 2.08,
+  "fails": [
+   {
+    "text": "Multiple paths to power.",
+    "ratio": 2.08,
+    "fs": 72,
+    "large": true,
+    "color": "rgb(179,180,180)"
+   },
+   {
+    "text": "for power.",
+    "ratio": 2.08,
+    "fs": 72,
+    "large": true,
+    "color": "rgb(179,180,180)"
+   },
+   {
+    "text": "at a glance.",
+    "ratio": 2.08,
+    "fs": 72,
+    "large": true,
+    "color": "rgb(179,180,180)"
+   },
+   {
+    "text": "This site is protected by reCAPTCHA.",
+    "ratio": 3.66,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "By harnessing the energy stored within t",
+    "ratio": 3.88,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "A shared platform strategy allows us to ",
+    "ratio": 3.88,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "aria-required-children",
+   "impact": "critical",
+   "help": "Certain ARIA roles must contain particular children",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-required-children?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag131"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#swiper-wrapper-210d9410d30741fe8b",
+     "html": "<div class=\"swiper-wrapper\" role=\"list\" id=\"swiper-wrapper-210d9410d30741fe8b\" aria-live=\"polite\" style=\"cursor: grab; transform: translate3d(0px, 0px, 0px);\">"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 4,
+   "samples": [
+    {
+     "target": ".text-display-lg > .text-titanium.block",
+     "html": "<span class=\"block text-titanium\">for power.</span>"
+    },
+    {
+     "target": ".max-w-\\[grid-space\\(6\\/12\\)\\] > h2 > .text-titanium.block",
+     "html": "<span class=\"block text-titanium\">at a glance.</span>"
+    },
+    {
+     "target": "time[datetime=\"2026-12-02\"]",
+     "html": "<time class=\"c-tile-article_date\" datetime=\"2026-12-02\">\n                        2 December 2026\n                    </time>"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".c-header_nav",
+     "html": "<nav class=\"c-header_nav\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "Open menu",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": true,
+  "focusReturns": true
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 2,
+   "cells": 0,
+   "fps": 25
+  },
+  "scrollVideos": [
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 2.4
+   },
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 100
+   }
+  ],
+  "views": {
+   "first": {
+    "changedIntervals": 7,
+    "intervals": 7,
+    "maxArea": 80
+   },
+   "second": {
+    "changedIntervals": 2,
+    "intervals": 2,
+    "maxArea": 33.8
+   }
+  },
+  "moving": {
+   "changedIntervals": 7,
+   "intervals": 7,
+   "maxArea": 80
+  },
+  "videos": [
+   {
+    "autoplay": true,
+    "playing": true,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 17,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 17,
+    "src": "https://player.vimeo.com/progressive_redirect/playback/1215548855/rendition/720p/file.mp4%20%28720p%29.mp4?loc=external&"
+   },
+   {
+    "autoplay": true,
+    "playing": true,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 30,
+    "captions": false,
+    "audioBytes": 460560,
+    "playedSec": 19,
+    "src": "https://player.vimeo.com/progressive_redirect/playback/1215545094/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=externa"
+   }
+  ],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": "Play",
+  "carousels": 7,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 3,
+   "intervals": 3,
+   "maxArea": 82.5,
+   "videos": [
+    {
+     "started": true,
+     "stillPlaying": true,
+     "loop": true,
+     "controls": false,
+     "area": 1.9
+    },
+    {
+     "started": true,
+     "stillPlaying": true,
+     "loop": true,
+     "controls": false,
+     "area": 100
+    }
+   ]
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー",
+   "セカンドビュー",
+   "スクロール先の動画"
+  ],
+  "reducedStillMoving": true,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 121,
+ "score": 78,
+ "breakdown": {
+  "axe": 49,
+  "contrast": 84,
+  "keyboard": 91,
+  "structure": 100,
+  "motion": 75
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[致命的] Certain ARIA roles must contain particular children（aria-required-children・1か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・6か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 6/37 個のテキストがAA未満（例：「Multiple paths」2.08:1、「for power.」2.08:1、「at a glance.」2.08:1）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Landmarks should have a unique role or role/label/title (i.e. accessible name) combination（landmark-unique・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも動き続ける"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "音声付きの可能性がある動画 1本に字幕トラックがない（内容により必要）"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 23 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "スマホメニュー",
+   "text": "メニューボタン「Open menu」は開閉・フォーカス管理・Escまで正しく動く"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "動き続ける要素があり、止めるボタン「Play」がある"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "aria-required-children",
+   "impact": "critical",
+   "help": "Certain ARIA roles must contain particular children",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-required-children?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#swiper-wrapper-f43376e1108407fe10",
+     "html": "<div class=\"swiper-wrapper\" role=\"list\" id=\"swiper-wrapper-f43376e1108407fe10\" aria-live=\"polite\" style=\"cursor: grab; transform: translate3d(0px, 0px, 0px);\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag131"
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 6,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".bg-aluminum.c-scrolling-features_feature[data-key=\"1\"] > .mt-auto.opacity-50.max-sm\\:text-\\[16px\\]",
+     "html": "<p class=\"mt-auto p-fluid-xs text-body-md opacity-50 max-sm:text-[16px]\">\n                Shared liquid metal cooling, heat transfer, and power conversion syste"
+    },
+    {
+     "target": ".bg-aluminum.c-scrolling-features_feature[data-key=\"2\"] > .mt-auto.opacity-50.max-sm\\:text-\\[16px\\]",
+     "html": "<p class=\"mt-auto p-fluid-xs text-body-md opacity-50 max-sm:text-[16px]\">\n                By harnessing the energy stored within the atom, fission and fusion ge"
+    },
+    {
+     "target": ".text-display-lg > .text-titanium.block",
+     "html": "<span class=\"block text-titanium\">for power.</span>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".c-header_nav",
+     "html": "<nav class=\"c-header_nav\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

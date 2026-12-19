@@ -729,7 +729,8 @@
   "sources": [
    "sankoudesign",
    "io3000",
-   "901-design"
+   "901-design",
+   "webdesigngarden"
   ]
  },
  "https://albion.co.jp/site/p/ignis_pickup_nightwell_202611.aspx": {
@@ -3017,6 +3018,48 @@
  },
  "https://kuruma.space/": {
   "firstSeen": "2026-12-19",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://sp.shonenmagazine.com/fairytail20th/": {
+  "firstSeen": "2026-12-20",
+  "sources": [
+   "sankoudesign"
+  ]
+ },
+ "https://www.nissui.co.jp/goodfoods_foryou/gyonipo/": {
+  "firstSeen": "2026-12-20",
+  "sources": [
+   "sankoudesign"
+  ]
+ },
+ "https://shunjiyamanaka.com/": {
+  "firstSeen": "2026-12-20",
+  "sources": [
+   "brilliantdesign"
+  ]
+ },
+ "https://ima-create.com/": {
+  "firstSeen": "2026-12-20",
+  "sources": [
+   "s5-style"
+  ]
+ },
+ "https://www.iamas.ac.jp/exhibit27/": {
+  "firstSeen": "2026-12-20",
+  "sources": [
+   "s5-style"
+  ]
+ },
+ "https://zapenergy.com/": {
+  "firstSeen": "2026-12-20",
+  "sources": [
+   "muuuuu"
+  ]
+ },
+ "https://self-plus.co.jp/services/wordpress-migration/emdash/": {
+  "firstSeen": "2026-12-20",
   "sources": [
    "prtimes"
   ]

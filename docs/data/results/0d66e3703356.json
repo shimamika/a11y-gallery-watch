@@ -1,0 +1,247 @@
+{
+ "id": "0d66e3703356",
+ "url": "https://www.iamas.ac.jp/exhibit27/",
+ "domain": "iamas.ac.jp",
+ "sources": [
+  "s5-style"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-20",
+ "date": "2026-12-20",
+ "auditedAt": "2026-12-19T22:09:07.923Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.iamas.ac.jp/exhibit27/",
+ "static": {
+  "title": "IAMAS 2027 サワザワ｜情報科学芸術大学院大学 第25期生修了研究発表会・プロジェクト研究発表会",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "IAMAS 2027"
+  ],
+  "hasMain": true,
+  "skipLink": "本文へ",
+  "zoomBlocked": false,
+  "imgTotal": 38,
+  "imgNoAlt": 0,
+  "ogImage": "https://www.iamas.ac.jp/exhibit27/assets/og-top-5113ccb16ce6.jpg",
+  "description": "情報科学芸術大学院大学／第25期生修了研究発表会／プロジェクト研究発表会。2027年2月19日（金）から2027年2月22日（月）まで、大垣市スイトピアセンターにて開催。開場時間 10:00〜18:00（初日2月19日のみ13:00開場）。"
+ },
+ "axePC": [
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 4,
+   "samples": [
+    {
+     "target": "article:nth-child(1) > .related-detail-link[aria-label=\"Kioskを用いた展示型IAMAS広報の詳細を見る\"][data-orig-ja-aria-label=\"Kioskを用いた展示型IAMAS広報の詳細を見る\"]",
+     "html": "<a class=\"related-detail-link\" href=\"https://www.iamas.ac.jp/exhibit27/related/rcic/\" data-exhibition-open=\"rcic\" data-no-soft-nav=\"\" aria-label=\"Kioskを用いた展示型IA"
+    },
+    {
+     "target": ".related-sp-photo--editorial",
+     "html": "<a class=\"related-sp-photo related-sp-photo--editorial\" href=\"https://www.iamas.ac.jp/exhibit27/related/admissions/\" data-exhibition-open=\"admissions\" data-no-s"
+    },
+    {
+     "target": "article:nth-child(2) > .related-detail-link[aria-label=\"進学相談会の詳細を見る\"][data-orig-ja-aria-label=\"進学相談会の詳細を見る\"]",
+     "html": "<a class=\"related-detail-link\" href=\"https://www.iamas.ac.jp/exhibit27/related/admissions/\" data-exhibition-open=\"admissions\" data-no-soft-nav=\"\" aria-label=\"進学"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 71,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [
+   "a「iamas27@ml.iamas.ac.jp」(2.08:1)",
+   "a「0584-75-6600」(2.08:1)",
+   "button「ご挨拶」(2.08:1)"
+  ],
+  "weakOutlineCount": 3,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 125,
+  "passAA": 124,
+  "passAAA": 118,
+  "min": 4.32,
+  "fails": [
+   {
+    "text": "EN",
+    "ratio": 4.32,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(242,245,242)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".masthead-menu-btn",
+     "html": "<button type=\"button\" class=\"masthead-menu-btn\" data-menu-toggle=\"\" aria-expanded=\"false\" aria-controls=\"site-nav\" aria-label=\"メニューを開く\" data-a11yw-menu=\"\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "メニューを開く",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": true,
+  "focusReturns": true
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 0
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "maxArea": 0,
+    "intervals": 7
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 7
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": []
+  },
+  "movingAfter5s": false,
+  "movingViews": [],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 136,
+ "score": 95,
+ "breakdown": {
+  "axe": 83,
+  "contrast": 99,
+  "keyboard": 97,
+  "structure": 100,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must have their visible text as part of their accessible name（label-content-name-mismatch・4か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 1/125 個のテキストがAA未満（例：「EN」4.32:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカス枠と背景のコントラストが3:1未満 3か所（例：a「iamas27@ml.iamas.ac.jp」(2.08:1)、a「0584-75-6600」(2.08:1)）"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 71 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "スマホメニュー",
+   "text": "メニューボタン「メニューを開く」は開閉・フォーカス管理・Escまで正しく動く"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "読み込み5秒後に動き続ける要素なし"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "count": 4,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "article:nth-child(1) > .related-detail-link[aria-label=\"Kioskを用いた展示型IAMAS広報の詳細を見る\"][data-orig-ja-aria-label=\"Kioskを用いた展示型IAMAS広報の詳細を見る\"]",
+     "html": "<a class=\"related-detail-link\" href=\"https://www.iamas.ac.jp/exhibit27/related/rcic/\" data-exhibition-open=\"rcic\" data-no-soft-nav=\"\" aria-label=\"Kioskを用いた展示型IA"
+    },
+    {
+     "target": ".related-sp-photo--editorial",
+     "html": "<a class=\"related-sp-photo related-sp-photo--editorial\" href=\"https://www.iamas.ac.jp/exhibit27/related/admissions/\" data-exhibition-open=\"admissions\" data-no-s"
+    },
+    {
+     "target": "article:nth-child(2) > .related-detail-link[aria-label=\"進学相談会の詳細を見る\"][data-orig-ja-aria-label=\"進学相談会の詳細を見る\"]",
+     "html": "<a class=\"related-detail-link\" href=\"https://www.iamas.ac.jp/exhibit27/related/admissions/\" data-exhibition-open=\"admissions\" data-no-soft-nav=\"\" aria-label=\"進学"
+    }
+   ],
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ]
+  }
+ ]
+}

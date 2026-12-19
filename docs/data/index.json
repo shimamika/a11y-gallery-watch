@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-18T22:55:37.971Z",
- "today": "2026-12-19",
+ "generatedAt": "2026-12-19T22:12:20.250Z",
+ "today": "2026-12-20",
  "nextThursday": "2026-12-24",
  "weekRange": {
   "from": "2026-12-18",
@@ -8,15 +8,15 @@
  },
  "thisWeek": [
   "db4c2f5aa58f",
+  "0d66e3703356",
   "7509880f63c4",
   "a61f75bd7587",
-  "4043efcb145d",
-  "b9aac6e8cbe4"
+  "4043efcb145d"
  ],
  "queueLength": 0,
  "lastCollect": {
-  "date": "2026-12-19",
-  "at": "2026-12-18T22:45:34.450Z",
+  "date": "2026-12-20",
+  "at": "2026-12-19T22:06:15.050Z",
   "sources": [
    {
     "id": "good-web-design",
@@ -25,13 +25,14 @@
    },
    {
     "id": "minimal-gallery",
-    "found": 23,
-    "added": 2
+    "found": 0,
+    "added": 0,
+    "note": "セレクタが0件のため外部リンク全体から抽出（ギャラリー側の構造変更の可能性）"
    },
    {
     "id": "io3000",
     "found": 12,
-    "added": 1
+    "added": 0
    },
    {
     "id": "webdesigngarden",
@@ -45,22 +46,23 @@
    },
    {
     "id": "sankoudesign",
-    "error": "HTTP 403"
+    "found": 80,
+    "added": 2
    },
    {
     "id": "brilliantdesign",
     "found": 84,
-    "added": 0
+    "added": 1
    },
    {
     "id": "s5-style",
     "found": 119,
-    "added": 0
+    "added": 2
    },
    {
     "id": "muuuuu",
     "found": 95,
-    "added": 0
+    "added": 1
    },
    {
     "id": "901-design",
@@ -70,7 +72,7 @@
    {
     "id": "prtimes",
     "found": 6,
-    "added": 4,
+    "added": 1,
     "note": "タイトル条件に合うリリース 6件 "
    }
   ]
@@ -122,6 +124,176 @@
   }
  ],
  "sites": [
+  {
+   "id": "0d66e3703356",
+   "url": "https://www.iamas.ac.jp/exhibit27/",
+   "domain": "iamas.ac.jp",
+   "title": "IAMAS 2027 サワザワ｜情報科学芸術大学院大学 第25期生修了研究発表会・プロジェクト研究発表会",
+   "ogImage": "https://www.iamas.ac.jp/exhibit27/assets/og-top-5113ccb16ce6.jpg",
+   "sources": [
+    "s5-style"
+   ],
+   "manual": false,
+   "date": "2026-12-20",
+   "discoveredAt": "2026-12-20",
+   "ok": true,
+   "score": 95,
+   "breakdown": {
+    "axe": 83,
+    "contrast": 99,
+    "keyboard": 97,
+    "structure": 100,
+    "motion": 100
+   },
+   "axeSevere": 1,
+   "bad": 1,
+   "warn": 2
+  },
+  {
+   "id": "400aa6585a05",
+   "url": "https://self-plus.co.jp/services/wordpress-migration/emdash/",
+   "domain": "self-plus.co.jp",
+   "title": "WordPressからEmDashへの乗り換え｜変わること・変わらないこと・費用と進め方｜株式会社セルフプラス",
+   "ogImage": "https://self-plus.co.jp/assets/img/ogp.png",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-20",
+   "discoveredAt": "2026-12-20",
+   "ok": true,
+   "score": 84,
+   "breakdown": {
+    "axe": 73,
+    "contrast": 96,
+    "keyboard": 100,
+    "structure": 100,
+    "motion": 45
+   },
+   "axeSevere": 1,
+   "bad": 2,
+   "warn": 3
+  },
+  {
+   "id": "71e3975db160",
+   "url": "https://zapenergy.com/",
+   "domain": "zapenergy.com",
+   "title": "Zap Energy: The atom, twice unlocked.",
+   "ogImage": "https://www.zapenergy.com/uploads/_transforms/_1200x630_crop_center-center_none/MetaOG.jpg",
+   "sources": [
+    "muuuuu"
+   ],
+   "manual": false,
+   "date": "2026-12-20",
+   "discoveredAt": "2026-12-20",
+   "ok": true,
+   "score": 78,
+   "breakdown": {
+    "axe": 49,
+    "contrast": 84,
+    "keyboard": 91,
+    "structure": 100,
+    "motion": 75
+   },
+   "axeSevere": 2,
+   "bad": 3,
+   "warn": 4
+  },
+  {
+   "id": "9afcc597f750",
+   "url": "https://sp.shonenmagazine.com/fairytail20th/",
+   "domain": "sp.shonenmagazine.com",
+   "title": "FAIRY TAIL 20周年特設サイト",
+   "ogImage": "https://sp.shonenmagazine.com/fairytail20th/assets/images/ogp.jpg",
+   "sources": [
+    "sankoudesign"
+   ],
+   "manual": false,
+   "date": "2026-12-20",
+   "discoveredAt": "2026-12-20",
+   "ok": true,
+   "score": 69,
+   "breakdown": {
+    "axe": 76,
+    "contrast": 59,
+    "keyboard": 74,
+    "structure": 88,
+    "motion": 45
+   },
+   "axeSevere": 1,
+   "bad": 4,
+   "warn": 8
+  },
+  {
+   "id": "6d00909fc208",
+   "url": "https://shunjiyamanaka.com/",
+   "domain": "shunjiyamanaka.com",
+   "title": "Shunji Yamanaka",
+   "ogImage": "https://shunjiyamanaka.com/images/ogp.png",
+   "sources": [
+    "brilliantdesign"
+   ],
+   "manual": false,
+   "date": "2026-12-20",
+   "discoveredAt": "2026-12-20",
+   "ok": true,
+   "score": 67,
+   "breakdown": {
+    "axe": 57,
+    "contrast": 40,
+    "keyboard": 81,
+    "structure": 100,
+    "motion": 75
+   },
+   "axeSevere": 2,
+   "bad": 5,
+   "warn": 2
+  },
+  {
+   "id": "bd6191d91773",
+   "url": "https://www.nissui.co.jp/goodfoods_foryou/gyonipo/",
+   "domain": "nissui.co.jp",
+   "title": "ギョニポ｜GOOD FOODS for YOU!｜ニッスイ",
+   "ogImage": "https://www.nissui.co.jp/goodfoods_foryou/gyonipo/img/ogp.png",
+   "sources": [
+    "sankoudesign"
+   ],
+   "manual": false,
+   "date": "2026-12-20",
+   "discoveredAt": "2026-12-20",
+   "ok": true,
+   "score": 66,
+   "breakdown": {
+    "axe": 42,
+    "contrast": 68,
+    "keyboard": 44,
+    "structure": 100,
+    "motion": 100
+   },
+   "axeSevere": 3,
+   "bad": 7,
+   "warn": 3
+  },
+  {
+   "id": "a96624ed645e",
+   "url": "https://ima-create.com/",
+   "domain": "ima-create.com",
+   "title": "",
+   "ogImage": "",
+   "sources": [
+    "s5-style"
+   ],
+   "manual": false,
+   "date": "2026-12-20",
+   "discoveredAt": "2026-12-20",
+   "ok": false,
+   "error": "HTTP 403",
+   "score": null,
+   "breakdown": null,
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 0
+  },
   {
    "id": "4043efcb145d",
    "url": "https://takikawa-vsn.com/",

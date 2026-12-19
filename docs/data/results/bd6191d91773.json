@@ -1,0 +1,504 @@
+{
+ "id": "bd6191d91773",
+ "url": "https://www.nissui.co.jp/goodfoods_foryou/gyonipo/",
+ "domain": "nissui.co.jp",
+ "sources": [
+  "sankoudesign"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-20",
+ "date": "2026-12-20",
+ "auditedAt": "2026-12-19T22:07:00.096Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.nissui.co.jp/goodfoods_foryou/gyonipo/index.html",
+ "static": {
+  "title": "ギョニポ｜GOOD FOODS for YOU!｜ニッスイ",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "新感覚フィッシュスナック ギョニポ"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 49,
+  "imgNoAlt": 0,
+  "ogImage": "https://www.nissui.co.jp/goodfoods_foryou/gyonipo/img/ogp.png",
+  "description": "誕生！新感覚フィッシュスナック「GYONIPO（ギョニポ）」。東京原宿のハラカドで期間限定のイベントを開催！"
+ },
+ "axePC": [
+  {
+   "id": "aria-hidden-focus",
+   "impact": "serious",
+   "help": "ARIA hidden element must not be focusable or contain focusable elements",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-hidden-focus?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".g-headerMenu",
+     "html": "<div class=\"g-headerMenu\" data-js-hamburger-content=\"\" aria-hidden=\"true\">"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 8,
+   "samples": [
+    {
+     "target": ".about_box_deco > .txt > p",
+     "html": "<p class=\"\">見た目はポテト、中身はおさかな？！<br>\n                    そんな、まさかのおさかなフード「GYONIPO」。<br>\n                    「おさかなのソーセージ」で作れちゃう、<br>まさかのカンタンさにもこだわりました。<br>\n         "
+    },
+    {
+     "target": ".time",
+     "html": "<div class=\"time\">調理時間：15分<br>\n                  エネルギー：174kcal<br>\n                  塩分：1.1g</div>"
+    },
+    {
+     "target": ".ttl_box > .caution",
+     "html": "<p class=\"caution\">本イベントは終了いたしました。<br class=\"sp\">多くの皆さまにご来場いただき、誠にありがとうございました。</p>"
+    }
+   ]
+  },
+  {
+   "id": "frame-title",
+   "impact": "serious",
+   "help": "Frames must have an accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/frame-title?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "iframe[height=\"250\"]",
+     "html": "<iframe src=\"https://www.google.c...\" width=\"500\" height=\"250\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer-when-dow...\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".g-siteFooter_pagetop",
+     "html": "<p class=\"g-siteFooter_pagetop is-stop\" data-js-pagetop=\"\">ページトップ</p>"
+    },
+    {
+     "target": ".c-breadcrumb",
+     "html": "<div class=\"c-breadcrumb\" data-js-breadcrumb=\"\">"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 8,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 30,
+  "trapped": true,
+  "indicatorRatio": 0.4117647058823529,
+  "noIndicator": [
+   "iframe「」",
+   "a「本件に関するお問い合わせ」",
+   "a「個人情報保護方針」",
+   "a「GOOD FOODS for YOU!サイト」",
+   "a「GOOD FOODS for YOU!サイト」",
+   "a「おさかなのソーセージ プロモーションサイト」",
+   "a「おさかなのソーセージ プロモーションサイト」",
+   "iframe「」",
+   "iframe「」",
+   "iframe「」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [
+   "a「実はニッスイ」",
+   "a「商品情報」",
+   "a「レシピ」",
+   "a「サステナビリティ」",
+   "a「IR情報」",
+   "a「企業情報」",
+   "a「ニュースリリース」",
+   "a「オンラインショップ」",
+   "a「採用情報」",
+   "a「お問い合わせ」"
+  ],
+  "hiddenFocusCount": 13,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 28,
+  "passAA": 19,
+  "passAAA": 11,
+  "min": 1.8,
+  "fails": [
+   {
+    "text": "「GYONIPO」は、ニッスイの「おさかなのソーセージ」を細切りにして油で揚げた",
+    "ratio": 1.8,
+    "fs": 28,
+    "large": true,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "見た目はポテト、中身はおさかな？！",
+    "ratio": 1.8,
+    "fs": 28,
+    "large": true,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "調理時間：15分",
+    "ratio": 1.8,
+    "fs": 28,
+    "large": true,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "170℃に熱した油で5～7分揚げる。",
+    "ratio": 1.8,
+    "fs": 27,
+    "large": true,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "できあがり！",
+    "ratio": 1.8,
+    "fs": 27,
+    "large": true,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "2025年、ハラカドで実施した魚の新しい楽しみ方を提案するイベント「ひみつのチュ",
+    "ratio": 1.8,
+    "fs": 28,
+    "large": true,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "本イベントは終了いたしました。",
+    "ratio": 3.4,
+    "fs": 17,
+    "large": false,
+    "color": "rgb(245,85,0)"
+   },
+   {
+    "text": "※ニッスイの",
+    "ratio": 3.4,
+    "fs": 19,
+    "large": false,
+    "color": "rgb(245,85,0)"
+   },
+   {
+    "text": "個人情報保護方針",
+    "ratio": 3.4,
+    "fs": 19,
+    "large": false,
+    "color": "rgb(245,85,0)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 9,
+   "samples": [
+    {
+     "target": ".about_box_deco > .txt > p",
+     "html": "<p class=\"\">見た目はポテト、中身はおさかな？！<br>\n                    そんな、まさかのおさかなフード「GYONIPO」。<br>\n                    「おさかなのソーセージ」で作れちゃう、<br>まさかのカンタンさにもこだわりました。<br>\n         "
+    },
+    {
+     "target": ".time",
+     "html": "<div class=\"time\">調理時間：15分<br>\n                  エネルギー：174kcal<br>\n                  塩分：1.1g</div>"
+    },
+    {
+     "target": ".ttl_box > .caution",
+     "html": "<p class=\"caution\">本イベントは終了いたしました。<br class=\"sp\">多くの皆さまにご来場いただき、誠にありがとうございました。</p>"
+    }
+   ]
+  },
+  {
+   "id": "frame-title",
+   "impact": "serious",
+   "help": "Frames must have an accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/frame-title?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "iframe[height=\"250\"]",
+     "html": "<iframe src=\"https://www.google.c...\" width=\"500\" height=\"250\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer-when-dow...\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".g-siteFooter_pagetop",
+     "html": "<p class=\"g-siteFooter_pagetop\" data-js-pagetop=\"\">ページトップ</p>"
+    },
+    {
+     "target": ".c-breadcrumb",
+     "html": "<div class=\"c-breadcrumb\" data-js-breadcrumb=\"\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "Open",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": false,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 1,
+   "cells": 0,
+   "fps": 35
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "maxArea": 0,
+    "intervals": 7
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 7
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": "おさかなのソーセージ プロモーションサイト",
+  "carousels": 0,
+  "infinite": 8,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": []
+  },
+  "movingAfter5s": false,
+  "movingViews": [],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 55,
+ "score": 66,
+ "breakdown": {
+  "axe": 42,
+  "contrast": 68,
+  "keyboard": 44,
+  "structure": 100,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] ARIA hidden element must not be focusable or contain focusable elements（aria-hidden-focus・1か所・PC）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・9か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Frames must have an accessible name（frame-title・1か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 9/28 個のテキストがAA未満（例：「「GYONIPO」は、ニッス」1.8:1、「見た目はポテト、中身はおさか」1.8:1、「調理時間：15分」1.8:1）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 59%（例：iframe「」、a「本件に関するお問い合わせ」、a「個人情報保護方針」）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 13か所（例：a「実はニッスイ」、a「商品情報」）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスが同じ要素から抜け出せない（キーボードトラップ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・2か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escキーでメニューが閉じない"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "読み込み5秒後に動き続ける要素なし"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "aria-hidden-focus",
+   "impact": "serious",
+   "help": "ARIA hidden element must not be focusable or contain focusable elements",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-hidden-focus?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": ".g-headerMenu",
+     "html": "<div class=\"g-headerMenu\" data-js-hamburger-content=\"\" aria-hidden=\"true\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 9,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".about_box_deco > .txt > p",
+     "html": "<p class=\"\">見た目はポテト、中身はおさかな？！<br>\n                    そんな、まさかのおさかなフード「GYONIPO」。<br>\n                    「おさかなのソーセージ」で作れちゃう、<br>まさかのカンタンさにもこだわりました。<br>\n         "
+    },
+    {
+     "target": ".time",
+     "html": "<div class=\"time\">調理時間：15分<br>\n                  エネルギー：174kcal<br>\n                  塩分：1.1g</div>"
+    },
+    {
+     "target": ".ttl_box > .caution",
+     "html": "<p class=\"caution\">本イベントは終了いたしました。<br class=\"sp\">多くの皆さまにご来場いただき、誠にありがとうございました。</p>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "frame-title",
+   "impact": "serious",
+   "help": "Frames must have an accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/frame-title?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "iframe[height=\"250\"]",
+     "html": "<iframe src=\"https://www.google.c...\" width=\"500\" height=\"250\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer-when-dow...\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".g-siteFooter_pagetop",
+     "html": "<p class=\"g-siteFooter_pagetop is-stop\" data-js-pagetop=\"\">ページトップ</p>"
+    },
+    {
+     "target": ".c-breadcrumb",
+     "html": "<div class=\"c-breadcrumb\" data-js-breadcrumb=\"\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

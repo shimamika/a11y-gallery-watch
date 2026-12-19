@@ -1,0 +1,371 @@
+{
+ "id": "400aa6585a05",
+ "url": "https://self-plus.co.jp/services/wordpress-migration/emdash/",
+ "domain": "self-plus.co.jp",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-20",
+ "date": "2026-12-20",
+ "auditedAt": "2026-12-19T22:11:12.489Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://self-plus.co.jp/services/wordpress-migration/emdash/",
+ "static": {
+  "title": "WordPressからEmDashへの乗り換え｜変わること・変わらないこと・費用と進め方｜株式会社セルフプラス",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "WordPressからEmDashへ乗り換えると、こうなります"
+  ],
+  "hasMain": true,
+  "skipLink": "本文へスキップ",
+  "zoomBlocked": false,
+  "imgTotal": 12,
+  "imgNoAlt": 0,
+  "ogImage": "https://self-plus.co.jp/assets/img/ogp.png",
+  "description": "ITに詳しくない担当者の方へ。WordPressからCloudflareのCMS「EmDash」へ乗り換えると、見た目はそのまま、お知らせ・ブログはブラウザの管理画面から更新でき、サーバーのPHPの更新作業が要らなくなります。変わること・費用・進め方をまとめました。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 9,
+   "samples": [
+    {
+     "target": "section[aria-labelledby=\"h-before-after\"] > .reveal.container > .table-scroll > table > caption",
+     "html": "<caption>WordPressと、EmDashに移したあとの比較</caption>"
+    },
+    {
+     "target": "section[aria-labelledby=\"h-daily\"] > .reveal.container > .note > .textlink",
+     "html": "<a class=\"textlink\" href=\"../../../knowledge/migration/emdash-how-to-use/\">EmDashの使い方</a>"
+    },
+    {
+     "target": "section[aria-labelledby=\"h-keep\"] > .reveal.container > .table-scroll > table > caption",
+     "html": "<caption>移しても変わらない・引き継ぐもの</caption>"
+    }
+   ]
+  },
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "help": "Heading levels should only increase by one",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "nav[aria-label=\"サービス\"] > h4",
+     "html": "<h4>SERVICES</h4>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": [
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 40.1
+   }
+  ]
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 2,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 80,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": true
+ },
+ "contrast": {
+  "measured": 220,
+  "passAA": 212,
+  "passAAA": 165,
+  "min": 3.41,
+  "fails": [
+   {
+    "text": "WordPressと、EmDashに移したあとの比較",
+    "ratio": 3.41,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(128,133,139)"
+   },
+   {
+    "text": "移しても変わらない・引き継ぐもの",
+    "ratio": 3.41,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(128,133,139)"
+   },
+   {
+    "text": "CMS付きプラン（EmDash）の費用（税別）",
+    "ratio": 3.41,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(128,133,139)"
+   },
+   {
+    "text": "管理画面からお客様ができることと、当社が対応すること",
+    "ratio": 3.72,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(128,133,139)"
+   },
+   {
+    "text": "WordPressからEmDashへの移行手順",
+    "ratio": 4.09,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(140,116,72)"
+   },
+   {
+    "text": "費用を計算する",
+    "ratio": 4.09,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(140,116,72)"
+   },
+   {
+    "text": "脱WordPress移行代行の料金ページ",
+    "ratio": 4.09,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(140,116,72)"
+   },
+   {
+    "text": "EmDashの使い方",
+    "ratio": 4.46,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(140,116,72)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "help": "Heading levels should only increase by one",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "nav[aria-label=\"サービス\"] > h4",
+     "html": "<h4>SERVICES</h4>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "メニューを開く",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": true,
+  "focusReturns": true
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 9
+  },
+  "scrollVideos": [
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 50.7
+   }
+  ],
+  "views": {
+   "first": {
+    "changedIntervals": 1,
+    "intervals": 7,
+    "maxArea": 2.5
+   },
+   "second": {
+    "changedIntervals": 2,
+    "intervals": 2,
+    "maxArea": 6.3
+   }
+  },
+  "moving": {
+   "changedIntervals": 2,
+   "intervals": 2,
+   "maxArea": 6.3
+  },
+  "videos": [
+   {
+    "autoplay": true,
+    "playing": true,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 43,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 13,
+    "src": "https://self-plus.co.jp/assets/video/emdash-migration-1280x720.mp4"
+   }
+  ],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 1,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": [
+    {
+     "started": true,
+     "stillPlaying": true,
+     "loop": true,
+     "controls": false,
+     "area": 40.1
+    }
+   ]
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー",
+   "セカンドビュー",
+   "スクロール先の動画"
+  ],
+  "reducedStillMoving": true,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 68,
+ "score": 84,
+ "breakdown": {
+  "axe": 73,
+  "contrast": 96,
+  "keyboard": 100,
+  "structure": 100,
+  "motion": 45
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・9か所・PC）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビュー・セカンドビュー・スクロール先の動画で5秒を過ぎても動き続ける領域（画面の約6.3%）があり、止めるボタンが見つからない"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Heading levels should only increase by one（heading-order・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 8/220 個のテキストがAA未満（例：「WordPressと、EmD」3.41:1、「移しても変わらない・引き継ぐ」3.41:1、「CMS付きプラン（EmDas」3.41:1）"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも動き続ける"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 80 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "スマホメニュー",
+   "text": "メニューボタン「メニューを開く」は開閉・フォーカス管理・Escまで正しく動く"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 9,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": "section[aria-labelledby=\"h-before-after\"] > .reveal.container > .table-scroll > table > caption",
+     "html": "<caption>WordPressと、EmDashに移したあとの比較</caption>"
+    },
+    {
+     "target": "section[aria-labelledby=\"h-daily\"] > .reveal.container > .note > .textlink",
+     "html": "<a class=\"textlink\" href=\"../../../knowledge/migration/emdash-how-to-use/\">EmDashの使い方</a>"
+    },
+    {
+     "target": "section[aria-labelledby=\"h-keep\"] > .reveal.container > .table-scroll > table > caption",
+     "html": "<caption>移しても変わらない・引き継ぐもの</caption>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "help": "Heading levels should only increase by one",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "nav[aria-label=\"サービス\"] > h4",
+     "html": "<h4>SERVICES</h4>"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

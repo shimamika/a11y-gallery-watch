@@ -1,0 +1,404 @@
+{
+ "id": "6d00909fc208",
+ "url": "https://shunjiyamanaka.com/",
+ "domain": "shunjiyamanaka.com",
+ "sources": [
+  "brilliantdesign"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-20",
+ "date": "2026-12-20",
+ "auditedAt": "2026-12-19T22:07:55.510Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://shunjiyamanaka.com/",
+ "static": {
+  "title": "Shunji Yamanaka",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "Shunji Yamanaka"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 21,
+  "imgNoAlt": 0,
+  "ogImage": "https://shunjiyamanaka.com/images/ogp.png",
+  "description": "山中俊治 / Shunji Yamanaka。プロダクトデザイナー、LEADING EDGE DESIGN 主宰。日産自動車を経て独立し、ロボット・義足・鉄道車両から日用品まで、工学と美を横断するデザインを手がける。東京大学・慶應義塾大学で教鞭をとる。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 6,
+   "samples": [
+    {
+     "target": ".Header-module-scss-module__JJFXqa__homenavi > .Header-module-scss-module__JJFXqa__header__inner > .header__nav.Header-module-scss-module__JJFXqa__header__nav[data-scroll-lock-scrollable=\"true\"] > ul > li:nth-child(1) > a[href$=\"news/\"] > .Header-module-scss-module__JJFXqa__navlink__slot > span[data-hover=\"news\"]",
+     "html": "<span data-hover=\"news\">news</span>"
+    },
+    {
+     "target": ".Header-module-scss-module__JJFXqa__homenavi > .Header-module-scss-module__JJFXqa__header__inner > .header__nav.Header-module-scss-module__JJFXqa__header__nav[data-scroll-lock-scrollable=\"true\"] > ul > li:nth-child(2) > a[href$=\"works/\"] > .Header-module-scss-module__JJFXqa__navlink__slot > span[data-hover=\"works\"]",
+     "html": "<span data-hover=\"works\">works</span>"
+    },
+    {
+     "target": ".Header-module-scss-module__JJFXqa__homenavi > .Header-module-scss-module__JJFXqa__header__inner > .header__nav.Header-module-scss-module__JJFXqa__header__nav[data-scroll-lock-scrollable=\"true\"] > ul > li:nth-child(3) > a[href$=\"lab/\"] > .Header-module-scss-module__JJFXqa__navlink__slot > span[data-hover=\"lab\"]",
+     "html": "<span data-hover=\"lab\">lab</span>"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".Header-module-scss-module__JJFXqa__homenavi > .Header-module-scss-module__JJFXqa__header__inner > .header__nav.Header-module-scss-module__JJFXqa__header__nav[data-scroll-lock-scrollable=\"true\"]",
+     "html": "<nav class=\"header__nav Header-module-scss-module__JJFXqa__header__nav Header-module-scss-module__JJFXqa__closed\" data-scroll-lock-scrollable=\"true\">"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 6,
+   "samples": [
+    {
+     "target": "a[href$=\"news6/\"]",
+     "html": "<a href=\"/news/news6/\">"
+    },
+    {
+     "target": ".Home-module-scss-module__f7WkLq__link-img[href$=\"leadingedge.base.shop\"][target=\"_blank\"]",
+     "html": "<a class=\"Home-module-scss-module__f7WkLq__link-img\" href=\"http://leadingedge.base.shop\" target=\"_blank\" rel=\"noopener noreferrer\">"
+    },
+    {
+     "target": ".Home-module-scss-module__f7WkLq__link-img[href$=\"0chKOpuP\"][target=\"_blank\"]",
+     "html": "<a class=\"Home-module-scss-module__f7WkLq__link-img\" href=\"https://amzn.asia/d/0chKOpuP\" target=\"_blank\" rel=\"noopener noreferrer\">"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 1,
+  "intervals": 3,
+  "maxArea": 100,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 30,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [
+   "a「202303.17『機能の写像』をBASEにて販売開始」",
+   "a「」",
+   "a「購入する(BASE)」",
+   "a「」",
+   "a「購入する(Amazon)」"
+  ],
+  "hiddenFocusCount": 5,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 10,
+  "passAA": 4,
+  "passAAA": 4,
+  "min": 2.85,
+  "fails": [
+   {
+    "text": "news",
+    "ratio": 2.85,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "works",
+    "ratio": 2.85,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "lab",
+    "ratio": 2.85,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "sketches",
+    "ratio": 2.85,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "about",
+    "ratio": 2.85,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "contact",
+    "ratio": 2.85,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".Header-module-scss-module__JJFXqa__homenavi > .Header-module-scss-module__JJFXqa__header__inner > .header__nav.Header-module-scss-module__JJFXqa__header__nav[data-scroll-lock-scrollable=\"true\"]",
+     "html": "<nav class=\"header__nav Header-module-scss-module__JJFXqa__header__nav Header-module-scss-module__JJFXqa__closed\" data-scroll-lock-scrollable=\"true\">"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 6,
+   "samples": [
+    {
+     "target": "a[href$=\"news6/\"]",
+     "html": "<a href=\"/news/news6/\">"
+    },
+    {
+     "target": ".Home-module-scss-module__f7WkLq__link-img[href$=\"leadingedge.base.shop\"][target=\"_blank\"]",
+     "html": "<a class=\"Home-module-scss-module__f7WkLq__link-img\" href=\"http://leadingedge.base.shop\" target=\"_blank\" rel=\"noopener noreferrer\">"
+    },
+    {
+     "target": ".Home-module-scss-module__f7WkLq__link-img[href$=\"0chKOpuP\"][target=\"_blank\"]",
+     "html": "<a class=\"Home-module-scss-module__f7WkLq__link-img\" href=\"https://amzn.asia/d/0chKOpuP\" target=\"_blank\" rel=\"noopener noreferrer\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 1,
+   "cells": 0,
+   "fps": 16
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 2,
+    "intervals": 7,
+    "maxArea": 100
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 2,
+   "intervals": 7,
+   "maxArea": 100
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 1,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 1,
+   "intervals": 3,
+   "maxArea": 100,
+   "videos": []
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー"
+  ],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 61,
+ "score": 67,
+ "breakdown": {
+  "axe": 57,
+  "contrast": 40,
+  "keyboard": 81,
+  "structure": 100,
+  "motion": 75
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・6か所・PC）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Links must have discernible text（link-name・6か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 6/10 個のテキストがAA未満（例：「news」2.85:1、「works」2.85:1、「lab」2.85:1）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 5か所（例：a「202303.17『機能の写像』をBASEにて販売開始」、a「」）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビューで5秒を過ぎても動き続ける領域（画面の約100%）があり、止めるボタンが見つからない（「動きを減らす」設定では止まる）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Landmarks should have a unique role or role/label/title (i.e. accessible name) combination（landmark-unique・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 30 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 6,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": ".Header-module-scss-module__JJFXqa__homenavi > .Header-module-scss-module__JJFXqa__header__inner > .header__nav.Header-module-scss-module__JJFXqa__header__nav[data-scroll-lock-scrollable=\"true\"] > ul > li:nth-child(1) > a[href$=\"news/\"] > .Header-module-scss-module__JJFXqa__navlink__slot > span[data-hover=\"news\"]",
+     "html": "<span data-hover=\"news\">news</span>"
+    },
+    {
+     "target": ".Header-module-scss-module__JJFXqa__homenavi > .Header-module-scss-module__JJFXqa__header__inner > .header__nav.Header-module-scss-module__JJFXqa__header__nav[data-scroll-lock-scrollable=\"true\"] > ul > li:nth-child(2) > a[href$=\"works/\"] > .Header-module-scss-module__JJFXqa__navlink__slot > span[data-hover=\"works\"]",
+     "html": "<span data-hover=\"works\">works</span>"
+    },
+    {
+     "target": ".Header-module-scss-module__JJFXqa__homenavi > .Header-module-scss-module__JJFXqa__header__inner > .header__nav.Header-module-scss-module__JJFXqa__header__nav[data-scroll-lock-scrollable=\"true\"] > ul > li:nth-child(3) > a[href$=\"lab/\"] > .Header-module-scss-module__JJFXqa__navlink__slot > span[data-hover=\"lab\"]",
+     "html": "<span data-hover=\"lab\">lab</span>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "count": 6,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "a[href$=\"news6/\"]",
+     "html": "<a href=\"/news/news6/\">"
+    },
+    {
+     "target": ".Home-module-scss-module__f7WkLq__link-img[href$=\"leadingedge.base.shop\"][target=\"_blank\"]",
+     "html": "<a class=\"Home-module-scss-module__f7WkLq__link-img\" href=\"http://leadingedge.base.shop\" target=\"_blank\" rel=\"noopener noreferrer\">"
+    },
+    {
+     "target": ".Home-module-scss-module__f7WkLq__link-img[href$=\"0chKOpuP\"][target=\"_blank\"]",
+     "html": "<a class=\"Home-module-scss-module__f7WkLq__link-img\" href=\"https://amzn.asia/d/0chKOpuP\" target=\"_blank\" rel=\"noopener noreferrer\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".Header-module-scss-module__JJFXqa__homenavi > .Header-module-scss-module__JJFXqa__header__inner > .header__nav.Header-module-scss-module__JJFXqa__header__nav[data-scroll-lock-scrollable=\"true\"]",
+     "html": "<nav class=\"header__nav Header-module-scss-module__JJFXqa__header__nav Header-module-scss-module__JJFXqa__closed\" data-scroll-lock-scrollable=\"true\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}
