@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-19T22:12:20.250Z",
- "today": "2026-12-20",
+ "generatedAt": "2026-12-20T22:27:59.296Z",
+ "today": "2026-12-21",
  "nextThursday": "2026-12-24",
  "weekRange": {
   "from": "2026-12-18",
@@ -9,14 +9,14 @@
  "thisWeek": [
   "db4c2f5aa58f",
   "0d66e3703356",
+  "1da789af4f68",
   "7509880f63c4",
-  "a61f75bd7587",
-  "4043efcb145d"
+  "a61f75bd7587"
  ],
  "queueLength": 0,
  "lastCollect": {
-  "date": "2026-12-20",
-  "at": "2026-12-19T22:06:15.050Z",
+  "date": "2026-12-21",
+  "at": "2026-12-20T22:20:41.839Z",
   "sources": [
    {
     "id": "good-web-design",
@@ -25,9 +25,8 @@
    },
    {
     "id": "minimal-gallery",
-    "found": 0,
-    "added": 0,
-    "note": "セレクタが0件のため外部リンク全体から抽出（ギャラリー側の構造変更の可能性）"
+    "found": 23,
+    "added": 3
    },
    {
     "id": "io3000",
@@ -37,7 +36,7 @@
    {
     "id": "webdesigngarden",
     "found": 10,
-    "added": 0
+    "added": 1
    },
    {
     "id": "1guu",
@@ -47,7 +46,7 @@
    {
     "id": "sankoudesign",
     "found": 80,
-    "added": 2
+    "added": 0
    },
    {
     "id": "brilliantdesign",
@@ -57,7 +56,7 @@
    {
     "id": "s5-style",
     "found": 119,
-    "added": 2
+    "added": 0
    },
    {
     "id": "muuuuu",
@@ -72,7 +71,7 @@
    {
     "id": "prtimes",
     "found": 6,
-    "added": 1,
+    "added": 2,
     "note": "タイトル条件に合うリリース 6件 "
    }
   ]
@@ -124,6 +123,201 @@
   }
  ],
  "sites": [
+  {
+   "id": "1da789af4f68",
+   "url": "https://ace.requestgroup.jp/",
+   "domain": "ace.requestgroup.jp",
+   "title": "上位5％のエース社員に学ぶ｜組織行動科学®",
+   "ogImage": "https://ace.requestgroup.jp/media/ace-home.jpg",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-21",
+   "discoveredAt": "2026-12-21",
+   "ok": true,
+   "score": 92,
+   "breakdown": {
+    "axe": 77,
+    "contrast": 100,
+    "keyboard": 87,
+    "structure": 100,
+    "motion": 100
+   },
+   "axeSevere": 1,
+   "bad": 1,
+   "warn": 3
+  },
+  {
+   "id": "887c597cd985",
+   "url": "https://www.ledboise.com/",
+   "domain": "ledboise.com",
+   "title": "LED Boise — Art that moves people",
+   "ogImage": "https://www.ledboise.com/og.png",
+   "sources": [
+    "webdesigngarden"
+   ],
+   "manual": false,
+   "date": "2026-12-21",
+   "discoveredAt": "2026-12-21",
+   "ok": true,
+   "score": 87,
+   "breakdown": {
+    "axe": 81,
+    "contrast": 90,
+    "keyboard": 85,
+    "structure": 82,
+    "motion": 100
+   },
+   "axeSevere": 1,
+   "bad": 2,
+   "warn": 4
+  },
+  {
+   "id": "227206facc56",
+   "url": "https://dmtrbrl.github.io/discography/",
+   "domain": "dmtrbrl.github.io",
+   "title": "Discography",
+   "ogImage": "",
+   "sources": [
+    "minimal-gallery"
+   ],
+   "manual": false,
+   "date": "2026-12-21",
+   "discoveredAt": "2026-12-21",
+   "ok": true,
+   "score": 76,
+   "breakdown": {
+    "axe": 85,
+    "contrast": 50,
+    "keyboard": 91,
+    "structure": 82,
+    "motion": 75
+   },
+   "axeSevere": 1,
+   "bad": 2,
+   "warn": 3
+  },
+  {
+   "id": "e3aefce112a4",
+   "url": "https://mathi.jp/",
+   "domain": "mathi.jp",
+   "title": "mathi - Web Creative Studio",
+   "ogImage": "https://mathi.jp/assets/ogp/ogp.jpg",
+   "sources": [
+    "minimal-gallery"
+   ],
+   "manual": false,
+   "date": "2026-12-21",
+   "discoveredAt": "2026-12-21",
+   "ok": true,
+   "score": 76,
+   "breakdown": {
+    "axe": 77,
+    "contrast": 50,
+    "keyboard": 91,
+    "structure": 100,
+    "motion": 75
+   },
+   "axeSevere": 1,
+   "bad": 2,
+   "warn": 3
+  },
+  {
+   "id": "ca787e1b5727",
+   "url": "https://vaadigm.studio/",
+   "domain": "vaadigm.studio",
+   "title": "Vaadigm — Creative studio, Paris",
+   "ogImage": "https://vaadigm.studio/og",
+   "sources": [
+    "minimal-gallery"
+   ],
+   "manual": false,
+   "date": "2026-12-21",
+   "discoveredAt": "2026-12-21",
+   "ok": true,
+   "score": 73,
+   "breakdown": {
+    "axe": 26,
+    "contrast": 92,
+    "keyboard": 87,
+    "structure": 100,
+    "motion": 75
+   },
+   "axeSevere": 4,
+   "bad": 5,
+   "warn": 4
+  },
+  {
+   "id": "1bf65f2ef79d",
+   "url": "https://ethnocare.ca/",
+   "domain": "ethnocare.ca",
+   "title": "Ethnocare — Air volume management solution for transtibial amputee",
+   "ogImage": "http://ethnocare.ca/cdn/shop/files/Logo_original_Ethnocare.jpg?v=1726606788",
+   "sources": [
+    "muuuuu"
+   ],
+   "manual": false,
+   "date": "2026-12-21",
+   "discoveredAt": "2026-12-21",
+   "ok": true,
+   "score": 69,
+   "breakdown": {
+    "axe": 4,
+    "contrast": 92,
+    "keyboard": 75,
+    "structure": 100,
+    "motion": 100
+   },
+   "axeSevere": 4,
+   "bad": 5,
+   "warn": 6
+  },
+  {
+   "id": "675743938f7d",
+   "url": "http://60respect.com/",
+   "domain": "60respect.com",
+   "title": "60RESPECT｜三浦知良 60歳を、国立で祝う。2027.2.27",
+   "ogImage": "https://60respect.com/images/ogp.png",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-21",
+   "discoveredAt": "2026-12-21",
+   "ok": true,
+   "score": 65,
+   "breakdown": {
+    "axe": 20,
+    "contrast": 79,
+    "keyboard": 79,
+    "structure": 65,
+    "motion": 100
+   },
+   "axeSevere": 3,
+   "bad": 7,
+   "warn": 5
+  },
+  {
+   "id": "33e5b5e48143",
+   "url": "https://www.juanmoraromero.com/",
+   "domain": "juanmoraromero.com",
+   "title": "",
+   "ogImage": "",
+   "sources": [
+    "brilliantdesign"
+   ],
+   "manual": false,
+   "date": "2026-12-21",
+   "discoveredAt": "2026-12-21",
+   "ok": false,
+   "error": "HTTP 429",
+   "score": null,
+   "breakdown": null,
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 0
+  },
   {
    "id": "0d66e3703356",
    "url": "https://www.iamas.ac.jp/exhibit27/",

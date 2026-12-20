@@ -1,0 +1,314 @@
+{
+ "id": "887c597cd985",
+ "url": "https://www.ledboise.com/",
+ "domain": "ledboise.com",
+ "sources": [
+  "webdesigngarden"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-21",
+ "date": "2026-12-21",
+ "auditedAt": "2026-12-20T22:22:41.400Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.ledboise.com/",
+ "static": {
+  "title": "LED Boise — Art that moves people",
+  "lang": "en",
+  "h1Count": 1,
+  "h1Text": [
+   "ArtThatMovesPeople"
+  ],
+  "hasMain": true,
+  "skipLink": "Skip to content",
+  "zoomBlocked": false,
+  "imgTotal": 9,
+  "imgNoAlt": 0,
+  "ogImage": "https://www.ledboise.com/og.png",
+  "description": "A group of artists and creatives translating movement, music, stories, and visuals into cinematic worlds."
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 9,
+   "samples": [
+    {
+     "target": ".underline-offset-4.aria-\\[current\\=page\\]\\:underline[href$=\"seasons/\"]",
+     "html": "<a href=\"/seasons/\" data-astro-prefetch=\"viewport\" class=\"text-body font-semibold underline-offset-4 hover:underline aria-[current=page]:underline\">Seasons</a>"
+    },
+    {
+     "target": ".underline-offset-4.aria-\\[current\\=page\\]\\:underline[href$=\"stage/\"]",
+     "html": "<a href=\"/projects/stage/\" data-astro-prefetch=\"viewport\" class=\"text-body font-semibold underline-offset-4 hover:underline aria-[current=page]:underline\">Proje"
+    },
+    {
+     "target": ".underline-offset-4.aria-\\[current\\=page\\]\\:underline[href$=\"merch/\"]",
+     "html": "<a href=\"/merch/\" data-astro-prefetch=\"viewport\" class=\"text-body font-semibold underline-offset-4 hover:underline aria-[current=page]:underline\">Merch</a>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 33,
+  "trapped": false,
+  "indicatorRatio": 0.9696969696969697,
+  "noIndicator": [
+   "input「」"
+  ],
+  "weakOutline": [
+   "a「LED home」(2.51:1)",
+   "a「Seasons」(2.51:1)",
+   "a「Projects」(2.51:1)",
+   "a「Merch」(2.51:1)",
+   "a「About」(2.51:1)",
+   "a「The Dixon」(2.51:1)",
+   "a「Donate」(2.51:1)",
+   "a「Tickets」(2.51:1)",
+   "a「The Rat King」(1:1)",
+   "a「Join Waitlist」(1:1)"
+  ],
+  "weakOutlineCount": 19,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 82,
+  "passAA": 74,
+  "passAAA": 69,
+  "min": 3.99,
+  "fails": [
+   {
+    "text": "Seasons",
+    "ratio": 4.23,
+    "fs": 17,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "Projects",
+    "ratio": 4.23,
+    "fs": 17,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "Merch",
+    "ratio": 4.23,
+    "fs": 17,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "About",
+    "ratio": 4.23,
+    "fs": 17,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "The Dixon",
+    "ratio": 4.23,
+    "fs": 17,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "Donate",
+    "ratio": 4.23,
+    "fs": 17,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "A group of artists and creatives transla",
+    "ratio": 4.23,
+    "fs": 17,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "Boise · Garden City, ID",
+    "ratio": 4.23,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".intro-text",
+     "html": "<p class=\"intro-text\" data-astro-cid-dcwno5ig=\"\">A group of artists and creatives translating movement, music, stories, and visuals into cinematic worlds.</p>"
+    },
+    {
+     "target": ".intro-location",
+     "html": "<p data-astro-cid-dcwno5ig=\"true\" class=\"caps text-label intro-location\">Boise · Garden City, ID</p>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "Open menu",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": false,
+  "focusReturns": true
+ },
+ "reflow": {
+  "width320": 390,
+  "overflow": 70
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 9
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 1,
+    "intervals": 7,
+    "maxArea": 61.3
+   },
+   "second": {
+    "changedIntervals": 1,
+    "intervals": 2,
+    "maxArea": 2.5
+   }
+  },
+  "moving": {
+   "changedIntervals": 1,
+   "intervals": 7,
+   "maxArea": 61.3
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": []
+  },
+  "movingAfter5s": false,
+  "movingViews": [],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 53,
+ "score": 87,
+ "breakdown": {
+  "axe": 81,
+  "contrast": 90,
+  "keyboard": 85,
+  "structure": 82,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・9か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "構造",
+   "text": "幅320pxで横スクロールが発生（70pxはみ出し）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 8/82 個のテキストがAA未満（例：「Seasons」4.23:1、「Projects」4.23:1、「Merch」4.23:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 3%（例：input「」）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカス枠と背景のコントラストが3:1未満 19か所（例：a「LED home」(2.51:1)、a「Seasons」(2.51:1)）"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escキーでメニューが閉じない"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "読み込み5秒後に動き続ける要素なし"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 9,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".underline-offset-4.aria-\\[current\\=page\\]\\:underline[href$=\"seasons/\"]",
+     "html": "<a href=\"/seasons/\" data-astro-prefetch=\"viewport\" class=\"text-body font-semibold underline-offset-4 hover:underline aria-[current=page]:underline\">Seasons</a>"
+    },
+    {
+     "target": ".underline-offset-4.aria-\\[current\\=page\\]\\:underline[href$=\"stage/\"]",
+     "html": "<a href=\"/projects/stage/\" data-astro-prefetch=\"viewport\" class=\"text-body font-semibold underline-offset-4 hover:underline aria-[current=page]:underline\">Proje"
+    },
+    {
+     "target": ".underline-offset-4.aria-\\[current\\=page\\]\\:underline[href$=\"merch/\"]",
+     "html": "<a href=\"/merch/\" data-astro-prefetch=\"viewport\" class=\"text-body font-semibold underline-offset-4 hover:underline aria-[current=page]:underline\">Merch</a>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  }
+ ]
+}

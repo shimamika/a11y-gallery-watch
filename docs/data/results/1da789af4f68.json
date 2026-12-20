@@ -1,0 +1,268 @@
+{
+ "id": "1da789af4f68",
+ "url": "https://ace.requestgroup.jp/",
+ "domain": "ace.requestgroup.jp",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-21",
+ "date": "2026-12-21",
+ "auditedAt": "2026-12-20T22:26:00.359Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://ace.requestgroup.jp/",
+ "static": {
+  "title": "上位5％のエース社員に学ぶ｜組織行動科学®",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "上位5％のエース社員に学ぶ"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 36,
+  "imgNoAlt": 0,
+  "ogImage": "https://ace.requestgroup.jp/media/ace-home.jpg",
+  "description": "エース社員にも、何度もやり直した頃があります。相手の仕事を知り、次に何を変えたのでしょうか。各社のエース社員との対話、980社・33.8万人の行動データをもとにした書籍の116の習慣、国内外の研究をたどります。"
+ },
+ "axePC": [
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".next-voice",
+     "html": "<button type=\"button\" class=\"next-voice\" aria-controls=\"ace-voice\" aria-label=\"次のひとりごと\">次へ</button>"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".crumb",
+     "html": "<div class=\"crumb\"><a href=\"#special\" aria-label=\"上位5％のエース社員に学ぶの先頭へ\">エース社員に学ぶ</a><span id=\"position\"></span></div>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": true
+ },
+ "keyboard": {
+  "stops": 80,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [
+   "a「研究一覧と原典を見る」(2.9:1)",
+   "a「習慣と計画8本」(2.9:1)",
+   "a「経験と学び8本」(2.9:1)",
+   "a「成長の動機8本」(2.9:1)"
+  ],
+  "weakOutlineCount": 4,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 279,
+  "passAA": 279,
+  "passAAA": 265,
+  "min": 6.2,
+  "fails": []
+ },
+ "axeSP": [
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".next-voice",
+     "html": "<button type=\"button\" class=\"next-voice\" aria-controls=\"ace-voice\" aria-label=\"次のひとりごと\">次へ</button>"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "a[aria-label=\"上位5％のエース社員に学ぶの先頭へ\"]",
+     "html": "<a href=\"#special\" aria-label=\"上位5％のエース社員に学ぶの先頭へ\">エース社員に学ぶ</a>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 14
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "intervals": 7,
+    "maxArea": 0
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 0,
+   "intervals": 7,
+   "maxArea": 0
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": "ひとりごとを一時停止 一時停止",
+  "carousels": 0,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": []
+  },
+  "movingAfter5s": false,
+  "movingViews": [],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 65,
+ "score": 92,
+ "breakdown": {
+  "axe": 77,
+  "contrast": 100,
+  "keyboard": 87,
+  "structure": 100,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must have their visible text as part of their accessible name（label-content-name-mismatch・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカス枠と背景のコントラストが3:1未満 4か所（例：a「研究一覧と原典を見る」(2.9:1)、a「習慣と計画8本」(2.9:1)）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "good",
+   "area": "コントラスト",
+   "text": "実画面で測った 279 個のテキストがすべてAA合格（AAA合格 265個）"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 80 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "読み込み5秒後に動き続ける要素なし"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".next-voice",
+     "html": "<button type=\"button\" class=\"next-voice\" aria-controls=\"ace-voice\" aria-label=\"次のひとりごと\">次へ</button>"
+    }
+   ],
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".crumb",
+     "html": "<div class=\"crumb\"><a href=\"#special\" aria-label=\"上位5％のエース社員に学ぶの先頭へ\">エース社員に学ぶ</a><span id=\"position\"></span></div>"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

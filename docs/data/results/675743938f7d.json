@@ -1,0 +1,595 @@
+{
+ "id": "675743938f7d",
+ "url": "http://60respect.com/",
+ "domain": "60respect.com",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-21",
+ "date": "2026-12-21",
+ "auditedAt": "2026-12-20T22:27:04.443Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "http://60respect.com/",
+ "static": {
+  "title": "60RESPECT｜三浦知良 60歳を、国立で祝う。2027.2.27",
+  "lang": "ja",
+  "h1Count": 0,
+  "h1Text": [],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 73,
+  "imgNoAlt": 0,
+  "ogImage": "https://60respect.com/images/ogp.png",
+  "description": "2027年2月27日（土）、国立競技場。60歳を迎えて前人未到の挑戦を続ける、福島ユナイテッドFCの三浦知良選手を祝う特別な一日。福島から日本中・世界中へ「ありがとう」を届ける祝祭。"
+ },
+ "axePC": [
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 9,
+   "samples": [
+    {
+     "target": "button[data-menu-toggle=\"\"]",
+     "html": "<button type=\"button\" data-menu-toggle=\"\" data-astro-cid-isef26zo=\"\"><span data-astro-cid-isef26zo=\"\"><span data-astro-cid-isef26zo=\"\"></span><span data-astro-c"
+    },
+    {
+     "target": ".prev",
+     "html": "<button type=\"button\" class=\"nav prev\" data-prev=\"\" disabled=\"\" data-astro-cid-amy62zog=\"\">"
+    },
+    {
+     "target": ".handle",
+     "html": "<button type=\"button\" class=\"handle\" data-handle=\"\" style=\"left: 0%\" data-astro-cid-amy62zog=\"\"></button>"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 11,
+   "samples": [
+    {
+     "target": "#king-records > hgroup > .number[data-astro-cid-irahaz3f=\"\"]",
+     "html": "<div class=\"number\" data-astro-cid-irahaz3f=\"\">03</div>"
+    },
+    {
+     "target": ".age-label",
+     "html": "<span class=\"age-label\" data-astro-cid-amy62zog=\"\">AGE</span>"
+    },
+    {
+     "target": "span[data-year=\"\"]",
+     "html": "<span data-year=\"\" data-astro-cid-amy62zog=\"\">1982</span>"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".actions > nav",
+     "html": "<nav data-astro-cid-isef26zo=\"\"><a href=\"/\" class=\"current\" data-astro-cid-isef26zo=\"\">JP</a><span data-astro-cid-isef26zo=\"\">/</span><a href=\"/en/\" data-astro-"
+    }
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja\">"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "a[data-nav-target=\"about\"]",
+     "html": "<a href=\"/#about\" data-nav-target=\"about\" data-astro-cid-tos3gaga=\"\"><span data-astro-cid-tos3gaga=\"\">01</span><span data-astro-cid-tos3gaga=\"\">ABOUT</span></a>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 26,
+  "trapped": true,
+  "indicatorRatio": 0.8461538461538461,
+  "noIndicator": [
+   "div「11982年 ／ 15歳15歳、単身でサッカー王国へ詳しく見る＋21986年 ／」",
+   "iframe「【60RESPECT】三浦知良「レガシーストーリー」予告＆試合告知ムービー」",
+   "iframe「【60RESPECT】三浦知良「レガシーストーリー」予告＆試合告知ムービー」",
+   "iframe「【60RESPECT】三浦知良「レガシーストーリー」予告＆試合告知ムービー」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 244,
+  "passAA": 192,
+  "passAAA": 114,
+  "min": 1.31,
+  "fails": [
+   {
+    "text": "1982",
+    "ratio": 1.31,
+    "fs": 22,
+    "large": true,
+    "color": "rgb(217,212,204)"
+   },
+   {
+    "text": "AGE",
+    "ratio": 2.98,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(140,140,140)"
+   },
+   {
+    "text": "/ 60",
+    "ratio": 2.98,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(140,140,140)"
+   },
+   {
+    "text": "23",
+    "ratio": 2.98,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(140,140,140)"
+   },
+   {
+    "text": "44",
+    "ratio": 2.98,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(140,140,140)"
+   },
+   {
+    "text": "60",
+    "ratio": 2.98,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(140,140,140)"
+   },
+   {
+    "text": "目盛りをドラッグ、またはカードをスワイプ",
+    "ratio": 2.98,
+    "fs": 10,
+    "large": false,
+    "color": "rgb(140,140,140)"
+   },
+   {
+    "text": "ユニフォーム画像はあくまでイメージ画像となります。",
+    "ratio": 2.98,
+    "fs": 10,
+    "large": false,
+    "color": "rgb(140,140,140)"
+   },
+   {
+    "text": "商品名",
+    "ratio": 2.98,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(140,140,140)"
+   },
+   {
+    "text": "価格",
+    "ratio": 2.98,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(140,140,140)"
+   },
+   {
+    "text": "サイズ",
+    "ratio": 2.98,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(140,140,140)"
+   },
+   {
+    "text": "販売期間",
+    "ratio": 2.98,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(140,140,140)"
+   },
+   {
+    "text": "お届け",
+    "ratio": 2.98,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(140,140,140)"
+   },
+   {
+    "text": "新スタジアム構想",
+    "ratio": 2.98,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(140,140,140)"
+   },
+   {
+    "text": "COMING SOON",
+    "ratio": 3.36,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(140,140,140)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 9,
+   "samples": [
+    {
+     "target": "button[data-menu-toggle=\"\"]",
+     "html": "<button type=\"button\" data-menu-toggle=\"\" data-astro-cid-isef26zo=\"\"><span data-astro-cid-isef26zo=\"\"><span data-astro-cid-isef26zo=\"\"></span><span data-astro-c"
+    },
+    {
+     "target": ".prev",
+     "html": "<button type=\"button\" class=\"nav prev\" data-prev=\"\" disabled=\"\" data-astro-cid-amy62zog=\"\">"
+    },
+    {
+     "target": ".handle",
+     "html": "<button type=\"button\" class=\"handle\" data-handle=\"\" style=\"left: 0%\" data-astro-cid-amy62zog=\"\"></button>"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 12,
+   "samples": [
+    {
+     "target": "#king-records > hgroup > .number[data-astro-cid-irahaz3f=\"\"]",
+     "html": "<div class=\"number\" data-astro-cid-irahaz3f=\"\">03</div>"
+    },
+    {
+     "target": ".age-label",
+     "html": "<span class=\"age-label\" data-astro-cid-amy62zog=\"\">AGE</span>"
+    },
+    {
+     "target": "span[data-year=\"\"]",
+     "html": "<span data-year=\"\" data-astro-cid-amy62zog=\"\">1982</span>"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".actions > nav",
+     "html": "<nav data-astro-cid-isef26zo=\"\"><a href=\"/\" class=\"current\" data-astro-cid-isef26zo=\"\">JP</a><span data-astro-cid-isef26zo=\"\">/</span><a href=\"/en/\" data-astro-"
+    }
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 390,
+  "overflow": 70
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 0
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "maxArea": 0,
+    "intervals": 7
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 7
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [
+   {
+    "host": "youtube",
+    "autoplay": false,
+    "muted": false,
+    "cc": false
+   }
+  ],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": []
+  },
+  "movingAfter5s": false,
+  "movingViews": [],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 55,
+ "score": 65,
+ "breakdown": {
+  "axe": 20,
+  "contrast": 79,
+  "keyboard": 79,
+  "structure": 65,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[致命的] Buttons must have discernible text（button-name・9か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・12か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] All touch targets must be 24px large, or leave sufficient space（target-size・1か所・PC）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 52/244 個のテキストがAA未満（例：「1982」1.31:1、「AGE」2.98:1、「/ 60」2.98:1）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 15%（例：div「11982年 ／ 15歳15歳、単身でサッカー王国へ詳しく見る＋21986年 ／」、iframe「【60RESPECT】三浦知良「レガシーストーリー」予告＆試合告知ムービー」、iframe「【60RESPECT】三浦知良「レガシーストーリー」予告＆試合告知ムービー」）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスが同じ要素から抜け出せない（キーボードトラップ）"
+  },
+  {
+   "level": "bad",
+   "area": "構造",
+   "text": "幅320pxで横スクロールが発生（70pxはみ出し）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Landmarks should have a unique role or role/label/title (i.e. accessible name) combination（landmark-unique・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Page should contain a level-one heading（page-has-heading-one・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "h1 がない"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "埋め込み動画 1本（youtube）：字幕の有無は目視で確認"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "読み込み5秒後に動き続ける要素なし"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+   "count": 9,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "button[data-menu-toggle=\"\"]",
+     "html": "<button type=\"button\" data-menu-toggle=\"\" data-astro-cid-isef26zo=\"\"><span data-astro-cid-isef26zo=\"\"><span data-astro-cid-isef26zo=\"\"></span><span data-astro-c"
+    },
+    {
+     "target": ".prev",
+     "html": "<button type=\"button\" class=\"nav prev\" data-prev=\"\" disabled=\"\" data-astro-cid-amy62zog=\"\">"
+    },
+    {
+     "target": ".handle",
+     "html": "<button type=\"button\" class=\"handle\" data-handle=\"\" style=\"left: 0%\" data-astro-cid-amy62zog=\"\"></button>"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 12,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#king-records > hgroup > .number[data-astro-cid-irahaz3f=\"\"]",
+     "html": "<div class=\"number\" data-astro-cid-irahaz3f=\"\">03</div>"
+    },
+    {
+     "target": ".age-label",
+     "html": "<span class=\"age-label\" data-astro-cid-amy62zog=\"\">AGE</span>"
+    },
+    {
+     "target": "span[data-year=\"\"]",
+     "html": "<span data-year=\"\" data-astro-cid-amy62zog=\"\">1982</span>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": "a[data-nav-target=\"about\"]",
+     "html": "<a href=\"/#about\" data-nav-target=\"about\" data-astro-cid-tos3gaga=\"\"><span data-astro-cid-tos3gaga=\"\">01</span><span data-astro-cid-tos3gaga=\"\">ABOUT</span></a>"
+    }
+   ],
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".actions > nav",
+     "html": "<nav data-astro-cid-isef26zo=\"\"><a href=\"/\" class=\"current\" data-astro-cid-isef26zo=\"\">JP</a><span data-astro-cid-isef26zo=\"\">/</span><a href=\"/en/\" data-astro-"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

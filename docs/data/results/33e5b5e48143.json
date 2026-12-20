@@ -1,0 +1,17 @@
+{
+ "id": "33e5b5e48143",
+ "url": "https://www.juanmoraromero.com/",
+ "domain": "juanmoraromero.com",
+ "sources": [
+  "brilliantdesign"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-21",
+ "date": "2026-12-21",
+ "auditedAt": "2026-12-20T22:23:34.315Z",
+ "ok": false,
+ "status": 429,
+ "finalUrl": "https://www.juanmoraromero.com/",
+ "error": "HTTP 429",
+ "durationSec": 3
+}

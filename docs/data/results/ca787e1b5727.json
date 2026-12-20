@@ -1,0 +1,694 @@
+{
+ "id": "ca787e1b5727",
+ "url": "https://vaadigm.studio/",
+ "domain": "vaadigm.studio",
+ "sources": [
+  "minimal-gallery"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-21",
+ "date": "2026-12-21",
+ "auditedAt": "2026-12-20T22:21:26.497Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://vaadigm.studio/",
+ "static": {
+  "title": "Vaadigm — Creative studio, Paris",
+  "lang": "en",
+  "h1Count": 1,
+  "h1Text": [
+   "Vaadigm is a creative studio that shapes extraordinary brand narratives."
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 14,
+  "imgNoAlt": 0,
+  "ogImage": "https://vaadigm.studio/og",
+  "description": "Vaadigm is a creative studio that shapes extraordinary brand narratives."
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": "p[aria-label=\"Paris 23:21\"]",
+     "html": "<p class=\"t-small c-grey\" aria-label=\"Paris 23:21\">PARIS<!-- --> CET 23<span class=\"Hi2WXW_colon\">:</span>21</p>"
+    },
+    {
+     "target": "._1-uu2W_headerRight > nav > a[href=\"/fr/index\"][lang=\"fr\"][hreflang=\"fr\"]",
+     "html": "<a href=\"/fr/index\" hreflang=\"fr\" lang=\"fr\">FR</a>"
+    }
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "a[href=\"/\"]",
+     "html": "<a href=\"/\" class=\"t-text\" aria-label=\"Vaadigm — Home\"><span class=\"Hi2WXW_roll\"><span class=\"Hi2WXW_rollInner\"><span>Vaadigm — Studio</span><span aria-hidden=\""
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "._1-uu2W_headerRight > nav",
+     "html": "<nav class=\"t-small _1-uu2W_lang\" aria-label=\"Language\"><a href=\"/index\" hreflang=\"en\" lang=\"en\" aria-current=\"true\">EN</a><span aria-hidden=\"true\">/</span><a h"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": [
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": true,
+    "controls": false,
+    "area": 4.4
+   },
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": true,
+    "controls": false,
+    "area": 4.4
+   },
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": true,
+    "controls": false,
+    "area": 4.4
+   },
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": true,
+    "controls": false,
+    "area": 4.4
+   }
+  ]
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 1,
+  "autoplayVideosReduced": 0,
+  "pauseControl": true
+ },
+ "keyboard": {
+  "stops": 69,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [
+   "a「hello@vaadigm.studiohello@vaadigm.studio」(1:1)",
+   "a「WorkWork」(1:1)",
+   "a「hello@vaadigm.studiohello@vaadigm.studio」(1:1)",
+   "a「More workMore work」(1.2:1)"
+  ],
+  "weakOutlineCount": 4,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 24,
+  "passAA": 22,
+  "passAAA": 13,
+  "min": 4.13,
+  "fails": [
+   {
+    "text": "PARIS",
+    "ratio": 4.13,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(115,115,115)"
+   },
+   {
+    "text": "FR",
+    "ratio": 4.13,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(115,115,115)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "aria-prohibited-attr",
+   "impact": "serious",
+   "help": "Elements must only use permitted ARIA attributes",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".t-lead",
+     "html": "<div class=\"t-lead _1-uu2W_about\" data-split=\"\" aria-label=\"Since 2016, our mult...\" style=\"visibility: visible;\">"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 6,
+   "samples": [
+    {
+     "target": "p[aria-label=\"Paris 23:22\"]",
+     "html": "<p class=\"t-small c-grey\" aria-label=\"Paris 23:22\">PARIS<!-- --> CET 23<span class=\"Hi2WXW_colon\">:</span>22</p>"
+    },
+    {
+     "target": "._1-uu2W_headerRight > nav > a[href=\"/fr/index\"][lang=\"fr\"][hreflang=\"fr\"]",
+     "html": "<a href=\"/fr/index\" hreflang=\"fr\" lang=\"fr\">FR</a>"
+    },
+    {
+     "target": "._1-uu2W_socials > li:nth-child(1) > a[rel=\"noopener noreferrer\"][target=\"_blank\"]",
+     "html": "<a href=\"https://www.linkedin.com/company/vaadigm\" target=\"_blank\" rel=\"noopener noreferrer\">LinkedIn</a>"
+    }
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "a[href=\"/\"]",
+     "html": "<a href=\"/\" class=\"t-text\" aria-label=\"Vaadigm — Home\"><span class=\"Hi2WXW_roll\"><span class=\"Hi2WXW_rollInner\"><span>Vaadigm — Studio</span><span aria-hidden=\""
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "._1-uu2W_headerRight > nav",
+     "html": "<nav class=\"t-small _1-uu2W_lang\" aria-label=\"Language\"><a href=\"/index\" hreflang=\"en\" lang=\"en\" aria-current=\"true\">EN</a><span aria-hidden=\"true\">/</span><a h"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 5,
+   "samples": [
+    {
+     "target": "._1-uu2W_socials > li:nth-child(1) > a[rel=\"noopener noreferrer\"][target=\"_blank\"]",
+     "html": "<a href=\"https://www.linkedin.com/company/vaadigm\" target=\"_blank\" rel=\"noopener noreferrer\">LinkedIn</a>"
+    },
+    {
+     "target": "._1-uu2W_socials > li:nth-child(2) > a[rel=\"noopener noreferrer\"][target=\"_blank\"]",
+     "html": "<a href=\"https://www.instagram.com/vaadigm\" target=\"_blank\" rel=\"noopener noreferrer\">Instagram</a>"
+    },
+    {
+     "target": "a[href$=\"llms.txt\"]",
+     "html": "<a href=\"/llms.txt\" target=\"_blank\" rel=\"noopener\">llms.txt</a>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 2
+  },
+  "scrollVideos": [
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": true,
+    "controls": false,
+    "area": 5.6
+   },
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": true,
+    "controls": false,
+    "area": 5.6
+   },
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": true,
+    "controls": false,
+    "area": 5.6
+   },
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": true,
+    "controls": false,
+    "area": 5.6
+   }
+  ],
+  "views": {
+   "first": {
+    "changedIntervals": 2,
+    "intervals": 7,
+    "maxArea": 11.9
+   },
+   "second": null
+  },
+  "moving": {
+   "changedIntervals": 2,
+   "intervals": 7,
+   "maxArea": 11.9
+  },
+  "videos": [
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 6,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://cdn.sanity.io/files/w5p0vaq2/production/cfb6e98ba5f3dd1bfb3b0e39a441378db5bf3f81.webm/vaadigm-dedicate-magazine-"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 10,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://cdn.sanity.io/files/w5p0vaq2/production/ac75e79c55438208c33d91a60c6e9898217589a8.webm/vaadigm-boycott-magazine-h"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 60,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://cdn.sanity.io/files/w5p0vaq2/production/c41b33cc78802f939033bbc86445a94ec929330e.webm/vaadigm-les-inrocks-hover."
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 1,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://cdn.sanity.io/files/w5p0vaq2/production/087b6516023583eb0603abfb5f41ea6925b678d4.webm/vaadigm-orwl-hover.webm"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 10,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://cdn.sanity.io/files/w5p0vaq2/production/f5c7c6d35b24576508ca55924a1b742c1a7ede8a.webm/vaadigm-urssaf-hover.webm"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 4,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://cdn.sanity.io/files/w5p0vaq2/production/9ce267a5d76c536c042412bc5ba5c2780e3296f5.webm/vaadigm-capstan-hover.webm"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 5,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://cdn.sanity.io/files/w5p0vaq2/production/488b95286fe29225ccfb23d0ca983b6f55da58a5.webm/vaadigm-garnier-loreal-hov"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 9,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://cdn.sanity.io/files/w5p0vaq2/production/883318f96691b5f49c3a8bc69e7a738db8f9df37.webm/vaadigm-le-trianon-hover.w"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 5,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://cdn.sanity.io/files/w5p0vaq2/production/91fefe208ba64a857122117674bdf31f2e2b8277.webm/vaadigm-bons-baisers-hyere"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 9,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://cdn.sanity.io/files/w5p0vaq2/production/e4bc30597bb4cf9cfb5c5fa68c6ce4adb6e3033a.webm/vaadigm-kerastase-hover.we"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 3,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://cdn.sanity.io/files/w5p0vaq2/production/a85cf68fded79bb5189f475e0867e3c1f968be94.webm/vaadigm-coenove-hover.webm"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 4,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://cdn.sanity.io/files/w5p0vaq2/production/59d061322edc203b470b21e8aca1bfee47b29664.webm/vaadigm-veil-jourde-hover."
+   }
+  ],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 1,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": [
+    {
+     "started": false,
+     "stillPlaying": false,
+     "loop": true,
+     "controls": false,
+     "area": 4.4
+    },
+    {
+     "started": false,
+     "stillPlaying": false,
+     "loop": true,
+     "controls": false,
+     "area": 4.4
+    },
+    {
+     "started": false,
+     "stillPlaying": false,
+     "loop": true,
+     "controls": false,
+     "area": 4.4
+    },
+    {
+     "started": false,
+     "stillPlaying": false,
+     "loop": true,
+     "controls": false,
+     "area": 4.4
+    }
+   ]
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー"
+  ],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 75,
+ "score": 73,
+ "breakdown": {
+  "axe": 26,
+  "contrast": 92,
+  "keyboard": 87,
+  "structure": 100,
+  "motion": 75
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・6か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must have their visible text as part of their accessible name（label-content-name-mismatch・1か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must only use permitted ARIA attributes（aria-prohibited-attr・1か所・スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] All touch targets must be 24px large, or leave sufficient space（target-size・5か所・スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビューで5秒を過ぎても動き続ける領域（画面の約11.9%）があり、止めるボタンが見つからない（「動きを減らす」設定では止まる）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Landmarks should have a unique role or role/label/title (i.e. accessible name) combination（landmark-unique・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 2/24 個のテキストがAA未満（例：「PARIS」4.13:1、「FR」4.13:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカス枠と背景のコントラストが3:1未満 4か所（例：a「hello@vaadigm.studiohello@vaadigm.studio」(1:1)、a「WorkWork」(1:1)）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 69 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 6,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "p[aria-label=\"Paris 23:21\"]",
+     "html": "<p class=\"t-small c-grey\" aria-label=\"Paris 23:21\">PARIS<!-- --> CET 23<span class=\"Hi2WXW_colon\">:</span>21</p>"
+    },
+    {
+     "target": "._1-uu2W_headerRight > nav > a[href=\"/fr/index\"][lang=\"fr\"][hreflang=\"fr\"]",
+     "html": "<a href=\"/fr/index\" hreflang=\"fr\" lang=\"fr\">FR</a>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "a[href=\"/\"]",
+     "html": "<a href=\"/\" class=\"t-text\" aria-label=\"Vaadigm — Home\"><span class=\"Hi2WXW_roll\"><span class=\"Hi2WXW_rollInner\"><span>Vaadigm — Studio</span><span aria-hidden=\""
+    }
+   ],
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ]
+  },
+  {
+   "id": "aria-prohibited-attr",
+   "impact": "serious",
+   "help": "Elements must only use permitted ARIA attributes",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axeAPI",
+   "count": 1,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".t-lead",
+     "html": "<div class=\"t-lead _1-uu2W_about\" data-split=\"\" aria-label=\"Since 2016, our mult...\" style=\"visibility: visible;\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "count": 5,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "._1-uu2W_socials > li:nth-child(1) > a[rel=\"noopener noreferrer\"][target=\"_blank\"]",
+     "html": "<a href=\"https://www.linkedin.com/company/vaadigm\" target=\"_blank\" rel=\"noopener noreferrer\">LinkedIn</a>"
+    },
+    {
+     "target": "._1-uu2W_socials > li:nth-child(2) > a[rel=\"noopener noreferrer\"][target=\"_blank\"]",
+     "html": "<a href=\"https://www.instagram.com/vaadigm\" target=\"_blank\" rel=\"noopener noreferrer\">Instagram</a>"
+    },
+    {
+     "target": "a[href$=\"llms.txt\"]",
+     "html": "<a href=\"/llms.txt\" target=\"_blank\" rel=\"noopener\">llms.txt</a>"
+    }
+   ],
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "._1-uu2W_headerRight > nav",
+     "html": "<nav class=\"t-small _1-uu2W_lang\" aria-label=\"Language\"><a href=\"/index\" hreflang=\"en\" lang=\"en\" aria-current=\"true\">EN</a><span aria-hidden=\"true\">/</span><a h"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

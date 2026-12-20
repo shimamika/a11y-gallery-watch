@@ -435,7 +435,8 @@
    "webdesigngarden",
    "manual",
    "sankoudesign",
-   "muuuuu"
+   "muuuuu",
+   "901-design"
   ]
  },
  "https://www.shikishima-j.co.jp/65th-anniversary/": {
@@ -3060,6 +3061,54 @@
  },
  "https://self-plus.co.jp/services/wordpress-migration/emdash/": {
   "firstSeen": "2026-12-20",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://mathi.jp/": {
+  "firstSeen": "2026-12-21",
+  "sources": [
+   "minimal-gallery"
+  ]
+ },
+ "https://vaadigm.studio/": {
+  "firstSeen": "2026-12-21",
+  "sources": [
+   "minimal-gallery"
+  ]
+ },
+ "https://dmtrbrl.github.io/discography/": {
+  "firstSeen": "2026-12-21",
+  "sources": [
+   "minimal-gallery"
+  ]
+ },
+ "https://www.ledboise.com/": {
+  "firstSeen": "2026-12-21",
+  "sources": [
+   "webdesigngarden"
+  ]
+ },
+ "https://www.juanmoraromero.com/": {
+  "firstSeen": "2026-12-21",
+  "sources": [
+   "brilliantdesign"
+  ]
+ },
+ "https://ethnocare.ca/": {
+  "firstSeen": "2026-12-21",
+  "sources": [
+   "muuuuu"
+  ]
+ },
+ "https://ace.requestgroup.jp/": {
+  "firstSeen": "2026-12-21",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "http://60respect.com/": {
+  "firstSeen": "2026-12-21",
   "sources": [
    "prtimes"
   ]

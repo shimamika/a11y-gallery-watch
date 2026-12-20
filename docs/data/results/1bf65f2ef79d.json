@@ -1,0 +1,586 @@
+{
+ "id": "1bf65f2ef79d",
+ "url": "https://ethnocare.ca/",
+ "domain": "ethnocare.ca",
+ "sources": [
+  "muuuuu"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-21",
+ "date": "2026-12-21",
+ "auditedAt": "2026-12-20T22:23:37.003Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://ethnocare.ca/",
+ "static": {
+  "title": "Ethnocare — Air volume management solution for transtibial amputee",
+  "lang": "en",
+  "h1Count": 1,
+  "h1Text": [
+   "Introducing OverlayTM"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 23,
+  "imgNoAlt": 0,
+  "ogImage": "http://ethnocare.ca/cdn/shop/files/Logo_original_Ethnocare.jpg?v=1726606788",
+  "description": "Explore Ethnocare's Overlay: a revolutionary prosthetic device that uses air to manage the changes in limb volume and address socket fit issues."
+ },
+ "axePC": [
+  {
+   "id": "aria-prohibited-attr",
+   "impact": "serious",
+   "help": "Elements must only use permitted ARIA attributes",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 11,
+   "samples": [
+    {
+     "target": ".c-modal-menu",
+     "html": "<div class=\"c-modal-menu || c-modal || u-theme-light\" data-module-modal-menu=\"m7\" aria-label=\"Menu\" tabindex=\"-1\" data-lenis-prevent=\"\">"
+    },
+    {
+     "target": "div[data-module-carousel-circular=\"m28\"] > .c-carousel-circular_sticky > .c-carousel-circular_steps.c-heading-extended.-huge > .c-carousel-circular_steps_title[data-carousel-circular=\"title\"][aria-label=\"Step\"]",
+     "html": "<span class=\"c-carousel-circular_steps_title\" data-carousel-circular=\"title\" aria-label=\"Step\">"
+    },
+    {
+     "target": "div[data-module-carousel-circular=\"m28\"] > .c-carousel-circular_sticky > .c-carousel-circular_steps.c-heading-extended.-huge > .c-carousel-circular_steps_numbers > .c-carousel-circular_steps_numbers_inner > .c-carousel-circular_steps_numbers_item[aria-label=\"01\"][data-carousel-circular=\"number\"]",
+     "html": "<span class=\"c-carousel-circular_steps_numbers_item\" data-carousel-circular=\"number\" aria-label=\"01\">"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 5,
+   "samples": [
+    {
+     "target": ".c-pre-footer_address",
+     "html": "<p class=\"c-pre-footer_address\">\n                        240 Rue Saint-Jacques, suite 500, Montreal, QC H2Y 1L9 Canada\n                    </p>"
+    },
+    {
+     "target": "a[href=\"mailto:clinics@ethnocare.ca\"]",
+     "html": "<a class=\"c-pre-footer_contact_item || u-hover-underline\" href=\"mailto:clinics@ethnocare.ca\">\n                        clinics@ethnocare.ca\n                    <"
+    },
+    {
+     "target": "a[href=\"tel:+1 418 934 5669\"]",
+     "html": "<a class=\"c-pre-footer_contact_item || u-hover-underline\" href=\"tel:+1 418 934 5669\">\n                        +1 418 934 5669\n                    </a>"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".c-header_nav",
+     "html": "<nav class=\"c-header_nav\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 6,
+   "samples": [
+    {
+     "target": "#gradient",
+     "html": "<div class=\"c-gradient\" id=\"gradient\" style=\"opacity: 1;\"><canvas data-engine=\"three.js r152\" width=\"1440\" height=\"900\" style=\"display: block; width: 1440px; he"
+    },
+    {
+     "target": ".c-infos-bar_content",
+     "html": "<div class=\"c-infos-bar_content\">\n\t\t\t\t<p class=\"c-infos-bar_text\">\n\t\t\t\t\t<span>\n\t\t\t\t\t\tOverlay TT &amp; TF | New HCPCS code - L5657\n\t\t\t\t\t</span>\n\t\t\t\t\t\n\t\t\t\t\t\t<a hr"
+    },
+    {
+     "target": ".c-modal-menu",
+     "html": "<div class=\"c-modal-menu || c-modal || u-theme-light\" data-module-modal-menu=\"m7\" aria-label=\"Menu\" tabindex=\"-1\" data-lenis-prevent=\"\">"
+    }
+   ]
+  },
+  {
+   "id": "select-name",
+   "impact": "critical",
+   "help": "Select element must have an accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/select-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "form[data-module-currency=\"m37\"] > select",
+     "html": "<select name=\"currency\"><option value=\"CAD\">CAD $</option><option value=\"EUR\">EUR €</option><option value=\"GBP\">GBP £</option><option value=\"USD\" selected=\"sele"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": [
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": false,
+    "controls": false,
+    "area": 95.4
+   }
+  ]
+ },
+ "motion": {
+  "infiniteReduced": 2,
+  "infiniteNormal": 2,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 28,
+  "trapped": false,
+  "indicatorRatio": 0.7857142857142857,
+  "noIndicator": [
+   "a「Learn more」",
+   "a「Learn more」",
+   "a「Discover The Underlay™」",
+   "a「clinics@ethnocare.ca」",
+   "a「+1 418 934 5669」",
+   "a「Website by Locomotive」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 13,
+  "passAA": 12,
+  "passAAA": 12,
+  "min": 1.89,
+  "fails": [
+   {
+    "text": "Learn more",
+    "ratio": 1.89,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "aria-prohibited-attr",
+   "impact": "serious",
+   "help": "Elements must only use permitted ARIA attributes",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 5,
+   "samples": [
+    {
+     "target": ".c-modal-menu",
+     "html": "<div class=\"c-modal-menu || c-modal || u-theme-light\" data-module-modal-menu=\"m7\" aria-label=\"Menu\" tabindex=\"-1\" data-lenis-prevent=\"\">"
+    },
+    {
+     "target": ".c-pre-footer_title",
+     "html": "<p class=\"c-pre-footer_title || c-heading-extended -huge || u-anim-text\" data-scroll=\"\" data-scroll-repeat=\"\" data-module-split-text=\"m35\" data-split-text-chars"
+    },
+    {
+     "target": ".c-modal-cart",
+     "html": "<div class=\"c-modal-cart || c-modal || u-theme-light\" data-module-modal-cart=\"m38\" aria-label=\"Cart\" tabindex=\"-1\" data-lenis-prevent=\"\">"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 3,
+   "samples": [
+    {
+     "target": ".c-footer_cta:nth-child(1) > .c-footer_cta_wrap > .c-footer_cta_inner > .-label-large.-footer.-big > .c-card-cta_wrap > .c-card-cta_inner > .c-card-cta_bottom > .c-card-cta_legend.u-opacity-40.-body-small",
+     "html": "<p class=\"c-card-cta_legend || c-text -body-small || u-opacity-40\">\n                        Find all the answers to the most frequently asked questions about ou"
+    },
+    {
+     "target": ".u-opacity-30.-body-small.c-text:nth-child(1)",
+     "html": "<p class=\"c-text -body-small || u-opacity-30\">©2026, Ethnocare Inc.</p>"
+    },
+    {
+     "target": ".c-footer_credits",
+     "html": "<a class=\"c-text -body-small || u-opacity-30 || c-footer_credits\" href=\"https://locomotive.ca\" target=\"_blank\" rel=\"noopener noreferrer\">Website by Locomotive</"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 5,
+   "samples": [
+    {
+     "target": ".c-infos-bar_content",
+     "html": "<div class=\"c-infos-bar_content\">\n\t\t\t\t<p class=\"c-infos-bar_text\">\n\t\t\t\t\t<span>\n\t\t\t\t\t\tOverlay TT &amp; TF | New HCPCS code - L5657\n\t\t\t\t\t</span>\n\t\t\t\t\t\n\t\t\t\t\t\t<a hr"
+    },
+    {
+     "target": ".c-modal-menu",
+     "html": "<div class=\"c-modal-menu || c-modal || u-theme-light\" data-module-modal-menu=\"m7\" aria-label=\"Menu\" tabindex=\"-1\" data-lenis-prevent=\"\">"
+    },
+    {
+     "target": ".c-modal-cart",
+     "html": "<div class=\"c-modal-cart || c-modal || u-theme-light\" data-module-modal-cart=\"m38\" aria-label=\"Cart\" tabindex=\"-1\" data-lenis-prevent=\"\">"
+    }
+   ]
+  },
+  {
+   "id": "scrollable-region-focusable",
+   "impact": "serious",
+   "help": "Scrollable region must have keyboard access",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag211",
+    "wcag213"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "div[data-module-carousel-circular=\"m28\"] > .c-carousel-circular_sticky > .c-carousel-circular_list[data-carousel-circular=\"list\"]",
+     "html": "<ul class=\"c-carousel-circular_list\" data-carousel-circular=\"list\">"
+    }
+   ]
+  },
+  {
+   "id": "select-name",
+   "impact": "critical",
+   "help": "Select element must have an accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/select-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "form[data-module-currency=\"m37\"] > select",
+     "html": "<select name=\"currency\"><option value=\"CAD\">CAD $</option><option value=\"EUR\">EUR €</option><option value=\"GBP\">GBP £</option><option value=\"USD\" selected=\"sele"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "Menu",
+  "hasExpanded": false,
+  "expandedToggles": false,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": true,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 5
+  },
+  "scrollVideos": [
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": false,
+    "controls": false,
+    "area": 94.8
+   }
+  ],
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "intervals": 7,
+    "maxArea": 0
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 0,
+   "intervals": 7,
+   "maxArea": 0
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 64,
+  "infinite": 2,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": [
+    {
+     "started": false,
+     "stillPlaying": false,
+     "loop": false,
+     "controls": false,
+     "area": 95.4
+    }
+   ]
+  },
+  "movingAfter5s": false,
+  "movingViews": [],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 207,
+ "score": 69,
+ "breakdown": {
+  "axe": 4,
+  "contrast": 92,
+  "keyboard": 75,
+  "structure": 100,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[致命的] Select element must have an accessible name（select-name・1か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must only use permitted ARIA attributes（aria-prohibited-attr・11か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・5か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Scrollable region must have keyboard access（scrollable-region-focusable・1か所・スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 21%（例：a「Learn more」、a「Learn more」、a「Discover The Underlay™」）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Landmarks should have a unique role or role/label/title (i.e. accessible name) combination（landmark-unique・1か所・PC）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・6か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 1/13 個のテキストがAA未満（例：「Learn more」1.89:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューボタンに aria-expanded がない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escで閉じた後、フォーカスがメニューボタンに戻らない"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "読み込み5秒後に動き続ける要素なし"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "select-name",
+   "impact": "critical",
+   "help": "Select element must have an accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/select-name?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "form[data-module-currency=\"m37\"] > select",
+     "html": "<select name=\"currency\"><option value=\"CAD\">CAD $</option><option value=\"EUR\">EUR €</option><option value=\"GBP\">GBP £</option><option value=\"USD\" selected=\"sele"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "aria-prohibited-attr",
+   "impact": "serious",
+   "help": "Elements must only use permitted ARIA attributes",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axeAPI",
+   "count": 11,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".c-modal-menu",
+     "html": "<div class=\"c-modal-menu || c-modal || u-theme-light\" data-module-modal-menu=\"m7\" aria-label=\"Menu\" tabindex=\"-1\" data-lenis-prevent=\"\">"
+    },
+    {
+     "target": "div[data-module-carousel-circular=\"m28\"] > .c-carousel-circular_sticky > .c-carousel-circular_steps.c-heading-extended.-huge > .c-carousel-circular_steps_title[data-carousel-circular=\"title\"][aria-label=\"Step\"]",
+     "html": "<span class=\"c-carousel-circular_steps_title\" data-carousel-circular=\"title\" aria-label=\"Step\">"
+    },
+    {
+     "target": "div[data-module-carousel-circular=\"m28\"] > .c-carousel-circular_sticky > .c-carousel-circular_steps.c-heading-extended.-huge > .c-carousel-circular_steps_numbers > .c-carousel-circular_steps_numbers_inner > .c-carousel-circular_steps_numbers_item[aria-label=\"01\"][data-carousel-circular=\"number\"]",
+     "html": "<span class=\"c-carousel-circular_steps_numbers_item\" data-carousel-circular=\"number\" aria-label=\"01\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 5,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".c-pre-footer_address",
+     "html": "<p class=\"c-pre-footer_address\">\n                        240 Rue Saint-Jacques, suite 500, Montreal, QC H2Y 1L9 Canada\n                    </p>"
+    },
+    {
+     "target": "a[href=\"mailto:clinics@ethnocare.ca\"]",
+     "html": "<a class=\"c-pre-footer_contact_item || u-hover-underline\" href=\"mailto:clinics@ethnocare.ca\">\n                        clinics@ethnocare.ca\n                    <"
+    },
+    {
+     "target": "a[href=\"tel:+1 418 934 5669\"]",
+     "html": "<a class=\"c-pre-footer_contact_item || u-hover-underline\" href=\"tel:+1 418 934 5669\">\n                        +1 418 934 5669\n                    </a>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "scrollable-region-focusable",
+   "impact": "serious",
+   "help": "Scrollable region must have keyboard access",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axeAPI",
+   "count": 1,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "div[data-module-carousel-circular=\"m28\"] > .c-carousel-circular_sticky > .c-carousel-circular_list[data-carousel-circular=\"list\"]",
+     "html": "<ul class=\"c-carousel-circular_list\" data-carousel-circular=\"list\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag211",
+    "wcag213"
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": ".c-header_nav",
+     "html": "<nav class=\"c-header_nav\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 6,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#gradient",
+     "html": "<div class=\"c-gradient\" id=\"gradient\" style=\"opacity: 1;\"><canvas data-engine=\"three.js r152\" width=\"1440\" height=\"900\" style=\"display: block; width: 1440px; he"
+    },
+    {
+     "target": ".c-infos-bar_content",
+     "html": "<div class=\"c-infos-bar_content\">\n\t\t\t\t<p class=\"c-infos-bar_text\">\n\t\t\t\t\t<span>\n\t\t\t\t\t\tOverlay TT &amp; TF | New HCPCS code - L5657\n\t\t\t\t\t</span>\n\t\t\t\t\t\n\t\t\t\t\t\t<a hr"
+    },
+    {
+     "target": ".c-modal-menu",
+     "html": "<div class=\"c-modal-menu || c-modal || u-theme-light\" data-module-modal-menu=\"m7\" aria-label=\"Menu\" tabindex=\"-1\" data-lenis-prevent=\"\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}
