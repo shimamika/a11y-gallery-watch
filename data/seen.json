@@ -942,7 +942,8 @@
  "https://www.dental-sakurai.com/": {
   "firstSeen": "2026-12-09",
   "sources": [
-   "sankoudesign"
+   "sankoudesign",
+   "901-design"
   ]
  },
  "https://www.landic.com/recruit/": {
@@ -1511,7 +1512,8 @@
   "sources": [
    "s5-style",
    "901-design",
-   "sankoudesign"
+   "sankoudesign",
+   "brilliantdesign"
   ]
  },
  "https://aohitsuji-fan.org/": {
@@ -2650,7 +2652,8 @@
   "firstSeen": "2026-12-14",
   "sources": [
    "sankoudesign",
-   "brilliantdesign"
+   "brilliantdesign",
+   "muuuuu"
   ]
  },
  "https://www.urban-research.jp/shop/pages/c-special-onlinestore-261127-holiday.aspx": {
@@ -3026,7 +3029,8 @@
  "https://sp.shonenmagazine.com/fairytail20th/": {
   "firstSeen": "2026-12-20",
   "sources": [
-   "sankoudesign"
+   "sankoudesign",
+   "brilliantdesign"
   ]
  },
  "https://www.nissui.co.jp/goodfoods_foryou/gyonipo/": {
@@ -3109,6 +3113,102 @@
  },
  "http://60respect.com/": {
   "firstSeen": "2026-12-21",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://www.audienceful.com/": {
+  "firstSeen": "2026-12-22",
+  "sources": [
+   "minimal-gallery"
+  ]
+ },
+ "https://marioalcala.com/": {
+  "firstSeen": "2026-12-22",
+  "sources": [
+   "minimal-gallery"
+  ]
+ },
+ "https://go-drive-management.com/": {
+  "firstSeen": "2026-12-22",
+  "sources": [
+   "io3000"
+  ]
+ },
+ "https://www.meiji.ac.jp/": {
+  "firstSeen": "2026-12-22",
+  "sources": [
+   "io3000"
+  ]
+ },
+ "https://quantum.scphys.kyoto-u.ac.jp/": {
+  "firstSeen": "2026-12-22",
+  "sources": [
+   "webdesigngarden"
+  ]
+ },
+ "https://fujita.worklog-inc.com/": {
+  "firstSeen": "2026-12-22",
+  "sources": [
+   "s5-style"
+  ]
+ },
+ "https://nativejapan.qew.design/": {
+  "firstSeen": "2026-12-22",
+  "sources": [
+   "s5-style"
+  ]
+ },
+ "https://www.sankyu.co.jp/recruit/": {
+  "firstSeen": "2026-12-22",
+  "sources": [
+   "901-design"
+  ]
+ },
+ "https://scorptokyo.com/": {
+  "firstSeen": "2026-12-22",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://shop.kuronekokoubou.com/": {
+  "firstSeen": "2026-12-22",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://www.daio-group.co.jp/recruit/": {
+  "firstSeen": "2026-12-22",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://www.promotool.jp/recruit/": {
+  "firstSeen": "2026-12-22",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://tigereye.ai/": {
+  "firstSeen": "2026-12-22",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://yame.travel/": {
+  "firstSeen": "2026-12-22",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://recruit.itfor.co.jp/": {
+  "firstSeen": "2026-12-22",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://umino-re.com/": {
+  "firstSeen": "2026-12-22",
   "sources": [
    "prtimes"
   ]

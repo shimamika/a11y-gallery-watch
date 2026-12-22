@@ -1,0 +1,474 @@
+{
+ "id": "b4b7de2301d1",
+ "url": "https://shop.kuronekokoubou.com/",
+ "domain": "shop.kuronekokoubou.com",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-22",
+ "date": "2026-12-22",
+ "auditedAt": "2026-12-22T01:28:17.670Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://shop.kuronekokoubou.com/en-us",
+ "static": {
+  "title": "Kuroneko Kobo | Fountain Pens, Mechanical Pencils, and Ballpoint Pens Online Shop – くろねこ工房",
+  "lang": "en",
+  "h1Count": 1,
+  "h1Text": [
+   "くろねこ工房"
+  ],
+  "hasMain": true,
+  "skipLink": "Skip to content",
+  "zoomBlocked": false,
+  "imgTotal": 135,
+  "imgNoAlt": 1,
+  "ogImage": "",
+  "description": "Kuroneko Kobo is an online stationery shop specializing in fountain pens, mechanical pencils, ballpoint pens, and multi-pens—from everyday classics to limited e"
+ },
+ "axePC": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".shopify-dns-link-icon",
+     "html": "<img src=\"data:image/svg+xml;b...\" alt=\"California Consumer ...\" role=\"presentation\" class=\"shopify-dns-link-ico...\" style=\"margin-left:.25em;he...\">"
+    }
+   ]
+  },
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "help": "Heading levels should only increase by one",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".text-block--ANHcyNVNzbmkvRy9iN__product_list_text_YFtzcL > h3",
+     "html": "<h3>Reservations now open</h3>"
+    }
+   ]
+  },
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "img[width=\"1560\"]",
+     "html": "<img src=\"//shop.kuronekokoubo...\" srcset=\"//shop.kuronekokoubo...\" width=\"1560\" height=\"1300\" class=\"hero__media\" sizes=\"(min-width: 750px) 1...\" fetchpriority"
+    }
+   ]
+  },
+  {
+   "id": "scrollable-region-focusable",
+   "impact": "serious",
+   "help": "Scrollable region must have keyboard access",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag211",
+    "wcag213"
+   ],
+   "count": 3,
+   "samples": [
+    {
+     "target": "slideshow-component[data-generic-media-size=\"7\"][in-viewport=\"\"] > slideshow-container > slideshow-slides",
+     "html": "<slideshow-slides tabindex=\"-1\" ref=\"scroller\">"
+    },
+    {
+     "target": "slideshow-component[data-generic-media-size=\"3\"][in-viewport=\"\"] > slideshow-container > slideshow-slides",
+     "html": "<slideshow-slides tabindex=\"-1\" ref=\"scroller\">"
+    },
+    {
+     "target": "slideshow-component[data-generic-media-size=\"2\"][in-viewport=\"\"] > slideshow-container > slideshow-slides",
+     "html": "<slideshow-slides tabindex=\"-1\" ref=\"scroller\">"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 80,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [
+   "button「USD Region and language selector/ EN」(1.26:1)",
+   "button「Previous slide」(1:1)",
+   "button「Next slide」(1:1)",
+   "button「Add」(1.26:1)",
+   "button「Previous slide」(1:1)",
+   "button「Next slide」(1:1)",
+   "button「Choose」(1.26:1)",
+   "button「Add」(1.26:1)",
+   "button「Add」(1.26:1)",
+   "button「Choose」(1.26:1)"
+  ],
+  "weakOutlineCount": 43,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 13,
+  "passAA": 13,
+  "passAAA": 13,
+  "min": 13.53,
+  "fails": []
+ },
+ "axeSP": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".shopify-dns-link-icon",
+     "html": "<img src=\"data:image/svg+xml;b...\" alt=\"California Consumer ...\" role=\"presentation\" class=\"shopify-dns-link-ico...\" style=\"margin-left:.25em;he...\">"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 3,
+   "samples": [
+    {
+     "target": ".footer-utilities__group-copyright > .footer-utilities__text",
+     "html": "<span class=\"footer-utilities__text\">\n    © 2026\n    <a href=\"/en-us\" title=\"\">くろねこ工房</a>, Powered by Shopify\n</span>"
+    },
+    {
+     "target": "a[title=\"\"]",
+     "html": "<a href=\"/en-us\" title=\"\">くろねこ工房</a>"
+    },
+    {
+     "target": ".policy-list-trigger",
+     "html": "<button class=\"policy-list-trigger ...\" popovertarget=\"terms-policies-popov...\" popovertargetaction=\"toggle\" ref=\"trigger\" style=\"\n        \n--font-siz...\">"
+    }
+   ]
+  },
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "help": "Heading levels should only increase by one",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".text-block--ANHcyNVNzbmkvRy9iN__product_list_text_YFtzcL > h3",
+     "html": "<h3>Reservations now open</h3>"
+    }
+   ]
+  },
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "img[width=\"1560\"]",
+     "html": "<img src=\"//shop.kuronekokoubo...\" srcset=\"//shop.kuronekokoubo...\" width=\"1560\" height=\"1300\" class=\"hero__media\" sizes=\"(min-width: 750px) 1...\" fetchpriority"
+    }
+   ]
+  },
+  {
+   "id": "scrollable-region-focusable",
+   "impact": "serious",
+   "help": "Scrollable region must have keyboard access",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag211",
+    "wcag213"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": "slideshow-component[in-viewport=\"\"][data-generic-media-size=\"7\"] > slideshow-container > slideshow-slides",
+     "html": "<slideshow-slides tabindex=\"-1\" ref=\"scroller\">"
+    },
+    {
+     "target": "slideshow-component[in-viewport=\"\"][data-generic-media-size=\"3\"] > slideshow-container > slideshow-slides",
+     "html": "<slideshow-slides tabindex=\"-1\" ref=\"scroller\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "Cart",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": true,
+  "focusReturns": true
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 0
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "maxArea": 0,
+    "intervals": 7
+   },
+   "second": null
+  },
+  "moving": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 7
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": []
+  },
+  "movingAfter5s": false,
+  "movingViews": [],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 72,
+ "score": 81,
+ "breakdown": {
+  "axe": 31,
+  "contrast": 100,
+  "keyboard": 91,
+  "structure": 99,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[致命的] Images must have alternative text（image-alt・1か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Scrollable region must have keyboard access（scrollable-region-focusable・3か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・3か所・スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Heading levels should only increase by one（heading-order・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[軽微] ARIA role should be appropriate for the element（aria-allowed-role・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカス枠と背景のコントラストが3:1未満 43か所（例：button「USD Region and language selector/ EN」(1.26:1)、button「Previous slide」(1:1)）"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "alt 属性がない画像 1個"
+  },
+  {
+   "level": "good",
+   "area": "コントラスト",
+   "text": "実画面で測った 13 個のテキストがすべてAA合格（AAA合格 13個）"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 80 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "スマホメニュー",
+   "text": "メニューボタン「Cart」は開閉・フォーカス管理・Escまで正しく動く"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "読み込み5秒後に動き続ける要素なし"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "img[width=\"1560\"]",
+     "html": "<img src=\"//shop.kuronekokoubo...\" srcset=\"//shop.kuronekokoubo...\" width=\"1560\" height=\"1300\" class=\"hero__media\" sizes=\"(min-width: 750px) 1...\" fetchpriority"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ]
+  },
+  {
+   "id": "scrollable-region-focusable",
+   "impact": "serious",
+   "help": "Scrollable region must have keyboard access",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axeAPI",
+   "count": 3,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "slideshow-component[data-generic-media-size=\"7\"][in-viewport=\"\"] > slideshow-container > slideshow-slides",
+     "html": "<slideshow-slides tabindex=\"-1\" ref=\"scroller\">"
+    },
+    {
+     "target": "slideshow-component[data-generic-media-size=\"3\"][in-viewport=\"\"] > slideshow-container > slideshow-slides",
+     "html": "<slideshow-slides tabindex=\"-1\" ref=\"scroller\">"
+    },
+    {
+     "target": "slideshow-component[data-generic-media-size=\"2\"][in-viewport=\"\"] > slideshow-container > slideshow-slides",
+     "html": "<slideshow-slides tabindex=\"-1\" ref=\"scroller\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag211",
+    "wcag213"
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 3,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".footer-utilities__group-copyright > .footer-utilities__text",
+     "html": "<span class=\"footer-utilities__text\">\n    © 2026\n    <a href=\"/en-us\" title=\"\">くろねこ工房</a>, Powered by Shopify\n</span>"
+    },
+    {
+     "target": "a[title=\"\"]",
+     "html": "<a href=\"/en-us\" title=\"\">くろねこ工房</a>"
+    },
+    {
+     "target": ".policy-list-trigger",
+     "html": "<button class=\"policy-list-trigger ...\" popovertarget=\"terms-policies-popov...\" popovertargetaction=\"toggle\" ref=\"trigger\" style=\"\n        \n--font-siz...\">"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "help": "Heading levels should only increase by one",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".text-block--ANHcyNVNzbmkvRy9iN__product_list_text_YFtzcL > h3",
+     "html": "<h3>Reservations now open</h3>"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".shopify-dns-link-icon",
+     "html": "<img src=\"data:image/svg+xml;b...\" alt=\"California Consumer ...\" role=\"presentation\" class=\"shopify-dns-link-ico...\" style=\"margin-left:.25em;he...\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

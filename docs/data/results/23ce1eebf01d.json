@@ -1,0 +1,288 @@
+{
+ "id": "23ce1eebf01d",
+ "url": "https://www.daio-group.co.jp/recruit/",
+ "domain": "daio-group.co.jp",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-22",
+ "date": "2026-12-22",
+ "auditedAt": "2026-12-22T01:28:28.954Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.daio-group.co.jp/recruit/",
+ "static": {
+  "title": "株式会社 大央",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "Recruit site"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 45,
+  "imgNoAlt": 0,
+  "ogImage": "https://www.daio-group.co.jp/img/recruit/ogp.png?1795598162",
+  "description": "昭和44年の創業以来、福岡市中心部に特化した不動産事業を総合的に展開する株式会社大央の採用情報サイトです。"
+ },
+ "axePC": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "wcag": [],
+   "count": 8,
+   "samples": [
+    {
+     "target": "#splide03-slide01",
+     "html": "<li class=\"c-home-hero__slide-item splide__slide is-active is-visible\" id=\"splide03-slide01\" role=\"tabpanel\" aria-label=\"1 / 4枚目\" style=\"margin-right: 48px; wid"
+    },
+    {
+     "target": "#splide02-slide01",
+     "html": "<li class=\"splide__slide is-active is-visible\" id=\"splide02-slide01\" role=\"tabpanel\" aria-label=\"1 / 11枚目\" style=\"margin-right: 32px; width: 378px;\">"
+    },
+    {
+     "target": "#splide02-slide02",
+     "html": "<li class=\"splide__slide is-visible is-next\" id=\"splide02-slide02\" role=\"tabpanel\" aria-label=\"2 / 11枚目\" style=\"margin-right: 32px; width: 378px;\">"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 2,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 71,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 98,
+  "passAA": 98,
+  "passAAA": 97,
+  "min": 3.61,
+  "fails": []
+ },
+ "axeSP": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "wcag": [],
+   "count": 3,
+   "samples": [
+    {
+     "target": "#splide03-slide01",
+     "html": "<li class=\"c-home-hero__slide-item splide__slide is-active is-visible\" id=\"splide03-slide01\" role=\"tabpanel\" aria-label=\"1 / 4枚目\" style=\"margin-right: 0px; widt"
+    },
+    {
+     "target": "#splide02-slide01",
+     "html": "<li class=\"splide__slide is-active is-visible\" id=\"splide02-slide01\" role=\"tabpanel\" aria-label=\"1 / 11枚目\" style=\"margin-right: 32px; width: calc(100% + 0px);\">"
+    },
+    {
+     "target": "#splide01-slide01",
+     "html": "<li class=\"splide__slide is-active is-visible\" id=\"splide01-slide01\" role=\"tabpanel\" aria-label=\"1 / 4枚目\" style=\"margin-right: 16px; width: 260px;\">"
+    }
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#menu-button",
+     "html": "<button class=\"c-header__burger\" id=\"menu-button\" aria-expanded=\"false\" type=\"button\" aria-controls=\"header-dialog-menu\" aria-label=\"メニューを開く\" data-a11yw-menu=\"\""
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "メニューを開く",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": false,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 3,
+   "cells": 0,
+   "fps": 14
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 2,
+    "intervals": 7,
+    "maxArea": 68.8
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 2,
+   "intervals": 7,
+   "maxArea": 68.8
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": "スライドの自動切り替えを停止",
+  "carousels": 35,
+  "infinite": 2,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": []
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー"
+  ],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 60,
+ "score": 91,
+ "breakdown": {
+  "axe": 78,
+  "contrast": 100,
+  "keyboard": 83,
+  "structure": 100,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must have their visible text as part of their accessible name（label-content-name-mismatch・1か所・スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[軽微] ARIA role should be appropriate for the element（aria-allowed-role・8か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escキーでメニューが閉じない"
+  },
+  {
+   "level": "good",
+   "area": "コントラスト",
+   "text": "実画面で測った 98 個のテキストがすべてAA合格（AAA合格 97個）"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 71 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "動き続ける要素があり、止めるボタン「スライドの自動切り替えを停止」がある"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "「動きを減らす」設定では動きが止まる"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "count": 1,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#menu-button",
+     "html": "<button class=\"c-header__burger\" id=\"menu-button\" aria-expanded=\"false\" type=\"button\" aria-controls=\"header-dialog-menu\" aria-label=\"メニューを開く\" data-a11yw-menu=\"\""
+    }
+   ],
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ]
+  },
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "count": 8,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#splide03-slide01",
+     "html": "<li class=\"c-home-hero__slide-item splide__slide is-active is-visible\" id=\"splide03-slide01\" role=\"tabpanel\" aria-label=\"1 / 4枚目\" style=\"margin-right: 48px; wid"
+    },
+    {
+     "target": "#splide02-slide01",
+     "html": "<li class=\"splide__slide is-active is-visible\" id=\"splide02-slide01\" role=\"tabpanel\" aria-label=\"1 / 11枚目\" style=\"margin-right: 32px; width: 378px;\">"
+    },
+    {
+     "target": "#splide02-slide02",
+     "html": "<li class=\"splide__slide is-visible is-next\" id=\"splide02-slide02\" role=\"tabpanel\" aria-label=\"2 / 11枚目\" style=\"margin-right: 32px; width: 378px;\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

@@ -1,0 +1,503 @@
+{
+ "id": "c98e3ec592ae",
+ "url": "https://www.sankyu.co.jp/recruit/",
+ "domain": "sankyu.co.jp",
+ "sources": [
+  "901-design"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-22",
+ "date": "2026-12-22",
+ "auditedAt": "2026-12-22T01:27:24.975Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.sankyu.co.jp/recruit/",
+ "static": {
+  "title": "山九株式会社 採用サイト",
+  "lang": "ja",
+  "h1Count": 0,
+  "h1Text": [],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 21,
+  "imgNoAlt": 2,
+  "ogImage": "https://www.sankyu.co.jp/recruit/assets/images/common/ogp_main.jpg",
+  "description": "山九株式会社の採用サイトです。事業内容、プロジェクト、募集要項、教育制度・キャリアパス、福利厚生、先輩社員のインタビューなど採用に関わるさまざまな情報をお届けします。"
+ },
+ "axePC": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#splide01-slide01",
+     "html": "<li class=\"splide__slide is-active is-visible\" id=\"splide01-slide01\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"1 of 3\" style=\"margin-right: 30px; wi"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 4,
+   "samples": [
+    {
+     "target": ".header__entry-btn > a[href$=\"entry/\"]",
+     "html": "<a href=\"/recruit/entry/\">ENTRY</a>"
+    },
+    {
+     "target": ".top-recruit__en",
+     "html": "<p class=\"top-recruit__en\">Recruit</p>"
+    },
+    {
+     "target": ".top-story__en",
+     "html": "<p class=\"top-story__en\">Project Story</p>"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".header__logo > a[href$=\"recruit/\"]",
+     "html": "<a href=\"/recruit/\">"
+    }
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja\" class=\"wf-roboto-n4-active wf-active\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#datasign_cmp__host,.datasign__dialogP--index-module",
+     "html": "<p class=\"datasign__dialogP--index-module\">"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 45,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 55,
+  "passAA": 50,
+  "passAAA": 37,
+  "min": 2.47,
+  "fails": [
+   {
+    "text": "エントリーはこちら",
+    "ratio": 2.47,
+    "fs": 28,
+    "large": true,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "ENTRY",
+    "ratio": 3.13,
+    "fs": 22,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "Recruit",
+    "ratio": 3.13,
+    "fs": 20,
+    "large": false,
+    "color": "rgb(1,156,213)"
+   },
+   {
+    "text": "about sankyu",
+    "ratio": 4.24,
+    "fs": 20,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "Special Contents",
+    "ratio": 4.24,
+    "fs": 20,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#splide01-slide01",
+     "html": "<li class=\"splide__slide is-active\" id=\"splide01-slide01\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"1 of 3\" style=\"margin-right: 30px; width: 1168px"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 5,
+   "samples": [
+    {
+     "target": ".top-recruit__en",
+     "html": "<p class=\"top-recruit__en\">Recruit</p>"
+    },
+    {
+     "target": ".top-about__en",
+     "html": "<p class=\"top-about__en\">about sankyu</p>"
+    },
+    {
+     "target": ".top-story__en",
+     "html": "<p class=\"top-story__en\">Project Story</p>"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".header__logo > a[href$=\"recruit/\"]",
+     "html": "<a href=\"/recruit/\">"
+    }
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja\" class=\"wf-roboto-n4-active wf-active\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#datasign_cmp__host,.datasign__dialogP--index-module",
+     "html": "<p class=\"datasign__dialogP--index-module\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "メニューを開く",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": false,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 0
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "maxArea": 0,
+    "intervals": 7
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 7
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 3,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": []
+  },
+  "movingAfter5s": false,
+  "movingViews": [],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 53,
+ "score": 79,
+ "breakdown": {
+  "axe": 49,
+  "contrast": 91,
+  "keyboard": 83,
+  "structure": 80,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・5か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Links must have discernible text（link-name・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Page should contain a level-one heading（page-has-heading-one・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[軽微] ARIA role should be appropriate for the element（aria-allowed-role・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 5/55 個のテキストがAA未満（例：「エントリーはこちら」2.47:1、「ENTRY」3.13:1、「Recruit」3.13:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escキーでメニューが閉じない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "h1 がない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "alt 属性がない画像 2個"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 45 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "読み込み5秒後に動き続ける要素なし"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 5,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".header__entry-btn > a[href$=\"entry/\"]",
+     "html": "<a href=\"/recruit/entry/\">ENTRY</a>"
+    },
+    {
+     "target": ".top-recruit__en",
+     "html": "<p class=\"top-recruit__en\">Recruit</p>"
+    },
+    {
+     "target": ".top-story__en",
+     "html": "<p class=\"top-story__en\">Project Story</p>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".header__logo > a[href$=\"recruit/\"]",
+     "html": "<a href=\"/recruit/\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja\" class=\"wf-roboto-n4-active wf-active\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#datasign_cmp__host,.datasign__dialogP--index-module",
+     "html": "<p class=\"datasign__dialogP--index-module\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#splide01-slide01",
+     "html": "<li class=\"splide__slide is-active is-visible\" id=\"splide01-slide01\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"1 of 3\" style=\"margin-right: 30px; wi"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

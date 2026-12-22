@@ -1,0 +1,119 @@
+{
+ "id": "83e07aa72a19",
+ "url": "https://marioalcala.com/",
+ "domain": "marioalcala.com",
+ "sources": [
+  "minimal-gallery"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-22",
+ "date": "2026-12-22",
+ "auditedAt": "2026-12-22T01:24:04.441Z",
+ "ok": false,
+ "status": 200,
+ "finalUrl": "https://marioalcala.com/",
+ "static": {
+  "title": "Mario Alcalá | Director Creativo y Realizador Audiovisual",
+  "lang": "es",
+  "h1Count": 0,
+  "h1Text": [],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 3,
+  "imgNoAlt": 0,
+  "ogImage": "https://marioalcala.com/wp-content/uploads/2026/09/ImagenLogotipoWebsite.png",
+  "description": "Descubre el portfolio oficial de Mario Alcalá. Proyectos cinematográficos, dirección de arte, videoclips y piezas comerciales de alta gama."
+ },
+ "axePC": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".elementor-sticky--active > .elementor-background-video-container > video",
+     "html": "<video class=\"elementor-background-video-hosted\" role=\"presentation\" autoplay=\"\" muted=\"\" playsinline=\"\" loop=\"\" src=\"https://marioalcala.com/wp-content/uploads"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 10,
+   "samples": [
+    {
+     "target": "button[data-cky-tag=\"accept-button\"]",
+     "html": "<button aria-label=\"Accept All\" class=\"cky-btn cky-btn-accept\" data-cky-tag=\"accept-button\" style=\"color:#FFFFFF;background-color:#1863DC;border-color:#1863DC\">"
+    },
+    {
+     "target": ".elementor-element-b5b9316 > p",
+     "html": "<p><a href=\"https://marioalcala.com/\">HOME</a> | <a href=\"https://marioalcala.com/works/\">WORKS</a> | <a href=\"https://marioalcala.com/about/\">ABOUT</a></p>"
+    },
+    {
+     "target": "a[href$=\"marioalcala.com/\"]",
+     "html": "<a href=\"https://marioalcala.com/\">HOME</a>"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".elementor-sticky--active > .eael-wrapper-link-e515b8b.--eael-wrapper-link-tag[href$=\"works/\"]",
+     "html": "<a class=\"eael-wrapper-link-e515b8b --eael-wrapper-link-tag\" href=\"https://marioalcala.com/works/\" ...>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 3,
+  "intervals": 3,
+  "maxArea": 100,
+  "videos": [
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 100
+   },
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": true,
+    "controls": false,
+    "area": 16.7
+   }
+  ]
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 1,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "error": "page.evaluate: Execution context was destroyed, most likely because of a navigation"
+ },
+ "error": "page.goto: Navigation to \"https://marioalcala.com/\" is interrupted by another navigation to \"https://marioalcala.com/works/\"\nCall log:\n  - navigating to \"https://marioalcala.com/\", waiting until \"load\"\n",
+ "durationSec": 26
+}

@@ -1,0 +1,606 @@
+{
+ "id": "2d55f549f35c",
+ "url": "https://fujita.worklog-inc.com/",
+ "domain": "fujita.worklog-inc.com",
+ "sources": [
+  "s5-style"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-22",
+ "date": "2026-12-22",
+ "auditedAt": "2026-12-22T01:26:24.026Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://fujita.worklog-inc.com/",
+ "static": {
+  "title": "すごくうごくフヅフヅ – 藤田知宏オフィシャルサイト",
+  "lang": "ja",
+  "h1Count": 0,
+  "h1Text": [],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 102,
+  "imgNoAlt": 0,
+  "ogImage": "https://fujita.worklog-inc.com/wp-content/uploads/2026/11/ogp.jpg",
+  "description": "藤田知宏オフィシャルサイト"
+ },
+ "axePC": [
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "help": "Heading levels should only increase by one",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axeAPI",
+   "wcag": [],
+   "count": 16,
+   "samples": [
+    {
+     "target": ".prologue-in > .common-btn > a > .common-btn-in > h6",
+     "html": "<h6>僕について</h6>"
+    },
+    {
+     "target": ".txt > h4",
+     "html": "<h4>2026.01.19</h4>"
+    },
+    {
+     "target": ".txt-btn-area > .common-btn > a > .common-btn-in > h6",
+     "html": "<h6>詳しく見る</h6>"
+    }
+   ]
+  },
+  {
+   "id": "landmark-banner-is-top-level",
+   "impact": "moderate",
+   "help": "Banner landmark should not be contained in another landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-banner-is-top-level?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#header",
+     "html": "<header id=\"header\">"
+    }
+   ]
+  },
+  {
+   "id": "landmark-no-duplicate-banner",
+   "impact": "moderate",
+   "help": "Document should not have more than one banner landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-no-duplicate-banner?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".site-header",
+     "html": "<header class=\"site-header\">"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".site-header",
+     "html": "<header class=\"site-header\">"
+    },
+    {
+     "target": ".main-menu > nav",
+     "html": "<nav>"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 6,
+   "samples": [
+    {
+     "target": ".header-logo > a",
+     "html": "<a href=\"https://fujita.worklog-inc.com/\">\n\t\t\t\t<img src=\"https://fujita.worklog-inc.com/wp-content/themes/Tomohiro-Fujita-wp/assets/img/logo/header.webp\" alt=\"\""
+    },
+    {
+     "target": ".sp-logo > a",
+     "html": "<a href=\"https://fujita.worklog-inc.com/\">\n\t\t\t\t\t\t<img src=\"https://fujita.worklog-inc.com/wp-content/themes/Tomohiro-Fujita-wp/assets/img/logo/header.webp\" alt="
+    },
+    {
+     "target": "#sns-come > a",
+     "html": "<a href=\"https://fujita.worklog-inc.com/contact/\">\n\t\t\t<div class=\"in-btn\">\n\t\t\t\t<img src=\"https://fujita.worklog-inc.com/wp-content/themes/Tomohiro-Fujita-wp/ass"
+    }
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#contact",
+     "html": "<section id=\"contact\">"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 6,
+  "infiniteNormal": 6,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 40,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [
+   "a「」",
+   "a「HOME」",
+   "a「PROFILE」",
+   "a「WORKS」",
+   "a「BLOG」",
+   "a「CONTACT」"
+  ],
+  "hiddenFocusCount": 6,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 73,
+  "passAA": 72,
+  "passAAA": 72,
+  "min": 2.29,
+  "fails": [
+   {
+    "text": "1",
+    "ratio": 2.29,
+    "fs": 90,
+    "large": true,
+    "color": "rgb(246,148,28)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "help": "Heading levels should only increase by one",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axeAPI",
+   "wcag": [],
+   "count": 16,
+   "samples": [
+    {
+     "target": ".prologue-in > .common-btn > a > .common-btn-in > h6",
+     "html": "<h6>僕について</h6>"
+    },
+    {
+     "target": ".txt > h4",
+     "html": "<h4>2026.01.19</h4>"
+    },
+    {
+     "target": ".txt-btn-area > .common-btn > a > .common-btn-in > h6",
+     "html": "<h6>詳しく見る</h6>"
+    }
+   ]
+  },
+  {
+   "id": "landmark-banner-is-top-level",
+   "impact": "moderate",
+   "help": "Banner landmark should not be contained in another landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-banner-is-top-level?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#header",
+     "html": "<header id=\"header\">"
+    }
+   ]
+  },
+  {
+   "id": "landmark-no-duplicate-banner",
+   "impact": "moderate",
+   "help": "Document should not have more than one banner landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-no-duplicate-banner?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".site-header",
+     "html": "<header class=\"site-header\">"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".site-header",
+     "html": "<header class=\"site-header\">"
+    },
+    {
+     "target": "#navi > nav",
+     "html": "<nav>"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 5,
+   "samples": [
+    {
+     "target": ".header-logo > a",
+     "html": "<a href=\"https://fujita.worklog-inc.com/\">\n\t\t\t\t<img src=\"https://fujita.worklog-inc.com/wp-content/themes/Tomohiro-Fujita-wp/assets/img/logo/header.webp\" alt=\"\""
+    },
+    {
+     "target": ".sp-logo > a",
+     "html": "<a href=\"https://fujita.worklog-inc.com/\">\n\t\t\t\t\t\t<img src=\"https://fujita.worklog-inc.com/wp-content/themes/Tomohiro-Fujita-wp/assets/img/logo/header.webp\" alt="
+    },
+    {
+     "target": "#sns-come > a",
+     "html": "<a href=\"https://fujita.worklog-inc.com/contact/\">\n\t\t\t<div class=\"in-btn\">\n\t\t\t\t<img src=\"https://fujita.worklog-inc.com/wp-content/themes/Tomohiro-Fujita-wp/ass"
+    }
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#contact",
+     "html": "<section id=\"contact\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 62
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 1,
+    "intervals": 7,
+    "maxArea": 2.5
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 1,
+   "intervals": 7,
+   "maxArea": 2.5
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 3,
+  "infinite": 6,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": []
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー"
+  ],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 63,
+ "score": 73,
+ "breakdown": {
+  "axe": 32,
+  "contrast": 99,
+  "keyboard": 81,
+  "structure": 82,
+  "motion": 75
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Links must have discernible text（link-name・6か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 6か所（例：a「」、a「HOME」）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビューで5秒を過ぎても動き続ける領域（画面の約2.5%）があり、止めるボタンが見つからない（「動きを減らす」設定では止まる）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Heading levels should only increase by one（heading-order・16か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Banner landmark should not be contained in another landmark（landmark-banner-is-top-level・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Document should not have more than one banner landmark（landmark-no-duplicate-banner・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Landmarks should have a unique role or role/label/title (i.e. accessible name) combination（landmark-unique・2か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Page should contain a level-one heading（page-has-heading-one・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 1/73 個のテキストがAA未満（例：「1」2.29:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "h1 がない"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 40 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "count": 6,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".header-logo > a",
+     "html": "<a href=\"https://fujita.worklog-inc.com/\">\n\t\t\t\t<img src=\"https://fujita.worklog-inc.com/wp-content/themes/Tomohiro-Fujita-wp/assets/img/logo/header.webp\" alt=\"\""
+    },
+    {
+     "target": ".sp-logo > a",
+     "html": "<a href=\"https://fujita.worklog-inc.com/\">\n\t\t\t\t\t\t<img src=\"https://fujita.worklog-inc.com/wp-content/themes/Tomohiro-Fujita-wp/assets/img/logo/header.webp\" alt="
+    },
+    {
+     "target": "#sns-come > a",
+     "html": "<a href=\"https://fujita.worklog-inc.com/contact/\">\n\t\t\t<div class=\"in-btn\">\n\t\t\t\t<img src=\"https://fujita.worklog-inc.com/wp-content/themes/Tomohiro-Fujita-wp/ass"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "help": "Heading levels should only increase by one",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axeAPI",
+   "count": 16,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".prologue-in > .common-btn > a > .common-btn-in > h6",
+     "html": "<h6>僕について</h6>"
+    },
+    {
+     "target": ".txt > h4",
+     "html": "<h4>2026.01.19</h4>"
+    },
+    {
+     "target": ".txt-btn-area > .common-btn > a > .common-btn-in > h6",
+     "html": "<h6>詳しく見る</h6>"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "landmark-banner-is-top-level",
+   "impact": "moderate",
+   "help": "Banner landmark should not be contained in another landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-banner-is-top-level?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#header",
+     "html": "<header id=\"header\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "landmark-no-duplicate-banner",
+   "impact": "moderate",
+   "help": "Document should not have more than one banner landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-no-duplicate-banner?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".site-header",
+     "html": "<header class=\"site-header\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".site-header",
+     "html": "<header class=\"site-header\">"
+    },
+    {
+     "target": ".main-menu > nav",
+     "html": "<nav>"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#contact",
+     "html": "<section id=\"contact\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

@@ -1,0 +1,230 @@
+{
+ "id": "afb8c54a37a6",
+ "url": "https://nativejapan.qew.design/",
+ "domain": "nativejapan.qew.design",
+ "sources": [
+  "s5-style"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-22",
+ "date": "2026-12-22",
+ "auditedAt": "2026-12-22T01:26:30.874Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://nativejapan.qew.design/",
+ "static": {
+  "title": "在来風土記｜日本の在来種図譜",
+  "lang": "ja",
+  "h1Count": 4,
+  "h1Text": [
+   "在来風土記",
+   "在来風土記",
+   "在来風土記",
+   "在来風土記"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 247,
+  "imgNoAlt": 0,
+  "ogImage": "https://nativejapan.qew.design/assets/ogp.jpg",
+  "description": "日本の土地に古くからいる生き物、野菜と果物、草木、そして消えてしまったものを、江戸と明治の図譜とともに標本棚に収める館。"
+ },
+ "axePC": [
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 73,
+   "samples": [
+    {
+     "target": ".lc.col:nth-child(2) > .up.trk > figure:nth-child(1)",
+     "html": "<figure class=\"it\"><img data-zf-src=\"{{ it.img }}\" alt=\"ニホンアシカ（図譜より）\" src=\"assets/210b9672ebe5939fbd65ccab725aa32c.png\"><figcaption>ニホンアシカ</figcaption></figure>"
+    },
+    {
+     "target": ".lc.col:nth-child(2) > .up.trk > figure:nth-child(2)",
+     "html": "<figure class=\"it\"><img data-zf-src=\"{{ it.img }}\" alt=\"アカハライモリ（図譜より）\" src=\"assets/5ae9410218902487c3e604b796cf132e.png\"><figcaption>アカハライモリ</figcaption></figur"
+    },
+    {
+     "target": ".lc.col:nth-child(2) > .up.trk > figure:nth-child(3)",
+     "html": "<figure class=\"it\"><img data-zf-src=\"{{ it.img }}\" alt=\"スギ（図譜より）\" src=\"assets/4fbd29cc65eccb2a9f830c85d3fcb5e3.png\"><figcaption>スギ</figcaption></figure>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 3,
+  "intervals": 3,
+  "maxArea": 29.4,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 6,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 26,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [
+   "a「(ikimono) 生き物の章 其の一 高い山の鳥、川の魚、夜の森の獣。いまも土」",
+   "a「(yasai · kudamono) 野菜・果物の章 其の二 その土地の名を負っ」",
+   "a「(kusaki) 草木の章 其の三 椿、楓、杉、百合。シーボルトの『日本植物誌』」",
+   "a「(kieta mono) 消えたものの章 其の四 オオカミ、カワウソ、島の鳩。も」",
+   "a「北海道」",
+   "a「東北」",
+   "a「関東」",
+   "a「中部」",
+   "a「近畿」",
+   "a「中国」"
+  ],
+  "hiddenFocusCount": 13,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 11,
+  "passAA": 11,
+  "passAAA": 0,
+  "min": 4.63,
+  "fails": []
+ },
+ "axeSP": [],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 58
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 7,
+    "intervals": 7,
+    "maxArea": 69.4
+   },
+   "second": null
+  },
+  "moving": {
+   "changedIntervals": 7,
+   "intervals": 7,
+   "maxArea": 69.4
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 6,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 3,
+   "intervals": 3,
+   "maxArea": 29.4,
+   "videos": []
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー"
+  ],
+  "reducedStillMoving": true,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 54,
+ "score": 84,
+ "breakdown": {
+  "axe": 88,
+  "contrast": 100,
+  "keyboard": 81,
+  "structure": 92,
+  "motion": 45
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 13か所（例：a「(ikimono) 生き物の章 其の一 高い山の鳥、川の魚、夜の森の獣。いまも土」、a「(yasai · kudamono) 野菜・果物の章 其の二 その土地の名を負っ」）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビューで5秒を過ぎても動き続ける領域（画面の約69.4%）があり、止めるボタンが見つからない"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・73か所・PC）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "h1 が 4 個ある"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも動き続ける"
+  },
+  {
+   "level": "good",
+   "area": "コントラスト",
+   "text": "実画面で測った 11 個のテキストがすべてAA合格（AAA合格 0個）"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 26 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 73,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": ".lc.col:nth-child(2) > .up.trk > figure:nth-child(1)",
+     "html": "<figure class=\"it\"><img data-zf-src=\"{{ it.img }}\" alt=\"ニホンアシカ（図譜より）\" src=\"assets/210b9672ebe5939fbd65ccab725aa32c.png\"><figcaption>ニホンアシカ</figcaption></figure>"
+    },
+    {
+     "target": ".lc.col:nth-child(2) > .up.trk > figure:nth-child(2)",
+     "html": "<figure class=\"it\"><img data-zf-src=\"{{ it.img }}\" alt=\"アカハライモリ（図譜より）\" src=\"assets/5ae9410218902487c3e604b796cf132e.png\"><figcaption>アカハライモリ</figcaption></figur"
+    },
+    {
+     "target": ".lc.col:nth-child(2) > .up.trk > figure:nth-child(3)",
+     "html": "<figure class=\"it\"><img data-zf-src=\"{{ it.img }}\" alt=\"スギ（図譜より）\" src=\"assets/4fbd29cc65eccb2a9f830c85d3fcb5e3.png\"><figcaption>スギ</figcaption></figure>"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

@@ -1,0 +1,717 @@
+{
+ "id": "ed5920a67057",
+ "url": "https://yame.travel/",
+ "domain": "yame.travel",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-22",
+ "date": "2026-12-22",
+ "auditedAt": "2026-12-22T01:30:20.039Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://yame.travel/",
+ "static": {
+  "title": "八女観光-八女市公式観光サイト",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "八女観光-八女市公式観光サイト"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 83,
+  "imgNoAlt": 0,
+  "ogImage": "/build/assets/images/ogp-7a986042.png",
+  "description": "福岡県八女市の公式観光サイト。八女茶、白壁の町並み、歴史ある社寺、豊かな自然、伝統工芸など、八女の魅力を紹介しています。観光スポットやグルメ、体験、イベント、モデルコースなど、八女旅行に役立つ情報をお届けします。"
+ },
+ "axePC": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#splide01-slide01",
+     "html": "<li class=\"splide__slide p-mainVisual__slide is-active is-visible\" id=\"splide01-slide01\" role=\"tabpanel\" aria-roledescription=\"スライド\" aria-label=\"1 / 6\" style=\"w"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 28,
+   "samples": [
+    {
+     "target": "#information-title",
+     "html": "<h2 id=\"information-title\" class=\"c-sectionHeading__title\">Information</h2>"
+    },
+    {
+     "target": ".p-information__more--pc > span:nth-child(1)",
+     "html": "<span>もっと見る</span>"
+    },
+    {
+     "target": "#information-tab-all",
+     "html": "<button id=\"information-tab-all\" class=\"p-information__tab is-active\" type=\"button\" role=\"tab\" aria-controls=\"information-panel-all\" aria-selected=\"true\" tabind"
+    }
+   ]
+  },
+  {
+   "id": "image-redundant-alt",
+   "impact": "minor",
+   "help": "Alternative text of images should not be repeated as text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=axeAPI",
+   "wcag": [],
+   "count": 9,
+   "samples": [
+    {
+     "target": "img[alt=\"八女散策完全ガイド|見どころ・抹茶スイーツ・体験まで\"]",
+     "html": "<img class=\"p-mainVisual__image\" src=\"https://yame.travel/...\" srcset=\"https://yame.travel/...\" sizes=\"(max-width: 768px) 1...\" alt=\"八女散策完全ガイド|見どころ・抹茶スイー...\" wi"
+    },
+    {
+     "target": "article:nth-child(2) > .p-pickUp__link.ga-event[ga-event-category-slug=\"front-ja-feature\"] > .p-pickUp__image > img[loading=\"lazy\"]",
+     "html": "<img src=\"https://yame.travel/...\" srcset=\"https://yame.travel/...\" sizes=\"(max-width: 768px) c...\" alt=\"八女グルメ決定版！八女茶メニュー、おすす...\" loading=\"lazy\">"
+    },
+    {
+     "target": "article:nth-child(3) > .p-pickUp__link.ga-event[ga-event-category-slug=\"front-ja-feature\"] > .p-pickUp__image > img[loading=\"lazy\"]",
+     "html": "<img src=\"https://yame.travel/...\" srcset=\"https://yame.travel/...\" sizes=\"(max-width: 768px) c...\" alt=\"【完全版】八女のお土産ならコレ！八女茶・...\" loading=\"lazy\">"
+    }
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 3,
+   "samples": [
+    {
+     "target": ".p-mainVisual__arrow--prev",
+     "html": "<button class=\"p-mainVisual__arrow p-mainVisual__arrow--prev js-main-visual-prev\" type=\"button\" aria-label=\"前のスライドへ\">\n                    <span aria-hidden=\"tru"
+    },
+    {
+     "target": ".p-mainVisual__arrow--next",
+     "html": "<button class=\"p-mainVisual__arrow p-mainVisual__arrow--next js-main-visual-next\" type=\"button\" aria-label=\"次のスライドへ\">\n                    NEXT\n                 "
+    },
+    {
+     "target": ".c-button--language",
+     "html": "<button class=\"c-button c-button--footer c-button--language js-footer-language-button\" type=\"button\" aria-label=\"言語を選択する\" aria-expanded=\"false\" aria-controls=\"f"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".text",
+     "html": "<p data-v-22cec4ff=\"\" class=\"text\">当サイトでは、利便性の向上と利用状況の解析、広告配信のためにCookieを使用しています。サイトを閲覧いただく際には、Cookieの使用に同意いただく必要があります。詳細は<a href=\"https://yame.travel/detail/pol"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 3,
+   "samples": [
+    {
+     "target": ".p-mainVisual__arrow--prev",
+     "html": "<button class=\"p-mainVisual__arrow p-mainVisual__arrow--prev js-main-visual-prev\" type=\"button\" aria-label=\"前のスライドへ\">\n                    <span aria-hidden=\"tru"
+    },
+    {
+     "target": ".p-mainVisual__arrow--next",
+     "html": "<button class=\"p-mainVisual__arrow p-mainVisual__arrow--next js-main-visual-next\" type=\"button\" aria-label=\"次のスライドへ\">\n                    NEXT\n                 "
+    },
+    {
+     "target": "button[aria-controls=\"splide01-slide01\"]",
+     "html": "<button class=\"splide__pagination__page is-active\" type=\"button\" role=\"tab\" aria-controls=\"splide01-slide01\" aria-label=\"スライド1へ\" aria-selected=\"true\"></button>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 79,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [
+   "a「」(2.68:1)",
+   "a「移住・ロングステイ ▶」(2.68:1)",
+   "button「言語を選択する」(2.68:1)",
+   "button「サイト内検索を開く」(2.68:1)",
+   "a「特集」(2.68:1)",
+   "a「モデルコース」(2.68:1)",
+   "a「観光スポット」(2.68:1)",
+   "a「ツアー・体験」(2.68:1)",
+   "a「イベント」(2.68:1)",
+   "a「グルメ」(2.68:1)"
+  ],
+  "weakOutlineCount": 49,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 86,
+  "passAA": 43,
+  "passAAA": 31,
+  "min": 2.5,
+  "fails": [
+   {
+    "text": "Ranking",
+    "ratio": 2.5,
+    "fs": 40,
+    "large": true,
+    "color": "rgb(128,172,33)"
+   },
+   {
+    "text": "同意する",
+    "ratio": 2.68,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "もっと見る",
+    "ratio": 2.68,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(128,172,33)"
+   },
+   {
+    "text": "Check",
+    "ratio": 2.68,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "-お知らせ-",
+    "ratio": 2.68,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(128,172,33)"
+   },
+   {
+    "text": "Check",
+    "ratio": 2.68,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "-イベント-",
+    "ratio": 2.68,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(128,172,33)"
+   },
+   {
+    "text": "Check",
+    "ratio": 2.68,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "-募集-",
+    "ratio": 2.68,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(128,172,33)"
+   },
+   {
+    "text": "-お知らせ-",
+    "ratio": 2.68,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(128,172,33)"
+   },
+   {
+    "text": "-イベント-",
+    "ratio": 2.68,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(128,172,33)"
+   },
+   {
+    "text": "総合",
+    "ratio": 2.68,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "特集",
+    "ratio": 2.68,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(128,172,33)"
+   },
+   {
+    "text": "モデルコース",
+    "ratio": 2.68,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(128,172,33)"
+   },
+   {
+    "text": "観光スポット",
+    "ratio": 2.68,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(128,172,33)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#splide01-slide01",
+     "html": "<li class=\"splide__slide p-mainVisual__slide is-active is-visible\" id=\"splide01-slide01\" role=\"tabpanel\" aria-roledescription=\"スライド\" aria-label=\"1 / 6\" style=\"w"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".accept",
+     "html": "<button data-v-22cec4ff=\"\" class=\"accept\" type=\"button\">同意する</button>"
+    }
+   ]
+  },
+  {
+   "id": "image-redundant-alt",
+   "impact": "minor",
+   "help": "Alternative text of images should not be repeated as text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=axeAPI",
+   "wcag": [],
+   "count": 9,
+   "samples": [
+    {
+     "target": "img[alt=\"八女散策完全ガイド|見どころ・抹茶スイーツ・体験まで\"]",
+     "html": "<img class=\"p-mainVisual__image\" src=\"https://yame.travel/...\" srcset=\"https://yame.travel/...\" sizes=\"(max-width: 768px) 1...\" alt=\"八女散策完全ガイド|見どころ・抹茶スイー...\" wi"
+    },
+    {
+     "target": "article:nth-child(2) > .p-pickUp__link.ga-event[ga-event-category-slug=\"front-ja-feature\"] > .p-pickUp__image > img[loading=\"lazy\"]",
+     "html": "<img src=\"https://yame.travel/...\" srcset=\"https://yame.travel/...\" sizes=\"(max-width: 768px) c...\" alt=\"八女グルメ決定版！八女茶メニュー、おすす...\" loading=\"lazy\">"
+    },
+    {
+     "target": "article:nth-child(3) > .p-pickUp__link.ga-event[ga-event-category-slug=\"front-ja-feature\"] > .p-pickUp__image > img[loading=\"lazy\"]",
+     "html": "<img src=\"https://yame.travel/...\" srcset=\"https://yame.travel/...\" sizes=\"(max-width: 768px) c...\" alt=\"【完全版】八女のお土産ならコレ！八女茶・...\" loading=\"lazy\">"
+    }
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".p-mainVisual__arrow--prev",
+     "html": "<button class=\"p-mainVisual__arrow p-mainVisual__arrow--prev js-main-visual-prev\" type=\"button\" aria-label=\"前のスライドへ\">\n                    <span aria-hidden=\"tru"
+    },
+    {
+     "target": ".p-mainVisual__arrow--next",
+     "html": "<button class=\"p-mainVisual__arrow p-mainVisual__arrow--next js-main-visual-next\" type=\"button\" aria-label=\"次のスライドへ\">\n                    NEXT\n                 "
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".text",
+     "html": "<p data-v-22cec4ff=\"\" class=\"text\">当サイトでは、利便性の向上と利用状況の解析、広告配信のためにCookieを使用しています。サイトを閲覧いただく際には、Cookieの使用に同意いただく必要があります。詳細は<a href=\"https://yame.travel/detail/pol"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 3,
+   "samples": [
+    {
+     "target": ".p-mainVisual__arrow--prev",
+     "html": "<button class=\"p-mainVisual__arrow p-mainVisual__arrow--prev js-main-visual-prev\" type=\"button\" aria-label=\"前のスライドへ\">\n                    <span aria-hidden=\"tru"
+    },
+    {
+     "target": ".p-mainVisual__arrow--next",
+     "html": "<button class=\"p-mainVisual__arrow p-mainVisual__arrow--next js-main-visual-next\" type=\"button\" aria-label=\"次のスライドへ\">\n                    NEXT\n                 "
+    },
+    {
+     "target": "button[aria-controls=\"splide01-slide01\"]",
+     "html": "<button class=\"splide__pagination__page is-active\" type=\"button\" role=\"tab\" aria-controls=\"splide01-slide01\" aria-label=\"スライド1へ\" aria-selected=\"true\"></button>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "MENU",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": true,
+  "focusReturns": true
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 12
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 3,
+    "intervals": 7,
+    "maxArea": 100
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 3,
+   "intervals": 7,
+   "maxArea": 100
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [
+   {
+    "host": "youtube",
+    "autoplay": false,
+    "muted": true,
+    "cc": false
+   }
+  ],
+  "pauseControl": null,
+  "carousels": 1,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": []
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー"
+  ],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 67,
+ "score": 62,
+ "breakdown": {
+  "axe": 29,
+  "contrast": 50,
+  "keyboard": 81,
+  "structure": 100,
+  "motion": 75
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・28か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must have their visible text as part of their accessible name（label-content-name-mismatch・3か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] All touch targets must be 24px large, or leave sufficient space（target-size・3か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 43/86 個のテキストがAA未満（例：「Ranking」2.5:1、「同意する」2.68:1、「もっと見る」2.68:1）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビューで5秒を過ぎても動き続ける領域（画面の約100%）があり、止めるボタンが見つからない（「動きを減らす」設定では止まる）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[軽微] ARIA role should be appropriate for the element（aria-allowed-role・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[軽微] Alternative text of images should not be repeated as text（image-redundant-alt・9か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカス枠と背景のコントラストが3:1未満 49か所（例：a「」(2.68:1)、a「移住・ロングステイ ▶」(2.68:1)）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "埋め込み動画 1本（youtube）：字幕の有無は目視で確認"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 79 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "スマホメニュー",
+   "text": "メニューボタン「MENU」は開閉・フォーカス管理・Escまで正しく動く"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 28,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#information-title",
+     "html": "<h2 id=\"information-title\" class=\"c-sectionHeading__title\">Information</h2>"
+    },
+    {
+     "target": ".p-information__more--pc > span:nth-child(1)",
+     "html": "<span>もっと見る</span>"
+    },
+    {
+     "target": "#information-tab-all",
+     "html": "<button id=\"information-tab-all\" class=\"p-information__tab is-active\" type=\"button\" role=\"tab\" aria-controls=\"information-panel-all\" aria-selected=\"true\" tabind"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "count": 3,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".p-mainVisual__arrow--prev",
+     "html": "<button class=\"p-mainVisual__arrow p-mainVisual__arrow--prev js-main-visual-prev\" type=\"button\" aria-label=\"前のスライドへ\">\n                    <span aria-hidden=\"tru"
+    },
+    {
+     "target": ".p-mainVisual__arrow--next",
+     "html": "<button class=\"p-mainVisual__arrow p-mainVisual__arrow--next js-main-visual-next\" type=\"button\" aria-label=\"次のスライドへ\">\n                    NEXT\n                 "
+    },
+    {
+     "target": ".c-button--language",
+     "html": "<button class=\"c-button c-button--footer c-button--language js-footer-language-button\" type=\"button\" aria-label=\"言語を選択する\" aria-expanded=\"false\" aria-controls=\"f"
+    }
+   ],
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "count": 3,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".p-mainVisual__arrow--prev",
+     "html": "<button class=\"p-mainVisual__arrow p-mainVisual__arrow--prev js-main-visual-prev\" type=\"button\" aria-label=\"前のスライドへ\">\n                    <span aria-hidden=\"tru"
+    },
+    {
+     "target": ".p-mainVisual__arrow--next",
+     "html": "<button class=\"p-mainVisual__arrow p-mainVisual__arrow--next js-main-visual-next\" type=\"button\" aria-label=\"次のスライドへ\">\n                    NEXT\n                 "
+    },
+    {
+     "target": "button[aria-controls=\"splide01-slide01\"]",
+     "html": "<button class=\"splide__pagination__page is-active\" type=\"button\" role=\"tab\" aria-controls=\"splide01-slide01\" aria-label=\"スライド1へ\" aria-selected=\"true\"></button>"
+    }
+   ],
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".text",
+     "html": "<p data-v-22cec4ff=\"\" class=\"text\">当サイトでは、利便性の向上と利用状況の解析、広告配信のためにCookieを使用しています。サイトを閲覧いただく際には、Cookieの使用に同意いただく必要があります。詳細は<a href=\"https://yame.travel/detail/pol"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#splide01-slide01",
+     "html": "<li class=\"splide__slide p-mainVisual__slide is-active is-visible\" id=\"splide01-slide01\" role=\"tabpanel\" aria-roledescription=\"スライド\" aria-label=\"1 / 6\" style=\"w"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "image-redundant-alt",
+   "impact": "minor",
+   "help": "Alternative text of images should not be repeated as text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=axeAPI",
+   "count": 9,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "img[alt=\"八女散策完全ガイド|見どころ・抹茶スイーツ・体験まで\"]",
+     "html": "<img class=\"p-mainVisual__image\" src=\"https://yame.travel/...\" srcset=\"https://yame.travel/...\" sizes=\"(max-width: 768px) 1...\" alt=\"八女散策完全ガイド|見どころ・抹茶スイー...\" wi"
+    },
+    {
+     "target": "article:nth-child(2) > .p-pickUp__link.ga-event[ga-event-category-slug=\"front-ja-feature\"] > .p-pickUp__image > img[loading=\"lazy\"]",
+     "html": "<img src=\"https://yame.travel/...\" srcset=\"https://yame.travel/...\" sizes=\"(max-width: 768px) c...\" alt=\"八女グルメ決定版！八女茶メニュー、おすす...\" loading=\"lazy\">"
+    },
+    {
+     "target": "article:nth-child(3) > .p-pickUp__link.ga-event[ga-event-category-slug=\"front-ja-feature\"] > .p-pickUp__image > img[loading=\"lazy\"]",
+     "html": "<img src=\"https://yame.travel/...\" srcset=\"https://yame.travel/...\" sizes=\"(max-width: 768px) c...\" alt=\"【完全版】八女のお土産ならコレ！八女茶・...\" loading=\"lazy\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

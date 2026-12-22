@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-20T22:27:59.296Z",
- "today": "2026-12-21",
+ "generatedAt": "2026-12-22T01:33:07.520Z",
+ "today": "2026-12-22",
  "nextThursday": "2026-12-24",
  "weekRange": {
   "from": "2026-12-18",
@@ -10,13 +10,13 @@
   "db4c2f5aa58f",
   "0d66e3703356",
   "1da789af4f68",
-  "7509880f63c4",
-  "a61f75bd7587"
+  "4908c5ed8f38",
+  "23ce1eebf01d"
  ],
  "queueLength": 0,
  "lastCollect": {
-  "date": "2026-12-21",
-  "at": "2026-12-20T22:20:41.839Z",
+  "date": "2026-12-22",
+  "at": "2026-12-22T01:23:09.219Z",
   "sources": [
    {
     "id": "good-web-design",
@@ -26,12 +26,12 @@
    {
     "id": "minimal-gallery",
     "found": 23,
-    "added": 3
+    "added": 2
    },
    {
     "id": "io3000",
     "found": 12,
-    "added": 0
+    "added": 2
    },
    {
     "id": "webdesigngarden",
@@ -51,28 +51,28 @@
    {
     "id": "brilliantdesign",
     "found": 84,
-    "added": 1
+    "added": 0
    },
    {
     "id": "s5-style",
     "found": 119,
-    "added": 0
+    "added": 2
    },
    {
     "id": "muuuuu",
     "found": 95,
-    "added": 1
+    "added": 0
    },
    {
     "id": "901-design",
     "found": 12,
-    "added": 0
+    "added": 1
    },
    {
     "id": "prtimes",
-    "found": 6,
-    "added": 2,
-    "note": "タイトル条件に合うリリース 6件 "
+    "found": 11,
+    "added": 8,
+    "note": "タイトル条件に合うリリース 11件 "
    }
   ]
  },
@@ -123,6 +123,401 @@
   }
  ],
  "sites": [
+  {
+   "id": "23ce1eebf01d",
+   "url": "https://www.daio-group.co.jp/recruit/",
+   "domain": "daio-group.co.jp",
+   "title": "株式会社 大央",
+   "ogImage": "https://www.daio-group.co.jp/img/recruit/ogp.png?1795598162",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-22",
+   "discoveredAt": "2026-12-22",
+   "ok": true,
+   "score": 91,
+   "breakdown": {
+    "axe": 78,
+    "contrast": 100,
+    "keyboard": 83,
+    "structure": 100,
+    "motion": 100
+   },
+   "axeSevere": 1,
+   "bad": 1,
+   "warn": 3
+  },
+  {
+   "id": "4908c5ed8f38",
+   "url": "https://www.meiji.ac.jp/",
+   "domain": "meiji.ac.jp",
+   "title": "明治大学",
+   "ogImage": "https://www.meiji.ac.jp/wr_common-v2/images/common/og.jpg",
+   "sources": [
+    "io3000"
+   ],
+   "manual": false,
+   "date": "2026-12-22",
+   "discoveredAt": "2026-12-22",
+   "ok": true,
+   "score": 91,
+   "breakdown": {
+    "axe": 83,
+    "contrast": 100,
+    "keyboard": 91,
+    "structure": 81,
+    "motion": 100
+   },
+   "axeSevere": 1,
+   "bad": 1,
+   "warn": 3
+  },
+  {
+   "id": "f9864eb1f027",
+   "url": "https://tigereye.ai/",
+   "domain": "tigereye.ai",
+   "title": "株式会社TIGEREYE",
+   "ogImage": "https://tigereye.ai/ogp.jpg",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-22",
+   "discoveredAt": "2026-12-22",
+   "ok": true,
+   "score": 91,
+   "breakdown": {
+    "axe": 85,
+    "contrast": 98,
+    "keyboard": 96,
+    "structure": 100,
+    "motion": 75
+   },
+   "axeSevere": 1,
+   "bad": 2,
+   "warn": 2
+  },
+  {
+   "id": "72c730758f8c",
+   "url": "https://scorptokyo.com/",
+   "domain": "scorptokyo.com",
+   "title": "ScorpTokyo（スコープトーキョー）公式｜高級ゲーミングチェア・パーソナルコックピット",
+   "ogImage": "https://scorptokyo.com/_astro/hero-m2hb-room.CuCSyoA2_2tuC04.jpeg",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-22",
+   "discoveredAt": "2026-12-22",
+   "ok": true,
+   "score": 88,
+   "breakdown": {
+    "axe": 64,
+    "contrast": 95,
+    "keyboard": 92,
+    "structure": 100,
+    "motion": 100
+   },
+   "axeSevere": 2,
+   "bad": 2,
+   "warn": 2
+  },
+  {
+   "id": "2050e945566b",
+   "url": "https://quantum.scphys.kyoto-u.ac.jp/",
+   "domain": "quantum.scphys.kyoto-u.ac.jp",
+   "title": "京都大学 量子光学研究室",
+   "ogImage": "https://quantum.scphys.kyoto-u.ac.jp/assets/img/common/ogp.png",
+   "sources": [
+    "webdesigngarden"
+   ],
+   "manual": false,
+   "date": "2026-12-22",
+   "discoveredAt": "2026-12-22",
+   "ok": true,
+   "score": 85,
+   "breakdown": {
+    "axe": 77,
+    "contrast": 98,
+    "keyboard": 75,
+    "structure": 100,
+    "motion": 75
+   },
+   "axeSevere": 1,
+   "bad": 3,
+   "warn": 4
+  },
+  {
+   "id": "db10a7da76db",
+   "url": "https://recruit.itfor.co.jp/",
+   "domain": "recruit.itfor.co.jp",
+   "title": "アイティフォー（ITFOR）採用サイト｜新卒・中途採用情報",
+   "ogImage": "https://recruit.itfor.co.jp/wp-content/themes/itfor/img/common/ogp.png",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-22",
+   "discoveredAt": "2026-12-22",
+   "ok": true,
+   "score": 85,
+   "breakdown": {
+    "axe": 59,
+    "contrast": 99,
+    "keyboard": 79,
+    "structure": 100,
+    "motion": 100
+   },
+   "axeSevere": 2,
+   "bad": 2,
+   "warn": 4
+  },
+  {
+   "id": "afb8c54a37a6",
+   "url": "https://nativejapan.qew.design/",
+   "domain": "nativejapan.qew.design",
+   "title": "在来風土記｜日本の在来種図譜",
+   "ogImage": "https://nativejapan.qew.design/assets/ogp.jpg",
+   "sources": [
+    "s5-style"
+   ],
+   "manual": false,
+   "date": "2026-12-22",
+   "discoveredAt": "2026-12-22",
+   "ok": true,
+   "score": 84,
+   "breakdown": {
+    "axe": 88,
+    "contrast": 100,
+    "keyboard": 81,
+    "structure": 92,
+    "motion": 45
+   },
+   "axeSevere": 0,
+   "bad": 2,
+   "warn": 4
+  },
+  {
+   "id": "b4b7de2301d1",
+   "url": "https://shop.kuronekokoubou.com/",
+   "domain": "shop.kuronekokoubou.com",
+   "title": "Kuroneko Kobo | Fountain Pens, Mechanical Pencils, and Ballpoint Pens Online Shop – くろねこ工房",
+   "ogImage": "",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-22",
+   "discoveredAt": "2026-12-22",
+   "ok": true,
+   "score": 81,
+   "breakdown": {
+    "axe": 31,
+    "contrast": 100,
+    "keyboard": 91,
+    "structure": 99,
+    "motion": 100
+   },
+   "axeSevere": 3,
+   "bad": 3,
+   "warn": 4
+  },
+  {
+   "id": "c98e3ec592ae",
+   "url": "https://www.sankyu.co.jp/recruit/",
+   "domain": "sankyu.co.jp",
+   "title": "山九株式会社 採用サイト",
+   "ogImage": "https://www.sankyu.co.jp/recruit/assets/images/common/ogp_main.jpg",
+   "sources": [
+    "901-design"
+   ],
+   "manual": false,
+   "date": "2026-12-22",
+   "discoveredAt": "2026-12-22",
+   "ok": true,
+   "score": 79,
+   "breakdown": {
+    "axe": 49,
+    "contrast": 91,
+    "keyboard": 83,
+    "structure": 80,
+    "motion": 100
+   },
+   "axeSevere": 2,
+   "bad": 2,
+   "warn": 8
+  },
+  {
+   "id": "39d40b65c2af",
+   "url": "https://www.promotool.jp/recruit/",
+   "domain": "promotool.jp",
+   "title": "採用情報 | プロモツール株式会社",
+   "ogImage": "https://www.promotool.jp/og-image.png",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-22",
+   "discoveredAt": "2026-12-22",
+   "ok": true,
+   "score": 75,
+   "breakdown": {
+    "axe": 53,
+    "contrast": 74,
+    "keyboard": 73,
+    "structure": 88,
+    "motion": 100
+   },
+   "axeSevere": 1,
+   "bad": 3,
+   "warn": 5
+  },
+  {
+   "id": "2d55f549f35c",
+   "url": "https://fujita.worklog-inc.com/",
+   "domain": "fujita.worklog-inc.com",
+   "title": "すごくうごくフヅフヅ – 藤田知宏オフィシャルサイト",
+   "ogImage": "https://fujita.worklog-inc.com/wp-content/uploads/2026/11/ogp.jpg",
+   "sources": [
+    "s5-style"
+   ],
+   "manual": false,
+   "date": "2026-12-22",
+   "discoveredAt": "2026-12-22",
+   "ok": true,
+   "score": 73,
+   "breakdown": {
+    "axe": 32,
+    "contrast": 99,
+    "keyboard": 81,
+    "structure": 82,
+    "motion": 75
+   },
+   "axeSevere": 1,
+   "bad": 3,
+   "warn": 9
+  },
+  {
+   "id": "f3d48968ead2",
+   "url": "https://www.audienceful.com/",
+   "domain": "audienceful.com",
+   "title": "Audienceful: Agentic Email Marketing Automation",
+   "ogImage": "https://cms-worker.spoolcdn.workers.dev/i/a0e6a91b-8a65-43db-b008-0a10919f06bc/177949c1-b350-47a0-aba7-6c573409a96f/original.jpg",
+   "sources": [
+    "minimal-gallery"
+   ],
+   "manual": false,
+   "date": "2026-12-22",
+   "discoveredAt": "2026-12-22",
+   "ok": true,
+   "score": 69,
+   "breakdown": {
+    "axe": 18,
+    "contrast": 66,
+    "keyboard": 91,
+    "structure": 100,
+    "motion": 100
+   },
+   "axeSevere": 3,
+   "bad": 4,
+   "warn": 3
+  },
+  {
+   "id": "8292b27d582e",
+   "url": "https://go-drive-management.com/",
+   "domain": "go-drive-management.com",
+   "title": "社用車のドライバー管理なら『GO運転管理』",
+   "ogImage": "https://go-drive-management.com/images/common/ogp-default.png",
+   "sources": [
+    "io3000"
+   ],
+   "manual": false,
+   "date": "2026-12-22",
+   "discoveredAt": "2026-12-22",
+   "ok": true,
+   "score": 65,
+   "breakdown": {
+    "axe": 46,
+    "contrast": 78,
+    "keyboard": 77,
+    "structure": 82,
+    "motion": 45
+   },
+   "axeSevere": 3,
+   "bad": 7,
+   "warn": 5
+  },
+  {
+   "id": "ed5920a67057",
+   "url": "https://yame.travel/",
+   "domain": "yame.travel",
+   "title": "八女観光-八女市公式観光サイト",
+   "ogImage": "/build/assets/images/ogp-7a986042.png",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-22",
+   "discoveredAt": "2026-12-22",
+   "ok": true,
+   "score": 62,
+   "breakdown": {
+    "axe": 29,
+    "contrast": 50,
+    "keyboard": 81,
+    "structure": 100,
+    "motion": 75
+   },
+   "axeSevere": 3,
+   "bad": 5,
+   "warn": 6
+  },
+  {
+   "id": "aeebe803b53b",
+   "url": "https://umino-re.com/",
+   "domain": "umino-re.com",
+   "title": "葉山・逗子・秋谷の海が見える一戸建て・マンション・土地｜うみの不動産",
+   "ogImage": "",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-22",
+   "discoveredAt": "2026-12-22",
+   "ok": true,
+   "score": 56,
+   "breakdown": {
+    "axe": 33,
+    "contrast": 40,
+    "keyboard": 76,
+    "structure": 74,
+    "motion": 75
+   },
+   "axeSevere": 2,
+   "bad": 5,
+   "warn": 9
+  },
+  {
+   "id": "83e07aa72a19",
+   "url": "https://marioalcala.com/",
+   "domain": "marioalcala.com",
+   "title": "Mario Alcalá | Director Creativo y Realizador Audiovisual",
+   "ogImage": "https://marioalcala.com/wp-content/uploads/2026/09/ImagenLogotipoWebsite.png",
+   "sources": [
+    "minimal-gallery"
+   ],
+   "manual": false,
+   "date": "2026-12-22",
+   "discoveredAt": "2026-12-22",
+   "ok": false,
+   "error": "page.goto: Navigation to \"https://marioalcala.com/\" is interrupted by another navigation to \"https://marioalcala.com/works/\"\nCall log:\n  - navigating to \"https://marioalcala.com/\", waiting until \"load\"\n",
+   "score": null,
+   "breakdown": null,
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 0
+  },
   {
    "id": "1da789af4f68",
    "url": "https://ace.requestgroup.jp/",

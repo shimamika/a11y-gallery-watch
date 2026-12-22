@@ -1,0 +1,383 @@
+{
+ "id": "72c730758f8c",
+ "url": "https://scorptokyo.com/",
+ "domain": "scorptokyo.com",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-22",
+ "date": "2026-12-22",
+ "auditedAt": "2026-12-22T01:27:27.329Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://scorptokyo.com/",
+ "static": {
+  "title": "ScorpTokyo（スコープトーキョー）公式｜高級ゲーミングチェア・パーソナルコックピット",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "空間の主役になる、未来のコックピット。"
+  ],
+  "hasMain": true,
+  "skipLink": "本文へ移動",
+  "zoomBlocked": false,
+  "imgTotal": 12,
+  "imgNoAlt": 0,
+  "ogImage": "https://scorptokyo.com/_astro/hero-m2hb-room.CuCSyoA2_2tuC04.jpeg",
+  "description": "ScorpTokyo（スコープトーキョー）は、マルチモニター、シート、照明を一体化した受注生産のパーソナルコックピット。展示会・イベントやショールームへの法人導入から、ゲーム、トレード、創作のための個人の空間まで。ZERO、ICHI、Gatling、M2HBの4モデルを株式会社GLOTUREが正規販売しています。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 21,
+   "samples": [
+    {
+     "target": ".statement > .eyebrow",
+     "html": "<p class=\"eyebrow\">ScorpTokyo</p>"
+    },
+    {
+     "target": "section[aria-labelledby=\"compare-title\"] > .wrap > .sec-head.is-in[data-reveal=\"\"] > div > .eyebrow",
+     "html": "<p class=\"eyebrow\">Compare</p>"
+    },
+    {
+     "target": "tr:nth-child(1) > th[scope=\"row\"]",
+     "html": "<th scope=\"row\">特徴</th>"
+    }
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".lang-switch",
+     "html": "<a class=\"lang-switch\" href=\"/en/\" hreflang=\"en\" lang=\"en\" aria-label=\"English\"> <span aria-current=\"true\">JP</span><span aria-hidden=\"true\">/</span><span>EN</s"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 80,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [
+   "a「ZERO ¥1,680,000 （税込）」(2.43:1)",
+   "a「ICHI ¥1,750,000 （税込）」(2.43:1)",
+   "a「Gatling ¥1,500,000 （税込）」(2.43:1)",
+   "a「M2HB ¥1,800,000〜 （税込）」(2.43:1)",
+   "a「詳しい比較とモデルの選び方」(2.43:1)",
+   "a「すべての記事」(2.6:1)",
+   "a「ゲーミングモニター 49インチモニターの選び方とおすすめ5選 2026.12.1」(2.6:1)",
+   "a「Gaming Monitors ゲーミングモニター 4Kゲーミングモニターの選び」(2.6:1)",
+   "a「ゲーミングルーム・空間 大人の秘密基地のような部屋の作り方 囲う・灯す・しまう 」(2.6:1)"
+  ],
+  "weakOutlineCount": 9,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 223,
+  "passAA": 212,
+  "passAAA": 179,
+  "min": 1.17,
+  "fails": [
+   {
+    "text": "Executive Workspace",
+    "ratio": 1.17,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(200,147,93)"
+   },
+   {
+    "text": "ゲーミングモニター",
+    "ratio": 2.6,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(200,147,93)"
+   },
+   {
+    "text": "ゲーミングモニター",
+    "ratio": 2.6,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(200,147,93)"
+   },
+   {
+    "text": "ゲーミングルーム・空間",
+    "ratio": 2.6,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(200,147,93)"
+   },
+   {
+    "text": "ScorpTokyo",
+    "ratio": 2.85,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(140,145,154)"
+   },
+   {
+    "text": "Compare",
+    "ratio": 2.85,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(140,145,154)"
+   },
+   {
+    "text": "Journal",
+    "ratio": 3.06,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(140,145,154)"
+   },
+   {
+    "text": "2026.12.18",
+    "ratio": 3.06,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(140,145,154)"
+   },
+   {
+    "text": "2026.12.18",
+    "ratio": 3.06,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(140,145,154)"
+   },
+   {
+    "text": "2026.12.18",
+    "ratio": 3.06,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(140,145,154)"
+   },
+   {
+    "text": "「—」の項目は、ご相談時に詳しくご案内します。M2HBの価格は仕様（M2HB／M",
+    "ratio": 4.49,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(106,112,121)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 19,
+   "samples": [
+    {
+     "target": "tr:nth-child(1) > th[scope=\"row\"]",
+     "html": "<th scope=\"row\">特徴</th>"
+    },
+    {
+     "target": "tr:nth-child(2) > th[scope=\"row\"]",
+     "html": "<th scope=\"row\">モニター構成</th>"
+    },
+    {
+     "target": "tr:nth-child(3) > th[scope=\"row\"]",
+     "html": "<th scope=\"row\">シート・角度調整</th>"
+    }
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".lang-switch",
+     "html": "<a class=\"lang-switch\" href=\"/en/\" hreflang=\"en\" lang=\"en\" aria-label=\"English\"> <span aria-current=\"true\">JP</span><span aria-hidden=\"true\">/</span><span>EN</s"
+    },
+    {
+     "target": "summary",
+     "html": "<summary aria-label=\"メニュー\"><span>MENU</span><span class=\"menu-icon\" aria-hidden=\"true\"></span></summary>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 1,
+   "cells": 0,
+   "fps": 61
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "maxArea": 0,
+    "intervals": 7
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 7
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": []
+  },
+  "movingAfter5s": false,
+  "movingViews": [],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 62,
+ "score": 88,
+ "breakdown": {
+  "axe": 64,
+  "contrast": 95,
+  "keyboard": 92,
+  "structure": 100,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・21か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must have their visible text as part of their accessible name（label-content-name-mismatch・2か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 11/223 個のテキストがAA未満（例：「Executive Work」1.17:1、「ゲーミングモニター」2.6:1、「ゲーミングモニター」2.6:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカス枠と背景のコントラストが3:1未満 9か所（例：a「ZERO ¥1,680,000 （税込）」(2.43:1)、a「ICHI ¥1,750,000 （税込）」(2.43:1)）"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 80 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "読み込み5秒後に動き続ける要素なし"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 21,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".statement > .eyebrow",
+     "html": "<p class=\"eyebrow\">ScorpTokyo</p>"
+    },
+    {
+     "target": "section[aria-labelledby=\"compare-title\"] > .wrap > .sec-head.is-in[data-reveal=\"\"] > div > .eyebrow",
+     "html": "<p class=\"eyebrow\">Compare</p>"
+    },
+    {
+     "target": "tr:nth-child(1) > th[scope=\"row\"]",
+     "html": "<th scope=\"row\">特徴</th>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".lang-switch",
+     "html": "<a class=\"lang-switch\" href=\"/en/\" hreflang=\"en\" lang=\"en\" aria-label=\"English\"> <span aria-current=\"true\">JP</span><span aria-hidden=\"true\">/</span><span>EN</s"
+    }
+   ],
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ]
+  }
+ ]
+}

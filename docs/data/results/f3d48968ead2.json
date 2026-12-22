@@ -1,0 +1,611 @@
+{
+ "id": "f3d48968ead2",
+ "url": "https://www.audienceful.com/",
+ "domain": "audienceful.com",
+ "sources": [
+  "minimal-gallery"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-22",
+ "date": "2026-12-22",
+ "auditedAt": "2026-12-22T01:24:04.440Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.audienceful.com/",
+ "static": {
+  "title": "Audienceful: Agentic Email Marketing Automation",
+  "lang": "en",
+  "h1Count": 1,
+  "h1Text": [
+   "Agentic Email."
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 42,
+  "imgNoAlt": 0,
+  "ogImage": "https://cms-worker.spoolcdn.workers.dev/i/a0e6a91b-8a65-43db-b008-0a10919f06bc/177949c1-b350-47a0-aba7-6c573409a96f/original.jpg",
+  "description": "One platform for email marketing, automated flows, newsletters and transactional email, run by your team or by AI agents like Claude and ChatGPT over MCP."
+ },
+ "axePC": [
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".text-secondary-foreground\\/60",
+     "html": "<button class=\"p-2 text-secondary-foreground/60 hover:text-foreground transition-colors cursor-pointer\">"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 62,
+   "samples": [
+    {
+     "target": ".select-none.xl\\:text-\\[15px\\][data-nav-trigger=\"true\"]:nth-child(1) > .xl\\:px-2\\.5.group-hover\\:bg-muted.dark\\:group-hover\\:bg-muted\\/50",
+     "html": "<span class=\"inline-flex items-center gap-1.5 rounded-full px-1.5 xl:px-2.5 py-1.5 group-hover:bg-muted dark:group-hover:bg-muted/50\">"
+    },
+    {
+     "target": ".select-none.xl\\:text-\\[15px\\][data-nav-trigger=\"true\"]:nth-child(2) > .xl\\:px-2\\.5.group-hover\\:bg-muted.dark\\:group-hover\\:bg-muted\\/50",
+     "html": "<span class=\"inline-flex items-center gap-1.5 rounded-full px-1.5 xl:px-2.5 py-1.5 group-hover:bg-muted dark:group-hover:bg-muted/50\">"
+    },
+    {
+     "target": ".select-none.xl\\:text-\\[15px\\][data-nav-trigger=\"true\"]:nth-child(3) > .xl\\:px-2\\.5.group-hover\\:bg-muted.dark\\:group-hover\\:bg-muted\\/50",
+     "html": "<span class=\"inline-flex items-center gap-1.5 rounded-full px-1.5 xl:px-2.5 py-1.5 group-hover:bg-muted dark:group-hover:bg-muted/50\">"
+    }
+   ]
+  },
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "help": "Heading levels should only increase by one",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".space-y-10:nth-child(2) > div > h4",
+     "html": "<h4 class=\"text-sm mb-4 font-medium text-white\">Features</h4>"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 53,
+   "samples": [
+    {
+     "target": ".footer-columns > .lg\\:block.hidden",
+     "html": "<div class=\"hidden lg:block\">"
+    },
+    {
+     "target": ".space-y-10:nth-child(2) > div > h4",
+     "html": "<h4 class=\"text-sm mb-4 font-medium text-white\">Features</h4>"
+    },
+    {
+     "target": ".space-y-10:nth-child(2) > div > .space-y-1 > .py-0:nth-child(1)",
+     "html": "<li class=\"hover:text-white font-medium py-0 \"><a href=\"/features/email-marketing\">Email Marketing</a></li>"
+    }
+   ]
+  },
+  {
+   "id": "svg-img-alt",
+   "impact": "serious",
+   "help": "<svg> elements with an img or image role must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/svg-img-alt?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ],
+   "count": 4,
+   "samples": [
+    {
+     "target": ".md\\:h-\\[170px\\].text-white\\/60[href$=\"stripe\"] > .w-8.h-8[role=\"img\"]",
+     "html": "<svg stroke=\"currentColor\" fill=\"currentColor\" stroke-width=\"0\" role=\"img\" viewBox=\"0 0 24 24\" class=\"h-8 w-8\" height=\"1em\" width=\"1em\" xmlns=\"http://www.w3.org"
+    },
+    {
+     "target": ".md\\:h-\\[170px\\].text-white\\/60[href$=\"woocommerce\"] > .w-8.h-8[role=\"img\"]",
+     "html": "<svg stroke=\"currentColor\" fill=\"currentColor\" stroke-width=\"0\" role=\"img\" viewBox=\"0 0 24 24\" class=\"h-8 w-8\" height=\"1em\" width=\"1em\" xmlns=\"http://www.w3.org"
+    },
+    {
+     "target": ".md\\:h-\\[170px\\].text-white\\/60[href$=\"bigcommerce\"] > .w-8.h-8[role=\"img\"]",
+     "html": "<svg stroke=\"currentColor\" fill=\"currentColor\" stroke-width=\"0\" role=\"img\" viewBox=\"0 0 24 24\" class=\"h-8 w-8\" height=\"1em\" width=\"1em\" xmlns=\"http://www.w3.org"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 1,
+  "infiniteNormal": 1,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 80,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 132,
+  "passAA": 87,
+  "passAAA": 71,
+  "min": 2.07,
+  "fails": [
+   {
+    "text": "[",
+    "ratio": 2.07,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(165,159,151)"
+   },
+   {
+    "text": "[",
+    "ratio": 2.07,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(165,159,151)"
+   },
+   {
+    "text": "[",
+    "ratio": 2.07,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(165,159,151)"
+   },
+   {
+    "text": "[",
+    "ratio": 2.07,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(165,159,151)"
+   },
+   {
+    "text": "[",
+    "ratio": 2.07,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(165,159,151)"
+   },
+   {
+    "text": "Send email",
+    "ratio": 2.37,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(165,159,151)"
+   },
+   {
+    "text": "Turn rough notes",
+    "ratio": 2.37,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(165,159,151)"
+   },
+   {
+    "text": "into a polished newsletter.",
+    "ratio": 2.37,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(165,159,151)"
+   },
+   {
+    "text": "Ship every receipt and reset",
+    "ratio": 2.37,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(165,159,151)"
+   },
+   {
+    "text": "in an afternoon.",
+    "ratio": 2.37,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(165,159,151)"
+   },
+   {
+    "text": "Announce every launch",
+    "ratio": 2.37,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(165,159,151)"
+   },
+   {
+    "text": "to exactly the right users.",
+    "ratio": 2.37,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(165,159,151)"
+   },
+   {
+    "text": "Clean your list",
+    "ratio": 2.37,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(165,159,151)"
+   },
+   {
+    "text": "before the big send.",
+    "ratio": 2.37,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(165,159,151)"
+   },
+   {
+    "text": "Launch a signup form",
+    "ratio": 2.37,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(165,159,151)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".dark\\:hover\\:bg-muted\\/50.has-\\[\\>svg\\]\\:px-2\\.5.text-foreground:nth-child(1)",
+     "html": "<button data-slot=\"button\" style=\"border-radius:9999px\" class=\"cursor-pointer inlin...\">"
+    },
+    {
+     "target": ".dark\\:hover\\:bg-muted\\/50.has-\\[\\>svg\\]\\:px-2\\.5.text-foreground:nth-child(2)",
+     "html": "<button data-slot=\"button\" style=\"border-radius:9999px\" class=\"cursor-pointer inlin...\">"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 104,
+   "samples": [
+    {
+     "target": "section:nth-child(3) > .max-w-\\[var\\(--alts-frame\\,1640px\\)\\].md\\:px-\\[var\\(--alts-gutter\\,24px\\)\\].mx-auto > .md\\:border-x.border-\\[color\\:var\\(--frame-line\\)\\].relative > .lg\\:pt-12.pb-10.md\\:px-10 > .md\\:mb-20.lg\\:mb-28.mb-14",
+     "html": "<p class=\"mb-14 md:mb-20 lg:mb-28 font-mono text-[12px] uppercase tracking-[0.02em] text-[#a59f97]\" style=\"font-feature-settings:&quot;tnum&quot;, &quot;zero&qu"
+    },
+    {
+     "target": "section:nth-child(3) > .max-w-\\[var\\(--alts-frame\\,1640px\\)\\].md\\:px-\\[var\\(--alts-gutter\\,24px\\)\\].mx-auto > .md\\:border-x.border-\\[color\\:var\\(--frame-line\\)\\].relative > .lg\\:pt-12.pb-10.md\\:px-10 > .md\\:mb-20.lg\\:mb-28.mb-14 > .pr-2.opacity-80",
+     "html": "<span class=\"pr-2 opacity-80\">[<!-- -->01<!-- -->]</span>"
+    },
+    {
+     "target": "#suite-tab-1",
+     "html": "<button type=\"button\" role=\"tab\" id=\"suite-tab-1\" aria-selected=\"false\" aria-controls=\"suite-panel\" class=\"flex w-full cursor-pointer items-center gap-3 px-5 md"
+    }
+   ]
+  },
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "help": "Heading levels should only increase by one",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".gap-x-8 > div:nth-child(1) > h4",
+     "html": "<h4 class=\"text-sm mb-4 font-medium text-white\">Features</h4>"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 53,
+   "samples": [
+    {
+     "target": ".mb-12",
+     "html": "<div class=\"pt-8 mb-12 lg:hidden\">"
+    },
+    {
+     "target": ".gap-x-8 > div:nth-child(1) > h4",
+     "html": "<h4 class=\"text-sm mb-4 font-medium text-white\">Features</h4>"
+    },
+    {
+     "target": ".gap-x-8 > div:nth-child(1) > .space-y-1 > .py-0:nth-child(1)",
+     "html": "<li class=\"hover:text-white font-medium py-0 \"><a href=\"/features/email-marketing\">Email Marketing</a></li>"
+    }
+   ]
+  },
+  {
+   "id": "svg-img-alt",
+   "impact": "serious",
+   "help": "<svg> elements with an img or image role must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/svg-img-alt?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ],
+   "count": 4,
+   "samples": [
+    {
+     "target": ".md\\:h-\\[170px\\].text-white\\/60[href$=\"stripe\"] > .w-8.h-8[role=\"img\"]",
+     "html": "<svg stroke=\"currentColor\" fill=\"currentColor\" stroke-width=\"0\" role=\"img\" viewBox=\"0 0 24 24\" class=\"h-8 w-8\" height=\"1em\" width=\"1em\" xmlns=\"http://www.w3.org"
+    },
+    {
+     "target": ".md\\:h-\\[170px\\].text-white\\/60[href$=\"woocommerce\"] > .w-8.h-8[role=\"img\"]",
+     "html": "<svg stroke=\"currentColor\" fill=\"currentColor\" stroke-width=\"0\" role=\"img\" viewBox=\"0 0 24 24\" class=\"h-8 w-8\" height=\"1em\" width=\"1em\" xmlns=\"http://www.w3.org"
+    },
+    {
+     "target": ".md\\:h-\\[170px\\].text-white\\/60[href$=\"bigcommerce\"] > .w-8.h-8[role=\"img\"]",
+     "html": "<svg stroke=\"currentColor\" fill=\"currentColor\" stroke-width=\"0\" role=\"img\" viewBox=\"0 0 24 24\" class=\"h-8 w-8\" height=\"1em\" width=\"1em\" xmlns=\"http://www.w3.org"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 0
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "maxArea": 0,
+    "intervals": 7
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 7
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 1,
+  "infinite": 1,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": []
+  },
+  "movingAfter5s": false,
+  "movingViews": [],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 66,
+ "score": 69,
+ "breakdown": {
+  "axe": 18,
+  "contrast": 66,
+  "keyboard": 91,
+  "structure": 100,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[致命的] Buttons must have discernible text（button-name・2か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・104か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] <svg> elements with an img or image role must have alternative text（svg-img-alt・4か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 45/132 個のテキストがAA未満（例：「[」2.07:1、「[」2.07:1、「[」2.07:1）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Heading levels should only increase by one（heading-order・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・53か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 80 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "読み込み5秒後に動き続ける要素なし"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".text-secondary-foreground\\/60",
+     "html": "<button class=\"p-2 text-secondary-foreground/60 hover:text-foreground transition-colors cursor-pointer\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 104,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".select-none.xl\\:text-\\[15px\\][data-nav-trigger=\"true\"]:nth-child(1) > .xl\\:px-2\\.5.group-hover\\:bg-muted.dark\\:group-hover\\:bg-muted\\/50",
+     "html": "<span class=\"inline-flex items-center gap-1.5 rounded-full px-1.5 xl:px-2.5 py-1.5 group-hover:bg-muted dark:group-hover:bg-muted/50\">"
+    },
+    {
+     "target": ".select-none.xl\\:text-\\[15px\\][data-nav-trigger=\"true\"]:nth-child(2) > .xl\\:px-2\\.5.group-hover\\:bg-muted.dark\\:group-hover\\:bg-muted\\/50",
+     "html": "<span class=\"inline-flex items-center gap-1.5 rounded-full px-1.5 xl:px-2.5 py-1.5 group-hover:bg-muted dark:group-hover:bg-muted/50\">"
+    },
+    {
+     "target": ".select-none.xl\\:text-\\[15px\\][data-nav-trigger=\"true\"]:nth-child(3) > .xl\\:px-2\\.5.group-hover\\:bg-muted.dark\\:group-hover\\:bg-muted\\/50",
+     "html": "<span class=\"inline-flex items-center gap-1.5 rounded-full px-1.5 xl:px-2.5 py-1.5 group-hover:bg-muted dark:group-hover:bg-muted/50\">"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "svg-img-alt",
+   "impact": "serious",
+   "help": "<svg> elements with an img or image role must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/svg-img-alt?application=axeAPI",
+   "count": 4,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".md\\:h-\\[170px\\].text-white\\/60[href$=\"stripe\"] > .w-8.h-8[role=\"img\"]",
+     "html": "<svg stroke=\"currentColor\" fill=\"currentColor\" stroke-width=\"0\" role=\"img\" viewBox=\"0 0 24 24\" class=\"h-8 w-8\" height=\"1em\" width=\"1em\" xmlns=\"http://www.w3.org"
+    },
+    {
+     "target": ".md\\:h-\\[170px\\].text-white\\/60[href$=\"woocommerce\"] > .w-8.h-8[role=\"img\"]",
+     "html": "<svg stroke=\"currentColor\" fill=\"currentColor\" stroke-width=\"0\" role=\"img\" viewBox=\"0 0 24 24\" class=\"h-8 w-8\" height=\"1em\" width=\"1em\" xmlns=\"http://www.w3.org"
+    },
+    {
+     "target": ".md\\:h-\\[170px\\].text-white\\/60[href$=\"bigcommerce\"] > .w-8.h-8[role=\"img\"]",
+     "html": "<svg stroke=\"currentColor\" fill=\"currentColor\" stroke-width=\"0\" role=\"img\" viewBox=\"0 0 24 24\" class=\"h-8 w-8\" height=\"1em\" width=\"1em\" xmlns=\"http://www.w3.org"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ]
+  },
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "help": "Heading levels should only increase by one",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".space-y-10:nth-child(2) > div > h4",
+     "html": "<h4 class=\"text-sm mb-4 font-medium text-white\">Features</h4>"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 53,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".footer-columns > .lg\\:block.hidden",
+     "html": "<div class=\"hidden lg:block\">"
+    },
+    {
+     "target": ".space-y-10:nth-child(2) > div > h4",
+     "html": "<h4 class=\"text-sm mb-4 font-medium text-white\">Features</h4>"
+    },
+    {
+     "target": ".space-y-10:nth-child(2) > div > .space-y-1 > .py-0:nth-child(1)",
+     "html": "<li class=\"hover:text-white font-medium py-0 \"><a href=\"/features/email-marketing\">Email Marketing</a></li>"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

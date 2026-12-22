@@ -1,0 +1,275 @@
+{
+ "id": "db10a7da76db",
+ "url": "https://recruit.itfor.co.jp/",
+ "domain": "recruit.itfor.co.jp",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-22",
+ "date": "2026-12-22",
+ "auditedAt": "2026-12-22T01:30:46.655Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://recruit.itfor.co.jp/",
+ "static": {
+  "title": "アイティフォー（ITFOR）採用サイト｜新卒・中途採用情報",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "ITのチカラで、地域の幸せを創る。"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 96,
+  "imgNoAlt": 0,
+  "ogImage": "https://recruit.itfor.co.jp/wp-content/themes/itfor/img/common/ogp.png",
+  "description": "株式会社アイティフォー（ITFOR）の公式採用サイト。1972年創業、東証プライム上場の独立系SIerです。地方銀行の70％以上が導入するシステムなど、ITで地域社会を支える仕事や社員の声、働く環境、新卒・中途採用の募集要項をご紹介します。"
+ },
+ "axePC": [
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".header__menu-btn",
+     "html": "<button type=\"button\" class=\"header__menu-btn pc-only js-menu-open\" aria-expanded=\"false\" aria-controls=\"nav\">"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 3,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 44,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 144,
+  "passAA": 142,
+  "passAAA": 140,
+  "min": 1.48,
+  "fails": [
+   {
+    "text": "新卒社員",
+    "ratio": 1.48,
+    "fs": 18,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "40回以上の対話、１年越しの受注。",
+    "ratio": 1.65,
+    "fs": 18,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "aria-dialog-name",
+   "impact": "serious",
+   "help": "ARIA dialog and alertdialog nodes should have an accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-dialog-name?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#controlled_banner-cookie_consent-consent_banner",
+     "html": "<div role=\"dialog\" aria-labelledby=\"consent_banner_title\" id=\"controlled_banner-cookie_consent-consent_banner\" class=\"cookie_consent-consent_banner cookie_conse"
+    }
+   ]
+  },
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".menu-toggle",
+     "html": "<button type=\"button\" class=\"menu-toggle sp-only js-menu-open\" aria-expanded=\"false\" aria-controls=\"nav\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "Entry",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": false,
+  "escCloses": false,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 1,
+   "cells": 0,
+   "fps": 59
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "intervals": 7,
+    "maxArea": 0
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 0,
+   "intervals": 7,
+   "maxArea": 0
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 3,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": []
+  },
+  "movingAfter5s": false,
+  "movingViews": [],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 57,
+ "score": 85,
+ "breakdown": {
+  "axe": 59,
+  "contrast": 99,
+  "keyboard": 79,
+  "structure": 100,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[致命的] Buttons must have discernible text（button-name・1か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] ARIA dialog and alertdialog nodes should have an accessible name（aria-dialog-name・1か所・スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 2/144 個のテキストがAA未満（例：「新卒社員」1.48:1、「40回以上の対話、１年越しの」1.65:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューを開いたままTabを押すと、背後のページにフォーカスが移る"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escキーでメニューが閉じない"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 44 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "読み込み5秒後に動き続ける要素なし"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".header__menu-btn",
+     "html": "<button type=\"button\" class=\"header__menu-btn pc-only js-menu-open\" aria-expanded=\"false\" aria-controls=\"nav\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "aria-dialog-name",
+   "impact": "serious",
+   "help": "ARIA dialog and alertdialog nodes should have an accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-dialog-name?application=axeAPI",
+   "count": 1,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#controlled_banner-cookie_consent-consent_banner",
+     "html": "<div role=\"dialog\" aria-labelledby=\"consent_banner_title\" id=\"controlled_banner-cookie_consent-consent_banner\" class=\"cookie_consent-consent_banner cookie_conse"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}
