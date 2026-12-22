@@ -1,22 +1,22 @@
 {
- "generatedAt": "2026-12-22T01:33:07.520Z",
- "today": "2026-12-22",
+ "generatedAt": "2026-12-22T23:57:09.741Z",
+ "today": "2026-12-23",
  "nextThursday": "2026-12-24",
  "weekRange": {
   "from": "2026-12-18",
   "to": "2026-12-24"
  },
  "thisWeek": [
+  "8a8e2bbd3b6b",
   "db4c2f5aa58f",
   "0d66e3703356",
-  "1da789af4f68",
-  "4908c5ed8f38",
-  "23ce1eebf01d"
+  "2ecc1ff1df24",
+  "1da789af4f68"
  ],
  "queueLength": 0,
  "lastCollect": {
-  "date": "2026-12-22",
-  "at": "2026-12-22T01:23:09.219Z",
+  "date": "2026-12-23",
+  "at": "2026-12-22T23:49:24.987Z",
   "sources": [
    {
     "id": "good-web-design",
@@ -26,17 +26,17 @@
    {
     "id": "minimal-gallery",
     "found": 23,
-    "added": 2
+    "added": 1
    },
    {
     "id": "io3000",
     "found": 12,
-    "added": 2
+    "added": 0
    },
    {
     "id": "webdesigngarden",
     "found": 10,
-    "added": 1
+    "added": 0
    },
    {
     "id": "1guu",
@@ -56,23 +56,23 @@
    {
     "id": "s5-style",
     "found": 119,
-    "added": 2
+    "added": 1
    },
    {
     "id": "muuuuu",
     "found": 95,
-    "added": 0
+    "added": 1
    },
    {
     "id": "901-design",
     "found": 12,
-    "added": 1
+    "added": 0
    },
    {
     "id": "prtimes",
-    "found": 11,
-    "added": 8,
-    "note": "タイトル条件に合うリリース 11件 "
+    "found": 15,
+    "added": 10,
+    "note": "タイトル条件に合うリリース 15件 "
    }
   ]
  },
@@ -123,6 +123,326 @@
   }
  ],
  "sites": [
+  {
+   "id": "8a8e2bbd3b6b",
+   "url": "https://recruit.weddingpark.co.jp/",
+   "domain": "recruit.weddingpark.co.jp",
+   "title": "採用特設サイト｜株式会社ウエディングパーク",
+   "ogImage": "https://recruit.weddingpark.co.jp/og.png",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-23",
+   "discoveredAt": "2026-12-23",
+   "ok": true,
+   "score": 96,
+   "breakdown": {
+    "axe": 93,
+    "contrast": 100,
+    "keyboard": 91,
+    "structure": 100,
+    "motion": 100
+   },
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 2
+  },
+  {
+   "id": "2ecc1ff1df24",
+   "url": "https://f-innovations.net/",
+   "domain": "f-innovations.net",
+   "title": "ファーストイノベーション10周年記念サイト『FI NEXT』",
+   "ogImage": "https://f-innovations.net/assets/brand/fi-next-supplied/fi-next-share.png",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-23",
+   "discoveredAt": "2026-12-23",
+   "ok": true,
+   "score": 93,
+   "breakdown": {
+    "axe": 80,
+    "contrast": 100,
+    "keyboard": 92,
+    "structure": 100,
+    "motion": 100
+   },
+   "axeSevere": 1,
+   "bad": 1,
+   "warn": 2
+  },
+  {
+   "id": "43991d412531",
+   "url": "https://www.plenus.co.jp/",
+   "domain": "plenus.co.jp",
+   "title": "Plenus",
+   "ogImage": "https://www.plenus.co.jp/img/ogp.png",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-23",
+   "discoveredAt": "2026-12-23",
+   "ok": true,
+   "score": 86,
+   "breakdown": {
+    "axe": 64,
+    "contrast": 99,
+    "keyboard": 82,
+    "structure": 92,
+    "motion": 100
+   },
+   "axeSevere": 2,
+   "bad": 2,
+   "warn": 7
+  },
+  {
+   "id": "7922eed7a622",
+   "url": "https://www.a-sas.ne.jp/feature/",
+   "domain": "a-sas.ne.jp",
+   "title": "誰でもスマホの特徴｜誰でもスマホ【公式】",
+   "ogImage": "https://www.a-sas.ne.jp/opengraph-image.png",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-23",
+   "discoveredAt": "2026-12-23",
+   "ok": true,
+   "score": 84,
+   "breakdown": {
+    "axe": 74,
+    "contrast": 96,
+    "keyboard": 89,
+    "structure": 81,
+    "motion": 75
+   },
+   "axeSevere": 1,
+   "bad": 3,
+   "warn": 5
+  },
+  {
+   "id": "e325840534d9",
+   "url": "https://www.belle-cheveu.com/",
+   "domain": "belle-cheveu.com",
+   "title": "ヘッドスパ専門店ベルシュヴー【公式】 | 東京4店舗 | 2006年創業",
+   "ogImage": "https://www.belle-cheveu.com/img/hero_top1.webp",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-23",
+   "discoveredAt": "2026-12-23",
+   "ok": true,
+   "score": 84,
+   "breakdown": {
+    "axe": 57,
+    "contrast": 99,
+    "keyboard": 76,
+    "structure": 100,
+    "motion": 100
+   },
+   "axeSevere": 2,
+   "bad": 2,
+   "warn": 7
+  },
+  {
+   "id": "5a0cb6c1a8be",
+   "url": "https://suki-project.com/",
+   "domain": "suki-project.com",
+   "title": "SUKI — A platform dedicated to Japan's people, land and culture",
+   "ogImage": "https://cdn.sanity.io/images/cu91stib/production/ce47e4f3a147858420d07bbc6bc03fa8296fefb3-1200x630.jpg?w=1200&q=80&auto=format",
+   "sources": [
+    "muuuuu"
+   ],
+   "manual": false,
+   "date": "2026-12-23",
+   "discoveredAt": "2026-12-23",
+   "ok": true,
+   "score": 82,
+   "breakdown": {
+    "axe": 75,
+    "contrast": 100,
+    "keyboard": 48,
+    "structure": 92,
+    "motion": 100
+   },
+   "axeSevere": 1,
+   "bad": 2,
+   "warn": 3
+  },
+  {
+   "id": "9c8f59c327a6",
+   "url": "https://ax-career.worksid.co.jp/",
+   "domain": "ax-career.worksid.co.jp",
+   "title": "ワークスアイディ AX採用サイト",
+   "ogImage": "https://storage.googleapis.com/production-os-assets/assets/c83213f2-412c-4fee-b296-de0359a7ca4b",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-23",
+   "discoveredAt": "2026-12-23",
+   "ok": true,
+   "score": 77,
+   "breakdown": {
+    "axe": 44,
+    "contrast": 98,
+    "keyboard": 78,
+    "structure": 100,
+    "motion": 75
+   },
+   "axeSevere": 3,
+   "bad": 5,
+   "warn": 4
+  },
+  {
+   "id": "6d92609fb4ab",
+   "url": "https://itso.co.jp/",
+   "domain": "itso.co.jp",
+   "title": "株式会社ITSO - Hyperautomation Company",
+   "ogImage": "https://itso.co.jp/wp-content/uploads/2023/11/ogp.jpg",
+   "sources": [
+    "s5-style"
+   ],
+   "manual": false,
+   "date": "2026-12-23",
+   "discoveredAt": "2026-12-23",
+   "ok": true,
+   "score": 73,
+   "breakdown": {
+    "axe": 54,
+    "contrast": 93,
+    "keyboard": 79,
+    "structure": 92,
+    "motion": 45
+   },
+   "axeSevere": 2,
+   "bad": 3,
+   "warn": 7
+  },
+  {
+   "id": "3d9ebef325b4",
+   "url": "https://www.piphotonics.com/ir/",
+   "domain": "piphotonics.com",
+   "title": "IR情報 | 新しい光の使い方を追求するパイフォトニクス株式会社",
+   "ogImage": "https://www.piphotonics.com/pip_cms/wp-content/themes/pip/src/images/ogp/ogp_top.jpg",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-23",
+   "discoveredAt": "2026-12-23",
+   "ok": true,
+   "score": 69,
+   "breakdown": {
+    "axe": 45,
+    "contrast": 92,
+    "keyboard": 33,
+    "structure": 88,
+    "motion": 100
+   },
+   "axeSevere": 2,
+   "bad": 3,
+   "warn": 8
+  },
+  {
+   "id": "79a05b6692a1",
+   "url": "https://www.phileweb.com/",
+   "domain": "phileweb.com",
+   "title": "PHILE WEB｜AV/オーディオ/ガジェット",
+   "ogImage": "",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-23",
+   "discoveredAt": "2026-12-23",
+   "ok": true,
+   "score": 66,
+   "breakdown": {
+    "axe": 0,
+    "contrast": 98,
+    "keyboard": 79,
+    "structure": 68,
+    "motion": 100
+   },
+   "axeSevere": 6,
+   "bad": 9,
+   "warn": 9
+  },
+  {
+   "id": "457b3f77eae6",
+   "url": "https://www.smartpage.jp/",
+   "domain": "smartpage.jp",
+   "title": "かんたんホームページ制作なら「Smartpage」",
+   "ogImage": "",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-23",
+   "discoveredAt": "2026-12-23",
+   "ok": true,
+   "score": 61,
+   "breakdown": {
+    "axe": 16,
+    "contrast": 91,
+    "keyboard": 87,
+    "structure": 68,
+    "motion": 45
+   },
+   "axeSevere": 3,
+   "bad": 5,
+   "warn": 9
+  },
+  {
+   "id": "20dd6e0dc823",
+   "url": "https://cedarcreative.net/",
+   "domain": "cedarcreative.net",
+   "title": "Cedar",
+   "ogImage": "",
+   "sources": [
+    "minimal-gallery"
+   ],
+   "manual": false,
+   "date": "2026-12-23",
+   "discoveredAt": "2026-12-23",
+   "ok": true,
+   "score": 57,
+   "breakdown": {
+    "axe": 0,
+    "contrast": 83,
+    "keyboard": 62,
+    "structure": 71,
+    "motion": 85
+   },
+   "axeSevere": 3,
+   "bad": 6,
+   "warn": 10
+  },
+  {
+   "id": "895fea1557bb",
+   "url": "https://www.florentyna.co.jp/christmas/2026/",
+   "domain": "florentyna.co.jp",
+   "title": "灯りをつなぐ夜｜クリスマスのご挨拶 2026｜フロレンティナ × アメリア・テクノロジー",
+   "ogImage": "https://www.florentyna.co.jp/assets/season/christmas-2026/og.jpg?v=64276999",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-23",
+   "discoveredAt": "2026-12-23",
+   "ok": false,
+   "error": "page.addScriptTag: Executing inline script violates the following Content Security Policy directive 'script-src 'self' 'sha256-VLuYQvMoAvK+J5kPqgXqp3A5GYMUG2yCBOFIfUUVMxo=' 'sha256-wp0LZ8rdL3zVrHjQaB0mdFqjsdLF2HSJtE91KUIf2dw=' https://*.googletagmanager.com https://*.google-analytics.com https://www",
+   "score": null,
+   "breakdown": null,
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 0
+  },
   {
    "id": "23ce1eebf01d",
    "url": "https://www.daio-group.co.jp/recruit/",

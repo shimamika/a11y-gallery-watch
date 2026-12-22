@@ -339,7 +339,8 @@
   "sources": [
    "io3000",
    "s5-style",
-   "sankoudesign"
+   "sankoudesign",
+   "webdesigngarden"
   ]
  },
  "https://www.jafco.co.jp/": {
@@ -399,7 +400,8 @@
   "firstSeen": "2026-12-09",
   "sources": [
    "webdesigngarden",
-   "muuuuu"
+   "muuuuu",
+   "s5-style"
   ]
  },
  "https://www.hyperion.co.jp/": {
@@ -637,7 +639,8 @@
   "firstSeen": "2026-12-09",
   "sources": [
    "sankoudesign",
-   "muuuuu"
+   "muuuuu",
+   "brilliantdesign"
   ]
  },
  "https://www.sa-nu.com/shell": {
@@ -3209,6 +3212,84 @@
  },
  "https://umino-re.com/": {
   "firstSeen": "2026-12-22",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://cedarcreative.net/": {
+  "firstSeen": "2026-12-23",
+  "sources": [
+   "minimal-gallery"
+  ]
+ },
+ "https://itso.co.jp/": {
+  "firstSeen": "2026-12-23",
+  "sources": [
+   "s5-style"
+  ]
+ },
+ "https://suki-project.com/": {
+  "firstSeen": "2026-12-23",
+  "sources": [
+   "muuuuu"
+  ]
+ },
+ "https://www.plenus.co.jp/": {
+  "firstSeen": "2026-12-23",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://www.belle-cheveu.com/": {
+  "firstSeen": "2026-12-23",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://www.phileweb.com/": {
+  "firstSeen": "2026-12-23",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://www.a-sas.ne.jp/feature/": {
+  "firstSeen": "2026-12-23",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://ax-career.worksid.co.jp/": {
+  "firstSeen": "2026-12-23",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://www.smartpage.jp/": {
+  "firstSeen": "2026-12-23",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://recruit.weddingpark.co.jp/": {
+  "firstSeen": "2026-12-23",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://www.piphotonics.com/ir/": {
+  "firstSeen": "2026-12-23",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://www.florentyna.co.jp/christmas/2026/": {
+  "firstSeen": "2026-12-23",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://f-innovations.net/": {
+  "firstSeen": "2026-12-23",
   "sources": [
    "prtimes"
   ]

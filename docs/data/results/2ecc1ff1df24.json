@@ -1,0 +1,261 @@
+{
+ "id": "2ecc1ff1df24",
+ "url": "https://f-innovations.net/",
+ "domain": "f-innovations.net",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-23",
+ "date": "2026-12-23",
+ "auditedAt": "2026-12-22T23:56:07.994Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://f-innovations.net/",
+ "static": {
+  "title": "ファーストイノベーション10周年記念サイト『FI NEXT』",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "イノベーションを、次のステージへ。"
+  ],
+  "hasMain": true,
+  "skipLink": "本文へ移動",
+  "zoomBlocked": false,
+  "imgTotal": 55,
+  "imgNoAlt": 0,
+  "ogImage": "https://f-innovations.net/assets/brand/fi-next-supplied/fi-next-share.png",
+  "description": "ファーストイノベーションの設立10周年記念サイト「FI NEXT」。地域応援・学生支援・文化交流・AIやWEB・SNSの挑戦を、活動記録・写真・プレス記事で紹介。人と企業、地域をつないできた歩みを、次の10年へつなぎます。"
+ },
+ "axePC": [
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 11,
+   "samples": [
+    {
+     "target": ".fi-hero-scroll",
+     "html": "<a class=\"fi-hero-scroll\" href=\"#about\" aria-label=\"はじまりから読む\"><span>SCROLL TO EXPLORE</span><span aria-hidden=\"true\">↓</span></a>"
+    },
+    {
+     "target": "a[href$=\"fi-061/\"]",
+     "html": "<a href=\"/records/fi-061/\" aria-labelledby=\"work-title-ses-plus work-read-ses-plus\">"
+    },
+    {
+     "target": "a[href$=\"fi-098/\"]",
+     "html": "<a href=\"/records/fi-098/\" aria-labelledby=\"work-title-optis work-read-optis\">"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 23,
+  "autoplayVideosReduced": 0,
+  "pauseControl": true
+ },
+ "keyboard": {
+  "stops": 80,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [
+   "a「はじまりから読む↗」(1.24:1)",
+   "a「現在の仕事を見る →」(1.24:1)",
+   "a「はじまりから読む」(1.24:1)",
+   "a「03仲間との歩みへ→」(1.29:1)",
+   "a「05実績の章へ→」(1.49:1)",
+   "a「再出発の一歩を、ともに。災害や火災からの再建に向け、立ち上げと情報発信を支援。↗」(2.56:1)",
+   "a「これからの歩みへ ↗」(1.33:1)",
+   "a「ページの先頭へ ↑」(1.32:1)",
+   "a「FI NEXT トップ」(1.32:1)"
+  ],
+  "weakOutlineCount": 9,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 316,
+  "passAA": 315,
+  "passAAA": 275,
+  "min": 3.95,
+  "fails": [
+   {
+    "text": "想像の、その先へ。",
+    "ratio": 3.95,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(224,237,255)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 11,
+   "samples": [
+    {
+     "target": "a[href$=\"fi-061/\"]",
+     "html": "<a href=\"/records/fi-061/\" aria-labelledby=\"work-title-ses-plus work-read-ses-plus\">"
+    },
+    {
+     "target": "a[href$=\"fi-098/\"]",
+     "html": "<a href=\"/records/fi-098/\" aria-labelledby=\"work-title-optis work-read-optis\">"
+    },
+    {
+     "target": "a[href$=\"fi-055/\"]",
+     "html": "<a href=\"/records/fi-055/\" aria-labelledby=\"work-title-lumina work-read-lumina\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "メニュー",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": true,
+  "focusReturns": true
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 2,
+   "cells": 0,
+   "fps": 50
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "intervals": 7,
+    "maxArea": 0
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 0,
+   "intervals": 7,
+   "maxArea": 0
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": "装飾の動きを停止 装飾の動きを停止 動きを停止",
+  "carousels": 0,
+  "infinite": 23,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": []
+  },
+  "movingAfter5s": false,
+  "movingViews": [],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 62,
+ "score": 93,
+ "breakdown": {
+  "axe": 80,
+  "contrast": 100,
+  "keyboard": 92,
+  "structure": 100,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must have their visible text as part of their accessible name（label-content-name-mismatch・11か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 1/316 個のテキストがAA未満（例：「想像の、その先へ。」3.95:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカス枠と背景のコントラストが3:1未満 9か所（例：a「はじまりから読む↗」(1.24:1)、a「現在の仕事を見る →」(1.24:1)）"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 80 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "スマホメニュー",
+   "text": "メニューボタン「メニュー」は開閉・フォーカス管理・Escまで正しく動く"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "読み込み5秒後に動き続ける要素なし"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "count": 11,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".fi-hero-scroll",
+     "html": "<a class=\"fi-hero-scroll\" href=\"#about\" aria-label=\"はじまりから読む\"><span>SCROLL TO EXPLORE</span><span aria-hidden=\"true\">↓</span></a>"
+    },
+    {
+     "target": "a[href$=\"fi-061/\"]",
+     "html": "<a href=\"/records/fi-061/\" aria-labelledby=\"work-title-ses-plus work-read-ses-plus\">"
+    },
+    {
+     "target": "a[href$=\"fi-098/\"]",
+     "html": "<a href=\"/records/fi-098/\" aria-labelledby=\"work-title-optis work-read-optis\">"
+    }
+   ],
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ]
+  }
+ ]
+}

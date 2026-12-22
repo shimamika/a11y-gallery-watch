@@ -1,0 +1,697 @@
+{
+ "id": "20dd6e0dc823",
+ "url": "https://cedarcreative.net/",
+ "domain": "cedarcreative.net",
+ "sources": [
+  "minimal-gallery"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-23",
+ "date": "2026-12-23",
+ "auditedAt": "2026-12-22T23:50:21.490Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://cedarcreative.net/",
+ "static": {
+  "title": "Cedar",
+  "lang": "en",
+  "h1Count": 0,
+  "h1Text": [],
+  "hasMain": false,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 121,
+  "imgNoAlt": 0,
+  "ogImage": "",
+  "description": ""
+ },
+ "axePC": [
+  {
+   "id": "aria-required-parent",
+   "impact": "critical",
+   "help": "Certain ARIA roles must be contained by particular parents",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-required-parent?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag131"
+   ],
+   "count": 14,
+   "samples": [
+    {
+     "target": ".logo-slot.w-dyn-item[role=\"listitem\"]:nth-child(1)",
+     "html": "<div role=\"listitem\" class=\"logo-slot w-dyn-item\" style=\"margin-right: 80px;\"><img src=\"https://cdn.prod.website-files.com/6a3044bc6932592a675933d3/6a550a0967ad"
+    },
+    {
+     "target": ".logo-slot.w-dyn-item[role=\"listitem\"]:nth-child(2)",
+     "html": "<div role=\"listitem\" class=\"logo-slot w-dyn-item\" style=\"margin-right: 80px;\"><img src=\"https://cdn.prod.website-files.com/6a3044bc6932592a675933d3/6a550a0a67ad"
+    },
+    {
+     "target": ".logo-slot.w-dyn-item[role=\"listitem\"]:nth-child(3)",
+     "html": "<div role=\"listitem\" class=\"logo-slot w-dyn-item\" style=\"margin-right: 80px;\"><img src=\"https://cdn.prod.website-files.com/6a3044bc6932592a675933d3/6a550a0967ad"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".cf-copy",
+     "html": "<div class=\"cf-copy\">Copyright Cedar Creative 2026</div>"
+    },
+    {
+     "target": ".cf-built",
+     "html": "<a class=\"cf-built\" href=\"https://originbrand.io\" target=\"_blank\" rel=\"noopener\">Built by Origin</a>"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".cf-links",
+     "html": "<nav class=\"cf-links\"><a href=\"/\" class=\"w--current\">Home</a><a href=\"/work\">Work</a><a href=\"/post\">Post</a><a href=\"/about\">About</a><a href=\"/contact\">Contac"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 11,
+   "samples": [
+    {
+     "target": ".nav-logo.w--current[aria-current=\"page\"]",
+     "html": "<a href=\"/\" aria-current=\"page\" class=\"nav-logo w-inline-block w--current\">"
+    },
+    {
+     "target": ".nav-mark",
+     "html": "<a href=\"/\" class=\"nav-mark w-inline-block w--current\">"
+    },
+    {
+     "target": ".work-card[data-industry=\"Non-Profit\"][data-cedar-crop=\"\"]:nth-child(1) > .work-card-link.w-inline-block",
+     "html": "<a href=\"/work/mississippi-baptist-childrens-village-to-be\" class=\"work-card-link w-inline-block\"></a>"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 43,
+   "samples": [
+    {
+     "target": ".nav-links",
+     "html": "<div class=\"nav-links\"><a href=\"/work\" class=\"nav-link\">Work</a><a href=\"/post\" class=\"nav-link\">Post</a><a href=\"/about\" class=\"nav-link\">About</a><a href=\"/co"
+    },
+    {
+     "target": "img[width=\"Auto\"]",
+     "html": "<img src=\"https://cdn.prod.web...\" loading=\"lazy\" width=\"Auto\" height=\"Auto\" alt=\"Cedar Creative cinem...\" srcset=\"https://cdn.prod.web...\" sizes=\"100vw\" class="
+    },
+    {
+     "target": ".hero-overlay",
+     "html": "<div class=\"hero-overlay\">"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 3,
+  "intervals": 3,
+  "maxArea": 100,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 1,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 49,
+  "trapped": false,
+  "indicatorRatio": 0.967741935483871,
+  "noIndicator": [
+   "iframe「Cedar Creative reel」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [
+   "input「Search projects」",
+   "button「Brand Film」",
+   "button「Commercial」",
+   "button「Documentary」",
+   "button「Explainer」",
+   "button「Music Video」",
+   "button「Short Film」",
+   "button「Corporate」",
+   "button「Education」",
+   "button「Entertainment」"
+  ],
+  "hiddenFocusCount": 18,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 24,
+  "passAA": 20,
+  "passAAA": 13,
+  "min": 1.11,
+  "fails": [
+   {
+    "text": "Work",
+    "ratio": 1.11,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(244,244,242)"
+   },
+   {
+    "text": "Post",
+    "ratio": 1.14,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(244,244,242)"
+   },
+   {
+    "text": "Copyright Cedar Creative 2026",
+    "ratio": 2.56,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(159,177,143)"
+   },
+   {
+    "text": "Built by Origin",
+    "ratio": 2.56,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(159,177,143)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "aria-required-parent",
+   "impact": "critical",
+   "help": "Certain ARIA roles must be contained by particular parents",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-required-parent?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag131"
+   ],
+   "count": 14,
+   "samples": [
+    {
+     "target": ".logo-slot.w-dyn-item[role=\"listitem\"]:nth-child(1)",
+     "html": "<div role=\"listitem\" class=\"logo-slot w-dyn-item\" style=\"margin-right: 56px;\"><img src=\"https://cdn.prod.website-files.com/6a3044bc6932592a675933d3/6a550a0967ad"
+    },
+    {
+     "target": ".logo-slot.w-dyn-item[role=\"listitem\"]:nth-child(2)",
+     "html": "<div role=\"listitem\" class=\"logo-slot w-dyn-item\" style=\"margin-right: 56px;\"><img src=\"https://cdn.prod.website-files.com/6a3044bc6932592a675933d3/6a550a0a67ad"
+    },
+    {
+     "target": ".logo-slot.w-dyn-item[role=\"listitem\"]:nth-child(3)",
+     "html": "<div role=\"listitem\" class=\"logo-slot w-dyn-item\" style=\"margin-right: 56px;\"><img src=\"https://cdn.prod.website-files.com/6a3044bc6932592a675933d3/6a550a0967ad"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".cf-copy",
+     "html": "<div class=\"cf-copy\">Copyright Cedar Creative 2026</div>"
+    },
+    {
+     "target": ".cf-built",
+     "html": "<a class=\"cf-built\" href=\"https://originbrand.io\" target=\"_blank\" rel=\"noopener\">Built by Origin</a>"
+    }
+   ]
+  },
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "help": "Document should have one main landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html data-wf-domain=\"cedarcreative.net\" data-wf-page=\"6a2027633280b41b9b3c328a\" data-wf-site=\"6a2027613280b41b9b3c3276\" lang=\"en\" class=\" w-mod-js w-mod-touch "
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".cf-links",
+     "html": "<nav class=\"cf-links\"><a href=\"/\" class=\"w--current\">Home</a><a href=\"/work\">Work</a><a href=\"/post\">Post</a><a href=\"/about\">About</a><a href=\"/contact\">Contac"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 10,
+   "samples": [
+    {
+     "target": ".nav-mark",
+     "html": "<a href=\"/\" class=\"nav-mark w-inline-block w--current\">"
+    },
+    {
+     "target": ".cedar-reveal[data-industry=\"Non-Profit\"][data-cedar-crop=\"\"]:nth-child(1) > .work-card-link.w-inline-block",
+     "html": "<a href=\"/work/mississippi-baptist-childrens-village-to-be\" class=\"work-card-link w-inline-block\"></a>"
+    },
+    {
+     "target": "a[href$=\"little-light\"]",
+     "html": "<a href=\"/work/little-light\" class=\"work-card-link w-inline-block\"></a>"
+    }
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html data-wf-domain=\"cedarcreative.net\" data-wf-page=\"6a2027633280b41b9b3c328a\" data-wf-site=\"6a2027613280b41b9b3c3276\" lang=\"en\" class=\" w-mod-js w-mod-touch "
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 42,
+   "samples": [
+    {
+     "target": "img[width=\"Auto\"]",
+     "html": "<img src=\"https://cdn.prod.web...\" loading=\"lazy\" width=\"Auto\" height=\"Auto\" alt=\"Cedar Creative cinem...\" srcset=\"https://cdn.prod.web...\" sizes=\"100vw\" class="
+    },
+    {
+     "target": ".hero-overlay",
+     "html": "<div class=\"hero-overlay\"><p class=\"eyebrow white\">Who We Are</p><p class=\"body-sm white _100\">We partner with clients to create films built around what drives "
+    },
+    {
+     "target": ".flex-block",
+     "html": "<div class=\"w-layout-vflex flex-block\"><h2 class=\"heading-2 cedar-reveal\">Every project here made an impact.</h2><p class=\"body-sm hero-sub\">A fundraising goal."
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "Open menu",
+  "hasExpanded": false,
+  "expandedToggles": false,
+  "opened": false,
+  "focusStays": null,
+  "escCloses": null,
+  "focusReturns": null
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 1,
+   "cells": 0,
+   "fps": 27
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 6,
+    "intervals": 7,
+    "maxArea": 100
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 6,
+   "intervals": 7,
+   "maxArea": 100
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [
+   {
+    "host": "vimeo",
+    "autoplay": true,
+    "muted": true,
+    "cc": false
+   },
+   {
+    "host": "vimeo",
+    "autoplay": true,
+    "muted": true,
+    "cc": false
+   },
+   {
+    "host": "vimeo",
+    "autoplay": true,
+    "muted": true,
+    "cc": false
+   },
+   {
+    "host": "vimeo",
+    "autoplay": true,
+    "muted": true,
+    "cc": false
+   }
+  ],
+  "pauseControl": "Play With Sound",
+  "carousels": 2,
+  "infinite": 1,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 3,
+   "intervals": 3,
+   "maxArea": 100,
+   "videos": []
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー"
+  ],
+  "reducedStillMoving": true,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 62,
+ "score": 57,
+ "breakdown": {
+  "axe": 0,
+  "contrast": 83,
+  "keyboard": 62,
+  "structure": 71,
+  "motion": 85
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[致命的] Certain ARIA roles must be contained by particular parents（aria-required-parent・14か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・2か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Links must have discernible text（link-name・11か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 4/24 個のテキストがAA未満（例：「Work」1.11:1、「Post」1.14:1、「Copyright Ceda」2.56:1）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 18か所（例：input「Search projects」、button「Brand Film」）"
+  },
+  {
+   "level": "bad",
+   "area": "スマホメニュー",
+   "text": "Enterキーでメニューが開かない"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Landmarks should have a unique role or role/label/title (i.e. accessible name) combination（landmark-unique・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・43か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Document should have one main landmark（landmark-one-main・1か所・スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Page should contain a level-one heading（page-has-heading-one・1か所・スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 3%（例：iframe「Cedar Creative reel」）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "h1 がない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "main ランドマークがない"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも動き続ける"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "埋め込み動画 4本（vimeo）：字幕の有無は目視で確認"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "動き続ける要素があり、止めるボタン「Play With Sound」がある"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "aria-required-parent",
+   "impact": "critical",
+   "help": "Certain ARIA roles must be contained by particular parents",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-required-parent?application=axeAPI",
+   "count": 14,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".logo-slot.w-dyn-item[role=\"listitem\"]:nth-child(1)",
+     "html": "<div role=\"listitem\" class=\"logo-slot w-dyn-item\" style=\"margin-right: 80px;\"><img src=\"https://cdn.prod.website-files.com/6a3044bc6932592a675933d3/6a550a0967ad"
+    },
+    {
+     "target": ".logo-slot.w-dyn-item[role=\"listitem\"]:nth-child(2)",
+     "html": "<div role=\"listitem\" class=\"logo-slot w-dyn-item\" style=\"margin-right: 80px;\"><img src=\"https://cdn.prod.website-files.com/6a3044bc6932592a675933d3/6a550a0a67ad"
+    },
+    {
+     "target": ".logo-slot.w-dyn-item[role=\"listitem\"]:nth-child(3)",
+     "html": "<div role=\"listitem\" class=\"logo-slot w-dyn-item\" style=\"margin-right: 80px;\"><img src=\"https://cdn.prod.website-files.com/6a3044bc6932592a675933d3/6a550a0967ad"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag131"
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".cf-copy",
+     "html": "<div class=\"cf-copy\">Copyright Cedar Creative 2026</div>"
+    },
+    {
+     "target": ".cf-built",
+     "html": "<a class=\"cf-built\" href=\"https://originbrand.io\" target=\"_blank\" rel=\"noopener\">Built by Origin</a>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "count": 11,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".nav-logo.w--current[aria-current=\"page\"]",
+     "html": "<a href=\"/\" aria-current=\"page\" class=\"nav-logo w-inline-block w--current\">"
+    },
+    {
+     "target": ".nav-mark",
+     "html": "<a href=\"/\" class=\"nav-mark w-inline-block w--current\">"
+    },
+    {
+     "target": ".work-card[data-industry=\"Non-Profit\"][data-cedar-crop=\"\"]:nth-child(1) > .work-card-link.w-inline-block",
+     "html": "<a href=\"/work/mississippi-baptist-childrens-village-to-be\" class=\"work-card-link w-inline-block\"></a>"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".cf-links",
+     "html": "<nav class=\"cf-links\"><a href=\"/\" class=\"w--current\">Home</a><a href=\"/work\">Work</a><a href=\"/post\">Post</a><a href=\"/about\">About</a><a href=\"/contact\">Contac"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 43,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".nav-links",
+     "html": "<div class=\"nav-links\"><a href=\"/work\" class=\"nav-link\">Work</a><a href=\"/post\" class=\"nav-link\">Post</a><a href=\"/about\" class=\"nav-link\">About</a><a href=\"/co"
+    },
+    {
+     "target": "img[width=\"Auto\"]",
+     "html": "<img src=\"https://cdn.prod.web...\" loading=\"lazy\" width=\"Auto\" height=\"Auto\" alt=\"Cedar Creative cinem...\" srcset=\"https://cdn.prod.web...\" sizes=\"100vw\" class="
+    },
+    {
+     "target": ".hero-overlay",
+     "html": "<div class=\"hero-overlay\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "help": "Document should have one main landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+   "count": 1,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html data-wf-domain=\"cedarcreative.net\" data-wf-page=\"6a2027633280b41b9b3c328a\" data-wf-site=\"6a2027613280b41b9b3c3276\" lang=\"en\" class=\" w-mod-js w-mod-touch "
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "count": 1,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html data-wf-domain=\"cedarcreative.net\" data-wf-page=\"6a2027633280b41b9b3c328a\" data-wf-site=\"6a2027613280b41b9b3c3276\" lang=\"en\" class=\" w-mod-js w-mod-touch "
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

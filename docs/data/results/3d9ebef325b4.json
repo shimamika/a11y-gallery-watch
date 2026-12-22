@@ -1,0 +1,510 @@
+{
+ "id": "3d9ebef325b4",
+ "url": "https://www.piphotonics.com/ir/",
+ "domain": "piphotonics.com",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-23",
+ "date": "2026-12-23",
+ "auditedAt": "2026-12-22T23:55:48.006Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.piphotonics.com/ir/",
+ "static": {
+  "title": "IR情報 | 新しい光の使い方を追求するパイフォトニクス株式会社",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "IR INFORMATION IR情報"
+  ],
+  "hasMain": false,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 7,
+  "imgNoAlt": 0,
+  "ogImage": "https://www.piphotonics.com/pip_cms/wp-content/themes/pip/src/images/ogp/ogp_top.jpg",
+  "description": "私たちは人に優しい光技術を融合した製品の提供を通じて、人と社会のネットワークを融合し、地球の未来を拓きます。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 6,
+   "samples": [
+    {
+     "target": "a[href=\"\"]",
+     "html": "<a href=\"\" class=\"global-language__link\">JP</a>"
+    },
+    {
+     "target": ".xj-list__item:nth-child(1) > .xj-list__label--discro.xj-list__label > span",
+     "html": "<span>適時開示</span>"
+    },
+    {
+     "target": ".xj-list__item:nth-child(2) > .xj-list__label--info.xj-list__label > span",
+     "html": "<span>お知らせ</span>"
+    }
+   ]
+  },
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "help": "Document should have one main landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 5,
+   "samples": [
+    {
+     "target": ".page-head",
+     "html": "<div class=\"page-head\">\n    <div class=\"page-head__inner\">\n      <h1 class=\"page-head__txt\">\n        <div class=\"page-head__txt-eng fnt_rbt\">IR INFORMATION</div"
+    },
+    {
+     "target": "article",
+     "html": "<article class=\"ir-blc outer-container -basic\">"
+    },
+    {
+     "target": ".ir-category",
+     "html": "<div class=\"ir-category ir-category--toppage\">"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 80,
+  "trapped": false,
+  "indicatorRatio": 0,
+  "noIndicator": [
+   "a「Pi PHOTONICS, INC.」",
+   "a「ホロライトとは」",
+   "a「製品一覧」",
+   "a「用途・事例」",
+   "a「よくあるご質問」",
+   "a「お知らせ」",
+   "a「会社情報」",
+   "a「IR情報」",
+   "a「採用情報」",
+   "a「SDGs」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 105,
+  "passAA": 97,
+  "passAAA": 73,
+  "min": 1.16,
+  "fails": [
+   {
+    "text": "IR情報",
+    "ratio": 1.16,
+    "fs": 20,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "IR INFORMATION",
+    "ratio": 1.35,
+    "fs": 40,
+    "large": true,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "適時開示",
+    "ratio": 2.5,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "適時開示",
+    "ratio": 2.5,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "適時開示",
+    "ratio": 2.5,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "お知らせ",
+    "ratio": 3.13,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "お知らせ",
+    "ratio": 3.13,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "JP",
+    "ratio": 3.71,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(51,51,51)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 5,
+   "samples": [
+    {
+     "target": ".xj-list__item:nth-child(1) > .xj-list__label--discro.xj-list__label > span",
+     "html": "<span>適時開示</span>"
+    },
+    {
+     "target": ".xj-list__item:nth-child(2) > .xj-list__label--info.xj-list__label > span",
+     "html": "<span>お知らせ</span>"
+    },
+    {
+     "target": ".xj-list__item:nth-child(3) > .xj-list__label--discro.xj-list__label > span",
+     "html": "<span>適時開示</span>"
+    }
+   ]
+  },
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "help": "Document should have one main landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 5,
+   "samples": [
+    {
+     "target": ".page-head",
+     "html": "<div class=\"page-head\">\n    <div class=\"page-head__inner\">\n      <h1 class=\"page-head__txt\">\n        <div class=\"page-head__txt-eng fnt_rbt\">IR INFORMATION</div"
+    },
+    {
+     "target": "article",
+     "html": "<article class=\"ir-blc outer-container -basic\">"
+    },
+    {
+     "target": ".ir-category",
+     "html": "<div class=\"ir-category ir-category--toppage\">"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 28,
+   "samples": [
+    {
+     "target": ".ir-category__item:nth-child(1) > a[href$=\"performance/\"]",
+     "html": "<a href=\"/ir/performance/\">経営成績</a>"
+    },
+    {
+     "target": "a[href$=\"finance/\"]",
+     "html": "<a href=\"/ir/finance/\">財政状態</a>"
+    },
+    {
+     "target": ".ir-category__item:nth-child(1) > a[href$=\"library/\"]",
+     "html": "<a href=\"/ir/library/\">最新IR資料</a>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "MENU",
+  "hasExpanded": false,
+  "expandedToggles": false,
+  "opened": true,
+  "focusStays": false,
+  "escCloses": false,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 0
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "maxArea": 0,
+    "intervals": 7
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 7
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": []
+  },
+  "movingAfter5s": false,
+  "movingViews": [],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 58,
+ "score": 69,
+ "breakdown": {
+  "axe": 45,
+  "contrast": 92,
+  "keyboard": 33,
+  "structure": 88,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・6か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] All touch targets must be 24px large, or leave sufficient space（target-size・28か所・スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 100%（例：a「Pi PHOTONICS, INC.」、a「ホロライトとは」、a「製品一覧」）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Document should have one main landmark（landmark-one-main・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・5か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 8/105 個のテキストがAA未満（例：「IR情報」1.16:1、「IR INFORMATION」1.35:1、「適時開示」2.5:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューボタンに aria-expanded がない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューを開いたままTabを押すと、背後のページにフォーカスが移る"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escキーでメニューが閉じない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "main ランドマークがない"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "読み込み5秒後に動き続ける要素なし"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 6,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "a[href=\"\"]",
+     "html": "<a href=\"\" class=\"global-language__link\">JP</a>"
+    },
+    {
+     "target": ".xj-list__item:nth-child(1) > .xj-list__label--discro.xj-list__label > span",
+     "html": "<span>適時開示</span>"
+    },
+    {
+     "target": ".xj-list__item:nth-child(2) > .xj-list__label--info.xj-list__label > span",
+     "html": "<span>お知らせ</span>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "count": 28,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".ir-category__item:nth-child(1) > a[href$=\"performance/\"]",
+     "html": "<a href=\"/ir/performance/\">経営成績</a>"
+    },
+    {
+     "target": "a[href$=\"finance/\"]",
+     "html": "<a href=\"/ir/finance/\">財政状態</a>"
+    },
+    {
+     "target": ".ir-category__item:nth-child(1) > a[href$=\"library/\"]",
+     "html": "<a href=\"/ir/library/\">最新IR資料</a>"
+    }
+   ],
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ]
+  },
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "help": "Document should have one main landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 5,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".page-head",
+     "html": "<div class=\"page-head\">\n    <div class=\"page-head__inner\">\n      <h1 class=\"page-head__txt\">\n        <div class=\"page-head__txt-eng fnt_rbt\">IR INFORMATION</div"
+    },
+    {
+     "target": "article",
+     "html": "<article class=\"ir-blc outer-container -basic\">"
+    },
+    {
+     "target": ".ir-category",
+     "html": "<div class=\"ir-category ir-category--toppage\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

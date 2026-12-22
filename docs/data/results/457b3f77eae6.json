@@ -1,0 +1,615 @@
+{
+ "id": "457b3f77eae6",
+ "url": "https://www.smartpage.jp/",
+ "domain": "smartpage.jp",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-23",
+ "date": "2026-12-23",
+ "auditedAt": "2026-12-22T23:54:37.284Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.smartpage.jp/",
+ "static": {
+  "title": "かんたんホームページ制作なら「Smartpage」",
+  "lang": "ja",
+  "h1Count": 0,
+  "h1Text": [],
+  "hasMain": false,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 30,
+  "imgNoAlt": 2,
+  "ogImage": "",
+  "description": "国産CMSでかんたんにホームページ制作が叶います。Indeed連携やECサイト連携で顧客の要望に応えられるホームページ「Smartpage」"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".hover-underline[target=\"_blank\"]",
+     "html": "<a href=\"https://timerex.net/s/imobile-authorized/69f2bd7f/\" class=\"hover-underline\" target=\"_blank\">無料デモを体験よりご予約ください</a>"
+    },
+    {
+     "target": "a[data-page-id=\"6a0d33f4175f1201c434501b\"]",
+     "html": "<a href=\"https://www.smartpage.jp/outline\" class=\"hover-underline\" data-page-id=\"6a0d33f4175f1201c434501b\" data-heading-id=\"\">会社概要ページ</a>"
+    }
+   ]
+  },
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": "#mvbg-img-image",
+     "html": "<img id=\"mvbg-img-image\" class=\"mvbg-img-image\" src=\"/library/64cb463d38569a6be8dbdefc/6a0eb945f8f1b07b211dc1a7.png\">"
+    },
+    {
+     "target": ".nivo-main-image",
+     "html": "<img class=\"nivo-main-image\" src=\"/library/64cb463d38569a6be8dbdefc/6a0eba2ec1abb315648f26f3.png\" style=\"display: inline;\">"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".nivo-imageLink",
+     "html": "<a data-link-type=\"out\" data-page-id=\"\" data-file-download=\"\" target=\"_blank\" href=\"https://timerex.net/s/imobile-authorized/69f2bd7f/\" class=\"nivo-imageLink\" s"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 38,
+   "samples": [
+    {
+     "target": "#wrap-mvbg-img",
+     "html": "<div id=\"wrap-mvbg-img\" class=\"wrap-mvbg-img\" data-module-type=\"background\">"
+    },
+    {
+     "target": "#wrap-mvbg-movie",
+     "html": "<div id=\"wrap-mvbg-movie\" class=\"wrap-mvbg-movie hidden-phone hidden-tablet\" data-module-type=\"background\">"
+    },
+    {
+     "target": ".wrap-mvbg > .row[data-module-type=\"container\"]:nth-child(4)",
+     "html": "<div class=\"row\" data-module-type=\"container\">"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 1,
+  "intervals": 3,
+  "maxArea": 1.3,
+  "videos": [
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 90
+   }
+  ]
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 2,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 23,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [
+   "a「」",
+   "a「歯科」"
+  ],
+  "hiddenFocusCount": 2,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 70,
+  "passAA": 64,
+  "passAAA": 52,
+  "min": 3.1,
+  "fails": [
+   {
+    "text": "無料デモを体験よりご予約ください",
+    "ratio": 3.1,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(251,87,126)"
+   },
+   {
+    "text": "会社概要ページ",
+    "ratio": 3.1,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(251,87,126)"
+   },
+   {
+    "text": "Click",
+    "ratio": 3.27,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "Click",
+    "ratio": 3.27,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "Try the free demo first.",
+    "ratio": 4,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "ご相談・お問合せはこちらから",
+    "ratio": 4.44,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".hover-underline[target=\"_blank\"]",
+     "html": "<a href=\"https://timerex.net/s/imobile-authorized/69f2bd7f/\" class=\"hover-underline\" target=\"_blank\">無料デモを体験よりご予約ください</a>"
+    },
+    {
+     "target": "a[data-page-id=\"6a0d33f4175f1201c434501b\"]",
+     "html": "<a href=\"https://www.smartpage.jp/outline\" class=\"hover-underline\" data-page-id=\"6a0d33f4175f1201c434501b\" data-heading-id=\"\">会社概要ページ</a>"
+    }
+   ]
+  },
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": "#mvbg-img-image",
+     "html": "<img id=\"mvbg-img-image\" class=\"mvbg-img-image\" src=\"/library/64cb463d38569a6be8dbdefc/6a0eb945f8f1b07b211dc1a7.png\">"
+    },
+    {
+     "target": ".nivo-main-image",
+     "html": "<img class=\"nivo-main-image\" src=\"/library/64cb463d38569a6be8dbdefc/6a0eba2ec1abb315648f26f3.png\" style=\"display: inline;\">"
+    }
+   ]
+  },
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "help": "Document should have one main landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html class=\"js flexbox canvas ca...\" lang=\"ja\">"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".nivo-imageLink",
+     "html": "<a data-link-type=\"out\" data-page-id=\"\" data-file-download=\"\" target=\"_blank\" href=\"https://timerex.net/s/imobile-authorized/69f2bd7f/\" class=\"nivo-imageLink\" s"
+    }
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html class=\"js flexbox canvas ca...\" lang=\"ja\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 38,
+   "samples": [
+    {
+     "target": "#wrap-mvbg-img",
+     "html": "<div id=\"wrap-mvbg-img\" class=\"wrap-mvbg-img\" data-module-type=\"background\">"
+    },
+    {
+     "target": "#sp-wrap-mvbg-movie",
+     "html": "<div id=\"sp-wrap-mvbg-movie\" class=\"sp-wrap-mvbg-movie hidden-pc\" data-module-type=\"background\" style=\"\">"
+    },
+    {
+     "target": ".wrap-mvbg > .row[data-module-type=\"container\"]:nth-child(4)",
+     "html": "<div class=\"row\" data-module-type=\"container\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 1,
+   "cells": 0,
+   "fps": 61
+  },
+  "scrollVideos": [
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 90
+   }
+  ],
+  "views": {
+   "first": {
+    "changedIntervals": 2,
+    "intervals": 7,
+    "maxArea": 3.1
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 2,
+   "intervals": 7,
+   "maxArea": 3.1
+  },
+  "videos": [
+   {
+    "autoplay": true,
+    "playing": true,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 5,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 5,
+    "src": "https://d27fysgg6wpl43.cloudfront.net/library/64cb463d38569a6be8dbdefc/6a0c053c6df33b5ad023e630.mp4"
+   }
+  ],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 3,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 1,
+   "intervals": 3,
+   "maxArea": 1.3,
+   "videos": [
+    {
+     "started": true,
+     "stillPlaying": true,
+     "loop": true,
+     "controls": false,
+     "area": 90
+    }
+   ]
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー",
+   "スクロール先の動画"
+  ],
+  "reducedStillMoving": true,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 71,
+ "score": 61,
+ "breakdown": {
+  "axe": 16,
+  "contrast": 91,
+  "keyboard": 87,
+  "structure": 68,
+  "motion": 45
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[致命的] Images must have alternative text（image-alt・2か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・2か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Links must have discernible text（link-name・1か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 2か所（例：a「」、a「歯科」）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビュー・スクロール先の動画で5秒を過ぎても動き続ける領域（画面の約3.1%）があり、止めるボタンが見つからない"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・38か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Document should have one main landmark（landmark-one-main・1か所・スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Page should contain a level-one heading（page-has-heading-one・1か所・スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 6/70 個のテキストがAA未満（例：「無料デモを体験よりご予約くだ」3.1:1、「会社概要ページ」3.1:1、「Click」3.27:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "h1 がない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "main ランドマークがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "alt 属性がない画像 2個"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも動き続ける"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 23 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#mvbg-img-image",
+     "html": "<img id=\"mvbg-img-image\" class=\"mvbg-img-image\" src=\"/library/64cb463d38569a6be8dbdefc/6a0eb945f8f1b07b211dc1a7.png\">"
+    },
+    {
+     "target": ".nivo-main-image",
+     "html": "<img class=\"nivo-main-image\" src=\"/library/64cb463d38569a6be8dbdefc/6a0eba2ec1abb315648f26f3.png\" style=\"display: inline;\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".hover-underline[target=\"_blank\"]",
+     "html": "<a href=\"https://timerex.net/s/imobile-authorized/69f2bd7f/\" class=\"hover-underline\" target=\"_blank\">無料デモを体験よりご予約ください</a>"
+    },
+    {
+     "target": "a[data-page-id=\"6a0d33f4175f1201c434501b\"]",
+     "html": "<a href=\"https://www.smartpage.jp/outline\" class=\"hover-underline\" data-page-id=\"6a0d33f4175f1201c434501b\" data-heading-id=\"\">会社概要ページ</a>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".nivo-imageLink",
+     "html": "<a data-link-type=\"out\" data-page-id=\"\" data-file-download=\"\" target=\"_blank\" href=\"https://timerex.net/s/imobile-authorized/69f2bd7f/\" class=\"nivo-imageLink\" s"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 38,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#wrap-mvbg-img",
+     "html": "<div id=\"wrap-mvbg-img\" class=\"wrap-mvbg-img\" data-module-type=\"background\">"
+    },
+    {
+     "target": "#wrap-mvbg-movie",
+     "html": "<div id=\"wrap-mvbg-movie\" class=\"wrap-mvbg-movie hidden-phone hidden-tablet\" data-module-type=\"background\">"
+    },
+    {
+     "target": ".wrap-mvbg > .row[data-module-type=\"container\"]:nth-child(4)",
+     "html": "<div class=\"row\" data-module-type=\"container\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "help": "Document should have one main landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+   "count": 1,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html class=\"js flexbox canvas ca...\" lang=\"ja\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "count": 1,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html class=\"js flexbox canvas ca...\" lang=\"ja\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

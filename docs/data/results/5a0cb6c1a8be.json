@@ -1,0 +1,299 @@
+{
+ "id": "5a0cb6c1a8be",
+ "url": "https://suki-project.com/",
+ "domain": "suki-project.com",
+ "sources": [
+  "muuuuu"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-23",
+ "date": "2026-12-23",
+ "auditedAt": "2026-12-22T23:51:23.574Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://suki-project.com/",
+ "static": {
+  "title": "SUKI — A platform dedicated to Japan's people, land and culture",
+  "lang": "en",
+  "h1Count": 2,
+  "h1Text": [
+   "SUKI is a cultural agency focusedon curating niche artisans, placesand stories b",
+   "SUKI is a cultural agency focused on curating niche artisans, places and stories"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 26,
+  "imgNoAlt": 0,
+  "ogImage": "https://cdn.sanity.io/images/cu91stib/production/ce47e4f3a147858420d07bbc6bc03fa8296fefb3-1200x630.jpg?w=1200&q=80&auto=format",
+  "description": "SUKI is a cultural platform curating artisans, places, and stories rooted in Japanese craftsmanship, materials, and regional culture."
+ },
+ "axePC": [
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".header__center",
+     "html": "<nav class=\"header__center\">"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 6,
+   "samples": [
+    {
+     "target": ".footer__menu__item:nth-child(1) > .main__menu__link[href$=\"stories\"][external=\"false\"]",
+     "html": "<a href=\"/stories\" class=\"main__menu__link link--underline\" external=\"false\"><!--[-->Stories<!--]--></a>"
+    },
+    {
+     "target": ".footer__menu__item:nth-child(2) > .main__menu__link[href$=\"about\"][external=\"false\"]",
+     "html": "<a href=\"/about\" class=\"main__menu__link link--underline\" external=\"false\"><!--[-->About<!--]--></a>"
+    },
+    {
+     "target": ".footer__menu__item:nth-child(3) > .main__menu__link[href$=\"collection\"][external=\"false\"]",
+     "html": "<a href=\"/collection\" class=\"main__menu__link link--underline\" external=\"false\"><!--[-->Collection<!--]--></a>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 17,
+  "trapped": false,
+  "indicatorRatio": 0,
+  "noIndicator": [
+   "a「SUKI logo」",
+   "a「Stories」",
+   "a「About」",
+   "a「Collection」",
+   "a「日本語」",
+   "a「Yoru 撚/ 03」",
+   "a「Yoru 撚/ 01」",
+   "a「Sui 吹」",
+   "a「Explore the collection」",
+   "a「Stories」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 230,
+  "passAA": 230,
+  "passAAA": 229,
+  "min": 5.97,
+  "fails": []
+ },
+ "axeSP": [
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".header__center",
+     "html": "<nav class=\"header__center\">"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 6,
+   "samples": [
+    {
+     "target": ".footer__menu__item:nth-child(1) > .main__menu__link[href$=\"stories\"][external=\"false\"]",
+     "html": "<a href=\"/stories\" class=\"main__menu__link link--underline\" external=\"false\"><!--[-->Stories<!--]--></a>"
+    },
+    {
+     "target": ".footer__menu__item:nth-child(2) > .main__menu__link[href$=\"about\"][external=\"false\"]",
+     "html": "<a href=\"/about\" class=\"main__menu__link link--underline\" external=\"false\"><!--[-->About<!--]--></a>"
+    },
+    {
+     "target": ".footer__menu__item:nth-child(3) > .main__menu__link[href$=\"collection\"][external=\"false\"]",
+     "html": "<a href=\"/collection\" class=\"main__menu__link link--underline\" external=\"false\"><!--[-->Collection<!--]--></a>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 0
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "maxArea": 0,
+    "intervals": 7
+   },
+   "second": {
+    "changedIntervals": 0,
+    "maxArea": 0,
+    "intervals": 2
+   }
+  },
+  "moving": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 7
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": []
+  },
+  "movingAfter5s": false,
+  "movingViews": [],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 51,
+ "score": 82,
+ "breakdown": {
+  "axe": 75,
+  "contrast": 100,
+  "keyboard": 48,
+  "structure": 92,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] All touch targets must be 24px large, or leave sufficient space（target-size・6か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 100%（例：a「SUKI logo」、a「Stories」、a「About」）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Landmarks should have a unique role or role/label/title (i.e. accessible name) combination（landmark-unique・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "h1 が 2 個ある"
+  },
+  {
+   "level": "good",
+   "area": "コントラスト",
+   "text": "実画面で測った 230 個のテキストがすべてAA合格（AAA合格 229個）"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "読み込み5秒後に動き続ける要素なし"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "count": 6,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".footer__menu__item:nth-child(1) > .main__menu__link[href$=\"stories\"][external=\"false\"]",
+     "html": "<a href=\"/stories\" class=\"main__menu__link link--underline\" external=\"false\"><!--[-->Stories<!--]--></a>"
+    },
+    {
+     "target": ".footer__menu__item:nth-child(2) > .main__menu__link[href$=\"about\"][external=\"false\"]",
+     "html": "<a href=\"/about\" class=\"main__menu__link link--underline\" external=\"false\"><!--[-->About<!--]--></a>"
+    },
+    {
+     "target": ".footer__menu__item:nth-child(3) > .main__menu__link[href$=\"collection\"][external=\"false\"]",
+     "html": "<a href=\"/collection\" class=\"main__menu__link link--underline\" external=\"false\"><!--[-->Collection<!--]--></a>"
+    }
+   ],
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".header__center",
+     "html": "<nav class=\"header__center\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

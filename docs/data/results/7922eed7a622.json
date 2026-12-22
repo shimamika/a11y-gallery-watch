@@ -1,0 +1,357 @@
+{
+ "id": "7922eed7a622",
+ "url": "https://www.a-sas.ne.jp/feature/",
+ "domain": "a-sas.ne.jp",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-23",
+ "date": "2026-12-23",
+ "auditedAt": "2026-12-22T23:53:15.364Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.a-sas.ne.jp/feature/",
+ "static": {
+  "title": "誰でもスマホの特徴｜誰でもスマホ【公式】",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "誰でもスマホの特徴"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": true,
+  "imgTotal": 106,
+  "imgNoAlt": 6,
+  "ogImage": "https://www.a-sas.ne.jp/opengraph-image.png",
+  "description": "誰でもスマホの特徴をご紹介します。独自の契約方法で、クレジットカードや銀行口座がなくても契約できます。毎月のお支払いはコンビニ払いに対応。料金は月額料金と初期費用の2つだけで、全プラン24時間いつでもかけ放題つき。全国250店舗以上でサポートします。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 4,
+   "samples": [
+    {
+     "target": ".pl-4.before\\:absolute.before\\:left-0:nth-child(1)",
+     "html": "<li class=\"relative pl-4 palt text-14 leading-160 font-medium tracking-palt text-char-caption before:absolute before:left-0 before:content-['※'] sp:pl-3 sp:text"
+    },
+    {
+     "target": ".pl-4.before\\:absolute.before\\:left-0:nth-child(2)",
+     "html": "<li class=\"relative pl-4 palt text-14 leading-160 font-medium tracking-palt text-char-caption before:absolute before:left-0 before:content-['※'] sp:pl-3 sp:text"
+    },
+    {
+     "target": ".rounded-tr-16",
+     "html": "<span class=\"block rounded-tr-16 bg-[#888888] px-2 py-6 font-a1-b palt text-20 leading-160 font-semibold tracking-palt text-char-inverse-muted\">よくある他社の例</span>"
+    }
+   ]
+  },
+  {
+   "id": "meta-viewport",
+   "impact": "moderate",
+   "help": "Zooming and scaling must not be disabled",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag144"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "meta[name=\"viewport\"]",
+     "html": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1\">"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 3,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 52,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [
+   "a「数字で見る誰でもスマホ」(2.96:1)",
+   "a「料金」(2.96:1)"
+  ],
+  "weakOutlineCount": 2,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 113,
+  "passAA": 109,
+  "passAAA": 94,
+  "min": 2.87,
+  "fails": [
+   {
+    "text": "店舗で申込む",
+    "ratio": 2.87,
+    "fs": 24,
+    "large": true,
+    "color": "rgb(247,247,247)"
+   },
+   {
+    "text": "よくある他社の例",
+    "ratio": 3.31,
+    "fs": 20,
+    "large": false,
+    "color": "rgb(247,247,247)"
+   },
+   {
+    "text": "eSIMのみのお申込みの場合は、即日利用を開始いただけます。お申込み後、お客様に",
+    "ratio": 4.26,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(122,122,129)"
+   },
+   {
+    "text": "端末セットやSIMカードのお申込みの場合は、平日15時、土日祝日10時までの初期",
+    "ratio": 4.26,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(122,122,129)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 7,
+   "samples": [
+    {
+     "target": ".pl-4.before\\:absolute.before\\:left-0:nth-child(1)",
+     "html": "<li class=\"relative pl-4 palt text-14 leading-160 font-medium tracking-palt text-char-caption before:absolute before:left-0 before:content-['※'] sp:pl-3 sp:text"
+    },
+    {
+     "target": ".pl-4.before\\:absolute.before\\:left-0:nth-child(2)",
+     "html": "<li class=\"relative pl-4 palt text-14 leading-160 font-medium tracking-palt text-char-caption before:absolute before:left-0 before:content-['※'] sp:pl-3 sp:text"
+    },
+    {
+     "target": ".mt-23 > .\\[\\&\\>span\\]\\:absolute.\\[\\&\\>span\\]\\:top-full.\\[\\&\\>span\\]\\:left-1\\/2 > .pt-5.pb-5\\.25.lt_pc_lg\\:pc\\:px-6",
+     "html": "<h3 class=\"rounded-8 text-cente...\">"
+    }
+   ]
+  },
+  {
+   "id": "meta-viewport",
+   "impact": "moderate",
+   "help": "Zooming and scaling must not be disabled",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag144"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "meta[name=\"viewport\"]",
+     "html": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "メニューを開く",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": true,
+  "focusReturns": true
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 1,
+   "cells": 0,
+   "fps": 48
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "maxArea": 0,
+    "intervals": 7
+   },
+   "second": {
+    "changedIntervals": 2,
+    "intervals": 2,
+    "maxArea": 8.8
+   }
+  },
+  "moving": {
+   "changedIntervals": 2,
+   "intervals": 2,
+   "maxArea": 8.8
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 3,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": []
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "セカンドビュー"
+  ],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 82,
+ "score": 84,
+ "breakdown": {
+  "axe": 74,
+  "contrast": 96,
+  "keyboard": 89,
+  "structure": 81,
+  "motion": 75
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・7か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "構造",
+   "text": "viewport の指定で拡大が禁止されている"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "セカンドビューで5秒を過ぎても動き続ける領域（画面の約8.8%）があり、止めるボタンが見つからない（「動きを減らす」設定では止まる）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Zooming and scaling must not be disabled（meta-viewport・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 4/113 個のテキストがAA未満（例：「店舗で申込む」2.87:1、「よくある他社の例」3.31:1、「eSIMのみのお申込みの場合」4.26:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカス枠と背景のコントラストが3:1未満 2か所（例：a「数字で見る誰でもスマホ」(2.96:1)、a「料金」(2.96:1)）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "alt 属性がない画像 6個"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 52 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "スマホメニュー",
+   "text": "メニューボタン「メニューを開く」は開閉・フォーカス管理・Escまで正しく動く"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 7,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".pl-4.before\\:absolute.before\\:left-0:nth-child(1)",
+     "html": "<li class=\"relative pl-4 palt text-14 leading-160 font-medium tracking-palt text-char-caption before:absolute before:left-0 before:content-['※'] sp:pl-3 sp:text"
+    },
+    {
+     "target": ".pl-4.before\\:absolute.before\\:left-0:nth-child(2)",
+     "html": "<li class=\"relative pl-4 palt text-14 leading-160 font-medium tracking-palt text-char-caption before:absolute before:left-0 before:content-['※'] sp:pl-3 sp:text"
+    },
+    {
+     "target": ".rounded-tr-16",
+     "html": "<span class=\"block rounded-tr-16 bg-[#888888] px-2 py-6 font-a1-b palt text-20 leading-160 font-semibold tracking-palt text-char-inverse-muted\">よくある他社の例</span>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "meta-viewport",
+   "impact": "moderate",
+   "help": "Zooming and scaling must not be disabled",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "meta[name=\"viewport\"]",
+     "html": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1\">"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag144"
+   ]
+  }
+ ]
+}

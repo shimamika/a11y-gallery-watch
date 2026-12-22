@@ -1,0 +1,32 @@
+{
+ "id": "895fea1557bb",
+ "url": "https://www.florentyna.co.jp/christmas/2026/",
+ "domain": "florentyna.co.jp",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-23",
+ "date": "2026-12-23",
+ "auditedAt": "2026-12-22T23:56:04.328Z",
+ "ok": false,
+ "status": 200,
+ "finalUrl": "https://www.florentyna.co.jp/christmas/2026/",
+ "static": {
+  "title": "灯りをつなぐ夜｜クリスマスのご挨拶 2026｜フロレンティナ × アメリア・テクノロジー",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "灯りをつなぐ夜"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 7,
+  "imgNoAlt": 0,
+  "ogImage": "https://www.florentyna.co.jp/assets/season/christmas-2026/og.jpg?v=64276999",
+  "description": "フロレンティナ株式会社とアメリア・テクノロジー株式会社の、2026年のクリスマスのご挨拶です。窓に灯りをともす雪の町と、映像「灯りをつなぐ夜」、両社のサービスと運営するサイトのご案内を掲載しています。"
+ },
+ "error": "page.addScriptTag: Executing inline script violates the following Content Security Policy directive 'script-src 'self' 'sha256-VLuYQvMoAvK+J5kPqgXqp3A5GYMUG2yCBOFIfUUVMxo=' 'sha256-wp0LZ8rdL3zVrHjQaB0mdFqjsdLF2HSJtE91KUIf2dw=' https://*.googletagmanager.com https://*.google-analytics.com https://www",
+ "durationSec": 4
+}

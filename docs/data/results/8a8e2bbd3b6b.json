@@ -1,0 +1,206 @@
+{
+ "id": "8a8e2bbd3b6b",
+ "url": "https://recruit.weddingpark.co.jp/",
+ "domain": "recruit.weddingpark.co.jp",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-23",
+ "date": "2026-12-23",
+ "auditedAt": "2026-12-22T23:55:07.420Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://recruit.weddingpark.co.jp/",
+ "static": {
+  "title": "採用特設サイト｜株式会社ウエディングパーク",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "Wedding Park 採用サイト"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 80,
+  "imgNoAlt": 0,
+  "ogImage": "https://recruit.weddingpark.co.jp/og.png",
+  "description": "ウエディングパークの採用サイトです。テクノロジーとAIを活用した事業への挑戦や、専門性を活かして事業を動かす社員の姿をご紹介。目指す未来や事業内容、プロジェクトストーリー、キャリア、働く環境を通じて、働く魅力をお伝えします。"
+ },
+ "axePC": [],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 50,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 98,
+  "passAA": 98,
+  "passAAA": 96,
+  "min": 4.72,
+  "fails": []
+ },
+ "axeSP": [
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".l-float-btn",
+     "html": "<div class=\"l-float-btn u-hidden-up-md u-font-medium\" data-float-btn=\"\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "メニュー",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": true,
+  "focusReturns": true
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 55
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 1,
+    "intervals": 7,
+    "maxArea": 1.9
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 1,
+   "intervals": 7,
+   "maxArea": 1.9
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": "自動再生を停止",
+  "carousels": 23,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": []
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー"
+  ],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 57,
+ "score": 96,
+ "breakdown": {
+  "axe": 93,
+  "contrast": 100,
+  "keyboard": 91,
+  "structure": 100,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・1か所・スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "good",
+   "area": "コントラスト",
+   "text": "実画面で測った 98 個のテキストがすべてAA合格（AAA合格 96個）"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 50 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "スマホメニュー",
+   "text": "メニューボタン「メニュー」は開閉・フォーカス管理・Escまで正しく動く"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "動き続ける要素があり、止めるボタン「自動再生を停止」がある"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "「動きを減らす」設定では動きが止まる"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 1,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".l-float-btn",
+     "html": "<div class=\"l-float-btn u-hidden-up-md u-font-medium\" data-float-btn=\"\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

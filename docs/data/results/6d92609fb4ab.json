@@ -1,0 +1,533 @@
+{
+ "id": "6d92609fb4ab",
+ "url": "https://itso.co.jp/",
+ "domain": "itso.co.jp",
+ "sources": [
+  "s5-style"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-23",
+ "date": "2026-12-23",
+ "auditedAt": "2026-12-22T23:50:21.490Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://itso.co.jp/",
+ "static": {
+  "title": "株式会社ITSO - Hyperautomation Company",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "MAKE WHAT'S NEXT. MAKE IT WORK."
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 12,
+  "imgNoAlt": 0,
+  "ogImage": "https://itso.co.jp/wp-content/uploads/2023/11/ogp.jpg",
+  "description": "ITSOは、AIやさまざまな自動化ツールを駆使し、業務効率化とイノベーションを推進するサポートを行う企業です。最適化された業務プロセスでデジタル変革を実現。新しいビジネスの未来を切り開きます。"
+ },
+ "axePC": [
+  {
+   "id": "aria-prohibited-attr",
+   "impact": "serious",
+   "help": "Elements must only use permitted ARIA attributes",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 9,
+   "samples": [
+    {
+     "target": ".summary",
+     "html": "<p class=\"summary\" data-kv-text=\"\" aria-label=\"次の技術、次の仕事、次の企業、次の社会をつくる「未来創造」構想や導入で終わらせず、現場で動かし、定着させ、成果を生む「実装力」\" data-char-split=\"\">"
+    },
+    {
+     "target": ".header-title-top[aria-label=\"Our\"][data-gradient-text=\"#000000\"]",
+     "html": "<p class=\"header-title-top\" data-gradient-text=\"#000000\" aria-label=\"Our\" data-gt-done=\"\"><span class=\"gt-word\"><span class=\"gt-char\" aria-hidden=\"true\">O</span"
+    },
+    {
+     "target": "p[aria-label=\"Business\"]",
+     "html": "<p class=\"header-title-bottom\" data-gradient-text=\"#000000\" aria-label=\"Business\" data-gt-done=\"\">"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 7,
+   "samples": [
+    {
+     "target": "li:nth-child(1) > .home-news-item[target=\"_self\"] > .home-news-item__content > .content-info > .date",
+     "html": "<p class=\"date\">2026.10.01</p>"
+    },
+    {
+     "target": "li:nth-child(2) > .home-news-item[target=\"_self\"] > .home-news-item__content > .content-info > .date",
+     "html": "<p class=\"date\">2026.08.19</p>"
+    },
+    {
+     "target": "a[href$=\"post-4324/\"] > .home-news-item__content > .content-info > .date",
+     "html": "<p class=\"date\">2026.06.18</p>"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".buttonGroup__inner",
+     "html": "<div class=\"buttonGroup__inner\">"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 3,
+  "intervals": 3,
+  "maxArea": 100,
+  "videos": [
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 100
+   },
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 100
+   },
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 15.3
+   }
+  ]
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 38,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 85,
+  "passAA": 79,
+  "passAAA": 75,
+  "min": 3.23,
+  "fails": [
+   {
+    "text": "2026.10.01",
+    "ratio": 3.23,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(128,136,139)"
+   },
+   {
+    "text": "2026.08.19",
+    "ratio": 3.23,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(128,136,139)"
+   },
+   {
+    "text": "2026.06.18",
+    "ratio": 3.23,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(128,136,139)"
+   },
+   {
+    "text": "2026.04.30",
+    "ratio": 3.23,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(128,136,139)"
+   },
+   {
+    "text": "2025.08.08",
+    "ratio": 3.23,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(128,136,139)"
+   },
+   {
+    "text": "ハイパーオートメーションやAIに関する活用ナレッジを発信しています",
+    "ratio": 3.32,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(251,251,251)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "aria-prohibited-attr",
+   "impact": "serious",
+   "help": "Elements must only use permitted ARIA attributes",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 11,
+   "samples": [
+    {
+     "target": ".summary",
+     "html": "<p class=\"summary\" data-kv-text=\"\" aria-label=\"次の技術、次の仕事、次の企業、次の社会をつくる「未来創造」構想や導入で終わらせず、現場で動かし、定着させ、成果を生む「実装力」\" data-char-split=\"\">"
+    },
+    {
+     "target": ".header-title-top[aria-label=\"Our\"][data-gradient-text=\"#000000\"]",
+     "html": "<p class=\"header-title-top\" data-gradient-text=\"#000000\" aria-label=\"Our\" data-gt-done=\"\"><span class=\"gt-word\"><span class=\"gt-char\" aria-hidden=\"true\">O</span"
+    },
+    {
+     "target": "p[aria-label=\"Business\"]",
+     "html": "<p class=\"header-title-bottom\" data-gradient-text=\"#000000\" aria-label=\"Business\" data-gt-done=\"\">"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 7,
+   "samples": [
+    {
+     "target": "li:nth-child(1) > .home-news-item[target=\"_self\"] > .home-news-item__content > .content-info > .date",
+     "html": "<p class=\"date\">2026.10.01</p>"
+    },
+    {
+     "target": "li:nth-child(2) > .home-news-item[target=\"_self\"] > .home-news-item__content > .content-info > .date",
+     "html": "<p class=\"date\">2026.08.19</p>"
+    },
+    {
+     "target": "a[href$=\"post-4324/\"] > .home-news-item__content > .content-info > .date",
+     "html": "<p class=\"date\">2026.06.18</p>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "メニューを開く",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": false,
+  "escCloses": false,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 326,
+  "overflow": 6
+ },
+ "media": {
+  "flash": {
+   "flashes": 2,
+   "cells": 0,
+   "fps": 34
+  },
+  "scrollVideos": [
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 100
+   },
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 100
+   },
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 19.4
+   }
+  ],
+  "views": {
+   "first": {
+    "changedIntervals": 7,
+    "intervals": 7,
+    "maxArea": 100
+   },
+   "second": {
+    "changedIntervals": 2,
+    "intervals": 2,
+    "maxArea": 21.9
+   }
+  },
+  "moving": {
+   "changedIntervals": 7,
+   "intervals": 7,
+   "maxArea": 100
+  },
+  "videos": [
+   {
+    "autoplay": true,
+    "playing": true,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 12,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 12,
+    "src": "https://itso.co.jp/wp-content/themes/itso-theme/assets/videos/kv-landscape-v2.mp4"
+   },
+   {
+    "autoplay": true,
+    "playing": true,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 12,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 12,
+    "src": "https://itso.co.jp/wp-content/themes/itso-theme/assets/videos/kv-landscape-v2.mp4"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 12,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://itso.co.jp/wp-content/themes/itso-theme/assets/videos/kv-portrait-v2.mp4"
+   }
+  ],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 247,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 3,
+   "intervals": 3,
+   "maxArea": 100,
+   "videos": [
+    {
+     "started": true,
+     "stillPlaying": true,
+     "loop": true,
+     "controls": false,
+     "area": 100
+    },
+    {
+     "started": true,
+     "stillPlaying": true,
+     "loop": true,
+     "controls": false,
+     "area": 100
+    },
+    {
+     "started": true,
+     "stillPlaying": true,
+     "loop": true,
+     "controls": false,
+     "area": 15.3
+    }
+   ]
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー",
+   "セカンドビュー",
+   "スクロール先の動画"
+  ],
+  "reducedStillMoving": true,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 97,
+ "score": 73,
+ "breakdown": {
+  "axe": 54,
+  "contrast": 93,
+  "keyboard": 79,
+  "structure": 92,
+  "motion": 45
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must only use permitted ARIA attributes（aria-prohibited-attr・11か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・7か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビュー・セカンドビュー・スクロール先の動画で5秒を過ぎても動き続ける領域（画面の約100%）があり、止めるボタンが見つからない"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・1か所・PC）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 6/85 個のテキストがAA未満（例：「2026.10.01」3.23:1、「2026.08.19」3.23:1、「2026.06.18」3.23:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューを開いたままTabを押すと、背後のページにフォーカスが移る"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escキーでメニューが閉じない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "幅320pxで横スクロールが発生（6pxはみ出し）"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも動き続ける"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 38 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "aria-prohibited-attr",
+   "impact": "serious",
+   "help": "Elements must only use permitted ARIA attributes",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axeAPI",
+   "count": 11,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".summary",
+     "html": "<p class=\"summary\" data-kv-text=\"\" aria-label=\"次の技術、次の仕事、次の企業、次の社会をつくる「未来創造」構想や導入で終わらせず、現場で動かし、定着させ、成果を生む「実装力」\" data-char-split=\"\">"
+    },
+    {
+     "target": ".header-title-top[aria-label=\"Our\"][data-gradient-text=\"#000000\"]",
+     "html": "<p class=\"header-title-top\" data-gradient-text=\"#000000\" aria-label=\"Our\" data-gt-done=\"\"><span class=\"gt-word\"><span class=\"gt-char\" aria-hidden=\"true\">O</span"
+    },
+    {
+     "target": "p[aria-label=\"Business\"]",
+     "html": "<p class=\"header-title-bottom\" data-gradient-text=\"#000000\" aria-label=\"Business\" data-gt-done=\"\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 7,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "li:nth-child(1) > .home-news-item[target=\"_self\"] > .home-news-item__content > .content-info > .date",
+     "html": "<p class=\"date\">2026.10.01</p>"
+    },
+    {
+     "target": "li:nth-child(2) > .home-news-item[target=\"_self\"] > .home-news-item__content > .content-info > .date",
+     "html": "<p class=\"date\">2026.08.19</p>"
+    },
+    {
+     "target": "a[href$=\"post-4324/\"] > .home-news-item__content > .content-info > .date",
+     "html": "<p class=\"date\">2026.06.18</p>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": ".buttonGroup__inner",
+     "html": "<div class=\"buttonGroup__inner\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

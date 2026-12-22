@@ -1,0 +1,482 @@
+{
+ "id": "9c8f59c327a6",
+ "url": "https://ax-career.worksid.co.jp/",
+ "domain": "ax-career.worksid.co.jp",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-23",
+ "date": "2026-12-23",
+ "auditedAt": "2026-12-22T23:54:07.777Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://ax-career.worksid.co.jp/",
+ "static": {
+  "title": "ワークスアイディ AX採用サイト",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "forIdealDesign"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 21,
+  "imgNoAlt": 0,
+  "ogImage": "https://storage.googleapis.com/production-os-assets/assets/c83213f2-412c-4fee-b296-de0359a7ca4b",
+  "description": "ワークスアイディ株式会社 DX事業統括本部の採用サイトです。ビジネスのデザインとデータ駆動型アプローチで企業の変革を伴走支援する、エンジニアやコンサルタントを募集中。募集要項や働く環境、社員インタビューをお届けします。"
+ },
+ "axePC": [
+  {
+   "id": "aria-hidden-focus",
+   "impact": "serious",
+   "help": "ARIA hidden element must not be focusable or contain focusable elements",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-hidden-focus?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "._c76 > .loop-track > .loop-clone[aria-hidden=\"true\"]",
+     "html": "<div class=\"loop-clone\" aria-hidden=\"true\" style=\"position: absolute; left: 1944px; height: 100%; display: flex; flex-direction: row; min-width: 100%; transitio"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 3,
+   "samples": [
+    {
+     "target": "._c239",
+     "html": "<a class=\"box _c239 _p12 _p1n _p2h _p4p _p5b\" href=\"https://note.com/ikebe_r\" target=\"_blank\">"
+    },
+    {
+     "target": "._c112",
+     "html": "<a class=\"box _c112 _p12 _p1n _p2a _p2h _p4c _p4g _p4p _p5b\" href=\"https://dx.worksid.co.jp/content/\" target=\"_blank\">"
+    },
+    {
+     "target": "a[href$=\"worksid.co.jp/\"]",
+     "html": "<a class=\"\" href=\"https://www.worksid.co.jp/\" target=\"_blank\">"
+    }
+   ]
+  },
+  {
+   "id": "list",
+   "impact": "serious",
+   "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag131"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "._c83",
+     "html": "<ul class=\"box _c83 appear _p18 _p1i _p1t _p27 _p2h\" data-appear=\"\" data-inited-appear=\"\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 3,
+   "samples": [
+    {
+     "target": "._c36",
+     "html": "<div class=\"box _c36 _p5 _pb _pm _pr _px _p3y _p5w\"><div class=\"box _c34 _p5 _pw _p41 _p54 _p5r\"><p class=\"text _c37 _p5k\">RECRUIT</p><p class=\"text _c38 _p5r\">"
+    },
+    {
+     "target": "._c39",
+     "html": "<div class=\"box _c39 _p42 _p46 _p4l _p4m _p4q _p50 _p54 _p5x _p66\"><h1 class=\"text _c40 _p4e _p4n _p4x _p57 _p5g _p6a\" data-appear=\"\" data-inited-appear=\"\" styl"
+    },
+    {
+     "target": ".apps-studio-banner",
+     "html": "<a class=\"apps-studio-banner\" href=\"https://studio.design/?utm_source=/state-carouse&utm_medium=STUDIO%20Banner&utm_campaign=STUDIO%20Banner\" target=\"_blank\" ar"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 1,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 52,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [
+   "a「募集職種 Jobs」",
+   "a「社員を知る Meet Our Team」",
+   "a「<img class=\"img _c130 _p1h _p36 _p4g _p4」",
+   "a「<img class=\"img _c130 _p1h _p36 _p4g _p4」",
+   "a「<img class=\"img _c130 _p1h _p36 _p4g _p4」",
+   "a「<img class=\"img _c130 _p1h _p36 _p4g _p4」",
+   "a「<img class=\"img _c130 _p1h _p36 _p4g _p4」",
+   "a「<img class=\"img _c146 _p11 _p2h _p3j _p4」"
+  ],
+  "hiddenFocusCount": 8,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 90,
+  "passAA": 88,
+  "passAAA": 72,
+  "min": 1.75,
+  "fails": [
+   {
+    "text": "「働く」をデザインするアイディアを通じて、",
+    "ratio": 1.75,
+    "fs": 32,
+    "large": true,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "for",
+    "ratio": 1.82,
+    "fs": 100,
+    "large": true,
+    "color": "rgb(255,255,255)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "aria-hidden-focus",
+   "impact": "serious",
+   "help": "ARIA hidden element must not be focusable or contain focusable elements",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-hidden-focus?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "._c76 > .loop-track > .loop-clone[aria-hidden=\"true\"]",
+     "html": "<div class=\"loop-clone\" aria-hidden=\"true\" style=\"position: absolute; left: 1425.97px; height: 100%; display: flex; flex-direction: row; min-width: 100%; transi"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 3,
+   "samples": [
+    {
+     "target": "._c239",
+     "html": "<a class=\"box _c239 _p12 _p1n _p2h _p4p _p5b\" href=\"https://note.com/ikebe_r\" target=\"_blank\">"
+    },
+    {
+     "target": "._c112",
+     "html": "<a class=\"box _c112 _p12 _p1n _p2a _p2h _p4c _p4g _p4p _p5b\" href=\"https://dx.worksid.co.jp/content/\" target=\"_blank\">"
+    },
+    {
+     "target": "a[href$=\"worksid.co.jp/\"]",
+     "html": "<a class=\"\" href=\"https://www.worksid.co.jp/\" target=\"_blank\">"
+    }
+   ]
+  },
+  {
+   "id": "list",
+   "impact": "serious",
+   "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag131"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "._c83",
+     "html": "<ul class=\"box _c83 appear _p18 _p1i _p1t _p27 _p2h\" data-appear=\"\" data-inited-appear=\"\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 3,
+   "samples": [
+    {
+     "target": "._c36",
+     "html": "<div class=\"box _c36 _p5 _pb _pm _pr _px _p3y _p5w\"><div class=\"box _c34 _p5 _pw _p41 _p54 _p5r\"><p class=\"text _c37 _p5k\">RECRUIT</p><p class=\"text _c38 _p5r\">"
+    },
+    {
+     "target": "._c39",
+     "html": "<div class=\"box _c39 _p42 _p46 _p4l _p4m _p4q _p50 _p54 _p5x _p66\"><h1 class=\"text _c40 _p4e _p4n _p4x _p57 _p5g _p6a\" data-appear=\"\" data-inited-appear=\"\" styl"
+    },
+    {
+     "target": ".apps-studio-banner",
+     "html": "<a class=\"apps-studio-banner\" href=\"https://studio.design/?utm_source=/state-carouse&utm_medium=STUDIO%20Banner&utm_campaign=STUDIO%20Banner\" target=\"_blank\" ar"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "menu",
+  "hasExpanded": false,
+  "expandedToggles": false,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": true,
+  "focusReturns": true
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 1,
+   "cells": 0,
+   "fps": 60
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "maxArea": 0,
+    "intervals": 7
+   },
+   "second": {
+    "changedIntervals": 2,
+    "intervals": 2,
+    "maxArea": 23.8
+   }
+  },
+  "moving": {
+   "changedIntervals": 2,
+   "intervals": 2,
+   "maxArea": 23.8
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 6,
+  "infinite": 1,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": []
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "セカンドビュー"
+  ],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 60,
+ "score": 77,
+ "breakdown": {
+  "axe": 44,
+  "contrast": 98,
+  "keyboard": 78,
+  "structure": 100,
+  "motion": 75
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] ARIA hidden element must not be focusable or contain focusable elements（aria-hidden-focus・1か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Links must have discernible text（link-name・3か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] <ul> and <ol> must only directly contain <li>, <script> or <template> elements（list・1か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 8か所（例：a「募集職種 Jobs」、a「社員を知る Meet Our Team」）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "セカンドビューで5秒を過ぎても動き続ける領域（画面の約23.8%）があり、止めるボタンが見つからない（「動きを減らす」設定では止まる）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・3か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 2/90 個のテキストがAA未満（例：「「働く」をデザインするアイデ」1.75:1、「for」1.82:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューボタンに aria-expanded がない"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 52 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "スマホメニュー",
+   "text": "メニューボタン「menu」は開閉・フォーカス管理・Escまで正しく動く"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "aria-hidden-focus",
+   "impact": "serious",
+   "help": "ARIA hidden element must not be focusable or contain focusable elements",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-hidden-focus?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "._c76 > .loop-track > .loop-clone[aria-hidden=\"true\"]",
+     "html": "<div class=\"loop-clone\" aria-hidden=\"true\" style=\"position: absolute; left: 1944px; height: 100%; display: flex; flex-direction: row; min-width: 100%; transitio"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "count": 3,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "._c239",
+     "html": "<a class=\"box _c239 _p12 _p1n _p2h _p4p _p5b\" href=\"https://note.com/ikebe_r\" target=\"_blank\">"
+    },
+    {
+     "target": "._c112",
+     "html": "<a class=\"box _c112 _p12 _p1n _p2a _p2h _p4c _p4g _p4p _p5b\" href=\"https://dx.worksid.co.jp/content/\" target=\"_blank\">"
+    },
+    {
+     "target": "a[href$=\"worksid.co.jp/\"]",
+     "html": "<a class=\"\" href=\"https://www.worksid.co.jp/\" target=\"_blank\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "list",
+   "impact": "serious",
+   "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "._c83",
+     "html": "<ul class=\"box _c83 appear _p18 _p1i _p1t _p27 _p2h\" data-appear=\"\" data-inited-appear=\"\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag131"
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 3,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "._c36",
+     "html": "<div class=\"box _c36 _p5 _pb _pm _pr _px _p3y _p5w\"><div class=\"box _c34 _p5 _pw _p41 _p54 _p5r\"><p class=\"text _c37 _p5k\">RECRUIT</p><p class=\"text _c38 _p5r\">"
+    },
+    {
+     "target": "._c39",
+     "html": "<div class=\"box _c39 _p42 _p46 _p4l _p4m _p4q _p50 _p54 _p5x _p66\"><h1 class=\"text _c40 _p4e _p4n _p4x _p57 _p5g _p6a\" data-appear=\"\" data-inited-appear=\"\" styl"
+    },
+    {
+     "target": ".apps-studio-banner",
+     "html": "<a class=\"apps-studio-banner\" href=\"https://studio.design/?utm_source=/state-carouse&utm_medium=STUDIO%20Banner&utm_campaign=STUDIO%20Banner\" target=\"_blank\" ar"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

@@ -1,0 +1,403 @@
+{
+ "id": "43991d412531",
+ "url": "https://www.plenus.co.jp/",
+ "domain": "plenus.co.jp",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-23",
+ "date": "2026-12-23",
+ "auditedAt": "2026-12-22T23:51:58.467Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.plenus.co.jp/",
+ "static": {
+  "title": "Plenus",
+  "lang": "ja",
+  "h1Count": 2,
+  "h1Text": [
+   "プレナス",
+   "Plenus"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 160,
+  "imgNoAlt": 0,
+  "ogImage": "https://www.plenus.co.jp/img/ogp.png",
+  "description": "プレナスグループの公式企業サイト。持ち帰り弁当「ほっともっと」、定食レストラン「やよい軒」、しゃぶしゃぶと飲茶のレストラン「MKレストラン」のニュースリリース・IR情報・リクルート情報など企業情報全般を提供。"
+ },
+ "axePC": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "wcag": [],
+   "count": 3,
+   "samples": [
+    {
+     "target": "#home-journal-slider-clone04",
+     "html": "<li class=\"c-home-journal__slide splide__slide splide__slide--clone is-visible is-prev\" id=\"home-journal-slider-clone04\" role=\"group\" aria-roledescription=\"スライド"
+    },
+    {
+     "target": "#home-journal-slider-slide01",
+     "html": "<li class=\"c-home-journal__slide splide__slide is-active is-visible\" id=\"home-journal-slider-slide01\" role=\"group\" aria-roledescription=\"スライド\" aria-label=\"1 / 5"
+    },
+    {
+     "target": "#home-journal-slider-slide02",
+     "html": "<li class=\"c-home-journal__slide splide__slide is-visible is-next\" id=\"home-journal-slider-slide02\" role=\"group\" aria-roledescription=\"スライド\" aria-label=\"2 / 5\" "
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".c-home-news__title",
+     "html": "<h2 class=\"c-home-news__title\">News</h2>"
+    },
+    {
+     "target": ".c-home-news__link-archive",
+     "html": "<a class=\"c-home-news__link-archive\" href=\"/new/\">一覧を見る<img class=\"c-home-news__icon-archive\" src=\"/img/icon-arrow-right.svg\" alt=\"\" width=\"24\" height=\"24\"></a>"
+    }
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".c-home-sports__card",
+     "html": "<a class=\"c-home-sports__card\" href=\"/sports/\" aria-labelledby=\"c-home-sports-title\">"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 3,
+  "autoplayVideosReduced": 0,
+  "pauseControl": true
+ },
+ "keyboard": {
+  "stops": 80,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [
+   "a「5つのビジョン」(1.67:1)"
+  ],
+  "weakOutlineCount": 1,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 156,
+  "passAA": 154,
+  "passAAA": 128,
+  "min": 3.45,
+  "fails": [
+   {
+    "text": "News",
+    "ratio": 4.44,
+    "fs": 22,
+    "large": false,
+    "color": "rgb(227,0,31)"
+   },
+   {
+    "text": "一覧を見る",
+    "ratio": 4.44,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(227,0,31)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#home-journal-slider-slide01",
+     "html": "<li class=\"c-home-journal__slide splide__slide is-active is-visible\" id=\"home-journal-slider-slide01\" role=\"group\" aria-roledescription=\"スライド\" aria-label=\"1 / 5"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".c-home-news__title",
+     "html": "<h2 class=\"c-home-news__title\">News</h2>"
+    },
+    {
+     "target": ".c-home-news__link-archive",
+     "html": "<a class=\"c-home-news__link-archive\" href=\"/new/\">一覧を見る<img class=\"c-home-news__icon-archive\" src=\"/img/icon-arrow-right.svg\" alt=\"\" width=\"24\" height=\"24\"></a>"
+    }
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".c-home-sports__card",
+     "html": "<a class=\"c-home-sports__card\" href=\"/sports/\" aria-labelledby=\"c-home-sports-title\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "Global",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": false,
+  "escCloses": true,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 50
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 7,
+    "intervals": 7,
+    "maxArea": 64.4
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 7,
+   "intervals": 7,
+   "maxArea": 64.4
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": "スライドショーを停止",
+  "carousels": 28,
+  "infinite": 3,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": []
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー"
+  ],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 57,
+ "score": 86,
+ "breakdown": {
+  "axe": 64,
+  "contrast": 99,
+  "keyboard": 82,
+  "structure": 92,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・2か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must have their visible text as part of their accessible name（label-content-name-mismatch・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[軽微] ARIA role should be appropriate for the element（aria-allowed-role・3か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 2/156 個のテキストがAA未満（例：「News」4.44:1、「一覧を見る」4.44:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカス枠と背景のコントラストが3:1未満 1か所（例：a「5つのビジョン」(1.67:1)）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューを開いたままTabを押すと、背後のページにフォーカスが移る"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escで閉じた後、フォーカスがメニューボタンに戻らない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "h1 が 2 個ある"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 80 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "動き続ける要素があり、止めるボタン「スライドショーを停止」がある"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "「動きを減らす」設定では動きが止まる"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".c-home-news__title",
+     "html": "<h2 class=\"c-home-news__title\">News</h2>"
+    },
+    {
+     "target": ".c-home-news__link-archive",
+     "html": "<a class=\"c-home-news__link-archive\" href=\"/new/\">一覧を見る<img class=\"c-home-news__icon-archive\" src=\"/img/icon-arrow-right.svg\" alt=\"\" width=\"24\" height=\"24\"></a>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".c-home-sports__card",
+     "html": "<a class=\"c-home-sports__card\" href=\"/sports/\" aria-labelledby=\"c-home-sports-title\">"
+    }
+   ],
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ]
+  },
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "count": 3,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#home-journal-slider-clone04",
+     "html": "<li class=\"c-home-journal__slide splide__slide splide__slide--clone is-visible is-prev\" id=\"home-journal-slider-clone04\" role=\"group\" aria-roledescription=\"スライド"
+    },
+    {
+     "target": "#home-journal-slider-slide01",
+     "html": "<li class=\"c-home-journal__slide splide__slide is-active is-visible\" id=\"home-journal-slider-slide01\" role=\"group\" aria-roledescription=\"スライド\" aria-label=\"1 / 5"
+    },
+    {
+     "target": "#home-journal-slider-slide02",
+     "html": "<li class=\"c-home-journal__slide splide__slide is-visible is-next\" id=\"home-journal-slider-slide02\" role=\"group\" aria-roledescription=\"スライド\" aria-label=\"2 / 5\" "
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}
