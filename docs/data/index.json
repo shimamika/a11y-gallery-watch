@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-22T23:57:09.741Z",
- "today": "2026-12-23",
+ "generatedAt": "2026-12-23T23:49:27.527Z",
+ "today": "2026-12-24",
  "nextThursday": "2026-12-24",
  "weekRange": {
   "from": "2026-12-18",
@@ -10,13 +10,13 @@
   "8a8e2bbd3b6b",
   "db4c2f5aa58f",
   "0d66e3703356",
-  "2ecc1ff1df24",
-  "1da789af4f68"
+  "aa7f96619a8e",
+  "2ecc1ff1df24"
  ],
  "queueLength": 0,
  "lastCollect": {
-  "date": "2026-12-23",
-  "at": "2026-12-22T23:49:24.987Z",
+  "date": "2026-12-24",
+  "at": "2026-12-23T23:43:57.658Z",
   "sources": [
    {
     "id": "good-web-design",
@@ -25,13 +25,14 @@
    },
    {
     "id": "minimal-gallery",
-    "found": 23,
-    "added": 1
+    "found": 0,
+    "added": 0,
+    "note": "セレクタが0件のため外部リンク全体から抽出（ギャラリー側の構造変更の可能性）"
    },
    {
     "id": "io3000",
     "found": 12,
-    "added": 0
+    "added": 1
    },
    {
     "id": "webdesigngarden",
@@ -61,7 +62,7 @@
    {
     "id": "muuuuu",
     "found": 95,
-    "added": 1
+    "added": 0
    },
    {
     "id": "901-design",
@@ -70,9 +71,9 @@
    },
    {
     "id": "prtimes",
-    "found": 15,
-    "added": 10,
-    "note": "タイトル条件に合うリリース 15件 "
+    "found": 11,
+    "added": 5,
+    "note": "タイトル条件に合うリリース 11件 "
    }
   ]
  },
@@ -123,6 +124,171 @@
   }
  ],
  "sites": [
+  {
+   "id": "aa7f96619a8e",
+   "url": "https://liquitous.com/",
+   "domain": "liquitous.com",
+   "title": "Liquitous - 一人ひとりの影響力を発揮できる社会をつくる。",
+   "ogImage": "https://liquitous.com/images/common/og-image.png",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-24",
+   "discoveredAt": "2026-12-24",
+   "ok": true,
+   "score": 93,
+   "breakdown": {
+    "axe": 100,
+    "contrast": 92,
+    "keyboard": 81,
+    "structure": 92,
+    "motion": 100
+   },
+   "axeSevere": 0,
+   "bad": 2,
+   "warn": 2
+  },
+  {
+   "id": "8ad6ba247486",
+   "url": "https://www.gaga.co.jp/",
+   "domain": "gaga.co.jp",
+   "title": "ギャガ株式会社（GAGA Corporation）",
+   "ogImage": "https://www.gaga.co.jp/cms_dir/wp-content/themes/gaga/ogp.png",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-24",
+   "discoveredAt": "2026-12-24",
+   "ok": true,
+   "score": 91,
+   "breakdown": {
+    "axe": 90,
+    "contrast": 100,
+    "keyboard": 91,
+    "structure": 71,
+    "motion": 100
+   },
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 4
+  },
+  {
+   "id": "d1dfd513982b",
+   "url": "https://netagae.osushi-inc.com/",
+   "domain": "netagae.osushi-inc.com",
+   "title": "ネタがえ | AIで更新できるサイトに作り直す｜株式会社OSUSHI",
+   "ogImage": "https://netagae.osushi-inc.com/assets/brand/og-image.png",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-24",
+   "discoveredAt": "2026-12-24",
+   "ok": true,
+   "score": 91,
+   "breakdown": {
+    "axe": 85,
+    "contrast": 99,
+    "keyboard": 74,
+    "structure": 100,
+    "motion": 100
+   },
+   "axeSevere": 1,
+   "bad": 2,
+   "warn": 4
+  },
+  {
+   "id": "147b92e239a5",
+   "url": "https://pr.gpol.co.jp/wp003",
+   "domain": "pr.gpol.co.jp",
+   "title": "Webサイトの脆弱性対応ガイド",
+   "ogImage": "https://pr.gpol.co.jp/hubfs/ogp.jpg",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-24",
+   "discoveredAt": "2026-12-24",
+   "ok": true,
+   "score": 89,
+   "breakdown": {
+    "axe": 77,
+    "contrast": 96,
+    "keyboard": 81,
+    "structure": 98,
+    "motion": 100
+   },
+   "axeSevere": 1,
+   "bad": 1,
+   "warn": 5
+  },
+  {
+   "id": "a72b88f2c952",
+   "url": "https://oha.openhouse-group.com/fact/",
+   "domain": "oha.openhouse-group.com",
+   "title": "トップページ - オープンハウス・アーキテクト 100 INNOVATE",
+   "ogImage": "https://oha.openhouse-group.com/fact/wp-content/uploads/2026/12/100-innovate_ogp-1.jpg",
+   "sources": [
+    "s5-style"
+   ],
+   "manual": false,
+   "date": "2026-12-24",
+   "discoveredAt": "2026-12-24",
+   "ok": true,
+   "score": 74,
+   "breakdown": {
+    "axe": 57,
+    "contrast": 91,
+    "keyboard": 76,
+    "structure": 100,
+    "motion": 45
+   },
+   "axeSevere": 2,
+   "bad": 4,
+   "warn": 6
+  },
+  {
+   "id": "bcc60d94cd5c",
+   "url": "https://www.neuvono.jp/",
+   "domain": "neuvono.jp",
+   "title": "",
+   "ogImage": "",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-24",
+   "discoveredAt": "2026-12-24",
+   "ok": false,
+   "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.neuvono.jp/\", waiting until \"load\"\n",
+   "score": null,
+   "breakdown": null,
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 0
+  },
+  {
+   "id": "cdd7dd7124cd",
+   "url": "https://www.shueisha.co.jp/saiyo/",
+   "domain": "shueisha.co.jp",
+   "title": "集英社 2028年度定期採用情報",
+   "ogImage": "https://www.shueisha.co.jp/saiyo/og.png",
+   "sources": [
+    "io3000"
+   ],
+   "manual": false,
+   "date": "2026-12-24",
+   "discoveredAt": "2026-12-24",
+   "ok": false,
+   "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.shueisha.co.jp/saiyo/\", waiting until \"load\"\n",
+   "score": null,
+   "breakdown": null,
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 0
+  },
   {
    "id": "8a8e2bbd3b6b",
    "url": "https://recruit.weddingpark.co.jp/",

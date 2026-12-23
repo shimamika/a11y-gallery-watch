@@ -1,0 +1,317 @@
+{
+ "id": "8ad6ba247486",
+ "url": "https://www.gaga.co.jp/",
+ "domain": "gaga.co.jp",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-24",
+ "date": "2026-12-24",
+ "auditedAt": "2026-12-23T23:47:05.226Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.gaga.co.jp/",
+ "static": {
+  "title": "ギャガ株式会社（GAGA Corporation）",
+  "lang": "ja",
+  "h1Count": 0,
+  "h1Text": [],
+  "hasMain": false,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 34,
+  "imgNoAlt": 0,
+  "ogImage": "https://www.gaga.co.jp/cms_dir/wp-content/themes/gaga/ogp.png",
+  "description": "ギャガ株式会社の公式サイトです。映画・アニメなどの作品情報、会社情報、採用情報などを掲載しています。"
+ },
+ "axePC": [
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 6,
+   "samples": [
+    {
+     "target": ".is-playing",
+     "html": "<video class=\"c-op-full__video is-playing\" data-op-video=\"\" data-op-full-video=\"\" src=\"https://www.gaga.co.jp/cms_dir/wp-content/uploads/2026/10/50bed2c40db328f"
+    },
+    {
+     "target": ".c-op-nav__list",
+     "html": "<ul class=\"c-op-nav__list\" aria-label=\"表示中のエリア\">"
+    },
+    {
+     "target": ".is-current.c-op-full-info__item[href$=\"colony/\"] > .c-op-full-info__head > .c-op-full-info__date > .c-op-full-info__day[lang=\"en\"]",
+     "html": "<span class=\"c-op-full-info__day\" lang=\"en\">2027.01.01</span>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 3,
+  "intervals": 3,
+  "maxArea": 100,
+  "videos": [
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": true,
+    "controls": false,
+    "area": 100
+   },
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": true,
+    "controls": false,
+    "area": 100
+   },
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": true,
+    "controls": false,
+    "area": 100
+   }
+  ]
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 10,
+  "autoplayVideosReduced": 0,
+  "pauseControl": true
+ },
+ "keyboard": {
+  "stops": 7,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 6,
+  "passAA": 6,
+  "passAAA": 6,
+  "min": 15.99,
+  "fails": []
+ },
+ "axeSP": [
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 6,
+   "samples": [
+    {
+     "target": "video[data-op-video=\"\"]",
+     "html": "<video class=\"c-op-full__video\" data-op-video=\"\" data-op-full-video=\"\" src=\"https://www.gaga.co.jp/cms_dir/wp-content/uploads/2026/10/50bed2c40db328fa32e7adc82a"
+    },
+    {
+     "target": ".c-op-nav__list",
+     "html": "<ul class=\"c-op-nav__list\" aria-label=\"表示中のエリア\">"
+    },
+    {
+     "target": ".is-current.c-op-full-info__item[href$=\"colony/\"] > .c-op-full-info__head > .c-op-full-info__date > .c-op-full-info__day[lang=\"en\"]",
+     "html": "<span class=\"c-op-full-info__day\" lang=\"en\">2027.01.01</span>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "メニュー",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": true,
+  "focusReturns": true
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 0
+  },
+  "scrollVideos": [
+   {
+    "started": true,
+    "stillPlaying": false,
+    "loop": true,
+    "controls": false,
+    "area": 100
+   },
+   {
+    "started": true,
+    "stillPlaying": false,
+    "loop": true,
+    "controls": false,
+    "area": 100
+   },
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": true,
+    "controls": false,
+    "area": 100
+   }
+  ],
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "maxArea": 0,
+    "intervals": 7
+   },
+   "second": null
+  },
+  "moving": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 7
+  },
+  "videos": [
+   {
+    "autoplay": false,
+    "playing": true,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 10,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://www.gaga.co.jp/cms_dir/wp-content/uploads/2026/10/50bed2c40db328fa32e7adc82a4c9075.mp4"
+   }
+  ],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 10,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 3,
+   "intervals": 3,
+   "maxArea": 100,
+   "videos": [
+    {
+     "started": false,
+     "stillPlaying": false,
+     "loop": true,
+     "controls": false,
+     "area": 100
+    },
+    {
+     "started": false,
+     "stillPlaying": false,
+     "loop": true,
+     "controls": false,
+     "area": 100
+    },
+    {
+     "started": false,
+     "stillPlaying": false,
+     "loop": true,
+     "controls": false,
+     "area": 100
+    }
+   ]
+  },
+  "movingAfter5s": false,
+  "movingViews": [],
+  "reducedStillMoving": true,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 135,
+ "score": 91,
+ "breakdown": {
+  "axe": 90,
+  "contrast": 100,
+  "keyboard": 91,
+  "structure": 71,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・6か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "h1 がない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "main ランドマークがない"
+  },
+  {
+   "level": "good",
+   "area": "コントラスト",
+   "text": "実画面で測った 6 個のテキストがすべてAA合格（AAA合格 6個）"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 7 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "スマホメニュー",
+   "text": "メニューボタン「メニュー」は開閉・フォーカス管理・Escまで正しく動く"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "読み込み5秒後に動き続ける要素なし"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 6,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".is-playing",
+     "html": "<video class=\"c-op-full__video is-playing\" data-op-video=\"\" data-op-full-video=\"\" src=\"https://www.gaga.co.jp/cms_dir/wp-content/uploads/2026/10/50bed2c40db328f"
+    },
+    {
+     "target": ".c-op-nav__list",
+     "html": "<ul class=\"c-op-nav__list\" aria-label=\"表示中のエリア\">"
+    },
+    {
+     "target": ".is-current.c-op-full-info__item[href$=\"colony/\"] > .c-op-full-info__head > .c-op-full-info__date > .c-op-full-info__day[lang=\"en\"]",
+     "html": "<span class=\"c-op-full-info__day\" lang=\"en\">2027.01.01</span>"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

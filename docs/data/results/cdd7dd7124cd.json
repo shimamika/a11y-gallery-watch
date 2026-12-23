@@ -1,0 +1,48 @@
+{
+ "id": "cdd7dd7124cd",
+ "url": "https://www.shueisha.co.jp/saiyo/",
+ "domain": "shueisha.co.jp",
+ "sources": [
+  "io3000"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-24",
+ "date": "2026-12-24",
+ "auditedAt": "2026-12-23T23:44:45.778Z",
+ "ok": false,
+ "status": 200,
+ "finalUrl": "https://www.shueisha.co.jp/saiyo/",
+ "static": {
+  "title": "集英社 2028年度定期採用情報",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "集英社 2028年度定期採用情報"
+  ],
+  "hasMain": true,
+  "skipLink": "メインコンテンツへスキップ",
+  "zoomBlocked": false,
+  "imgTotal": 69,
+  "imgNoAlt": 0,
+  "ogImage": "https://www.shueisha.co.jp/saiyo/og.png",
+  "description": "集英社の2028年度定期採用情報ページです。会社紹介、社員紹介、仕事紹介ほか各種採用関連の情報を公開しています。"
+ },
+ "axePC": [],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "error": "page.evaluate: Execution context was destroyed, most likely because of a navigation"
+ },
+ "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.shueisha.co.jp/saiyo/\", waiting until \"load\"\n",
+ "durationSec": 56
+}

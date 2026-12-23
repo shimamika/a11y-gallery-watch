@@ -1,0 +1,276 @@
+{
+ "id": "d1dfd513982b",
+ "url": "https://netagae.osushi-inc.com/",
+ "domain": "netagae.osushi-inc.com",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-24",
+ "date": "2026-12-24",
+ "auditedAt": "2026-12-23T23:46:27.179Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://netagae.osushi-inc.com/",
+ "static": {
+  "title": "ネタがえ | AIで更新できるサイトに作り直す｜株式会社OSUSHI",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "Webサイトのメンテナンスに、 コストと時間を取られていませんか。"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 20,
+  "imgNoAlt": 0,
+  "ogImage": "https://netagae.osushi-inc.com/assets/brand/og-image.png",
+  "description": "「ネタがえ」は、WordPress・STUDIO・Wixなどで自社運用中のBtoB企業のホームページ（Webサイト）を、20万円（税抜）の買い切りでAIから更新できる自社名義のサイトへ作り直すサービスです。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".after",
+     "html": "<span class=\"ba-tag after\">作り直した後</span>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": [
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": true,
+    "controls": false,
+    "area": 21.4
+   }
+  ]
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 3,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 43,
+  "trapped": false,
+  "indicatorRatio": 0.8837209302325582,
+  "noIndicator": [
+   "input「」",
+   "input「」",
+   "input「」",
+   "input「」",
+   "textarea「」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 255,
+  "passAA": 253,
+  "passAAA": 202,
+  "min": 3.74,
+  "fails": [
+   {
+    "text": "作り直した後",
+    "ratio": 3.74,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "※画面はイメージです",
+    "ratio": 4.48,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(100,116,139)"
+   }
+  ]
+ },
+ "axeSP": [],
+ "menu": {
+  "found": true,
+  "name": "メニュー",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": false,
+  "escCloses": false,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 55
+  },
+  "scrollVideos": [
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 21.8
+   }
+  ],
+  "views": {
+   "first": {
+    "changedIntervals": 3,
+    "intervals": 7,
+    "maxArea": 9.4
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 3,
+   "intervals": 7,
+   "maxArea": 9.4
+  },
+  "videos": [
+   {
+    "autoplay": true,
+    "playing": true,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 10,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 10,
+    "src": "https://netagae.osushi-inc.com/assets/hero/netagae-hero-v3-pc.mp4"
+   }
+  ],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": "動画を一時停止",
+  "carousels": 0,
+  "infinite": 3,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": [
+    {
+     "started": false,
+     "stillPlaying": false,
+     "loop": true,
+     "controls": false,
+     "area": 21.4
+    }
+   ]
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー",
+   "スクロール先の動画"
+  ],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 59,
+ "score": 91,
+ "breakdown": {
+  "axe": 85,
+  "contrast": 99,
+  "keyboard": 74,
+  "structure": 100,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・1か所・PC）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 12%（例：input「」、input「」、input「」）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 2/255 個のテキストがAA未満（例：「作り直した後」3.74:1、「※画面はイメージです」4.48:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューを開いたままTabを押すと、背後のページにフォーカスが移る"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escキーでメニューが閉じない"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "動き続ける要素があり、止めるボタン「動画を一時停止」がある"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "「動きを減らす」設定では動きが止まる"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": ".after",
+     "html": "<span class=\"ba-tag after\">作り直した後</span>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,410 @@
+{
+ "id": "a72b88f2c952",
+ "url": "https://oha.openhouse-group.com/fact/",
+ "domain": "oha.openhouse-group.com",
+ "sources": [
+  "s5-style"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-24",
+ "date": "2026-12-24",
+ "auditedAt": "2026-12-23T23:44:45.778Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://oha.openhouse-group.com/fact/",
+ "static": {
+  "title": "トップページ - オープンハウス・アーキテクト 100 INNOVATE",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "OPEN HOUSE Architect 100-INNOVATE 建築の未来をもっと面白くする、100の革新。"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 114,
+  "imgNoAlt": 0,
+  "ogImage": "https://oha.openhouse-group.com/fact/wp-content/uploads/2026/12/100-innovate_ogp-1.jpg",
+  "description": ""
+ },
+ "axePC": [
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": "button[type=\"submit\"]",
+     "html": "<button type=\"submit\"><img src=\"https://oha.openhouse-group.com/fact/wp-content/themes/oha-fact/assets/images/common/header_icon_search.svg\" alt=\"\" width=\"16\" h"
+    },
+    {
+     "target": "button[type=\"button\"]",
+     "html": "<button type=\"button\" class=\"menu\"></button>"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".note",
+     "html": "<p class=\"note\">※OHA：オープンハウス・アーキテクトの略</p>"
+    },
+    {
+     "target": "#crosstalk > header > hgroup > h2",
+     "html": "<h2>建築の未来をもっと面白くする人たち。</h2>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 3,
+  "intervals": 3,
+  "maxArea": 76.9,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 27,
+  "infiniteNormal": 27,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 48,
+  "trapped": false,
+  "indicatorRatio": 0.9791666666666666,
+  "noIndicator": [
+   "input「」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 128,
+  "passAA": 117,
+  "passAAA": 110,
+  "min": 1.23,
+  "fails": [
+   {
+    "text": "木造建築も、ゼネコンも。品質も、価格も。人も、仕組みも、働き方も。",
+    "ratio": 1.23,
+    "fs": 35,
+    "large": true,
+    "color": "rgb(15,15,15)"
+   },
+   {
+    "text": "建築業界の常識は、まだまだ変えられる。そう信じて挑戦を重ねてきた、",
+    "ratio": 1.23,
+    "fs": 35,
+    "large": true,
+    "color": "rgb(15,15,15)"
+   },
+   {
+    "text": "オープンハウス・アーキテクト。その軌跡を、100のファクトとして集めま",
+    "ratio": 1.23,
+    "fs": 35,
+    "large": true,
+    "color": "rgb(15,15,15)"
+   },
+   {
+    "text": "した。事実の裏側にあるのは、現場で考え、試し、変え続けてきた人たち",
+    "ratio": 1.23,
+    "fs": 35,
+    "large": true,
+    "color": "rgb(15,15,15)"
+   },
+   {
+    "text": "のリアル。読む順番は自由です。気になるFACTから、のぞいてみてくださ",
+    "ratio": 1.23,
+    "fs": 35,
+    "large": true,
+    "color": "rgb(15,15,15)"
+   },
+   {
+    "text": "い。OHAの100の革新の先に、建築の未来が見えてくるかもしれません。",
+    "ratio": 1.23,
+    "fs": 35,
+    "large": true,
+    "color": "rgb(15,15,15)"
+   },
+   {
+    "text": "建築の未来をもっと面白くする人たち。",
+    "ratio": 2.02,
+    "fs": 18,
+    "large": false,
+    "color": "rgb(159,159,159)"
+   },
+   {
+    "text": "ピックアップファクト",
+    "ratio": 2.32,
+    "fs": 18,
+    "large": false,
+    "color": "rgb(159,159,159)"
+   },
+   {
+    "text": "※OHA：オープンハウス・アーキテクトの略",
+    "ratio": 2.54,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(15,15,15)"
+   },
+   {
+    "text": "オープンハウス・アーキテクト（以下、OHA）には、若いうちから仕事を任され、挑戦",
+    "ratio": 3.44,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(235,203,33)"
+   },
+   {
+    "text": "対談を見る",
+    "ratio": 3.44,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(235,203,33)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": "button[type=\"submit\"]",
+     "html": "<button type=\"submit\"><img src=\"https://oha.openhouse-group.com/fact/wp-content/themes/oha-fact/assets/images/common/header_icon_search.svg\" alt=\"\" width=\"16\" h"
+    },
+    {
+     "target": "button[type=\"button\"]",
+     "html": "<button type=\"button\" class=\"menu\" data-a11yw-menu=\"\"></button>"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 5,
+   "samples": [
+    {
+     "target": ".note",
+     "html": "<p class=\"note\">※OHA：オープンハウス・アーキテクトの略</p>"
+    },
+    {
+     "target": "#crosstalk > header > hgroup > h2",
+     "html": "<h2>建築の未来をもっと面白くする人たち。</h2>"
+    },
+    {
+     "target": ".talk > li:nth-child(1) > article > a > .category",
+     "html": "<p class=\"category\">新卒対談</p>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "",
+  "hasExpanded": false,
+  "expandedToggles": false,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": true,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 1,
+   "cells": 0,
+   "fps": 60
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 7,
+    "intervals": 7,
+    "maxArea": 88.8
+   },
+   "second": {
+    "changedIntervals": 1,
+    "intervals": 2,
+    "maxArea": 2.5
+   }
+  },
+  "moving": {
+   "changedIntervals": 7,
+   "intervals": 7,
+   "maxArea": 88.8
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 5,
+  "infinite": 27,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 3,
+   "intervals": 3,
+   "maxArea": 76.9,
+   "videos": []
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー",
+   "セカンドビュー"
+  ],
+  "reducedStillMoving": true,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 64,
+ "score": 74,
+ "breakdown": {
+  "axe": 57,
+  "contrast": 91,
+  "keyboard": 76,
+  "structure": 100,
+  "motion": 45
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[致命的] Buttons must have discernible text（button-name・2か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・5か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "スマホメニュー",
+   "text": "メニューボタンに名前がない"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビュー・セカンドビューで5秒を過ぎても動き続ける領域（画面の約88.8%）があり、止めるボタンが見つからない"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 11/128 個のテキストがAA未満（例：「木造建築も、ゼネコンも。品質」1.23:1、「建築業界の常識は、まだまだ変」1.23:1、「オープンハウス・アーキテクト」1.23:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 2%（例：input「」）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューボタンに aria-expanded がない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escで閉じた後、フォーカスがメニューボタンに戻らない"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも動き続ける"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "button[type=\"submit\"]",
+     "html": "<button type=\"submit\"><img src=\"https://oha.openhouse-group.com/fact/wp-content/themes/oha-fact/assets/images/common/header_icon_search.svg\" alt=\"\" width=\"16\" h"
+    },
+    {
+     "target": "button[type=\"button\"]",
+     "html": "<button type=\"button\" class=\"menu\"></button>"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 5,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".note",
+     "html": "<p class=\"note\">※OHA：オープンハウス・アーキテクトの略</p>"
+    },
+    {
+     "target": "#crosstalk > header > hgroup > h2",
+     "html": "<h2>建築の未来をもっと面白くする人たち。</h2>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  }
+ ]
+}

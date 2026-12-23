@@ -378,7 +378,8 @@
  "https://workstyle-lab.kokuyo.com/": {
   "firstSeen": "2026-12-09",
   "sources": [
-   "io3000"
+   "io3000",
+   "muuuuu"
   ]
  },
  "https://www.shibata-illust.com/": {
@@ -900,7 +901,8 @@
  "https://on-jibika.com/": {
   "firstSeen": "2026-12-09",
   "sources": [
-   "sankoudesign"
+   "sankoudesign",
+   "901-design"
   ]
  },
  "https://digital-academy.kyoshin.co.jp/": {
@@ -3290,6 +3292,48 @@
  },
  "https://f-innovations.net/": {
   "firstSeen": "2026-12-23",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://www.shueisha.co.jp/saiyo/": {
+  "firstSeen": "2026-12-24",
+  "sources": [
+   "io3000"
+  ]
+ },
+ "https://oha.openhouse-group.com/fact/": {
+  "firstSeen": "2026-12-24",
+  "sources": [
+   "s5-style"
+  ]
+ },
+ "https://www.neuvono.jp/": {
+  "firstSeen": "2026-12-24",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://liquitous.com/": {
+  "firstSeen": "2026-12-24",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://netagae.osushi-inc.com/": {
+  "firstSeen": "2026-12-24",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://www.gaga.co.jp/": {
+  "firstSeen": "2026-12-24",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://pr.gpol.co.jp/wp003": {
+  "firstSeen": "2026-12-24",
   "sources": [
    "prtimes"
   ]

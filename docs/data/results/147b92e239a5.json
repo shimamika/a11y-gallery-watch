@@ -1,0 +1,272 @@
+{
+ "id": "147b92e239a5",
+ "url": "https://pr.gpol.co.jp/wp003",
+ "domain": "pr.gpol.co.jp",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-24",
+ "date": "2026-12-24",
+ "auditedAt": "2026-12-23T23:47:26.464Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://pr.gpol.co.jp/wp003",
+ "static": {
+  "title": "Webサイトの脆弱性対応ガイド",
+  "lang": "ja-jp",
+  "h1Count": 1,
+  "h1Text": [
+   "Webサイトの脆弱性対応ガイド"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 7,
+  "imgNoAlt": 2,
+  "ogImage": "https://pr.gpol.co.jp/hubfs/ogp.jpg",
+  "description": " 「脆弱性、うちのサイトは大丈夫？」と聞かれた日に慌てないための、Web担当者向け実践ガイドです。 平時に決めておくべき準備から、脆弱性や異常を知った瞬間からの24時間の動き方、上司・親会社への報告方法までを体系的にまとめました。すぐ使える「環境台帳」「緊急連絡先表」などのExcelテンプレート付きです。 "
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "a > span",
+     "html": "<span style=\"color: #3574e3;\">個人情報保護方針</span>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 12,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [
+   "a「logo」(1:1)",
+   "input「」(1:1)",
+   "input「」(1:1)",
+   "input「」(1:1)",
+   "input「」(1:1)",
+   "a「個人情報保護方針」(1:1)",
+   "input「」(1:1)",
+   "input「」(1.05:1)",
+   "button「」(2.2:1)",
+   "button「」(2.2:1)"
+  ],
+  "weakOutlineCount": 11,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 23,
+  "passAA": 22,
+  "passAAA": 22,
+  "min": 4.41,
+  "fails": [
+   {
+    "text": "個人情報保護方針",
+    "ratio": 4.41,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(53,116,227)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "a > span",
+     "html": "<span style=\"color: #3574e3;\">個人情報保護方針</span>"
+    }
+   ]
+  },
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "help": "Heading levels should only increase by one",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "h3",
+     "html": "<h3>無料ガイド・テンプレをダウンロード</h3>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 0
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "maxArea": 0,
+    "intervals": 7
+   },
+   "second": {
+    "changedIntervals": 0,
+    "maxArea": 0,
+    "intervals": 2
+   }
+  },
+  "moving": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 7
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": []
+  },
+  "movingAfter5s": false,
+  "movingViews": [],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 121,
+ "score": 89,
+ "breakdown": {
+  "axe": 77,
+  "contrast": 96,
+  "keyboard": 81,
+  "structure": 98,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Heading levels should only increase by one（heading-order・1か所・スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 1/23 個のテキストがAA未満（例：「個人情報保護方針」4.41:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカス枠と背景のコントラストが3:1未満 11か所（例：a「logo」(1:1)、input「」(1:1)）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "alt 属性がない画像 2個"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 12 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "読み込み5秒後に動き続ける要素なし"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "a > span",
+     "html": "<span style=\"color: #3574e3;\">個人情報保護方針</span>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "help": "Heading levels should only increase by one",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axeAPI",
+   "count": 1,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "h3",
+     "html": "<h3>無料ガイド・テンプレをダウンロード</h3>"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}
