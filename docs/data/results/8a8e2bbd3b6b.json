@@ -8,7 +8,7 @@
  "manual": false,
  "discoveredAt": "2026-12-23",
  "date": "2026-12-23",
- "auditedAt": "2026-12-22T23:55:07.420Z",
+ "auditedAt": "2026-12-24T02:56:24.613Z",
  "ok": true,
  "status": 200,
  "finalUrl": "https://recruit.weddingpark.co.jp/",
@@ -92,14 +92,14 @@
   "flash": {
    "flashes": 0,
    "cells": 0,
-   "fps": 55
+   "fps": 54
   },
   "scrollVideos": [],
   "views": {
    "first": {
-    "changedIntervals": 1,
+    "changedIntervals": 0,
     "intervals": 7,
-    "maxArea": 1.9
+    "maxArea": 0
    },
    "second": {
     "changedIntervals": 0,
@@ -108,9 +108,9 @@
    }
   },
   "moving": {
-   "changedIntervals": 1,
+   "changedIntervals": 0,
    "intervals": 7,
-   "maxArea": 1.9
+   "maxArea": 0
   },
   "videos": [],
   "audios": [],
@@ -125,15 +125,13 @@
    "intervals": 3,
    "videos": []
   },
-  "movingAfter5s": true,
-  "movingViews": [
-   "ファーストビュー"
-  ],
+  "movingAfter5s": false,
+  "movingViews": [],
   "reducedStillMoving": false,
   "autoAudio": false,
   "flashFail": false
  },
- "durationSec": 57,
+ "durationSec": 56,
  "score": 96,
  "breakdown": {
   "axe": 93,
@@ -171,17 +169,7 @@
   {
    "level": "good",
    "area": "動き",
-   "text": "動き続ける要素があり、止めるボタン「自動再生を停止」がある"
-  },
-  {
-   "level": "good",
-   "area": "動き",
-   "text": "「動きを減らす」設定では動きが止まる"
-  },
-  {
-   "level": "good",
-   "area": "動き",
-   "text": "危険な点滅は検出されなかった"
+   "text": "読み込み5秒後に動き続ける要素なし"
   }
  ],
  "axeMerged": [

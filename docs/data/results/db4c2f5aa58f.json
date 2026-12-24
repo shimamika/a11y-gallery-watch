@@ -8,7 +8,7 @@
  "manual": false,
  "discoveredAt": "2026-12-18",
  "date": "2026-12-18",
- "auditedAt": "2026-12-17T22:54:34.984Z",
+ "auditedAt": "2026-12-24T02:57:20.997Z",
  "ok": true,
  "status": 200,
  "finalUrl": "https://www.ec-zaiko.net/service/index.html",
@@ -22,7 +22,7 @@
   "hasMain": true,
   "skipLink": null,
   "zoomBlocked": false,
-  "imgTotal": 47,
+  "imgTotal": 48,
   "imgNoAlt": 5,
   "ogImage": "https://www.ec-zaiko.net/wp-content/themes/airlogi/v2/img/ogp/default.jpg",
   "description": "クラウドWMSエアロジの機能一覧。誤出荷・在庫ズレ・帳票づくりなどのお困りごとから、または入荷・在庫・出荷・帳票・連携の業務の流れから、37の機能を探せます。"
@@ -52,8 +52,8 @@
   "skipLinkFirst": false
  },
  "contrast": {
-  "measured": 236,
-  "passAA": 236,
+  "measured": 237,
+  "passAA": 237,
   "passAAA": 155,
   "min": 4.64,
   "fails": []
@@ -116,7 +116,7 @@
   "autoAudio": false,
   "flashFail": false
  },
- "durationSec": 71,
+ "durationSec": 67,
  "score": 96,
  "breakdown": {
   "axe": 100,
@@ -149,7 +149,7 @@
   {
    "level": "good",
    "area": "コントラスト",
-   "text": "実画面で測った 236 個のテキストがすべてAA合格（AAA合格 155個）"
+   "text": "実画面で測った 237 個のテキストがすべてAA合格（AAA合格 155個）"
   },
   {
    "level": "good",

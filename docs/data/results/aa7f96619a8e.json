@@ -8,7 +8,7 @@
  "manual": false,
  "discoveredAt": "2026-12-24",
  "date": "2026-12-24",
- "auditedAt": "2026-12-23T23:45:49.986Z",
+ "auditedAt": "2026-12-24T03:02:27.219Z",
  "ok": true,
  "status": 200,
  "finalUrl": "https://liquitous.com/",
@@ -41,24 +41,15 @@
   "pauseControl": false
  },
  "keyboard": {
-  "stops": 23,
-  "trapped": true,
-  "indicatorRatio": 0.6521739130434783,
-  "noIndicator": [
-   "a「デジタル民主主義プラットフォーム Liqlid」",
-   "a「自治体・団体の皆さまとの協働の進め方」",
-   "a「酒田市まちなかグランドデザイン」",
-   "a「「犬川散策路」のリニューアル」",
-   "a「児童参加型生徒会サミット」",
-   "div「」",
-   "div「」",
-   "div「」"
-  ],
+  "stops": 5,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
   "weakOutline": [],
   "weakOutlineCount": 0,
   "hiddenFocus": [],
   "hiddenFocusCount": 0,
-  "skipLinkFirst": true
+  "skipLinkFirst": false
  },
  "contrast": {
   "measured": 50,
@@ -147,26 +138,16 @@
   "autoAudio": false,
   "flashFail": false
  },
- "durationSec": 75,
- "score": 93,
+ "durationSec": 74,
+ "score": 97,
  "breakdown": {
   "axe": 100,
   "contrast": 92,
-  "keyboard": 81,
+  "keyboard": 100,
   "structure": 92,
   "motion": 100
  },
  "findings": [
-  {
-   "level": "bad",
-   "area": "キーボード",
-   "text": "フォーカスしても見た目が変わらない要素 35%（例：a「デジタル民主主義プラットフォーム Liqlid」、a「自治体・団体の皆さまとの協働の進め方」、a「酒田市まちなかグランドデザイン」）"
-  },
-  {
-   "level": "bad",
-   "area": "キーボード",
-   "text": "フォーカスが同じ要素から抜け出せない（キーボードトラップ）"
-  },
   {
    "level": "warn",
    "area": "コントラスト",
@@ -181,6 +162,11 @@
    "level": "good",
    "area": "axe",
    "text": "axe-core（WCAG 2.2 A/AA＋ベストプラクティス）の違反ゼロ"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 5 か所すべてでフォーカスが見える"
   },
   {
    "level": "good",

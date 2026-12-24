@@ -1,5 +1,95 @@
 [
  {
+  "week": "2026-12-24",
+  "range": {
+   "from": "2026-12-18",
+   "to": "2026-12-24"
+  },
+  "measured": 62,
+  "pick": {
+   "id": "aa7f96619a8e",
+   "url": "https://liquitous.com/",
+   "title": "Liquitous - 一人ひとりの影響力を発揮できる社会をつくる。",
+   "score": 97,
+   "breakdown": {
+    "axe": 100,
+    "contrast": 92,
+    "keyboard": 100,
+    "structure": 92,
+    "motion": 100
+   },
+   "sources": [
+    "prtimes"
+   ]
+  },
+  "runnersUp": [
+   {
+    "id": "8a8e2bbd3b6b",
+    "url": "https://recruit.weddingpark.co.jp/",
+    "title": "採用特設サイト｜株式会社ウエディングパーク",
+    "score": 96,
+    "breakdown": {
+     "axe": 93,
+     "contrast": 100,
+     "keyboard": 91,
+     "structure": 100,
+     "motion": 100
+    },
+    "sources": [
+     "prtimes"
+    ]
+   },
+   {
+    "id": "db4c2f5aa58f",
+    "url": "https://www.ec-zaiko.net/service/",
+    "title": "機能一覧｜エアロジでできること｜クラウドWMSエアロジ（Air Logi）",
+    "score": 96,
+    "breakdown": {
+     "axe": 100,
+     "contrast": 100,
+     "keyboard": 91,
+     "structure": 86,
+     "motion": 100
+    },
+    "sources": [
+     "prtimes"
+    ]
+   },
+   {
+    "id": "0d66e3703356",
+    "url": "https://www.iamas.ac.jp/exhibit27/",
+    "title": "IAMAS 2027 サワザワ｜情報科学芸術大学院大学 第25期生修了研究発表会・プロジェクト研究発表会",
+    "score": 95,
+    "breakdown": {
+     "axe": 83,
+     "contrast": 99,
+     "keyboard": 97,
+     "structure": 100,
+     "motion": 100
+    },
+    "sources": [
+     "s5-style"
+    ]
+   },
+   {
+    "id": "2ecc1ff1df24",
+    "url": "https://f-innovations.net/",
+    "title": "ファーストイノベーション10周年記念サイト『FI NEXT』",
+    "score": 93,
+    "breakdown": {
+     "axe": 80,
+     "contrast": 100,
+     "keyboard": 92,
+     "structure": 100,
+     "motion": 100
+    },
+    "sources": [
+     "prtimes"
+    ]
+   }
+  ]
+ },
+ {
   "week": "2026-12-17",
   "range": {
    "from": "2026-12-11",
