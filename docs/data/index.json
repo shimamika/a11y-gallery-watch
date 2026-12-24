@@ -1,22 +1,22 @@
 {
- "generatedAt": "2026-12-24T03:04:45.540Z",
- "today": "2026-12-24",
- "nextThursday": "2026-12-24",
+ "generatedAt": "2026-12-24T23:40:18.520Z",
+ "today": "2026-12-25",
+ "nextThursday": "2026-12-31",
  "weekRange": {
-  "from": "2026-12-18",
-  "to": "2026-12-24"
+  "from": "2026-12-25",
+  "to": "2026-12-31"
  },
  "thisWeek": [
-  "aa7f96619a8e",
-  "8a8e2bbd3b6b",
-  "db4c2f5aa58f",
-  "0d66e3703356",
-  "2ecc1ff1df24"
+  "07595383cb10",
+  "acae5bcac87b",
+  "21c23a51b9ed",
+  "acb24402ed32",
+  "4efee959ee64"
  ],
  "queueLength": 0,
  "lastCollect": {
-  "date": "2026-12-24",
-  "at": "2026-12-23T23:43:57.658Z",
+  "date": "2026-12-25",
+  "at": "2026-12-24T23:27:22.757Z",
   "sources": [
    {
     "id": "good-web-design",
@@ -25,9 +25,8 @@
    },
    {
     "id": "minimal-gallery",
-    "found": 0,
-    "added": 0,
-    "note": "セレクタが0件のため外部リンク全体から抽出（ギャラリー側の構造変更の可能性）"
+    "found": 23,
+    "added": 4
    },
    {
     "id": "io3000",
@@ -37,7 +36,7 @@
    {
     "id": "webdesigngarden",
     "found": 10,
-    "added": 0
+    "added": 1
    },
    {
     "id": "1guu",
@@ -47,33 +46,33 @@
    {
     "id": "sankoudesign",
     "found": 80,
-    "added": 0
+    "added": 1
    },
    {
     "id": "brilliantdesign",
     "found": 84,
-    "added": 0
+    "added": 1
    },
    {
     "id": "s5-style",
     "found": 119,
-    "added": 1
+    "added": 0
    },
    {
     "id": "muuuuu",
     "found": 95,
-    "added": 0
+    "added": 1
    },
    {
     "id": "901-design",
     "found": 12,
-    "added": 0
+    "added": 1
    },
    {
     "id": "prtimes",
-    "found": 11,
-    "added": 5,
-    "note": "タイトル条件に合うリリース 11件 "
+    "found": 15,
+    "added": 9,
+    "note": "タイトル条件に合うリリース 15件 "
    }
   ]
  },
@@ -124,6 +123,456 @@
   }
  ],
  "sites": [
+  {
+   "id": "07595383cb10",
+   "url": "https://hakajimai-db.com/",
+   "domain": "hakajimai-db.com",
+   "title": "墓じまいの手続きと費用データベース",
+   "ogImage": "",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-25",
+   "discoveredAt": "2026-12-25",
+   "ok": true,
+   "score": 96,
+   "breakdown": {
+    "axe": 100,
+    "contrast": 100,
+    "keyboard": 81,
+    "structure": 100,
+    "motion": 100
+   },
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 2
+  },
+  {
+   "id": "21c23a51b9ed",
+   "url": "https://guppi.jp/",
+   "domain": "guppi.jp",
+   "title": "株式会社グッピ",
+   "ogImage": "https://guppi.jp/opengraph-image.png?opengraph-image.0mge3ara_7l6r.png",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-25",
+   "discoveredAt": "2026-12-25",
+   "ok": true,
+   "score": 91,
+   "breakdown": {
+    "axe": 83,
+    "contrast": 89,
+    "keyboard": 91,
+    "structure": 100,
+    "motion": 100
+   },
+   "axeSevere": 1,
+   "bad": 1,
+   "warn": 2
+  },
+  {
+   "id": "acae5bcac87b",
+   "url": "https://mirai-works.co.jp/",
+   "domain": "mirai-works.co.jp",
+   "title": "みらいワークス | プロ人材のマッチングサービス・転職支援",
+   "ogImage": "https://mirai-works.co.jp/wp-content/themes/miraiworks/assets/img/common/ogp_main.png",
+   "sources": [
+    "901-design"
+   ],
+   "manual": false,
+   "date": "2026-12-25",
+   "discoveredAt": "2026-12-25",
+   "ok": true,
+   "score": 91,
+   "breakdown": {
+    "axe": 100,
+    "contrast": 100,
+    "keyboard": 63,
+    "structure": 100,
+    "motion": 92
+   },
+   "axeSevere": 0,
+   "bad": 2,
+   "warn": 5
+  },
+  {
+   "id": "acb24402ed32",
+   "url": "https://www.kenko-salon.com/",
+   "domain": "kenko-salon.com",
+   "title": "健康サロン株式会社",
+   "ogImage": "",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-25",
+   "discoveredAt": "2026-12-25",
+   "ok": true,
+   "score": 84,
+   "breakdown": {
+    "axe": 84,
+    "contrast": 90,
+    "keyboard": 73,
+    "structure": 100,
+    "motion": 75
+   },
+   "axeSevere": 1,
+   "bad": 2,
+   "warn": 6
+  },
+  {
+   "id": "4efee959ee64",
+   "url": "https://www.wecars.co.jp/recruit/",
+   "domain": "wecars.co.jp",
+   "title": "採用情報 | 株式会社WECARS",
+   "ogImage": "https://www.wecars.co.jp/recruit/ogp_wecars_recruit.jpg",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-25",
+   "discoveredAt": "2026-12-25",
+   "ok": true,
+   "score": 81,
+   "breakdown": {
+    "axe": 53,
+    "contrast": 85,
+    "keyboard": 81,
+    "structure": 100,
+    "motion": 100
+   },
+   "axeSevere": 3,
+   "bad": 5,
+   "warn": 1
+  },
+  {
+   "id": "3b4834817482",
+   "url": "https://developments.media/",
+   "domain": "developments.media",
+   "title": "Developments",
+   "ogImage": "https://developments.media/media/site/25e14b37a2-1620283324/developments_logos_og-1200x.png",
+   "sources": [
+    "io3000"
+   ],
+   "manual": false,
+   "date": "2026-12-25",
+   "discoveredAt": "2026-12-25",
+   "ok": true,
+   "score": 75,
+   "breakdown": {
+    "axe": 65,
+    "contrast": 100,
+    "keyboard": 39,
+    "structure": 76,
+    "motion": 100
+   },
+   "axeSevere": 1,
+   "bad": 4,
+   "warn": 4
+  },
+  {
+   "id": "3b8dcf698c58",
+   "url": "https://sevendex.com/recruit",
+   "domain": "sevendex.com",
+   "title": "セブンデックス採用サイト",
+   "ogImage": "https://sevendex.com/wp-content/uploads/2023/01/ogp.png",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-25",
+   "discoveredAt": "2026-12-25",
+   "ok": true,
+   "score": 71,
+   "breakdown": {
+    "axe": 77,
+    "contrast": 89,
+    "keyboard": 44,
+    "structure": 100,
+    "motion": 35
+   },
+   "axeSevere": 1,
+   "bad": 4,
+   "warn": 5
+  },
+  {
+   "id": "6522115c5037",
+   "url": "https://www.kankou-shimane.com/contents/vivant/",
+   "domain": "kankou-shimane.com",
+   "title": "日曜劇場 VIVANT × 島根県ロケ地MAP 特設サイト 2026 | しまね観光ナビ｜島根県公式観光情報サイト",
+   "ogImage": "https://www.kankou-shimane.com/contents/vivant/images/ogp.jpg",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-25",
+   "discoveredAt": "2026-12-25",
+   "ok": true,
+   "score": 71,
+   "breakdown": {
+    "axe": 46,
+    "contrast": 92,
+    "keyboard": 75,
+    "structure": 100,
+    "motion": 45
+   },
+   "axeSevere": 3,
+   "bad": 5,
+   "warn": 7
+  },
+  {
+   "id": "2445571dbbf2",
+   "url": "https://medios.guide/",
+   "domain": "medios.guide",
+   "title": "MediOS(メディオス)｜患者共創プラットフォームで実現する医療DX",
+   "ogImage": "https://storage.googleapis.com/production-os-assets/assets/20b7cac4-5dc8-4c7b-8abe-2e9404b74384",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-25",
+   "discoveredAt": "2026-12-25",
+   "ok": true,
+   "score": 67,
+   "breakdown": {
+    "axe": 38,
+    "contrast": 85,
+    "keyboard": 73,
+    "structure": 71,
+    "motion": 75
+   },
+   "axeSevere": 2,
+   "bad": 4,
+   "warn": 7
+  },
+  {
+   "id": "c989ad7b10e4",
+   "url": "https://www.fitlab.nl/",
+   "domain": "fitlab.nl",
+   "title": "Fitlab: Personal training Enschede",
+   "ogImage": "https://cdn.prod.website-files.com/69faef57ff6932aa301471b2/6a297924894c964f66d4235e_fitlab__graph.png",
+   "sources": [
+    "muuuuu"
+   ],
+   "manual": false,
+   "date": "2026-12-25",
+   "discoveredAt": "2026-12-25",
+   "ok": true,
+   "score": 67,
+   "breakdown": {
+    "axe": 53,
+    "contrast": 85,
+    "keyboard": 37,
+    "structure": 91,
+    "motion": 75
+   },
+   "axeSevere": 2,
+   "bad": 4,
+   "warn": 9
+  },
+  {
+   "id": "69087a2785f3",
+   "url": "https://lenorarigoni.co/",
+   "domain": "lenorarigoni.co",
+   "title": "Lenora Rigoni — Design Director",
+   "ogImage": "https://framerusercontent.com/images/4TeRk4WJAI1biCYy60ycLBc6sc.jpg",
+   "sources": [
+    "minimal-gallery"
+   ],
+   "manual": false,
+   "date": "2026-12-25",
+   "discoveredAt": "2026-12-25",
+   "ok": true,
+   "score": 64,
+   "breakdown": {
+    "axe": 44,
+    "contrast": 67,
+    "keyboard": 91,
+    "structure": 82,
+    "motion": 35
+   },
+   "axeSevere": 2,
+   "bad": 4,
+   "warn": 6
+  },
+  {
+   "id": "73cc1ffa2e99",
+   "url": "https://humap.asmarq.co.jp/",
+   "domain": "humap.asmarq.co.jp",
+   "title": "従業員総活躍サービス - Humap アスマークのHRサービス",
+   "ogImage": "https://www.asmarq.co.jp/humap/wp-content/themes/theme_humap/image/ogp_humap.jpg",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-25",
+   "discoveredAt": "2026-12-25",
+   "ok": true,
+   "score": 61,
+   "breakdown": {
+    "axe": 23,
+    "contrast": 71,
+    "keyboard": 68,
+    "structure": 71,
+    "motion": 85
+   },
+   "axeSevere": 3,
+   "bad": 6,
+   "warn": 8
+  },
+  {
+   "id": "3113a1f0ba6f",
+   "url": "https://www.j-s-p.com/",
+   "domain": "j-s-p.com",
+   "title": "不動産ホームページ制作(HP作成)ならホームページ博士RHS",
+   "ogImage": "https://www.j-s-p.com/img/hphakase.jpg",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-25",
+   "discoveredAt": "2026-12-25",
+   "ok": true,
+   "score": 57,
+   "breakdown": {
+    "axe": 0,
+    "contrast": 90,
+    "keyboard": 81,
+    "structure": 76,
+    "motion": 45
+   },
+   "axeSevere": 4,
+   "bad": 6,
+   "warn": 6
+  },
+  {
+   "id": "dc11db13e9cc",
+   "url": "https://www.lindt.jp/f/lindtdematcha",
+   "domain": "lindt.jp",
+   "title": "Lindt de Matcha リンツデマッチャ | リンツ チョコレート オンラインショップ",
+   "ogImage": "https://lindt.itembox.cloud/item/ogp.jpg",
+   "sources": [
+    "brilliantdesign"
+   ],
+   "manual": false,
+   "date": "2026-12-25",
+   "discoveredAt": "2026-12-25",
+   "ok": true,
+   "score": 56,
+   "breakdown": {
+    "axe": 26,
+    "contrast": 86,
+    "keyboard": 44,
+    "structure": 92,
+    "motion": 35
+   },
+   "axeSevere": 2,
+   "bad": 4,
+   "warn": 10
+  },
+  {
+   "id": "5583cb7c4500",
+   "url": "https://filip.fyi/",
+   "domain": "filip.fyi",
+   "title": "",
+   "ogImage": "",
+   "sources": [
+    "minimal-gallery"
+   ],
+   "manual": false,
+   "date": "2026-12-25",
+   "discoveredAt": "2026-12-25",
+   "ok": false,
+   "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://filip.fyi/\", waiting until \"load\"\n",
+   "score": null,
+   "breakdown": null,
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 0
+  },
+  {
+   "id": "65fe91e00d23",
+   "url": "https://nu-chayamachi.com/christmasbook2026/",
+   "domain": "nu-chayamachi.com",
+   "title": "",
+   "ogImage": "",
+   "sources": [
+    "sankoudesign"
+   ],
+   "manual": false,
+   "date": "2026-12-25",
+   "discoveredAt": "2026-12-25",
+   "ok": false,
+   "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://nu-chayamachi.com/christmasbook2026/\", waiting until \"load\"\n",
+   "score": null,
+   "breakdown": null,
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 0
+  },
+  {
+   "id": "6968c9c94217",
+   "url": "https://tommu.services/",
+   "domain": "tommu.services",
+   "title": "",
+   "ogImage": "",
+   "sources": [
+    "minimal-gallery"
+   ],
+   "manual": false,
+   "date": "2026-12-25",
+   "discoveredAt": "2026-12-25",
+   "ok": false,
+   "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://tommu.services/\", waiting until \"load\"\n",
+   "score": null,
+   "breakdown": null,
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 0
+  },
+  {
+   "id": "6f6e54991896",
+   "url": "https://recruit.kinto-technologies.com/",
+   "domain": "recruit.kinto-technologies.com",
+   "title": "",
+   "ogImage": "",
+   "sources": [
+    "webdesigngarden"
+   ],
+   "manual": false,
+   "date": "2026-12-25",
+   "discoveredAt": "2026-12-25",
+   "ok": false,
+   "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://recruit.kinto-technologies.com/\", waiting until \"load\"\n",
+   "score": null,
+   "breakdown": null,
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 0
+  },
+  {
+   "id": "d880f7ffa787",
+   "url": "https://www.office-of-otto.com/",
+   "domain": "office-of-otto.com",
+   "title": "Office of Otto • Portfolio of Alexander Otto",
+   "ogImage": "https://cdn.prod.website-files.com/68946d3cc954770e7de49eee/68ec7c934d1bb72a265b5653_office_of_otto.avif",
+   "sources": [
+    "minimal-gallery"
+   ],
+   "manual": false,
+   "date": "2026-12-25",
+   "discoveredAt": "2026-12-25",
+   "ok": false,
+   "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.office-of-otto.com/\", waiting until \"load\"\n",
+   "score": null,
+   "breakdown": null,
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 0
+  },
   {
    "id": "aa7f96619a8e",
    "url": "https://liquitous.com/",

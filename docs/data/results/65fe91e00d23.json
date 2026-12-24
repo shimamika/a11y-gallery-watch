@@ -1,0 +1,15 @@
+{
+ "id": "65fe91e00d23",
+ "url": "https://nu-chayamachi.com/christmasbook2026/",
+ "domain": "nu-chayamachi.com",
+ "sources": [
+  "sankoudesign"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-25",
+ "date": "2026-12-25",
+ "auditedAt": "2026-12-24T23:31:40.043Z",
+ "ok": false,
+ "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://nu-chayamachi.com/christmasbook2026/\", waiting until \"load\"\n",
+ "durationSec": 45
+}

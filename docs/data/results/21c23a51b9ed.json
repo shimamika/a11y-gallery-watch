@@ -1,0 +1,254 @@
+{
+ "id": "21c23a51b9ed",
+ "url": "https://guppi.jp/",
+ "domain": "guppi.jp",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-25",
+ "date": "2026-12-25",
+ "auditedAt": "2026-12-24T23:38:11.956Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://guppi.jp/",
+ "static": {
+  "title": "株式会社グッピ",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "今あるものに、あたらしい物語を。"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 8,
+  "imgNoAlt": 0,
+  "ogImage": "https://guppi.jp/opengraph-image.png?opengraph-image.0mge3ara_7l6r.png",
+  "description": "株式会社グッピは、空き家や老朽化したマンションの再生を通じて、人と街がつながる未来をつくります。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 4,
+   "samples": [
+    {
+     "target": "li:nth-child(2) > .gap-0\\.5.md\\:gap-1.flex-col > h4",
+     "html": "<h4 class=\"font-bold text-deco-primary text-xl leading-heading md:text-2xl\">仕入れ</h4>"
+    },
+    {
+     "target": "li:nth-child(3) > .gap-0\\.5.md\\:gap-1.flex-col > h4",
+     "html": "<h4 class=\"font-bold text-deco-primary text-xl leading-heading md:text-2xl\">修繕</h4>"
+    },
+    {
+     "target": "li:nth-child(4) > .gap-0\\.5.md\\:gap-1.flex-col > h4",
+     "html": "<h4 class=\"font-bold text-deco-primary text-xl leading-heading md:text-2xl\">賃貸付け</h4>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 4,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 61,
+  "passAA": 54,
+  "passAAA": 49,
+  "min": 2.11,
+  "fails": [
+   {
+    "text": "仕入れ",
+    "ratio": 2.11,
+    "fs": 24,
+    "large": true,
+    "color": "rgb(226,163,96)"
+   },
+   {
+    "text": "修繕",
+    "ratio": 2.11,
+    "fs": 24,
+    "large": true,
+    "color": "rgb(226,163,96)"
+   },
+   {
+    "text": "賃貸付け",
+    "ratio": 2.11,
+    "fs": 24,
+    "large": true,
+    "color": "rgb(226,163,96)"
+   },
+   {
+    "text": "売却",
+    "ratio": 2.11,
+    "fs": 24,
+    "large": true,
+    "color": "rgb(226,163,96)"
+   },
+   {
+    "text": "01",
+    "ratio": 2.18,
+    "fs": 24,
+    "large": true,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "02",
+    "ratio": 2.18,
+    "fs": 24,
+    "large": true,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "Company",
+    "ratio": 3.78,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   }
+  ]
+ },
+ "axeSP": [],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 0
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "maxArea": 0,
+    "intervals": 7
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 7
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": []
+  },
+  "movingAfter5s": false,
+  "movingViews": [],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 49,
+ "score": 91,
+ "breakdown": {
+  "axe": 83,
+  "contrast": 89,
+  "keyboard": 91,
+  "structure": 100,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・4か所・PC）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 7/61 個のテキストがAA未満（例：「仕入れ」2.11:1、「修繕」2.11:1、「賃貸付け」2.11:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 4 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "読み込み5秒後に動き続ける要素なし"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 4,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": "li:nth-child(2) > .gap-0\\.5.md\\:gap-1.flex-col > h4",
+     "html": "<h4 class=\"font-bold text-deco-primary text-xl leading-heading md:text-2xl\">仕入れ</h4>"
+    },
+    {
+     "target": "li:nth-child(3) > .gap-0\\.5.md\\:gap-1.flex-col > h4",
+     "html": "<h4 class=\"font-bold text-deco-primary text-xl leading-heading md:text-2xl\">修繕</h4>"
+    },
+    {
+     "target": "li:nth-child(4) > .gap-0\\.5.md\\:gap-1.flex-col > h4",
+     "html": "<h4 class=\"font-bold text-deco-primary text-xl leading-heading md:text-2xl\">賃貸付け</h4>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  }
+ ]
+}

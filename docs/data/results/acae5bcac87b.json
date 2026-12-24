@@ -1,0 +1,194 @@
+{
+ "id": "acae5bcac87b",
+ "url": "https://mirai-works.co.jp/",
+ "domain": "mirai-works.co.jp",
+ "sources": [
+  "901-design"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-25",
+ "date": "2026-12-25",
+ "auditedAt": "2026-12-24T23:33:49.577Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://mirai-works.co.jp/",
+ "static": {
+  "title": "みらいワークス | プロ人材のマッチングサービス・転職支援",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "MIRAI WORKS"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 15,
+  "imgNoAlt": 0,
+  "ogImage": "https://mirai-works.co.jp/wp-content/themes/miraiworks/assets/img/common/ogp_main.png",
+  "description": "みらいワークスは、プロ人材の独立や起業、転職支援事業などを通じて、日本のみらいのために挑戦する人を増やします。"
+ },
+ "axePC": [],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "intervals": 3,
+  "maxArea": 0,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 3,
+  "infiniteNormal": 3,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 11,
+  "trapped": true,
+  "indicatorRatio": 0.7272727272727273,
+  "noIndicator": [
+   "iframe「【コンセプトムービー】株式会社みらいワークス」",
+   "iframe「【コンセプトムービー】株式会社みらいワークス」",
+   "iframe「【コンセプトムービー】株式会社みらいワークス」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 49,
+  "passAA": 49,
+  "passAAA": 49,
+  "min": 12.27,
+  "fails": []
+ },
+ "axeSP": [],
+ "menu": {
+  "found": true,
+  "name": "MENU",
+  "hasExpanded": false,
+  "expandedToggles": false,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": false,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 27
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "intervals": 7,
+    "maxArea": 0
+   },
+   "second": {
+    "changedIntervals": 1,
+    "intervals": 2,
+    "maxArea": 1.3
+   }
+  },
+  "moving": {
+   "changedIntervals": 1,
+   "intervals": 2,
+   "maxArea": 1.3
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [
+   {
+    "host": "youtube",
+    "autoplay": false,
+    "muted": false,
+    "cc": false
+   }
+  ],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 3,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "intervals": 3,
+   "maxArea": 0,
+   "videos": []
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "セカンドビュー"
+  ],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 53,
+ "score": 91,
+ "breakdown": {
+  "axe": 100,
+  "contrast": 100,
+  "keyboard": 63,
+  "structure": 100,
+  "motion": 92
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 27%（例：iframe「【コンセプトムービー】株式会社みらいワークス」、iframe「【コンセプトムービー】株式会社みらいワークス」、iframe「【コンセプトムービー】株式会社みらいワークス」）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスが同じ要素から抜け出せない（キーボードトラップ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューボタンに aria-expanded がない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escキーでメニューが閉じない"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "セカンドビューで5秒を過ぎても動き続ける領域（画面の約1.3%）があり、止めるボタンが見つからない（「動きを減らす」設定では止まる）"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "埋め込み動画 1本（youtube）：字幕の有無は目視で確認"
+  },
+  {
+   "level": "good",
+   "area": "axe",
+   "text": "axe-core（WCAG 2.2 A/AA＋ベストプラクティス）の違反ゼロ"
+  },
+  {
+   "level": "good",
+   "area": "コントラスト",
+   "text": "実画面で測った 49 個のテキストがすべてAA合格（AAA合格 49個）"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": []
+}

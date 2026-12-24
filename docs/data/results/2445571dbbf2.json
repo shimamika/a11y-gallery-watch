@@ -1,0 +1,585 @@
+{
+ "id": "2445571dbbf2",
+ "url": "https://medios.guide/",
+ "domain": "medios.guide",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-25",
+ "date": "2026-12-25",
+ "auditedAt": "2026-12-24T23:36:57.472Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://medios.guide/",
+ "static": {
+  "title": "MediOS(メディオス)｜患者共創プラットフォームで実現する医療DX",
+  "lang": "ja",
+  "h1Count": 0,
+  "h1Text": [],
+  "hasMain": false,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 445,
+  "imgNoAlt": 0,
+  "ogImage": "https://storage.googleapis.com/production-os-assets/assets/20b7cac4-5dc8-4c7b-8abe-2e9404b74384",
+  "description": "MediOS(メディオス)は、患者さんと医療者がともに医療をつくる患者共創プラットフォームです。説明動画・問診・電子同意書などを一元化し、医療DXと患者理解の向上を両立します。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 79,
+   "samples": [
+    {
+     "target": "a[data-s-db626b3a-29b9-4ec8-8e26-a8b7755ea828=\"\"]",
+     "html": "<a data-figma-id=\"2364:23663\" data-hero-link=\"contact\" data-s-9518beba-e32c-46b3-9a17-f7d34ef1b665=\"\" data-s-db626b3a-29b9-4ec8-8e26-a8b7755ea828=\"\" href=\"/cont"
+    },
+    {
+     "target": "p[data-figma-id=\"2236:29625\"]",
+     "html": "<p data-figma-id=\"2236:29625\" data-s-9518beba-e32c-46b3-9a17-f7d34ef1b665=\"\" data-s-485f4b9d-834a-4ff3-8636-8107a925bac0=\"\" data-r-1_0_0_0_2_485f4b9d-834a-4ff3-"
+    },
+    {
+     "target": "p[data-figma-id=\"2236:30251\"]",
+     "html": "<p data-figma-id=\"2236:30251\" data-s-70c2992c-40e1-4aff-9caf-45b2dd77fe18=\"\" data-s-c568ccd7-7c10-4fd7-a10a-dc91de2a7dd8=\"\" data-r-1_0_0_2_5_c568ccd7-7c10-4fd7-"
+    }
+   ]
+  },
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "help": "Document should have one main landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja\" data-medios-motion-version=\"2\" data-medios-test11=\"\">"
+    }
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja\" data-medios-motion-version=\"2\" data-medios-test11=\"\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 32,
+   "samples": [
+    {
+     "target": "div[data-figma-id=\"1696:56022\"]",
+     "html": "<div data-figma-id=\"1696:56022\" data-medios-hero-walk=\"pc\" data-s-7ca9d2e4-a9e1-4dd7-a7eb-20f158888172=\"\" class=\"sd appear\">"
+    },
+    {
+     "target": "div[data-figma-id=\"2236:29620\"]",
+     "html": "<div data-figma-id=\"2236:29620\" data-s-461e5ff8-8126-47af-a034-a35b66bc9ae4=\"\" class=\"sd appear\">"
+    },
+    {
+     "target": "div[data-ab-benefits=\"pc\"]",
+     "html": "<div data-ab-benefits=\"pc\" data-figma-id=\"2308:23408\" data-s-9a606f13-7a11-40c3-a1a6-338b03de384c=\"\" class=\"sd appear\">"
+    }
+   ]
+  },
+  {
+   "id": "scrollable-region-focusable",
+   "impact": "serious",
+   "help": "Scrollable region must have keyboard access",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag211",
+    "wcag213"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "div[data-s-e209c1de-172f-438a-966e-caca2b4c494d=\"\"]",
+     "html": "<div data-logo-band=\"\" data-s-e209c1de-172f-438a-966e-caca2b4c494d=\"\" class=\"sd appear\" style=\"--loop: 187.5s;\">"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "intervals": 3,
+  "maxArea": 0,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 2,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 24,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 215,
+  "passAA": 183,
+  "passAAA": 163,
+  "min": 3.53,
+  "fails": [
+   {
+    "text": "病気や治療に関する情報をわかりやすく伝え、患者さんの理解を支えます。",
+    "ratio": 3.59,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "治療の選択肢やリスクを共有し、疑問や希望を話し合うことで、納得した意思決定を支え",
+    "ratio": 3.59,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "問診への回答や動画での事前確認を通じて、患者さんが自分のペースで診療の準備に関わ",
+    "ratio": 3.59,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "問診・説明・同意・連絡をひとつの基盤でつなぎ、診療に必要な情報を共有します。",
+    "ratio": 3.59,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "動画説明",
+    "ratio": 3.72,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(0,141,163)"
+   },
+   {
+    "text": "アナムネ/問診票",
+    "ratio": 3.72,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(0,141,163)"
+   },
+   {
+    "text": "100〜199床",
+    "ratio": 3.72,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(0,141,163)"
+   },
+   {
+    "text": "東北",
+    "ratio": 3.72,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(0,141,163)"
+   },
+   {
+    "text": "動画説明",
+    "ratio": 3.72,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(0,141,163)"
+   },
+   {
+    "text": "200〜399床",
+    "ratio": 3.72,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(0,141,163)"
+   },
+   {
+    "text": "関東",
+    "ratio": 3.72,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(0,141,163)"
+   },
+   {
+    "text": "動画説明",
+    "ratio": 3.72,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(0,141,163)"
+   },
+   {
+    "text": "600床〜",
+    "ratio": 3.72,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(0,141,163)"
+   },
+   {
+    "text": "北海道",
+    "ratio": 3.72,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(0,141,163)"
+   },
+   {
+    "text": "動画説明",
+    "ratio": 3.72,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(0,141,163)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 20,
+   "samples": [
+    {
+     "target": "a[data-s-9fc344f7-0eff-419b-9002-f79b944a492f=\"\"]",
+     "html": "<a data-figma-id=\"2364:23663\" data-hero-link=\"contact\" data-s-9fc344f7-0eff-419b-9002-f79b944a492f=\"\" href=\"/contact\" data-r-0_2_1_11_9fc344f7-0eff-419b-9002-f7"
+    },
+    {
+     "target": "p[data-figma-id=\"2238:35262\"]",
+     "html": "<p data-figma-id=\"2238:35262\" data-s-9518beba-e32c-46b3-9a17-f7d34ef1b665=\"\" data-s-14b6be6a-5da8-4506-a014-7084d44f0f3d=\"\" data-r-1_0_0_0_0_12_14b6be6a-5da8-45"
+    },
+    {
+     "target": "p[data-s-6b71ace8-848b-468b-91b9-19dec818b8fc=\"\"]",
+     "html": "<p data-s-6b71ace8-848b-468b-91b9-19dec818b8fc=\"\" data-r-1_1_1_0_0_12_6b71ace8-848b-468b-91b9-19dec818b8fc=\"\" class=\"text sd appear\">左右にスクロールできます</p>"
+    }
+   ]
+  },
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "help": "Document should have one main landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja\" data-medios-motion-version=\"2\" data-medios-test11=\"\">"
+    }
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja\" data-medios-motion-version=\"2\" data-medios-test11=\"\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 34,
+   "samples": [
+    {
+     "target": "div[data-figma-id=\"1696:52234\"]",
+     "html": "<div data-figma-id=\"1696:52234\" data-medios-hero-walk=\"sp\" data-s-e978cfce-75a4-4dd4-baaa-f338fc7742bc=\"\" class=\"sd appear\">"
+    },
+    {
+     "target": "div[data-figma-id=\"2238:35257\"]",
+     "html": "<div data-figma-id=\"2238:35257\" data-s-86262c4d-2bde-42fc-891e-25c301d41e44=\"\" class=\"sd appear\">"
+    },
+    {
+     "target": "div[data-ab-hint=\"\"]",
+     "html": "<div data-ab-hint=\"\" data-s-da8716c6-2d27-4b89-8c29-49288d1d9b78=\"\" class=\"sd appear\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "メニューを開く",
+  "hasExpanded": false,
+  "expandedToggles": false,
+  "opened": false,
+  "focusStays": null,
+  "escCloses": null,
+  "focusReturns": null
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 0
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "maxArea": 0,
+    "intervals": 7
+   },
+   "second": {
+    "changedIntervals": 2,
+    "intervals": 2,
+    "maxArea": 14.4
+   }
+  },
+  "moving": {
+   "changedIntervals": 2,
+   "intervals": 2,
+   "maxArea": 14.4
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 2,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "intervals": 3,
+   "maxArea": 0,
+   "videos": []
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "セカンドビュー"
+  ],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 74,
+ "score": 67,
+ "breakdown": {
+  "axe": 38,
+  "contrast": 85,
+  "keyboard": 73,
+  "structure": 71,
+  "motion": 75
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・79か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Scrollable region must have keyboard access（scrollable-region-focusable・1か所・PC）"
+  },
+  {
+   "level": "bad",
+   "area": "スマホメニュー",
+   "text": "Enterキーでメニューが開かない"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "セカンドビューで5秒を過ぎても動き続ける領域（画面の約14.4%）があり、止めるボタンが見つからない（「動きを減らす」設定では止まる）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Document should have one main landmark（landmark-one-main・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Page should contain a level-one heading（page-has-heading-one・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・34か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 32/215 個のテキストがAA未満（例：「病気や治療に関する情報をわか」3.59:1、「治療の選択肢やリスクを共有し」3.59:1、「問診への回答や動画での事前確」3.59:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "h1 がない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "main ランドマークがない"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 24 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 79,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "a[data-s-db626b3a-29b9-4ec8-8e26-a8b7755ea828=\"\"]",
+     "html": "<a data-figma-id=\"2364:23663\" data-hero-link=\"contact\" data-s-9518beba-e32c-46b3-9a17-f7d34ef1b665=\"\" data-s-db626b3a-29b9-4ec8-8e26-a8b7755ea828=\"\" href=\"/cont"
+    },
+    {
+     "target": "p[data-figma-id=\"2236:29625\"]",
+     "html": "<p data-figma-id=\"2236:29625\" data-s-9518beba-e32c-46b3-9a17-f7d34ef1b665=\"\" data-s-485f4b9d-834a-4ff3-8636-8107a925bac0=\"\" data-r-1_0_0_0_2_485f4b9d-834a-4ff3-"
+    },
+    {
+     "target": "p[data-figma-id=\"2236:30251\"]",
+     "html": "<p data-figma-id=\"2236:30251\" data-s-70c2992c-40e1-4aff-9caf-45b2dd77fe18=\"\" data-s-c568ccd7-7c10-4fd7-a10a-dc91de2a7dd8=\"\" data-r-1_0_0_2_5_c568ccd7-7c10-4fd7-"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "scrollable-region-focusable",
+   "impact": "serious",
+   "help": "Scrollable region must have keyboard access",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": "div[data-s-e209c1de-172f-438a-966e-caca2b4c494d=\"\"]",
+     "html": "<div data-logo-band=\"\" data-s-e209c1de-172f-438a-966e-caca2b4c494d=\"\" class=\"sd appear\" style=\"--loop: 187.5s;\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag211",
+    "wcag213"
+   ]
+  },
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "help": "Document should have one main landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja\" data-medios-motion-version=\"2\" data-medios-test11=\"\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja\" data-medios-motion-version=\"2\" data-medios-test11=\"\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 34,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "div[data-figma-id=\"1696:56022\"]",
+     "html": "<div data-figma-id=\"1696:56022\" data-medios-hero-walk=\"pc\" data-s-7ca9d2e4-a9e1-4dd7-a7eb-20f158888172=\"\" class=\"sd appear\">"
+    },
+    {
+     "target": "div[data-figma-id=\"2236:29620\"]",
+     "html": "<div data-figma-id=\"2236:29620\" data-s-461e5ff8-8126-47af-a034-a35b66bc9ae4=\"\" class=\"sd appear\">"
+    },
+    {
+     "target": "div[data-ab-benefits=\"pc\"]",
+     "html": "<div data-ab-benefits=\"pc\" data-figma-id=\"2308:23408\" data-s-9a606f13-7a11-40c3-a1a6-338b03de384c=\"\" class=\"sd appear\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

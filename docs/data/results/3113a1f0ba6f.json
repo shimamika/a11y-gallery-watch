@@ -1,0 +1,659 @@
+{
+ "id": "3113a1f0ba6f",
+ "url": "https://www.j-s-p.com/",
+ "domain": "j-s-p.com",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-25",
+ "date": "2026-12-25",
+ "auditedAt": "2026-12-24T23:39:06.043Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.j-s-p.com/",
+ "static": {
+  "title": "不動産ホームページ制作(HP作成)ならホームページ博士RHS",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "不動産ホームページ制作(HP作成)ならホームページ博士RHS"
+  ],
+  "hasMain": false,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 96,
+  "imgNoAlt": 33,
+  "ogImage": "https://www.j-s-p.com/img/hphakase.jpg",
+  "description": "ホームページ制作実績1,000社以上！不動産専門のホームページはホームページ博士RHS。専属担当が御社のホームページ運用をコンサルティングサポートいたします。クラウド型の営業支援、顧客管理システムも一緒に導入。契約率を最大化させます。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 17,
+   "samples": [
+    {
+     "target": "h1",
+     "html": "<h1>不動産ホームページ制作(HP作成)ならホームページ博士RHS</h1>"
+    },
+    {
+     "target": ".is-active > span",
+     "html": "<span>seminar</span>"
+    },
+    {
+     "target": ".hakase_tab:nth-child(2) > span",
+     "html": "<span>column</span>"
+    }
+   ]
+  },
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ],
+   "count": 28,
+   "samples": [
+    {
+     "target": "img[src=\"/img_3/3317.png\"]",
+     "html": "<img src=\"/img_3/3317.png\">"
+    },
+    {
+     "target": "img[src$=\"3280.webp\"]",
+     "html": "<img src=\"/img_3/3280.webp\">"
+    },
+    {
+     "target": "img[src$=\"3281.webp\"]",
+     "html": "<img src=\"/img_3/3281.webp\">"
+    }
+   ]
+  },
+  {
+   "id": "label",
+   "impact": "critical",
+   "help": "Form elements must have labels",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 4,
+   "samples": [
+    {
+     "target": "input[name=\"SfItemVals[13]\"]",
+     "html": "<input type=\"text\" name=\"SfItemVals[13]\" value=\"\" class=\"jcjs_sf requ\" placeholder=\"\">"
+    },
+    {
+     "target": "input[name=\"SfItemVals[14]\"]",
+     "html": "<input type=\"text\" name=\"SfItemVals[14]\" value=\"\" class=\"jcjs_sf requ\" placeholder=\"\">"
+    },
+    {
+     "target": ".email",
+     "html": "<input type=\"text\" name=\"SfItemVals[15]\" value=\"\" class=\"jcjs_sf requ email\" placeholder=\"\">"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "a[href$=\"change/\"]",
+     "html": "<a href=\"/change/\">\n  <img src=\"/img/top/change_half.webp\" alt=\"\">\n </a>"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 33,
+   "samples": [
+    {
+     "target": "h1",
+     "html": "<h1>不動産ホームページ制作(HP作成)ならホームページ博士RHS</h1>"
+    },
+    {
+     "target": ".main_inner",
+     "html": "<div class=\"main_inner\">"
+    },
+    {
+     "target": ".rhs_form_txt",
+     "html": "<p class=\"rhs_form_txt\">無料相談<br>実施中</p>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 3,
+  "intervals": 3,
+  "maxArea": 8.8,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 10,
+  "infiniteNormal": 10,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 52,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [
+   "a「【売買】機能一覧」",
+   "a「【売却】機能一覧」",
+   "a「【賃貸】機能一覧」",
+   "a「入力補助・画像加工AI」",
+   "a「AI自動帯替え機能」",
+   "a「不動産売買」",
+   "a「不動産賃貸」",
+   "a「不動産投資・収益物件」",
+   "a「建築・リフォーム」",
+   "a「テナント」"
+  ],
+  "hiddenFocusCount": 23,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 287,
+  "passAA": 259,
+  "passAAA": 232,
+  "min": 1.88,
+  "fails": [
+   {
+    "text": "賃貸",
+    "ratio": 1.88,
+    "fs": 30,
+    "large": true,
+    "color": "rgb(91,213,110)"
+   },
+   {
+    "text": "#",
+    "ratio": 2.09,
+    "fs": 25,
+    "large": true,
+    "color": "rgb(69,205,51)"
+   },
+   {
+    "text": "#",
+    "ratio": 2.09,
+    "fs": 25,
+    "large": true,
+    "color": "rgb(69,205,51)"
+   },
+   {
+    "text": "#",
+    "ratio": 2.09,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(69,205,51)"
+   },
+   {
+    "text": "#",
+    "ratio": 2.09,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(69,205,51)"
+   },
+   {
+    "text": "ご参加ありがとうございました",
+    "ratio": 2.2,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(170,170,170)"
+   },
+   {
+    "text": "ご参加ありがとうございました",
+    "ratio": 2.2,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(170,170,170)"
+   },
+   {
+    "text": "pickup",
+    "ratio": 2.51,
+    "fs": 40,
+    "large": true,
+    "color": "rgb(225,80,54)"
+   },
+   {
+    "text": "#",
+    "ratio": 2.65,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(255,120,0)"
+   },
+   {
+    "text": "#",
+    "ratio": 2.65,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(255,120,0)"
+   },
+   {
+    "text": "売買",
+    "ratio": 2.69,
+    "fs": 30,
+    "large": true,
+    "color": "rgb(255,117,0)"
+   },
+   {
+    "text": "不動産ホームページ制作(HP作成)ならホームページ博士RHS",
+    "ratio": 2.85,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(153,153,153)"
+   },
+   {
+    "text": "完全オリジナル",
+    "ratio": 2.91,
+    "fs": 55,
+    "large": true,
+    "color": "rgb(225,80,54)"
+   },
+   {
+    "text": "不動産ホームページ制作実績",
+    "ratio": 2.98,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(39,153,251)"
+   },
+   {
+    "text": "ホームページ機能",
+    "ratio": 2.98,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(39,153,251)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 7,
+   "samples": [
+    {
+     "target": ".hakase_c_tl.pc_off > .t_common_stl",
+     "html": "<p class=\"t_common_stl\">Contents</p>"
+    },
+    {
+     "target": ".is-active > span",
+     "html": "<span>seminar</span>"
+    },
+    {
+     "target": ".hakase_tab:nth-child(2) > span",
+     "html": "<span>column</span>"
+    }
+   ]
+  },
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ],
+   "count": 28,
+   "samples": [
+    {
+     "target": "img[src$=\"3280.webp\"]",
+     "html": "<img src=\"/img_3/3280.webp\">"
+    },
+    {
+     "target": "img[src$=\"3281.webp\"]",
+     "html": "<img src=\"/img_3/3281.webp\">"
+    },
+    {
+     "target": "img[src$=\"3390.jpeg\"]",
+     "html": "<img src=\"/img_3/3390.jpeg\">"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": "a[href$=\"change/\"]",
+     "html": "<a href=\"/change/\">\n  <img src=\"/img/top/change_half.webp\" alt=\"\">\n </a>"
+    },
+    {
+     "target": "a[href$=\"online_meeting/\"]",
+     "html": "<a href=\"/online_meeting/\"><img src=\"/img/common/online_meet.jpg\" alt=\"\"></a>"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 40,
+   "samples": [
+    {
+     "target": "h1",
+     "html": "<h1>不動産ホームページ制作(HP作成)ならホームページ博士RHS</h1>"
+    },
+    {
+     "target": ".main_inner",
+     "html": "<div class=\"main_inner\">"
+    },
+    {
+     "target": ".main_bottom",
+     "html": "<div class=\"main_bottom\"> <img src=\"/img/new/main_bottom.webp\" alt=\"ご利用いただいている不動産会社様が加入しているFCの一覧\"> <img src=\"/img/new/main_bottom.webp\" alt=\"ご利用いただいている不動産会社様が加入"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 2,
+   "cells": 0,
+   "fps": 11
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 7,
+    "intervals": 7,
+    "maxArea": 17.5
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 7,
+   "intervals": 7,
+   "maxArea": 17.5
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 3,
+  "infinite": 10,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 3,
+   "intervals": 3,
+   "maxArea": 8.8,
+   "videos": []
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー"
+  ],
+  "reducedStillMoving": true,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 72,
+ "score": 57,
+ "breakdown": {
+  "axe": 0,
+  "contrast": 90,
+  "keyboard": 81,
+  "structure": 76,
+  "motion": 45
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[致命的] Images must have alternative text（image-alt・28か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[致命的] Form elements must have labels（label・4か所・PC）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・17か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Links must have discernible text（link-name・2か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 23か所（例：a「【売買】機能一覧」、a「【売却】機能一覧」）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビューで5秒を過ぎても動き続ける領域（画面の約17.5%）があり、止めるボタンが見つからない"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・40か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 28/287 個のテキストがAA未満（例：「賃貸」1.88:1、「#」2.09:1、「#」2.09:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "main ランドマークがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "alt 属性がない画像 33個"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも動き続ける"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 52 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "count": 28,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "img[src=\"/img_3/3317.png\"]",
+     "html": "<img src=\"/img_3/3317.png\">"
+    },
+    {
+     "target": "img[src$=\"3280.webp\"]",
+     "html": "<img src=\"/img_3/3280.webp\">"
+    },
+    {
+     "target": "img[src$=\"3281.webp\"]",
+     "html": "<img src=\"/img_3/3281.webp\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ]
+  },
+  {
+   "id": "label",
+   "impact": "critical",
+   "help": "Form elements must have labels",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label?application=axeAPI",
+   "count": 4,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": "input[name=\"SfItemVals[13]\"]",
+     "html": "<input type=\"text\" name=\"SfItemVals[13]\" value=\"\" class=\"jcjs_sf requ\" placeholder=\"\">"
+    },
+    {
+     "target": "input[name=\"SfItemVals[14]\"]",
+     "html": "<input type=\"text\" name=\"SfItemVals[14]\" value=\"\" class=\"jcjs_sf requ\" placeholder=\"\">"
+    },
+    {
+     "target": ".email",
+     "html": "<input type=\"text\" name=\"SfItemVals[15]\" value=\"\" class=\"jcjs_sf requ email\" placeholder=\"\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 17,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "h1",
+     "html": "<h1>不動産ホームページ制作(HP作成)ならホームページ博士RHS</h1>"
+    },
+    {
+     "target": ".is-active > span",
+     "html": "<span>seminar</span>"
+    },
+    {
+     "target": ".hakase_tab:nth-child(2) > span",
+     "html": "<span>column</span>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "a[href$=\"change/\"]",
+     "html": "<a href=\"/change/\">\n  <img src=\"/img/top/change_half.webp\" alt=\"\">\n </a>"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 40,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "h1",
+     "html": "<h1>不動産ホームページ制作(HP作成)ならホームページ博士RHS</h1>"
+    },
+    {
+     "target": ".main_inner",
+     "html": "<div class=\"main_inner\">"
+    },
+    {
+     "target": ".rhs_form_txt",
+     "html": "<p class=\"rhs_form_txt\">無料相談<br>実施中</p>"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

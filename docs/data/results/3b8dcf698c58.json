@@ -1,0 +1,414 @@
+{
+ "id": "3b8dcf698c58",
+ "url": "https://sevendex.com/recruit",
+ "domain": "sevendex.com",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-25",
+ "date": "2026-12-25",
+ "auditedAt": "2026-12-24T23:34:46.722Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://sevendex.com/recruit",
+ "static": {
+  "title": "セブンデックス採用サイト",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "Our Purpose小さな革命を次々と生み出し、日本のシーンを沸き起こす"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 34,
+  "imgNoAlt": 0,
+  "ogImage": "https://sevendex.com/wp-content/uploads/2023/01/ogp.png",
+  "description": "セブンデックスの採用サイト。企業の事業成長を戦略からクリエイティブまで一気通貫で支援するデザイン＆マーケティングカンパニーです。パーパス「小さな革命を次々と生み出し、日本のシーンを沸き起こす」のもと、事業・働く人・組織文化・募集職種を紹介します。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".link > a",
+     "html": "<a href=\"https://sevendex.com/recruit/jobs/\">募集要項 ・ エントリー</a>"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".comEntryBox",
+     "html": "<div class=\"comEntryBox\">"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 3,
+  "intervals": 3,
+  "maxArea": 100,
+  "videos": [
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 100
+   },
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 100
+   },
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 69.9
+   }
+  ]
+ },
+ "motion": {
+  "infiniteReduced": 1,
+  "infiniteNormal": 1,
+  "autoplayVideosReduced": 3,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 17,
+  "trapped": true,
+  "indicatorRatio": 0,
+  "noIndicator": [
+   "a「SEVEN DEX Careers」",
+   "a「ABOUT US」",
+   "a「SERVICES」",
+   "a「MEMBERS」",
+   "a「CULTURE」",
+   "a「PROCESS ・ FAQ」",
+   "a「募集要項 ・ エントリー」",
+   "a「2028年卒 新卒採用のエントリー受付を開始しました」",
+   "a「会社を知る」",
+   "a「事業を知る」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 46,
+  "passAA": 41,
+  "passAAA": 32,
+  "min": 3.77,
+  "fails": [
+   {
+    "text": "事業を知る",
+    "ratio": 3.77,
+    "fs": 18,
+    "large": false,
+    "color": "rgb(234,56,0)"
+   },
+   {
+    "text": "働く人を知る",
+    "ratio": 3.77,
+    "fs": 18,
+    "large": false,
+    "color": "rgb(234,56,0)"
+   },
+   {
+    "text": "MEMBERS INTERVIEW",
+    "ratio": 3.77,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(234,56,0)"
+   },
+   {
+    "text": "MEMBERS INTERVIEW",
+    "ratio": 3.77,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(234,56,0)"
+   },
+   {
+    "text": "募集要項 ・ エントリー",
+    "ratio": 4.15,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".comEntryBox",
+     "html": "<div class=\"comEntryBox\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 2,
+   "cells": 0,
+   "fps": 24
+  },
+  "scrollVideos": [
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 100
+   },
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 100
+   },
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 78.6
+   }
+  ],
+  "views": {
+   "first": {
+    "changedIntervals": 7,
+    "intervals": 7,
+    "maxArea": 100
+   },
+   "second": {
+    "changedIntervals": 2,
+    "intervals": 2,
+    "maxArea": 19.4
+   }
+  },
+  "moving": {
+   "changedIntervals": 7,
+   "intervals": 7,
+   "maxArea": 100
+  },
+  "videos": [
+   {
+    "autoplay": true,
+    "playing": true,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 18,
+    "captions": false,
+    "audioBytes": 753504,
+    "playedSec": 18,
+    "src": "https://sevendex.com/corporate-recruit/wp-content/themes/sevendex/img/index/mv_video.mov"
+   },
+   {
+    "autoplay": true,
+    "playing": true,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 42,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 19,
+    "src": "https://sevendex.com/corporate-recruit/wp-content/themes/sevendex/img/index/bg_video.mp4?v=784062300e"
+   },
+   {
+    "autoplay": true,
+    "playing": true,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 24,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 19,
+    "src": "https://sevendex.com/corporate-recruit/wp-content/themes/sevendex/img/common/entry_movie.mp4"
+   }
+  ],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 1,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 3,
+   "intervals": 3,
+   "maxArea": 100,
+   "videos": [
+    {
+     "started": true,
+     "stillPlaying": true,
+     "loop": true,
+     "controls": false,
+     "area": 100
+    },
+    {
+     "started": true,
+     "stillPlaying": true,
+     "loop": true,
+     "controls": false,
+     "area": 100
+    },
+    {
+     "started": true,
+     "stillPlaying": true,
+     "loop": true,
+     "controls": false,
+     "area": 69.9
+    }
+   ]
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー",
+   "セカンドビュー",
+   "スクロール先の動画"
+  ],
+  "reducedStillMoving": true,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 111,
+ "score": 71,
+ "breakdown": {
+  "axe": 77,
+  "contrast": 89,
+  "keyboard": 44,
+  "structure": 100,
+  "motion": 35
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・1か所・PC）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 100%（例：a「SEVEN DEX Careers」、a「ABOUT US」、a「SERVICES」）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスが同じ要素から抜け出せない（キーボードトラップ）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビュー・セカンドビュー・スクロール先の動画で5秒を過ぎても動き続ける領域（画面の約100%）があり、止めるボタンが見つからない"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 5/46 個のテキストがAA未満（例：「事業を知る」3.77:1、「働く人を知る」3.77:1、「MEMBERS INTERV」3.77:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも動き続ける"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "音声付きの可能性がある動画 1本に字幕トラックがない（内容により必要）"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": ".link > a",
+     "html": "<a href=\"https://sevendex.com/recruit/jobs/\">募集要項 ・ エントリー</a>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".comEntryBox",
+     "html": "<div class=\"comEntryBox\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

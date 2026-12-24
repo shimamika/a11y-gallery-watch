@@ -1,0 +1,300 @@
+{
+ "id": "acb24402ed32",
+ "url": "https://www.kenko-salon.com/",
+ "domain": "kenko-salon.com",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-25",
+ "date": "2026-12-25",
+ "auditedAt": "2026-12-24T23:35:56.589Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.kenko-salon.com/",
+ "static": {
+  "title": "健康サロン株式会社",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "すべての人に、その人だけの健康と医療を。"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 3,
+  "imgNoAlt": 0,
+  "ogImage": "",
+  "description": ""
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".is-pin > .nw-meta > .nw-cat",
+     "html": "<span class=\"nw-cat\">PICK UP</span>"
+    },
+    {
+     "target": ".copyright",
+     "html": "<p class=\"copyright\">© 2026 健康サロン株式会社</p>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "intervals": 3,
+  "maxArea": 0,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": true
+ },
+ "keyboard": {
+  "stops": 40,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [
+   "a「PICK UP2026.10.01全国の薬局向けプロジェクト「みまもりサービス」」(2.56:1)",
+   "a「CORPORATE2026.12.23コーポレートサイトリニューアルのお知らせ2」(2.56:1)",
+   "a「RESEARCH2026.10.26健康サロンと昭和医科大学の共同研究が第59回」(2.56:1)"
+  ],
+  "weakOutlineCount": 3,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 61,
+  "passAA": 55,
+  "passAAA": 52,
+  "min": 1.49,
+  "fails": [
+   {
+    "text": "「攻めの予防医療」",
+    "ratio": 1.49,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(0,85,161)"
+   },
+   {
+    "text": "一人ひとりの健康コンテキストに基づくテクノロジーで、治療を最適化し、回復を加速す",
+    "ratio": 1.57,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(29,58,92)"
+   },
+   {
+    "text": "すべての人に、",
+    "ratio": 1.61,
+    "fs": 43,
+    "large": true,
+    "color": "rgb(11,47,90)"
+   },
+   {
+    "text": "PICK UP",
+    "ratio": 2.56,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "© 2026 健康サロン株式会社",
+    "ratio": 2.67,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(153,153,153)"
+   },
+   {
+    "text": "SKIP",
+    "ratio": 3.02,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(0,85,161)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".is-pin > .nw-meta > .nw-cat",
+     "html": "<span class=\"nw-cat\">PICK UP</span>"
+    },
+    {
+     "target": ".copyright",
+     "html": "<p class=\"copyright\">© 2026 健康サロン株式会社</p>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "メニュー",
+  "hasExpanded": false,
+  "expandedToggles": false,
+  "opened": true,
+  "focusStays": false,
+  "escCloses": false,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 2,
+   "cells": 0,
+   "fps": 56
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "intervals": 7,
+    "maxArea": 0
+   },
+   "second": {
+    "changedIntervals": 2,
+    "intervals": 2,
+    "maxArea": 83.1
+   }
+  },
+  "moving": {
+   "changedIntervals": 2,
+   "intervals": 2,
+   "maxArea": 83.1
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "intervals": 3,
+   "maxArea": 0,
+   "videos": []
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "セカンドビュー"
+  ],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 61,
+ "score": 84,
+ "breakdown": {
+  "axe": 84,
+  "contrast": 90,
+  "keyboard": 73,
+  "structure": 100,
+  "motion": 75
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・2か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "セカンドビューで5秒を過ぎても動き続ける領域（画面の約83.1%）があり、止めるボタンが見つからない（「動きを減らす」設定では止まる）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 6/61 個のテキストがAA未満（例：「「攻めの予防医療」」1.49:1、「一人ひとりの健康コンテキスト」1.57:1、「すべての人に、」1.61:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカス枠と背景のコントラストが3:1未満 3か所（例：a「PICK UP2026.10.01全国の薬局向けプロジェクト「みまもりサービス」」(2.56:1)、a「CORPORATE2026.12.23コーポレートサイトリニューアルのお知らせ2」(2.56:1)）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューボタンに aria-expanded がない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューを開いたままTabを押すと、背後のページにフォーカスが移る"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escキーでメニューが閉じない"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 40 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".is-pin > .nw-meta > .nw-cat",
+     "html": "<span class=\"nw-cat\">PICK UP</span>"
+    },
+    {
+     "target": ".copyright",
+     "html": "<p class=\"copyright\">© 2026 健康サロン株式会社</p>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  }
+ ]
+}

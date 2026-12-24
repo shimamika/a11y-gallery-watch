@@ -2524,7 +2524,8 @@
  "https://kicets.com/": {
   "firstSeen": "2026-12-11",
   "sources": [
-   "s5-style"
+   "s5-style",
+   "sankoudesign"
   ]
  },
  "https://ddf.zebrasand.co.jp/": {
@@ -2842,7 +2843,8 @@
  "https://planthink.jp/": {
   "firstSeen": "2026-12-16",
   "sources": [
-   "sankoudesign"
+   "sankoudesign",
+   "good-web-design"
   ]
  },
  "https://www.kyoei-lumber.co.jp/": {
@@ -3334,6 +3336,120 @@
  },
  "https://pr.gpol.co.jp/wp003": {
   "firstSeen": "2026-12-24",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://www.office-of-otto.com/": {
+  "firstSeen": "2026-12-25",
+  "sources": [
+   "minimal-gallery"
+  ]
+ },
+ "https://lenorarigoni.co/": {
+  "firstSeen": "2026-12-25",
+  "sources": [
+   "minimal-gallery"
+  ]
+ },
+ "https://tommu.services/": {
+  "firstSeen": "2026-12-25",
+  "sources": [
+   "minimal-gallery"
+  ]
+ },
+ "https://filip.fyi/": {
+  "firstSeen": "2026-12-25",
+  "sources": [
+   "minimal-gallery"
+  ]
+ },
+ "https://developments.media/": {
+  "firstSeen": "2026-12-25",
+  "sources": [
+   "io3000"
+  ]
+ },
+ "https://recruit.kinto-technologies.com/": {
+  "firstSeen": "2026-12-25",
+  "sources": [
+   "webdesigngarden"
+  ]
+ },
+ "https://nu-chayamachi.com/christmasbook2026/": {
+  "firstSeen": "2026-12-25",
+  "sources": [
+   "sankoudesign"
+  ]
+ },
+ "https://www.lindt.jp/f/lindtdematcha": {
+  "firstSeen": "2026-12-25",
+  "sources": [
+   "brilliantdesign"
+  ]
+ },
+ "https://www.fitlab.nl/": {
+  "firstSeen": "2026-12-25",
+  "sources": [
+   "muuuuu"
+  ]
+ },
+ "https://mirai-works.co.jp/": {
+  "firstSeen": "2026-12-25",
+  "sources": [
+   "901-design"
+  ]
+ },
+ "https://humap.asmarq.co.jp/": {
+  "firstSeen": "2026-12-25",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://sevendex.com/recruit": {
+  "firstSeen": "2026-12-25",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://www.kenko-salon.com/": {
+  "firstSeen": "2026-12-25",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://www.kankou-shimane.com/contents/vivant/": {
+  "firstSeen": "2026-12-25",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://medios.guide/": {
+  "firstSeen": "2026-12-25",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://hakajimai-db.com/": {
+  "firstSeen": "2026-12-25",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://guppi.jp/": {
+  "firstSeen": "2026-12-25",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://www.wecars.co.jp/recruit/": {
+  "firstSeen": "2026-12-25",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://www.j-s-p.com/": {
+  "firstSeen": "2026-12-25",
   "sources": [
    "prtimes"
   ]

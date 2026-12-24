@@ -1,0 +1,665 @@
+{
+ "id": "c989ad7b10e4",
+ "url": "https://www.fitlab.nl/",
+ "domain": "fitlab.nl",
+ "sources": [
+  "muuuuu"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-25",
+ "date": "2026-12-25",
+ "auditedAt": "2026-12-24T23:33:14.686Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.fitlab.nl/",
+ "static": {
+  "title": "Fitlab: Personal training Enschede",
+  "lang": "nl",
+  "h1Count": 2,
+  "h1Text": [
+   "whereprogressfeelspersonal",
+   "DOWNLOADFITLAB: APP"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 23,
+  "imgNoAlt": 1,
+  "ogImage": "https://cdn.prod.website-files.com/69faef57ff6932aa301471b2/6a297924894c964f66d4235e_fitlab__graph.png",
+  "description": "Fitlab is een Personal training studio & Lifestyle club in het centrum van Enschede. Iedereen heeft zijn eigen reden om zich aan te melden bij fitlab."
+ },
+ "axePC": [
+  {
+   "id": "aria-prohibited-attr",
+   "impact": "serious",
+   "help": "Elements must only use permitted ARIA attributes",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 3,
+   "samples": [
+    {
+     "target": "div[aria-label=\"Play\"][data-player-icon=\"play\"][role=\"\"]",
+     "html": "<div role=\"\" style=\"padding: 0.25em;\" aria-label=\"Play\" data-player-control=\"playpause\" data-player-icon=\"play\" class=\"custom-icon paragraph-l\">"
+    },
+    {
+     "target": ".is--alt > .mini-showreel__media > .mini-showreel__video > .bunny-player[data-player-muted=\"false\"][data-player-autoplay=\"false\"] > .bunny-player__interface > .is--static.bunny-controls__item > div[aria-label=\"Audio\"][data-player-control=\"mute\"][data-player-icon=\"audio\"]",
+     "html": "<div role=\"\" style=\"padding: 0.25em;\" aria-label=\"Audio\" data-player-control=\"mute\" data-player-icon=\"audio\" class=\"custom-icon paragraph-l\">"
+    },
+    {
+     "target": ".is--alt > .mini-showreel__media > .mini-showreel__video > .bunny-player[data-player-muted=\"false\"][data-player-autoplay=\"false\"] > .bunny-player__interface > .is--static.bunny-controls__item > div[aria-label=\"Fullscreen\"][data-player-control=\"fullscreen\"][data-player-icon=\"fullscreen\"]",
+     "html": "<div role=\"\" style=\"padding: 0.25em;\" aria-label=\"Fullscreen\" data-player-control=\"fullscreen\" data-player-icon=\"fullscreen\" class=\"custom-icon paragraph-l\">"
+    }
+   ]
+  },
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "help": "Heading levels should only increase by one",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".culture-content > .heading:nth-child(1)",
+     "html": "<h3 space-bottom=\"\" space-top=\"\" data-text-animation=\"\" data-text-trigger=\"\" data-text-delay=\"\" class=\"heading paragraph-m\" data-text-animation-init=\"true\" data"
+    }
+   ]
+  },
+  {
+   "id": "meta-viewport",
+   "impact": "moderate",
+   "help": "Zooming and scaling must not be disabled",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag144"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "meta[name=\"viewport\"]:nth-child(28)",
+     "html": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0\">"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 3,
+  "intervals": 3,
+  "maxArea": 95,
+  "videos": [
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": false,
+    "controls": false,
+    "area": 2.8
+   },
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 100
+   },
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": false,
+    "controls": false,
+    "area": 1.8
+   },
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 100
+   }
+  ]
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": true
+ },
+ "keyboard": {
+  "stops": 80,
+  "trapped": false,
+  "indicatorRatio": 0.04477611940298507,
+  "noIndicator": [
+   "a「Home」",
+   "a「Training」",
+   "a「Aanpak」",
+   "a「Plan je intake」",
+   "a「Menu」",
+   "a「Personal training」",
+   "a「Duo training」",
+   "a「Fitlab: for her」",
+   "a「Active ager」",
+   "a「Fitlab: business」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [
+   "a「Trainingen」",
+   "a「Locaties」",
+   "a「Over Fitlab」",
+   "a「Insights」",
+   "a「Aanpak」",
+   "a「FAQ」",
+   "a「Contact」",
+   "a「Melkhal」",
+   "a「Getfertplein」",
+   "a「Twentepoort」"
+  ],
+  "hiddenFocusCount": 13,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 192,
+  "passAA": 164,
+  "passAAA": 142,
+  "min": 2.32,
+  "fails": [
+   {
+    "text": "je",
+    "ratio": 2.32,
+    "fs": 24,
+    "large": true,
+    "color": "rgb(219,219,219)"
+   },
+   {
+    "text": "standaard",
+    "ratio": 2.33,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(219,219,219)"
+   },
+   {
+    "text": "Voeding",
+    "ratio": 2.35,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(219,219,219)"
+   },
+   {
+    "text": "Track",
+    "ratio": 2.36,
+    "fs": 24,
+    "large": true,
+    "color": "rgb(219,219,219)"
+   },
+   {
+    "text": "voedingspatroon",
+    "ratio": 2.36,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(219,219,219)"
+   },
+   {
+    "text": "bepaalt",
+    "ratio": 2.38,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(219,219,219)"
+   },
+   {
+    "text": "dieet,",
+    "ratio": 2.4,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(219,219,219)"
+   },
+   {
+    "text": "Via",
+    "ratio": 2.44,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(219,219,219)"
+   },
+   {
+    "text": "de",
+    "ratio": 2.44,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(219,219,219)"
+   },
+   {
+    "text": "app",
+    "ratio": 2.44,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(219,219,219)"
+   },
+   {
+    "text": "en",
+    "ratio": 2.44,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(219,219,219)"
+   },
+   {
+    "text": "dat",
+    "ratio": 2.44,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(219,219,219)"
+   },
+   {
+    "text": "past",
+    "ratio": 2.44,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(219,219,219)"
+   },
+   {
+    "text": "bij",
+    "ratio": 2.44,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(219,219,219)"
+   },
+   {
+    "text": "jouw",
+    "ratio": 2.44,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(219,219,219)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".tab-content__item[role=\"tab\"][data-tabs=\"content-item\"]:nth-child(2) > .tab-content__item-main > .heading-xs.heading > .text-anim__word:nth-child(3) > .text-anim__word-inner",
+     "html": "<span class=\"text-anim__word-inner\" style=\"touch-action: pan-y;\">voeding</span>"
+    },
+    {
+     "target": ".tab-content__item[role=\"tab\"][data-tabs=\"content-item\"]:nth-child(3) > .tab-content__item-main > .heading-xs.heading > .text-anim__word > .text-anim__word-inner",
+     "html": "<span class=\"text-anim__word-inner\" style=\"touch-action: pan-y;\">Trainingsschema’s</span>"
+    }
+   ]
+  },
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "help": "Heading levels should only increase by one",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".culture-content > .heading:nth-child(1)",
+     "html": "<h3 space-bottom=\"\" space-top=\"\" data-text-animation=\"\" data-text-trigger=\"\" data-text-delay=\"\" class=\"heading paragraph-m\" data-text-animation-init=\"true\" data"
+    }
+   ]
+  },
+  {
+   "id": "meta-viewport",
+   "impact": "moderate",
+   "help": "Zooming and scaling must not be disabled",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag144"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "meta[name=\"viewport\"]:nth-child(27)",
+     "html": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "Menu",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": true,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 3,
+   "cells": 0,
+   "fps": 28
+  },
+  "scrollVideos": [
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": false,
+    "controls": false,
+    "area": 2.8
+   },
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 100
+   },
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": false,
+    "controls": false,
+    "area": 1.8
+   },
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 100
+   }
+  ],
+  "views": {
+   "first": {
+    "changedIntervals": 7,
+    "intervals": 7,
+    "maxArea": 93.8
+   },
+   "second": {
+    "changedIntervals": 2,
+    "intervals": 2,
+    "maxArea": 20
+   }
+  },
+  "moving": {
+   "changedIntervals": 7,
+   "intervals": 7,
+   "maxArea": 93.8
+  },
+  "videos": [
+   {
+    "autoplay": true,
+    "playing": true,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 30,
+    "captions": false,
+    "audioBytes": 8514,
+    "playedSec": 14,
+    "src": "https://vz-e29add56-772.b-cdn.net/82ac98b5-4815-4732-a0bf-425057318284/playlist.m3u8"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": false,
+    "loop": false,
+    "controls": false,
+    "duration": null,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": ""
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": null,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": ""
+   }
+  ],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": "Play",
+  "carousels": 13,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 3,
+   "intervals": 3,
+   "maxArea": 95,
+   "videos": [
+    {
+     "started": false,
+     "stillPlaying": false,
+     "loop": false,
+     "controls": false,
+     "area": 2.8
+    },
+    {
+     "started": true,
+     "stillPlaying": true,
+     "loop": true,
+     "controls": false,
+     "area": 100
+    },
+    {
+     "started": false,
+     "stillPlaying": false,
+     "loop": false,
+     "controls": false,
+     "area": 1.8
+    },
+    {
+     "started": true,
+     "stillPlaying": true,
+     "loop": true,
+     "controls": false,
+     "area": 100
+    }
+   ]
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー",
+   "セカンドビュー",
+   "スクロール先の動画"
+  ],
+  "reducedStillMoving": true,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 92,
+ "score": 67,
+ "breakdown": {
+  "axe": 53,
+  "contrast": 85,
+  "keyboard": 37,
+  "structure": 91,
+  "motion": 75
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must only use permitted ARIA attributes（aria-prohibited-attr・3か所・PC）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・2か所・スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 96%（例：a「Home」、a「Training」、a「Aanpak」）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 13か所（例：a「Trainingen」、a「Locaties」）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Heading levels should only increase by one（heading-order・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Zooming and scaling must not be disabled（meta-viewport・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 28/192 個のテキストがAA未満（例：「je」2.32:1、「standaard」2.33:1、「Voeding」2.35:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escで閉じた後、フォーカスがメニューボタンに戻らない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "h1 が 2 個ある"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "alt 属性がない画像 1個"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも動き続ける"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "音声付きの可能性がある動画 2本に字幕トラックがない（内容により必要）"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "動き続ける要素があり、止めるボタン「Play」がある"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "aria-prohibited-attr",
+   "impact": "serious",
+   "help": "Elements must only use permitted ARIA attributes",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axeAPI",
+   "count": 3,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": "div[aria-label=\"Play\"][data-player-icon=\"play\"][role=\"\"]",
+     "html": "<div role=\"\" style=\"padding: 0.25em;\" aria-label=\"Play\" data-player-control=\"playpause\" data-player-icon=\"play\" class=\"custom-icon paragraph-l\">"
+    },
+    {
+     "target": ".is--alt > .mini-showreel__media > .mini-showreel__video > .bunny-player[data-player-muted=\"false\"][data-player-autoplay=\"false\"] > .bunny-player__interface > .is--static.bunny-controls__item > div[aria-label=\"Audio\"][data-player-control=\"mute\"][data-player-icon=\"audio\"]",
+     "html": "<div role=\"\" style=\"padding: 0.25em;\" aria-label=\"Audio\" data-player-control=\"mute\" data-player-icon=\"audio\" class=\"custom-icon paragraph-l\">"
+    },
+    {
+     "target": ".is--alt > .mini-showreel__media > .mini-showreel__video > .bunny-player[data-player-muted=\"false\"][data-player-autoplay=\"false\"] > .bunny-player__interface > .is--static.bunny-controls__item > div[aria-label=\"Fullscreen\"][data-player-control=\"fullscreen\"][data-player-icon=\"fullscreen\"]",
+     "html": "<div role=\"\" style=\"padding: 0.25em;\" aria-label=\"Fullscreen\" data-player-control=\"fullscreen\" data-player-icon=\"fullscreen\" class=\"custom-icon paragraph-l\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 2,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".tab-content__item[role=\"tab\"][data-tabs=\"content-item\"]:nth-child(2) > .tab-content__item-main > .heading-xs.heading > .text-anim__word:nth-child(3) > .text-anim__word-inner",
+     "html": "<span class=\"text-anim__word-inner\" style=\"touch-action: pan-y;\">voeding</span>"
+    },
+    {
+     "target": ".tab-content__item[role=\"tab\"][data-tabs=\"content-item\"]:nth-child(3) > .tab-content__item-main > .heading-xs.heading > .text-anim__word > .text-anim__word-inner",
+     "html": "<span class=\"text-anim__word-inner\" style=\"touch-action: pan-y;\">Trainingsschema’s</span>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "help": "Heading levels should only increase by one",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".culture-content > .heading:nth-child(1)",
+     "html": "<h3 space-bottom=\"\" space-top=\"\" data-text-animation=\"\" data-text-trigger=\"\" data-text-delay=\"\" class=\"heading paragraph-m\" data-text-animation-init=\"true\" data"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "meta-viewport",
+   "impact": "moderate",
+   "help": "Zooming and scaling must not be disabled",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "meta[name=\"viewport\"]:nth-child(28)",
+     "html": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0\">"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag144"
+   ]
+  }
+ ]
+}

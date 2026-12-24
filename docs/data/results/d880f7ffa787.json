@@ -1,0 +1,253 @@
+{
+ "id": "d880f7ffa787",
+ "url": "https://www.office-of-otto.com/",
+ "domain": "office-of-otto.com",
+ "sources": [
+  "minimal-gallery"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-25",
+ "date": "2026-12-25",
+ "auditedAt": "2026-12-24T23:28:16.137Z",
+ "ok": false,
+ "status": 200,
+ "finalUrl": "https://www.office-of-otto.com/",
+ "static": {
+  "title": "Office of Otto • Portfolio of Alexander Otto",
+  "lang": "",
+  "h1Count": 62,
+  "h1Text": [
+   "Creative Director",
+   "Creative Director",
+   "ASSOCIATE Creative Director",
+   "SENIOR ART DIRECTOR",
+   "DESIGN DIRECTOR",
+   "SENIOR DESIGNER",
+   "SENIOR DESIGNER",
+   "DESIGNER",
+   "ASSOCIATE DESIGNER",
+   "DESIGN INTERN",
+   "PLATFORM",
+   "E-COMMERCE",
+   "DOTCOM",
+   "maccosmetics.com",
+   "EXPERIENTIAL",
+   "TECH INNOVATION",
+   "Spotify Data Installation",
+   "at the New York office",
+   "WEB 3",
+   "CRM",
+   "APP",
+   "Hugo Boss web3",
+   "Loyalty Program",
+   "PLATFORM",
+   "E-COMMERCE",
+   "DOTCOM",
+   "oculus.com",
+   "WEBSITE",
+   "Interactive",
+   "Google Cloud",
+   "Behind The Beat",
+   "APP",
+   "AR",
+   "INTERACTIVE",
+   "Childish Gambino",
+   "Pharos AR app",
+   "PLATFORM",
+   "CUSTOMIZATION",
+   "DOTCOM",
+   "genesis.com",
+   "REBRANDING",
+   "PACKAGING",
+   "CAMPAIGN",
+   "uniball relaunch",
+   "BRAND LAUNCH",
+   "PACKAGING",
+   "IM8 health by",
+   "David Beckham",
+   "REBRANDING",
+   "WEB",
+   "CAMPAIGN",
+   "American Apparel",
+   "brand relaunch",
+   "BRAND LAUNCH",
+   "CAMPAIGN",
+   "Toyota &",
+   "Team USA",
+   "REBRANDING",
+   "WEB",
+   "PACKAGING",
+   "SOJOS Eyewear",
+   "rebranding"
+  ],
+  "hasMain": false,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 130,
+  "imgNoAlt": 0,
+  "ogImage": "https://cdn.prod.website-files.com/68946d3cc954770e7de49eee/68ec7c934d1bb72a265b5653_office_of_otto.avif",
+  "description": "Alexander Otto is a Creative Director and Designer working at the intersection of Branding and Digital Experiences, clients incl. Nike, Spotify, Netflix & more."
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 194,
+   "samples": [
+    {
+     "target": "#w-node-ca4d7c6b-4e1c-d087-6914-5492464fb60c-7de49eec > .fp_title_h1-element",
+     "html": "<h1 class=\"fp_title_h1-element\">Creative Director</h1>"
+    },
+    {
+     "target": ".ooo_intro_cv_item:nth-child(1) > .ooo_intro_cv_item_middle:nth-child(2) > .fp_services_data",
+     "html": "<p class=\"fp_services_data\">Berlin, Germany<br></p>"
+    },
+    {
+     "target": ".ooo_intro_cv_item:nth-child(1) > .ooo_intro_cv_item_middle:nth-child(3) > .fp_services_data",
+     "html": "<p class=\"fp_services_data\">Monks<br></p>"
+    }
+   ]
+  },
+  {
+   "id": "html-has-lang",
+   "impact": "serious",
+   "help": "<html> element must have a lang attribute",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag311"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html data-wf-domain=\"www.office-of-otto.com\" data-wf-page=\"68946d3cc954770e7de49eec\" data-wf-site=\"68946d3cc954770e7de49eee\" class=\" w-mod-js w-mod-ix\">"
+    }
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".scrollbar_main",
+     "html": "<a data-w-id=\"4d53e205-8a7c-57c3-9727-bdc9a6677246\" href=\"#\" class=\"scrollbar_main w-inline-block\" role=\"button\" aria-label=\"Scroll down\">"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".case_study:nth-child(15) > .case_container > .case_slider_16x9.w-slider[data-delay=\"1000\"]",
+     "html": "<div data-delay=\"1000\" data-animation=\"fade\" class=\"case_slider_16x9 w-s...\" data-autoplay=\"true\" data-easing=\"ease-out-expo\" data-hide-arrows=\"false\" data-disa"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 255,
+   "samples": [
+    {
+     "target": ".loader",
+     "html": "<div class=\"loader\">"
+    },
+    {
+     "target": ".desktop_nav_wrapper",
+     "html": "<div class=\"desktop_nav_wrapper\">"
+    },
+    {
+     "target": ".nav_loader_right",
+     "html": "<div class=\"nav_loader_right\"><div class=\"ooo_nav_text_righ\">SCROLL&nbsp;PORTFOLIO&nbsp;</div><div class=\"nav_loader_title_percent\" style=\"font-variant-numeric:"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 3,
+  "intervals": 3,
+  "maxArea": 55,
+  "videos": [
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": true,
+    "controls": false,
+    "area": 21.2
+   },
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 21.2
+   },
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 37.6
+   },
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": true,
+    "controls": false,
+    "area": 30.3
+   }
+  ]
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 4,
+  "pauseControl": true
+ },
+ "keyboard": {
+  "stops": 76,
+  "trapped": false,
+  "indicatorRatio": 0,
+  "noIndicator": [
+   "a「DIGITAL & WEBDIGITAL & WEBDIGITAL & WEB」",
+   "a「BRANDINGBRANDINGBRANDING」",
+   "a「TOP 50TOP 50TOP 50」",
+   "a「INSTAINSTAINSTA」",
+   "a「LINKDLINKDLINKD」",
+   "a「EMAILEMAILEMAIL」",
+   "a「Scroll down」",
+   "a「OFFICE OF OTTOSCROLL TO TOP」",
+   "a「PLATFORME-COMMERCEDOTCOMmaccosmetics.com」",
+   "a「EXPERIENTIALTECH INNOVATIONSpotify Data 」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.office-of-otto.com/\", waiting until \"load\"\n",
+ "durationSec": 114
+}

@@ -1,0 +1,694 @@
+{
+ "id": "73cc1ffa2e99",
+ "url": "https://humap.asmarq.co.jp/",
+ "domain": "humap.asmarq.co.jp",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-25",
+ "date": "2026-12-25",
+ "auditedAt": "2026-12-24T23:34:42.881Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://humap.asmarq.co.jp/",
+ "static": {
+  "title": "従業員総活躍サービス - Humap アスマークのHRサービス",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   ""
+  ],
+  "hasMain": false,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 57,
+  "imgNoAlt": 0,
+  "ogImage": "https://www.asmarq.co.jp/humap/wp-content/themes/theme_humap/image/ogp_humap.jpg",
+  "description": "選べる6つのサービスで社内のコミュニケーションから業務効率まで解決！"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 25,
+   "samples": [
+    {
+     "target": ".btn-contact",
+     "html": "<a href=\"https://humap.asmarq.co.jp/form/\" class=\"btn btn-contact\">\n                お問合せ <span class=\"arrow\">➤</span>\n            </a>"
+    },
+    {
+     "target": ".body-intro > .title-section",
+     "html": "<h3 class=\"title-section\">組織の理想的なあり方を示す(MAP)</h3>"
+    },
+    {
+     "target": ".btn-triangle-multiline.btn-triangle.btn:nth-child(1) > .number",
+     "html": "<span class=\"number\">01</span>"
+    }
+   ]
+  },
+  {
+   "id": "empty-heading",
+   "impact": "minor",
+   "help": "Headings should not be empty",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/empty-heading?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "h1",
+     "html": "<h1 class=\"navbar-brand\">"
+    }
+   ]
+  },
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "help": "Document should have one main landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja\" class=\"bt lenis\" style=\"--header-bottom: 100px; --smart-navbar-h: 100px;\">"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "h1 > a[href$=\"humap.asmarq.co.jp/\"]",
+     "html": "<a href=\"https://humap.asmarq.co.jp/\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 15,
+   "samples": [
+    {
+     "target": ".container-card-movie",
+     "html": "<div class=\"container-card-movie\">"
+    },
+    {
+     "target": ".fv-content",
+     "html": "<div class=\"fv-content\">"
+    },
+    {
+     "target": ".section-about",
+     "html": "<section class=\"section-about\">"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 3,
+  "intervals": 3,
+  "maxArea": 30,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": true
+ },
+ "keyboard": {
+  "stops": 80,
+  "trapped": false,
+  "indicatorRatio": 0.875,
+  "noIndicator": [
+   "a「お問合せ ➤」",
+   "a「01 法改正等知っておくべきトレンド情報 コラム」",
+   "a「02 組織に関する独自調査結果を公開 調査データ」",
+   "a「03 組織の改善に活かせるチェックリスト等 お役立ち資料」",
+   "a「04 累計申込者2万人超 人事総務部向けセミナー」",
+   "a「HumapMagazine」",
+   "a「他のサービスを見る」",
+   "a「ViewMore」",
+   "a「他のニュースを見る」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [
+   "a「【動画セミナー】自己実現の場となれ！若手定着を叶える「愛される組織」の法則～1/」",
+   "a「【有職者1万人調査】 通院しながら働く社員は3人に1人！定着を左右する両立支援の」",
+   "a「ハラハラにどう向き合う？判断基準と人事が整えるべき対応体制 2026.12.15」",
+   "a「【2026年12月施行】公益通報者保護法の改正ポイントと実務対応 2026.12」",
+   "a「【動画セミナー】自己実現の場となれ！若手定着を叶える「愛される組織」の法則～1/」",
+   "a「【有職者1万人調査】 通院しながら働く社員は3人に1人！定着を左右する両立支援の」",
+   "a「ハラハラにどう向き合う？判断基準と人事が整えるべき対応体制 2026.12.15」",
+   "a「【2026年12月施行】公益通報者保護法の改正ポイントと実務対応 2026.12」"
+  ],
+  "hiddenFocusCount": 8,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 131,
+  "passAA": 93,
+  "passAAA": 86,
+  "min": 2.25,
+  "fails": [
+   {
+    "text": "組織の基準を作り、理想へ導く",
+    "ratio": 2.25,
+    "fs": 22,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "HUMAP: An HR platform that establishes o",
+    "ratio": 2.3,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "ASQ",
+    "ratio": 2.32,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(165,165,165)"
+   },
+   {
+    "text": "CHeck",
+    "ratio": 2.32,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(165,165,165)"
+   },
+   {
+    "text": "せきなび",
+    "ratio": 2.32,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(165,165,165)"
+   },
+   {
+    "text": "その他",
+    "ratio": 2.46,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(165,165,165)"
+   },
+   {
+    "text": "掲載情報",
+    "ratio": 2.46,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(165,165,165)"
+   },
+   {
+    "text": "イベント",
+    "ratio": 2.46,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(165,165,165)"
+   },
+   {
+    "text": "人事・総務・組織作りを",
+    "ratio": 2.7,
+    "fs": 58,
+    "large": true,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "組織の理想的なあり方を示す(MAP)",
+    "ratio": 2.82,
+    "fs": 20,
+    "large": false,
+    "color": "rgb(231,111,6)"
+   },
+   {
+    "text": "News",
+    "ratio": 2.88,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(241,117,8)"
+   },
+   {
+    "text": "2026/12/24",
+    "ratio": 2.88,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(241,117,8)"
+   },
+   {
+    "text": "2026/12/21",
+    "ratio": 2.88,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(241,117,8)"
+   },
+   {
+    "text": "2026/11/25",
+    "ratio": 2.88,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(241,117,8)"
+   },
+   {
+    "text": "01",
+    "ratio": 2.94,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(106,106,106)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 19,
+   "samples": [
+    {
+     "target": ".body-intro > .title-section",
+     "html": "<h3 class=\"title-section\">組織の理想的なあり方を示す(MAP)</h3>"
+    },
+    {
+     "target": ".btn-triangle-multiline.btn-triangle.btn:nth-child(1) > .number",
+     "html": "<span class=\"number\">01</span>"
+    },
+    {
+     "target": ".btn-triangle-multiline.btn-triangle.btn:nth-child(2) > .number",
+     "html": "<span class=\"number\">02</span>"
+    }
+   ]
+  },
+  {
+   "id": "empty-heading",
+   "impact": "minor",
+   "help": "Headings should not be empty",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/empty-heading?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "h1",
+     "html": "<h1 class=\"navbar-brand\">"
+    }
+   ]
+  },
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "help": "Document should have one main landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja\" class=\"bt lenis\" style=\"--smart-navbar-h: 78px;\">"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "h1 > a[href$=\"humap.asmarq.co.jp/\"]",
+     "html": "<a href=\"https://humap.asmarq.co.jp/\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 14,
+   "samples": [
+    {
+     "target": ".container-card-movie",
+     "html": "<div class=\"container-card-movie\">"
+    },
+    {
+     "target": ".fv-content",
+     "html": "<div class=\"fv-content\">"
+    },
+    {
+     "target": ".section-about",
+     "html": "<section class=\"section-about\">"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 7,
+   "samples": [
+    {
+     "target": ".swiper-popular-pagination > .swiper-pagination-bullet-active.swiper-pagination-bullet[aria-label=\"Go to slide 1\"]",
+     "html": "<span class=\"swiper-pagination-bullet swiper-pagination-bullet-active\" tabindex=\"0\" role=\"button\" aria-label=\"Go to slide 1\"></span>"
+    },
+    {
+     "target": ".swiper-popular-pagination > .swiper-pagination-bullet[aria-label=\"Go to slide 2\"][role=\"button\"]",
+     "html": "<span class=\"swiper-pagination-bullet\" tabindex=\"0\" role=\"button\" aria-label=\"Go to slide 2\"></span>"
+    },
+    {
+     "target": ".swiper-popular-pagination > .swiper-pagination-bullet[aria-label=\"Go to slide 3\"][role=\"button\"]",
+     "html": "<span class=\"swiper-pagination-bullet\" tabindex=\"0\" role=\"button\" aria-label=\"Go to slide 3\"></span>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "Toggle navigation",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": false,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 1,
+   "cells": 0,
+   "fps": 60
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 7,
+    "intervals": 7,
+    "maxArea": 95
+   },
+   "second": {
+    "changedIntervals": 2,
+    "intervals": 2,
+    "maxArea": 22.5
+   }
+  },
+  "moving": {
+   "changedIntervals": 7,
+   "intervals": 7,
+   "maxArea": 95
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": "一時停止",
+  "carousels": 1,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 3,
+   "intervals": 3,
+   "maxArea": 30,
+   "videos": []
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー",
+   "セカンドビュー"
+  ],
+  "reducedStillMoving": true,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 74,
+ "score": 61,
+ "breakdown": {
+  "axe": 23,
+  "contrast": 71,
+  "keyboard": 68,
+  "structure": 71,
+  "motion": 85
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・25か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Links must have discernible text（link-name・1か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] All touch targets must be 24px large, or leave sufficient space（target-size・7か所・スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 38/131 個のテキストがAA未満（例：「組織の基準を作り、理想へ導く」2.25:1、「HUMAP: An HR p」2.3:1、「ASQ」2.32:1）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 13%（例：a「お問合せ ➤」、a「01 法改正等知っておくべきトレンド情報 コラム」、a「02 組織に関する独自調査結果を公開 調査データ」）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 8か所（例：a「【動画セミナー】自己実現の場となれ！若手定着を叶える「愛される組織」の法則～1/」、a「【有職者1万人調査】 通院しながら働く社員は3人に1人！定着を左右する両立支援の」）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Document should have one main landmark（landmark-one-main・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・15か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[軽微] Headings should not be empty（empty-heading・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escキーでメニューが閉じない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "h1 の中身が空（読み上げられる名前がない）"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "main ランドマークがない"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも動き続ける"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "動き続ける要素があり、止めるボタン「一時停止」がある"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 25,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".btn-contact",
+     "html": "<a href=\"https://humap.asmarq.co.jp/form/\" class=\"btn btn-contact\">\n                お問合せ <span class=\"arrow\">➤</span>\n            </a>"
+    },
+    {
+     "target": ".body-intro > .title-section",
+     "html": "<h3 class=\"title-section\">組織の理想的なあり方を示す(MAP)</h3>"
+    },
+    {
+     "target": ".btn-triangle-multiline.btn-triangle.btn:nth-child(1) > .number",
+     "html": "<span class=\"number\">01</span>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "h1 > a[href$=\"humap.asmarq.co.jp/\"]",
+     "html": "<a href=\"https://humap.asmarq.co.jp/\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "count": 7,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".swiper-popular-pagination > .swiper-pagination-bullet-active.swiper-pagination-bullet[aria-label=\"Go to slide 1\"]",
+     "html": "<span class=\"swiper-pagination-bullet swiper-pagination-bullet-active\" tabindex=\"0\" role=\"button\" aria-label=\"Go to slide 1\"></span>"
+    },
+    {
+     "target": ".swiper-popular-pagination > .swiper-pagination-bullet[aria-label=\"Go to slide 2\"][role=\"button\"]",
+     "html": "<span class=\"swiper-pagination-bullet\" tabindex=\"0\" role=\"button\" aria-label=\"Go to slide 2\"></span>"
+    },
+    {
+     "target": ".swiper-popular-pagination > .swiper-pagination-bullet[aria-label=\"Go to slide 3\"][role=\"button\"]",
+     "html": "<span class=\"swiper-pagination-bullet\" tabindex=\"0\" role=\"button\" aria-label=\"Go to slide 3\"></span>"
+    }
+   ],
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ]
+  },
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "help": "Document should have one main landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja\" class=\"bt lenis\" style=\"--header-bottom: 100px; --smart-navbar-h: 100px;\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 15,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".container-card-movie",
+     "html": "<div class=\"container-card-movie\">"
+    },
+    {
+     "target": ".fv-content",
+     "html": "<div class=\"fv-content\">"
+    },
+    {
+     "target": ".section-about",
+     "html": "<section class=\"section-about\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "empty-heading",
+   "impact": "minor",
+   "help": "Headings should not be empty",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/empty-heading?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "h1",
+     "html": "<h1 class=\"navbar-brand\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

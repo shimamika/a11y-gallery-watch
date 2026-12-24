@@ -1,0 +1,485 @@
+{
+ "id": "4efee959ee64",
+ "url": "https://www.wecars.co.jp/recruit/",
+ "domain": "wecars.co.jp",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-25",
+ "date": "2026-12-25",
+ "auditedAt": "2026-12-24T23:39:00.578Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.wecars.co.jp/recruit/",
+ "static": {
+  "title": "採用情報 | 株式会社WECARS",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "WECARS採用サイト CHANGE 未来は変えられる。"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 28,
+  "imgNoAlt": 0,
+  "ogImage": "https://www.wecars.co.jp/recruit/ogp_wecars_recruit.jpg",
+  "description": "株式会社WECARSの新卒採用、中途採用に関する情報をまとめた採用情報ページです。一人ひとりの挑戦を力に変えながら、より良い未来を共に切り拓いていきたいという想いを込め、様々な分野で人材を募集しています。"
+ },
+ "axePC": [
+  {
+   "id": "aria-hidden-focus",
+   "impact": "serious",
+   "help": "ARIA hidden element must not be focusable or contain focusable elements",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-hidden-focus?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#nav",
+     "html": "<nav class=\"nav js-nav-target\" id=\"nav\" aria-hidden=\"true\" aria-label=\"メニュー\">"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 3,
+   "samples": [
+    {
+     "target": "a[href=\"./\"] > span",
+     "html": "<span>Recruit Site</span>"
+    },
+    {
+     "target": ".fix-link > ul > li:nth-child(3) > a[target=\"_blank\"] > span:nth-child(1)",
+     "html": "<span>新卒採用</span>"
+    },
+    {
+     "target": ".fix-link > ul > li:nth-child(3) > a[target=\"_blank\"] > span:nth-child(2)",
+     "html": "<span>ENTRY</span>"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".close",
+     "html": "<button class=\"close\"><img src=\"assets/img/index/btn-map-close.svg\" width=\"14\" height=\"14\" alt=\"閉じる\"></button>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 1,
+  "infiniteNormal": 1,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 18,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [
+   "a「AboutWECARSという企業」",
+   "a「企業紹介」",
+   "a「Job職種紹介」",
+   "a「営業 － YKさん」",
+   "a「Crosstalk仕事はチームで」",
+   "a「地域ナンバーワン店舗をめざす」",
+   "a「Culture制度や文化」",
+   "a「人材育成」",
+   "a「Recruitment採用情報」",
+   "a「新卒採用」"
+  ],
+  "hiddenFocusCount": 10,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 117,
+  "passAA": 99,
+  "passAAA": 54,
+  "min": 2.4,
+  "fails": [
+   {
+    "text": "新卒採用",
+    "ratio": 2.4,
+    "fs": 26,
+    "large": true,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "ENTRY",
+    "ratio": 2.4,
+    "fs": 24,
+    "large": true,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "採用に関するお問い合わせ",
+    "ratio": 2.44,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(9,173,231)"
+   },
+   {
+    "text": "Recruit Site",
+    "ratio": 2.58,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(9,173,231)"
+   },
+   {
+    "text": "新卒採用",
+    "ratio": 2.58,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "ENTRY",
+    "ratio": 2.58,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "栃木店",
+    "ratio": 2.58,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(9,173,231)"
+   },
+   {
+    "text": "店長",
+    "ratio": 2.58,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(9,173,231)"
+   },
+   {
+    "text": "店舗事務",
+    "ratio": 2.58,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(9,173,231)"
+   },
+   {
+    "text": "工場長",
+    "ratio": 2.58,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(9,173,231)"
+   },
+   {
+    "text": "整備受付事務",
+    "ratio": 2.58,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(9,173,231)"
+   },
+   {
+    "text": "営業",
+    "ratio": 2.58,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(9,173,231)"
+   },
+   {
+    "text": "店舗事務",
+    "ratio": 2.58,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(9,173,231)"
+   },
+   {
+    "text": "整備士",
+    "ratio": 2.58,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(9,173,231)"
+   },
+   {
+    "text": "岡山店",
+    "ratio": 2.58,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(9,173,231)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "aria-hidden-focus",
+   "impact": "serious",
+   "help": "ARIA hidden element must not be focusable or contain focusable elements",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-hidden-focus?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#nav",
+     "html": "<nav class=\"nav js-nav-target\" id=\"nav\" aria-hidden=\"true\" aria-label=\"メニュー\">"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 3,
+   "samples": [
+    {
+     "target": "a[href=\"./\"] > span",
+     "html": "<span>Recruit Site</span>"
+    },
+    {
+     "target": ".fix-link > ul > li:nth-child(3) > a[target=\"_blank\"] > span:nth-child(1)",
+     "html": "<span>新卒採用</span>"
+    },
+    {
+     "target": ".fix-link > ul > li:nth-child(3) > a[target=\"_blank\"] > span:nth-child(2)",
+     "html": "<span>ENTRY</span>"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".close",
+     "html": "<button class=\"close\"><img src=\"assets/img/index/btn-map-close.svg\" width=\"14\" height=\"14\" alt=\"閉じる\"></button>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "メニューを開く",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": true,
+  "focusReturns": true
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 0
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "maxArea": 0,
+    "intervals": 7
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 7
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 1,
+  "infinite": 1,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": []
+  },
+  "movingAfter5s": false,
+  "movingViews": [],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 49,
+ "score": 81,
+ "breakdown": {
+  "axe": 53,
+  "contrast": 85,
+  "keyboard": 81,
+  "structure": 100,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] ARIA hidden element must not be focusable or contain focusable elements（aria-hidden-focus・1か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・3か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] All touch targets must be 24px large, or leave sufficient space（target-size・1か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 18/117 個のテキストがAA未満（例：「新卒採用」2.4:1、「ENTRY」2.4:1、「採用に関するお問い合わせ」2.44:1）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 10か所（例：a「AboutWECARSという企業」、a「企業紹介」）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 18 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "スマホメニュー",
+   "text": "メニューボタン「メニューを開く」は開閉・フォーカス管理・Escまで正しく動く"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "読み込み5秒後に動き続ける要素なし"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "aria-hidden-focus",
+   "impact": "serious",
+   "help": "ARIA hidden element must not be focusable or contain focusable elements",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-hidden-focus?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#nav",
+     "html": "<nav class=\"nav js-nav-target\" id=\"nav\" aria-hidden=\"true\" aria-label=\"メニュー\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 3,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "a[href=\"./\"] > span",
+     "html": "<span>Recruit Site</span>"
+    },
+    {
+     "target": ".fix-link > ul > li:nth-child(3) > a[target=\"_blank\"] > span:nth-child(1)",
+     "html": "<span>新卒採用</span>"
+    },
+    {
+     "target": ".fix-link > ul > li:nth-child(3) > a[target=\"_blank\"] > span:nth-child(2)",
+     "html": "<span>ENTRY</span>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".close",
+     "html": "<button class=\"close\"><img src=\"assets/img/index/btn-map-close.svg\" width=\"14\" height=\"14\" alt=\"閉じる\"></button>"
+    }
+   ],
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ]
+  }
+ ]
+}

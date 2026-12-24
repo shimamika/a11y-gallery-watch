@@ -1,0 +1,630 @@
+{
+ "id": "dc11db13e9cc",
+ "url": "https://www.lindt.jp/f/lindtdematcha",
+ "domain": "lindt.jp",
+ "sources": [
+  "brilliantdesign"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-25",
+ "date": "2026-12-25",
+ "auditedAt": "2026-12-24T23:32:25.155Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.lindt.jp/f/lindtdematcha",
+ "static": {
+  "title": "Lindt de Matcha リンツデマッチャ | リンツ チョコレート オンラインショップ",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "Lindt"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 49,
+  "imgNoAlt": 7,
+  "ogImage": "https://lindt.itembox.cloud/item/ogp.jpg",
+  "description": "リンツの抹茶シリーズに希少な「天空の抹茶®️」や「みなみ抹茶」を使用した新作が登場。ショコラと厳選抹茶が奏でる至高のマリアージュ。ドリンクや限定スイーツで、今だけの特別な味わいをお楽しみください。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".is-active > span:nth-child(3)",
+     "html": "<span>¥890</span>"
+    },
+    {
+     "target": "small",
+     "html": "<small class=\"footer__copyright\">© 2022,Lindt &amp; Sprungli. All rights reserved</small>"
+    }
+   ]
+  },
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ],
+   "count": 3,
+   "samples": [
+    {
+     "target": ".slide:nth-child(1) > img",
+     "html": "<img src=\"https://lindt.itembox.cloud/item/crm/lindtdematcha/store_01.jpg?t=20261224192746\">"
+    },
+    {
+     "target": ".is-active > img",
+     "html": "<img src=\"https://lindt.itembox.cloud/item/crm/lindtdematcha/store_02.jpg?t=20261224192746\">"
+    },
+    {
+     "target": "#mattrzCX-CampaignBanner-92863 > img",
+     "html": "<img src=\"https://uploads.mattrz-cx.com/uploads/client_image/image_file/192854/Gemini_Generated_Image_75862f952f044502.jpeg\" style=\"width: 409.6px; height: auto"
+    }
+   ]
+  },
+  {
+   "id": "landmark-main-is-top-level",
+   "impact": "moderate",
+   "help": "Main landmark should not be contained in another landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-main-is-top-level?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#pagetop",
+     "html": "<main class=\"page\" id=\"pagetop\">"
+    }
+   ]
+  },
+  {
+   "id": "landmark-no-duplicate-main",
+   "impact": "moderate",
+   "help": "Document should not have more than one main landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-no-duplicate-main?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".fs-l-main",
+     "html": "<main class=\"fs-l-main\">"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".fs-l-main",
+     "html": "<main class=\"fs-l-main\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#mattrz-cx-campaign-element-campaign-225325",
+     "html": "<div id=\"mattrz-cx-campaign-element-campaign-225325\">"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 3,
+  "intervals": 3,
+  "maxArea": 65,
+  "videos": [
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 96.4
+   }
+  ]
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 2,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 36,
+  "trapped": false,
+  "indicatorRatio": 0,
+  "noIndicator": [
+   "a「Lindt de Matchaとは」",
+   "a「こだわりの抹茶」",
+   "a「アイテム紹介」",
+   "a「商品一覧」",
+   "a「商品はこちら」",
+   "a「商品はこちら」",
+   "a「商品はこちら」",
+   "a「商品はこちら」",
+   "a「商品はこちら」",
+   "a「商品はこちら」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 35,
+  "passAA": 30,
+  "passAAA": 30,
+  "min": 2.01,
+  "fails": [
+   {
+    "text": "Lindt de Matcha",
+    "ratio": 2.01,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(12,82,46)"
+   },
+   {
+    "text": "アイテム紹介",
+    "ratio": 4.12,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(0,92,47)"
+   },
+   {
+    "text": "こだわりの抹茶",
+    "ratio": 4.32,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(0,92,47)"
+   },
+   {
+    "text": "Lindt de Matchaとは",
+    "ratio": 4.34,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(0,92,47)"
+   },
+   {
+    "text": "商品一覧",
+    "ratio": 4.35,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(0,92,47)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 6,
+   "samples": [
+    {
+     "target": ".matcha-mobile-step:nth-child(1) > .matcha-mobile-copy > .matcha-mobile-body > .eyebrow",
+     "html": "<div class=\"eyebrow\">Lindt de Matcha</div>"
+    },
+    {
+     "target": ".matcha-mobile-step:nth-child(2) > .matcha-mobile-copy--logo.matcha-mobile-copy > .matcha-mobile-body > .eyebrow",
+     "html": "<div class=\"eyebrow\">Lindt de Matcha</div>"
+    },
+    {
+     "target": ".matcha-mobile-step:nth-child(3) > .matcha-mobile-copy--logo.matcha-mobile-copy > .matcha-mobile-body > .eyebrow",
+     "html": "<div class=\"eyebrow\">Lindt de Matcha</div>"
+    }
+   ]
+  },
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ],
+   "count": 3,
+   "samples": [
+    {
+     "target": ".slide:nth-child(1) > img",
+     "html": "<img src=\"https://lindt.itembox.cloud/item/crm/lindtdematcha/store_01.jpg?t=20261224192746\">"
+    },
+    {
+     "target": ".is-active > img",
+     "html": "<img src=\"https://lindt.itembox.cloud/item/crm/lindtdematcha/store_02.jpg?t=20261224192746\">"
+    },
+    {
+     "target": "#mattrzCX-CampaignBanner-92863 > img",
+     "html": "<img src=\"https://uploads.mattrz-cx.com/uploads/client_image/image_file/192854/Gemini_Generated_Image_75862f952f044502.jpeg\" style=\"width: 409.6px; height: auto"
+    }
+   ]
+  },
+  {
+   "id": "landmark-main-is-top-level",
+   "impact": "moderate",
+   "help": "Main landmark should not be contained in another landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-main-is-top-level?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#pagetop",
+     "html": "<main class=\"page\" id=\"pagetop\">"
+    }
+   ]
+  },
+  {
+   "id": "landmark-no-duplicate-main",
+   "impact": "moderate",
+   "help": "Document should not have more than one main landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-no-duplicate-main?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".fs-l-main",
+     "html": "<main class=\"fs-l-main\">"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".fs-l-main",
+     "html": "<main class=\"fs-l-main\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#mattrz-cx-campaign-element-campaign-225325",
+     "html": "<div id=\"mattrz-cx-campaign-element-campaign-225325\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "メニューを開く",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": true,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 1,
+   "cells": 0,
+   "fps": 24
+  },
+  "scrollVideos": [
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 96
+   }
+  ],
+  "views": {
+   "first": {
+    "changedIntervals": 6,
+    "intervals": 7,
+    "maxArea": 87.5
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 6,
+   "intervals": 7,
+   "maxArea": 87.5
+  },
+  "videos": [
+   {
+    "autoplay": true,
+    "playing": true,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 15,
+    "captions": false,
+    "audioBytes": 4053,
+    "playedSec": 14,
+    "src": "https://lindt.itembox.cloud/item/crm/lindtdematcha/mv_pc.mp4?t=20261224192746"
+   }
+  ],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 1,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 3,
+   "intervals": 3,
+   "maxArea": 65,
+   "videos": [
+    {
+     "started": true,
+     "stillPlaying": true,
+     "loop": true,
+     "controls": false,
+     "area": 96.4
+    }
+   ]
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー",
+   "スクロール先の動画"
+  ],
+  "reducedStillMoving": true,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 84,
+ "score": 56,
+ "breakdown": {
+  "axe": 26,
+  "contrast": 86,
+  "keyboard": 44,
+  "structure": 92,
+  "motion": 35
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[致命的] Images must have alternative text（image-alt・3か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・6か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 100%（例：a「Lindt de Matchaとは」、a「こだわりの抹茶」、a「アイテム紹介」）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビュー・スクロール先の動画で5秒を過ぎても動き続ける領域（画面の約87.5%）があり、止めるボタンが見つからない"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Main landmark should not be contained in another landmark（landmark-main-is-top-level・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Document should not have more than one main landmark（landmark-no-duplicate-main・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Landmarks should have a unique role or role/label/title (i.e. accessible name) combination（landmark-unique・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 5/35 個のテキストがAA未満（例：「Lindt de Match」2.01:1、「アイテム紹介」4.12:1、「こだわりの抹茶」4.32:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escで閉じた後、フォーカスがメニューボタンに戻らない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "alt 属性がない画像 7個"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも動き続ける"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "音声付きの可能性がある動画 1本に字幕トラックがない（内容により必要）"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "count": 3,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".slide:nth-child(1) > img",
+     "html": "<img src=\"https://lindt.itembox.cloud/item/crm/lindtdematcha/store_01.jpg?t=20261224192746\">"
+    },
+    {
+     "target": ".is-active > img",
+     "html": "<img src=\"https://lindt.itembox.cloud/item/crm/lindtdematcha/store_02.jpg?t=20261224192746\">"
+    },
+    {
+     "target": "#mattrzCX-CampaignBanner-92863 > img",
+     "html": "<img src=\"https://uploads.mattrz-cx.com/uploads/client_image/image_file/192854/Gemini_Generated_Image_75862f952f044502.jpeg\" style=\"width: 409.6px; height: auto"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 6,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".is-active > span:nth-child(3)",
+     "html": "<span>¥890</span>"
+    },
+    {
+     "target": "small",
+     "html": "<small class=\"footer__copyright\">© 2022,Lindt &amp; Sprungli. All rights reserved</small>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "landmark-main-is-top-level",
+   "impact": "moderate",
+   "help": "Main landmark should not be contained in another landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-main-is-top-level?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#pagetop",
+     "html": "<main class=\"page\" id=\"pagetop\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "landmark-no-duplicate-main",
+   "impact": "moderate",
+   "help": "Document should not have more than one main landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-no-duplicate-main?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".fs-l-main",
+     "html": "<main class=\"fs-l-main\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".fs-l-main",
+     "html": "<main class=\"fs-l-main\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#mattrz-cx-campaign-element-campaign-225325",
+     "html": "<div id=\"mattrz-cx-campaign-element-campaign-225325\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

@@ -1,0 +1,822 @@
+{
+ "id": "69087a2785f3",
+ "url": "https://lenorarigoni.co/",
+ "domain": "lenorarigoni.co",
+ "sources": [
+  "minimal-gallery"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-25",
+ "date": "2026-12-25",
+ "auditedAt": "2026-12-24T23:28:16.137Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://lenorarigoni.co/",
+ "static": {
+  "title": "Lenora Rigoni — Design Director",
+  "lang": "en",
+  "h1Count": 0,
+  "h1Text": [],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 29,
+  "imgNoAlt": 0,
+  "ogImage": "https://framerusercontent.com/images/4TeRk4WJAI1biCYy60ycLBc6sc.jpg",
+  "description": "Lenora Rigoni is a Design Director based in New York City, specializing in luxury e-commerce, brand-led digital design, and creative direction."
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 35,
+   "samples": [
+    {
+     "target": ".framer-161g85c > p > .framer-styles-preset-aexbeb[data-styles-preset=\"stylesPresetLink\"][href$=\"work-listing\"]",
+     "html": "<a class=\"framer-text framer-styles-preset-aexbeb\" data-styles-preset=\"stylesPresetLink\" href=\"./work-listing\">Availability:</a>"
+    },
+    {
+     "target": ".framer-nbo461 > p",
+     "html": "<p dir=\"auto\" style=\"--framer-font-size:12px;--framer-letter-spacing:0.01px;--framer-line-height:15px;--framer-text-color:rgba(0, 0, 0, 0.4)\" class=\"framer-text"
+    },
+    {
+     "target": ".framer-rh0vux > p",
+     "html": "<p dir=\"auto\" style=\"--framer-font-size:12px;--framer-line-height:15px\" class=\"framer-text\">The Row</p>"
+    }
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"en\" data-redirect-timezone=\"1\" class=\"lenis lenis-autoToggle\" style=\"--vh: 9px;\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 18,
+   "samples": [
+    {
+     "target": ".framer-1dv0jgp",
+     "html": "<div class=\"framer-1dv0jgp hidden-1x8zgo0 hidden-afwud0\">"
+    },
+    {
+     "target": ".framer-yp7sv0",
+     "html": "<div class=\"framer-yp7sv0\" data-framer-name=\"Column – Left\">"
+    },
+    {
+     "target": ".framer-ql5wsj",
+     "html": "<div class=\"framer-ql5wsj\" data-framer-name=\"Experience\" data-framer-component-type=\"RichTextContainer\" style=\"transform:none\">"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 3,
+   "samples": [
+    {
+     "target": ".framer-qqbhe8",
+     "html": "<a class=\"framer-qqbhe8 framer-jgxqb4\" data-framer-name=\"Frame 31\" href=\"./work-listing\" style=\"opacity: 1;\">"
+    },
+    {
+     "target": ".framer-54ug2e > p > span",
+     "html": "<span class=\"framer-text framer-styles-preset-aexbeb\" data-styles-preset=\"stylesPresetLink\" href=\"./work-listing\" data-nested-link=\"true\" role=\"link\" tabindex=\""
+    },
+    {
+     "target": ".framer-1dkrjyw > p > span",
+     "html": "<span class=\"framer-text framer-styles-preset-u7w58n\" data-styles-preset=\"PkNO11rL0\" href=\"mailto:lenorarigoni@gmail.com?subject=Portfolio%20Inquiry\" rel=\"\" dat"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 3,
+  "intervals": 3,
+  "maxArea": 52.5,
+  "videos": [
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 43.4
+   },
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": true,
+    "controls": false,
+    "area": 34
+   },
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": true,
+    "controls": false,
+    "area": 34
+   },
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 34
+   }
+  ]
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 2,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 27,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 106,
+  "passAA": 71,
+  "passAAA": 54,
+  "min": 2.85,
+  "fails": [
+   {
+    "text": "Availability:",
+    "ratio": 2.85,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "Selected Work",
+    "ratio": 2.85,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "The Row",
+    "ratio": 2.85,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "Olaplex",
+    "ratio": 2.85,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "Donni",
+    "ratio": 2.85,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "Tuckernuck",
+    "ratio": 2.85,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "Fenty Beauty",
+    "ratio": 2.85,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "Domaine",
+    "ratio": 2.85,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "Domaine",
+    "ratio": 2.85,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "Tomorrow Agency",
+    "ratio": 2.85,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "Tomorrow Agency",
+    "ratio": 2.85,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "Sweden Unlimited",
+    "ratio": 2.85,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "Sweden Unlimited",
+    "ratio": 2.85,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "Compass Real Estate",
+    "ratio": 2.85,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "GA",
+    "ratio": 2.85,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 28,
+   "samples": [
+    {
+     "target": ".framer-15crq2b > p",
+     "html": "<p dir=\"auto\" style=\"--font-selector:R0Y7VGVzdCBTw7ZobmUtcmVndWxhcg==;--framer-font-family:\"Test Söhne\", \"Test Söhne Placeholder\", sans-serif;--framer-font-size"
+    },
+    {
+     "target": ".framer-14lj7kc > p",
+     "html": "<p dir=\"auto\" style=\"--font-selector:R0Y7VGVzdCBTw7ZobmUtcmVndWxhcg==;--framer-font-family:\"Test Söhne\", \"Test Söhne Placeholder\", sans-serif;--framer-font-size"
+    },
+    {
+     "target": ".framer-8xpzbe > p",
+     "html": "<p dir=\"auto\" style=\"--font-selector:R0Y7VGVzdCBTw7ZobmUtcmVndWxhcg==;--framer-font-family:\"Test Söhne\", \"Test Söhne Placeholder\", sans-serif;--framer-font-size"
+    }
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"en\" data-redirect-timezone=\"1\" class=\"lenis lenis-autoToggle\" style=\"--vh: 8.44px;\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 24,
+   "samples": [
+    {
+     "target": "a[href$=\"simonpearce\"]",
+     "html": "<a class=\"framer-7gk8mf framer-lux5qc\" data-framer-name=\"Work Item\" href=\"./work/simonpearce\">"
+    },
+    {
+     "target": "a[href$=\"therow\"]",
+     "html": "<a class=\"framer-7gk8mf framer-lux5qc\" data-framer-name=\"Work Item\" href=\"./work/therow\">"
+    },
+    {
+     "target": "a[href$=\"donni\"]",
+     "html": "<a class=\"framer-7gk8mf framer-lux5qc\" data-framer-name=\"Work Item\" href=\"./work/donni\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 3,
+   "cells": 0,
+   "fps": 26
+  },
+  "scrollVideos": [
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": true,
+    "controls": false,
+    "area": 38.8
+   },
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": true,
+    "controls": false,
+    "area": 43.1
+   },
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 43.1
+   },
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 43.1
+   }
+  ],
+  "views": {
+   "first": {
+    "changedIntervals": 7,
+    "intervals": 7,
+    "maxArea": 52.5
+   },
+   "second": {
+    "changedIntervals": 0,
+    "maxArea": 0,
+    "intervals": 2
+   }
+  },
+  "moving": {
+   "changedIntervals": 7,
+   "intervals": 7,
+   "maxArea": 52.5
+  },
+  "videos": [
+   {
+    "autoplay": true,
+    "playing": true,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 39,
+    "captions": false,
+    "audioBytes": 2826,
+    "playedSec": 19,
+    "src": "https://framerusercontent.com/assets/PKhSe3G4cLlnhMCldlHiJlKnci0.webm"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": null,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://framerusercontent.com/assets/dEUeQtt5yJiyacOIbK1cv1eI.webm"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": null,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://framerusercontent.com/assets/3TpYg2Z949kVJonbQsNThZZJL5Y.webm"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": null,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://framerusercontent.com/assets/rTfaHuYhiBWkgmblR9yVfPmazM.webm"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": null,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://framerusercontent.com/assets/Qg39WuBBottBZjql7aiKXuO7ORo.webm"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": null,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://framerusercontent.com/assets/HEOF84AekCIjGMJefqVMZ9B94.webm"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": null,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://framerusercontent.com/assets/dEUeQtt5yJiyacOIbK1cv1eI.webm"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": null,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://framerusercontent.com/assets/3TpYg2Z949kVJonbQsNThZZJL5Y.webm"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": null,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://framerusercontent.com/assets/rTfaHuYhiBWkgmblR9yVfPmazM.webm"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": null,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://framerusercontent.com/assets/Qg39WuBBottBZjql7aiKXuO7ORo.webm"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": null,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://framerusercontent.com/assets/HEOF84AekCIjGMJefqVMZ9B94.webm"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": null,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://framerusercontent.com/assets/pn4PNBqncgl3bWPEN4f9eRHkwL8.webm"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": null,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://framerusercontent.com/assets/VYfLEGzUdCnZOpAQPYQgGUiqU.webm"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": null,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://framerusercontent.com/assets/7Q9ryzGwtGmpGbBmHScGqCIvsFE.webm"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": null,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://framerusercontent.com/assets/VNMqyy57yF4BJ5KlAlPqEx1KYic.webm"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": null,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://framerusercontent.com/assets/ZKDBvvEZrsuik1Yla5TxuKJKzGM.webm"
+   }
+  ],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 3,
+   "intervals": 3,
+   "maxArea": 52.5,
+   "videos": [
+    {
+     "started": true,
+     "stillPlaying": true,
+     "loop": true,
+     "controls": false,
+     "area": 43.4
+    },
+    {
+     "started": false,
+     "stillPlaying": false,
+     "loop": true,
+     "controls": false,
+     "area": 34
+    },
+    {
+     "started": false,
+     "stillPlaying": false,
+     "loop": true,
+     "controls": false,
+     "area": 34
+    },
+    {
+     "started": true,
+     "stillPlaying": true,
+     "loop": true,
+     "controls": false,
+     "area": 34
+    }
+   ]
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー",
+   "スクロール先の動画"
+  ],
+  "reducedStillMoving": true,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 97,
+ "score": 64,
+ "breakdown": {
+  "axe": 44,
+  "contrast": 67,
+  "keyboard": 91,
+  "structure": 82,
+  "motion": 35
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・35か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] All touch targets must be 24px large, or leave sufficient space（target-size・3か所・PC）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 35/106 個のテキストがAA未満（例：「Availability:」2.85:1、「Selected Work」2.85:1、「The Row」2.85:1）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビュー・スクロール先の動画で5秒を過ぎても動き続ける領域（画面の約52.5%）があり、止めるボタンが見つからない"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Page should contain a level-one heading（page-has-heading-one・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・24か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "h1 がない"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも動き続ける"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "音声付きの可能性がある動画 1本に字幕トラックがない（内容により必要）"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 27 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 35,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".framer-161g85c > p > .framer-styles-preset-aexbeb[data-styles-preset=\"stylesPresetLink\"][href$=\"work-listing\"]",
+     "html": "<a class=\"framer-text framer-styles-preset-aexbeb\" data-styles-preset=\"stylesPresetLink\" href=\"./work-listing\">Availability:</a>"
+    },
+    {
+     "target": ".framer-nbo461 > p",
+     "html": "<p dir=\"auto\" style=\"--framer-font-size:12px;--framer-letter-spacing:0.01px;--framer-line-height:15px;--framer-text-color:rgba(0, 0, 0, 0.4)\" class=\"framer-text"
+    },
+    {
+     "target": ".framer-rh0vux > p",
+     "html": "<p dir=\"auto\" style=\"--framer-font-size:12px;--framer-line-height:15px\" class=\"framer-text\">The Row</p>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "count": 3,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": ".framer-qqbhe8",
+     "html": "<a class=\"framer-qqbhe8 framer-jgxqb4\" data-framer-name=\"Frame 31\" href=\"./work-listing\" style=\"opacity: 1;\">"
+    },
+    {
+     "target": ".framer-54ug2e > p > span",
+     "html": "<span class=\"framer-text framer-styles-preset-aexbeb\" data-styles-preset=\"stylesPresetLink\" href=\"./work-listing\" data-nested-link=\"true\" role=\"link\" tabindex=\""
+    },
+    {
+     "target": ".framer-1dkrjyw > p > span",
+     "html": "<span class=\"framer-text framer-styles-preset-u7w58n\" data-styles-preset=\"PkNO11rL0\" href=\"mailto:lenorarigoni@gmail.com?subject=Portfolio%20Inquiry\" rel=\"\" dat"
+    }
+   ],
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"en\" data-redirect-timezone=\"1\" class=\"lenis lenis-autoToggle\" style=\"--vh: 9px;\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 24,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".framer-1dv0jgp",
+     "html": "<div class=\"framer-1dv0jgp hidden-1x8zgo0 hidden-afwud0\">"
+    },
+    {
+     "target": ".framer-yp7sv0",
+     "html": "<div class=\"framer-yp7sv0\" data-framer-name=\"Column – Left\">"
+    },
+    {
+     "target": ".framer-ql5wsj",
+     "html": "<div class=\"framer-ql5wsj\" data-framer-name=\"Experience\" data-framer-component-type=\"RichTextContainer\" style=\"transform:none\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

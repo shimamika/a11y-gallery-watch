@@ -1,0 +1,165 @@
+{
+ "id": "07595383cb10",
+ "url": "https://hakajimai-db.com/",
+ "domain": "hakajimai-db.com",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-25",
+ "date": "2026-12-25",
+ "auditedAt": "2026-12-24T23:38:02.402Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://hakajimai-db.com/",
+ "static": {
+  "title": "墓じまいの手続きと費用データベース",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "墓じまいの手続きと費用を、お墓のある市区町村から"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 7,
+  "imgNoAlt": 0,
+  "ogImage": "",
+  "description": "墓じまい（改葬）の手続きと費用を、お墓のある市区町村ごとに公式資料から整理したデータベース。改葬許可の窓口・申請書・手数料、公営墓地の返還、費用の相場を出どころと確認日つきで掲載。"
+ },
+ "axePC": [],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 80,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [
+   "a「墓じまいの手続きと費用データベース」(2.16:1)",
+   "a「地域から探す」(2.16:1)",
+   "a「ガイド」(2.16:1)",
+   "a「費用と手順を調べる」(2.16:1)",
+   "a「費用の相場」(2.16:1)",
+   "a「返還の還付・補助」(2.16:1)",
+   "input「」(2.16:1)",
+   "button「手続きと費用を見る」(2.16:1)",
+   "summary「都道府県から選ぶ」(2.16:1)",
+   "a「市区町村を選ばずに費用を計算する」(2.16:1)"
+  ],
+  "weakOutlineCount": 80,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 232,
+  "passAA": 232,
+  "passAAA": 156,
+  "min": 5.07,
+  "fails": []
+ },
+ "axeSP": [],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 0
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "maxArea": 0,
+    "intervals": 7
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 7
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": []
+  },
+  "movingAfter5s": false,
+  "movingViews": [],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 64,
+ "score": 96,
+ "breakdown": {
+  "axe": 100,
+  "contrast": 100,
+  "keyboard": 81,
+  "structure": 100,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカス枠と背景のコントラストが3:1未満 80か所（例：a「墓じまいの手続きと費用データベース」(2.16:1)、a「地域から探す」(2.16:1)）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "good",
+   "area": "axe",
+   "text": "axe-core（WCAG 2.2 A/AA＋ベストプラクティス）の違反ゼロ"
+  },
+  {
+   "level": "good",
+   "area": "コントラスト",
+   "text": "実画面で測った 232 個のテキストがすべてAA合格（AAA合格 156個）"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 80 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "読み込み5秒後に動き続ける要素なし"
+  }
+ ],
+ "axeMerged": []
+}
