@@ -1,0 +1,32 @@
+{
+ "id": "32ae389daf0b",
+ "url": "https://heaven.dev/",
+ "domain": "heaven.dev",
+ "sources": [
+  "io3000"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-26",
+ "date": "2026-12-26",
+ "auditedAt": "2026-12-25T23:27:10.315Z",
+ "ok": false,
+ "status": 200,
+ "finalUrl": "https://heaven.dev/",
+ "static": {
+  "title": "Heaven — Fast, cheap, reliable sandboxes for agents",
+  "lang": "en",
+  "h1Count": 1,
+  "h1Text": [
+   "Fast, reliable, and cheap sandboxes for agents."
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 3,
+  "imgNoAlt": 0,
+  "ogImage": "https://heaven.dev/site-home/heaven-daylight.png",
+  "description": "Spin up 20 sandboxes from one snapshot and run agents in parallel. With 4 vCPUs and 8 GiB of memory each, all 20 cost about 11¢ for 10 minutes."
+ },
+ "error": "page.addScriptTag: Executing inline script violates the following Content Security Policy directive 'script-src 'self''. Either the 'unsafe-inline' keyword, a hash ('sha256-KTSJmUUM3yhJqOcLeRL8LahahJ2jnA0NU5T1HUqe2Vw='), or a nonce ('nonce-...') is required to enable inline execution. The action has",
+ "durationSec": 3
+}

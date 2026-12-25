@@ -163,7 +163,8 @@
  "https://amprem.jp/": {
   "firstSeen": "2026-12-09",
   "sources": [
-   "good-web-design"
+   "good-web-design",
+   "brilliantdesign"
   ]
  },
  "https://shijima-atami.com/": {
@@ -600,7 +601,8 @@
  "https://pdgorille.com/": {
   "firstSeen": "2026-12-09",
   "sources": [
-   "sankoudesign"
+   "sankoudesign",
+   "muuuuu"
   ]
  },
  "https://www.sanko-group.info/": {
@@ -684,7 +686,8 @@
  "https://h-sunad.co.jp/urahara/": {
   "firstSeen": "2026-12-09",
   "sources": [
-   "sankoudesign"
+   "sankoudesign",
+   "s5-style"
   ]
  },
  "https://seikatsu-to-utage.jp/": {
@@ -2525,7 +2528,8 @@
   "firstSeen": "2026-12-11",
   "sources": [
    "s5-style",
-   "sankoudesign"
+   "sankoudesign",
+   "good-web-design"
   ]
  },
  "https://ddf.zebrasand.co.jp/": {
@@ -2856,7 +2860,8 @@
  "https://teaflex.jp/": {
   "firstSeen": "2026-12-16",
   "sources": [
-   "sankoudesign"
+   "sankoudesign",
+   "good-web-design"
   ]
  },
  "https://sumire-totalbeauty.jp/": {
@@ -3373,7 +3378,8 @@
  "https://recruit.kinto-technologies.com/": {
   "firstSeen": "2026-12-25",
   "sources": [
-   "webdesigngarden"
+   "webdesigngarden",
+   "901-design"
   ]
  },
  "https://nu-chayamachi.com/christmasbook2026/": {
@@ -3450,6 +3456,90 @@
  },
  "https://www.j-s-p.com/": {
   "firstSeen": "2026-12-25",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://heaven.dev/": {
+  "firstSeen": "2026-12-26",
+  "sources": [
+   "io3000"
+  ]
+ },
+ "https://genki-zaitaku.jp/": {
+  "firstSeen": "2026-12-26",
+  "sources": [
+   "1guu"
+  ]
+ },
+ "https://www.bayflow.jp/topics/gobacktonature/": {
+  "firstSeen": "2026-12-26",
+  "sources": [
+   "1guu"
+  ]
+ },
+ "https://kominkan.world/": {
+  "firstSeen": "2026-12-26",
+  "sources": [
+   "1guu"
+  ]
+ },
+ "https://ufufu-ufufu.com/": {
+  "firstSeen": "2026-12-26",
+  "sources": [
+   "1guu"
+  ]
+ },
+ "https://www.arkms.co.jp/": {
+  "firstSeen": "2026-12-26",
+  "sources": [
+   "s5-style"
+  ]
+ },
+ "https://www.lakke.co.jp/": {
+  "firstSeen": "2026-12-26",
+  "sources": [
+   "s5-style"
+  ]
+ },
+ "https://numberz.jp/": {
+  "firstSeen": "2026-12-26",
+  "sources": [
+   "s5-style"
+  ]
+ },
+ "https://www.nakanoya.co.jp/": {
+  "firstSeen": "2026-12-26",
+  "sources": [
+   "901-design"
+  ]
+ },
+ "https://www.re100-denryoku.jp/": {
+  "firstSeen": "2026-12-26",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://www.jpn-energy.jp/": {
+  "firstSeen": "2026-12-26",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://www.j-tech.jp/recruit/": {
+  "firstSeen": "2026-12-26",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://recruit.brain-staff.jp/2026_topics": {
+  "firstSeen": "2026-12-26",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://www.sanko.ac.jp/okinawa-ai/": {
+  "firstSeen": "2026-12-26",
   "sources": [
    "prtimes"
   ]

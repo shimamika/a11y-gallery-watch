@@ -1,0 +1,17 @@
+{
+ "id": "f680087bf93c",
+ "url": "https://genki-zaitaku.jp/",
+ "domain": "genki-zaitaku.jp",
+ "sources": [
+  "1guu"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-26",
+ "date": "2026-12-26",
+ "auditedAt": "2026-12-25T23:27:10.315Z",
+ "ok": false,
+ "status": 520,
+ "finalUrl": "https://genki-zaitaku.jp/",
+ "error": "HTTP 520",
+ "durationSec": 3
+}

@@ -1,0 +1,628 @@
+{
+ "id": "030ba5b9326b",
+ "url": "https://www.sanko.ac.jp/okinawa-ai/",
+ "domain": "sanko.ac.jp",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-26",
+ "date": "2026-12-26",
+ "auditedAt": "2026-12-25T23:33:37.940Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.sanko.ac.jp/okinawa-ai/",
+ "static": {
+  "title": "沖縄みらいAI&IT専門学校 | 沖縄のAIとITの専門学校",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "沖縄みらいAI&IT専門学校"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 77,
+  "imgNoAlt": 0,
+  "ogImage": "https://www.sanko.ac.jp/okinawa-ai/assets/img/common/ogp.jpg",
+  "description": "沖縄みらいAI&IT専門学校でAI・ITのスペシャリストになろう。美容やスポーツ、保育など全国に12分野63校の姉妹校を持つ三幸学園だからこそ、様々な業界のノウハウとAI・ITを掛け合わせた学びができる。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 4,
+   "samples": [
+    {
+     "target": ".l-headerButton:nth-child(1) > .c-colorButton > .-openCampus.c-colorButton__link[href$=\"event/\"]",
+     "html": "<a href=\"/okinawa-ai/event/\" class=\"c-colorButton__link -openCampus\">オープンキャンパス</a>"
+    },
+    {
+     "target": ".l-headerButton:nth-child(2) > .c-colorButton > .-documentRequest.c-colorButton__link[target=\"_blank\"]",
+     "html": "<a href=\"https://forms.sanko.ac.jp/93k0dl/okinawaai/form.php?fno=1&amp;fsno=1&amp;openExternalBrowser=1\" target=\"_blank\" class=\"c-colorButton__link -documentReq"
+    },
+    {
+     "target": ".l-headerButton:nth-child(3) > .c-colorButton > .-line.c-colorButton__link[target=\"_blank\"]",
+     "html": "<a href=\"https://line.me/R/ti/p/%40593zadtl\" target=\"_blank\" class=\"c-colorButton__link -line\">LINEで資料請求</a>"
+    }
+   ]
+  },
+  {
+   "id": "frame-title",
+   "impact": "serious",
+   "help": "Frames must have an accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/frame-title?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 3,
+   "samples": [
+    {
+     "target": "#ICSwiperFrame",
+     "html": "<iframe id=\"ICSwiperFrame\" src=\"https://forms.sanko.ac.jp/93k0dl/okinawaai/icswiper.php\" width=\"100%\" frameborder=\"0\" data-gtm-yt-inspected-33=\"true\" height=\"13"
+    },
+    {
+     "target": "#ICGadgetFrame",
+     "html": "<iframe id=\"ICGadgetFrame\" src=\"https://forms.sanko.ac.jp/93k0dl/okinawaai/icgadget.php\" width=\"100%\" frameborder=\"0\" data-gtm-yt-inspected-33=\"true\" height=\"64"
+    },
+    {
+     "target": "#ICGadgetCalendarFrame",
+     "html": "<iframe id=\"ICGadgetCalendarFrame\" src=\"https://forms.sanko.ac.jp/93k0dl/okinawaai/icgadgetcalendar.php\" width=\"100%\" frameborder=\"0\" data-gtm-yt-inspected-33=\""
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".p-homeBunner__link[href$=\"access/\"]",
+     "html": "<a href=\"/okinawa-ai/access/\" class=\"p-homeBunner__link\">\n\t\t\t\t\t<img src=\"/okinawa-ai/assets/img/home/bnr_access02.png\" alt=\"\">\n\t\t\t\t</a>"
+    }
+   ]
+  },
+  {
+   "id": "list",
+   "impact": "serious",
+   "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag131"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".p-homeJob__list",
+     "html": "<ul class=\"p-homeJob__list js-homeJob slick-initialized slick-slider\">"
+    }
+   ]
+  },
+  {
+   "id": "listitem",
+   "impact": "serious",
+   "help": "<li> elements must be contained in a <ul> or <ol>",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/listitem?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag131"
+   ],
+   "count": 4,
+   "samples": [
+    {
+     "target": ".slick-current",
+     "html": "<li class=\"p-homeJob__item slick-slide slick-current slick-active\" data-slick-index=\"1\" aria-hidden=\"false\" tabindex=\"0\" style=\"width: 360px;\">"
+    },
+    {
+     "target": "li[data-slick-index=\"2\"]",
+     "html": "<li class=\"p-homeJob__item slick-slide slick-active\" data-slick-index=\"2\" aria-hidden=\"false\" tabindex=\"0\" style=\"width: 360px;\">"
+    },
+    {
+     "target": "li[data-slick-index=\"3\"]",
+     "html": "<li class=\"p-homeJob__item slick-slide slick-active\" data-slick-index=\"3\" aria-hidden=\"false\" tabindex=\"0\" style=\"width: 360px;\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 3,
+   "samples": [
+    {
+     "target": ".p-mainVisual",
+     "html": "<div class=\"p-mainVisual\">"
+    },
+    {
+     "target": ".wovn-lang-list",
+     "html": "<ul class=\"wovn-lang-list\">"
+    },
+    {
+     "target": ".wovn-current-lang",
+     "html": "<span class=\"wovn-current-lang\">Language</span>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "intervals": 3,
+  "maxArea": 0,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 36,
+  "trapped": true,
+  "indicatorRatio": 0.7058823529411765,
+  "noIndicator": [
+   "iframe「」",
+   "iframe「」",
+   "iframe「」",
+   "iframe「」",
+   "iframe「」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [
+   "a「オープンキャンパス」",
+   "a「資料請求」",
+   "a「LINEで資料請求」",
+   "a「学校紹介」",
+   "a「学科・コース紹介」",
+   "a「資格・就職情報」",
+   "a「入試・学費情報」",
+   "a「よくあるご質問」",
+   "a「大学と迷っている皆さんへ」",
+   "a「高校1・2年生のみなさんへ」"
+  ],
+  "hiddenFocusCount": 19,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 2,
+  "passAA": 2,
+  "passAAA": 1,
+  "min": 4.71,
+  "fails": []
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 6,
+   "samples": [
+    {
+     "target": ".-oc > .c-offerTop__button__text",
+     "html": "<p class=\"c-offerTop__button__text\">オープン<br>キャンパス</p>"
+    },
+    {
+     "target": ".-doc > .c-offerTop__button__text",
+     "html": "<p class=\"c-offerTop__button__text\">資料請求</p>"
+    },
+    {
+     "target": ".p-headline__link",
+     "html": "<a href=\"https://telemail.jp/_pcsite/?des=00338S&amp;gsn=00338p1\" class=\"p-headline__link\" target=\"_blank\">お急ぎで資料請求をされる方はこちら</a>"
+    }
+   ]
+  },
+  {
+   "id": "frame-title",
+   "impact": "serious",
+   "help": "Frames must have an accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/frame-title?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 3,
+   "samples": [
+    {
+     "target": "#ICSwiperFrame",
+     "html": "<iframe id=\"ICSwiperFrame\" src=\"https://forms.sanko.ac.jp/93k0dl/okinawaai/icswiper.php\" width=\"100%\" frameborder=\"0\" data-gtm-yt-inspected-33=\"true\" height=\"25"
+    },
+    {
+     "target": "#ICGadgetFrame",
+     "html": "<iframe id=\"ICGadgetFrame\" src=\"https://forms.sanko.ac.jp/93k0dl/okinawaai/icgadget.php\" width=\"100%\" frameborder=\"0\" data-gtm-yt-inspected-33=\"true\" height=\"62"
+    },
+    {
+     "target": "#ICGadgetCalendarFrame",
+     "html": "<iframe id=\"ICGadgetCalendarFrame\" src=\"https://forms.sanko.ac.jp/93k0dl/okinawaai/icgadgetcalendar.php\" width=\"100%\" frameborder=\"0\" data-gtm-yt-inspected-33=\""
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".p-homeBunner__link[href$=\"access/\"]",
+     "html": "<a href=\"/okinawa-ai/access/\" class=\"p-homeBunner__link\">\n\t\t\t\t\t<img src=\"/okinawa-ai/assets/img/home/bnr_access02.png\" alt=\"\">\n\t\t\t\t</a>"
+    }
+   ]
+  },
+  {
+   "id": "list",
+   "impact": "serious",
+   "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag131"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".p-homeJob__list",
+     "html": "<ul class=\"p-homeJob__list js-homeJob slick-initialized slick-slider\">"
+    }
+   ]
+  },
+  {
+   "id": "listitem",
+   "impact": "serious",
+   "help": "<li> elements must be contained in a <ul> or <ol>",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/listitem?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag131"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".slick-current",
+     "html": "<li class=\"p-homeJob__item slick-slide slick-current slick-active slick-center\" style=\"width: 290px;\" data-slick-index=\"4\" aria-hidden=\"false\" tabindex=\"0\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 5,
+   "samples": [
+    {
+     "target": ".c-offerTop",
+     "html": "<div class=\"c-offerTop u-sp\">"
+    },
+    {
+     "target": ".p-homeBadge",
+     "html": "<div class=\"p-homeBadge\"><a href=\"https://www.sanko.ac.jp/okinawa-ai/event/\"><img src=\"/okinawa-ai/assets/img/home/bnr_cmps_20260910.webp\" alt=\"プログラマーやクリエイターを目指"
+    },
+    {
+     "target": ".c-offer",
+     "html": "<div class=\"c-offer u-sp js-offer\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 0
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "maxArea": 0,
+    "intervals": 7
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 7
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [
+   {
+    "host": "youtube",
+    "autoplay": true,
+    "muted": true,
+    "cc": false
+   }
+  ],
+  "pauseControl": null,
+  "carousels": 1,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "intervals": 3,
+   "maxArea": 0,
+   "videos": []
+  },
+  "movingAfter5s": false,
+  "movingViews": [],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 70,
+ "score": 57,
+ "breakdown": {
+  "axe": 8,
+  "contrast": 50,
+  "keyboard": 64,
+  "structure": 100,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・6か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Frames must have an accessible name（frame-title・3か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Links must have discernible text（link-name・1か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] <ul> and <ol> must only directly contain <li>, <script> or <template> elements（list・1か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] <li> elements must be contained in a <ul> or <ol>（listitem・4か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 29%（例：iframe「」、iframe「」、iframe「」）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 19か所（例：a「オープンキャンパス」、a「資料請求」）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスが同じ要素から抜け出せない（キーボードトラップ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・5か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "測定できたテキストが 2 個だけでした（canvas・画像中心のサイトの可能性）。目視での確認を推奨"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "埋め込み動画 1本（youtube）：字幕の有無は目視で確認"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "読み込み5秒後に動き続ける要素なし"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 6,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".l-headerButton:nth-child(1) > .c-colorButton > .-openCampus.c-colorButton__link[href$=\"event/\"]",
+     "html": "<a href=\"/okinawa-ai/event/\" class=\"c-colorButton__link -openCampus\">オープンキャンパス</a>"
+    },
+    {
+     "target": ".l-headerButton:nth-child(2) > .c-colorButton > .-documentRequest.c-colorButton__link[target=\"_blank\"]",
+     "html": "<a href=\"https://forms.sanko.ac.jp/93k0dl/okinawaai/form.php?fno=1&amp;fsno=1&amp;openExternalBrowser=1\" target=\"_blank\" class=\"c-colorButton__link -documentReq"
+    },
+    {
+     "target": ".l-headerButton:nth-child(3) > .c-colorButton > .-line.c-colorButton__link[target=\"_blank\"]",
+     "html": "<a href=\"https://line.me/R/ti/p/%40593zadtl\" target=\"_blank\" class=\"c-colorButton__link -line\">LINEで資料請求</a>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "frame-title",
+   "impact": "serious",
+   "help": "Frames must have an accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/frame-title?application=axeAPI",
+   "count": 3,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#ICSwiperFrame",
+     "html": "<iframe id=\"ICSwiperFrame\" src=\"https://forms.sanko.ac.jp/93k0dl/okinawaai/icswiper.php\" width=\"100%\" frameborder=\"0\" data-gtm-yt-inspected-33=\"true\" height=\"13"
+    },
+    {
+     "target": "#ICGadgetFrame",
+     "html": "<iframe id=\"ICGadgetFrame\" src=\"https://forms.sanko.ac.jp/93k0dl/okinawaai/icgadget.php\" width=\"100%\" frameborder=\"0\" data-gtm-yt-inspected-33=\"true\" height=\"64"
+    },
+    {
+     "target": "#ICGadgetCalendarFrame",
+     "html": "<iframe id=\"ICGadgetCalendarFrame\" src=\"https://forms.sanko.ac.jp/93k0dl/okinawaai/icgadgetcalendar.php\" width=\"100%\" frameborder=\"0\" data-gtm-yt-inspected-33=\""
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".p-homeBunner__link[href$=\"access/\"]",
+     "html": "<a href=\"/okinawa-ai/access/\" class=\"p-homeBunner__link\">\n\t\t\t\t\t<img src=\"/okinawa-ai/assets/img/home/bnr_access02.png\" alt=\"\">\n\t\t\t\t</a>"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "list",
+   "impact": "serious",
+   "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".p-homeJob__list",
+     "html": "<ul class=\"p-homeJob__list js-homeJob slick-initialized slick-slider\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag131"
+   ]
+  },
+  {
+   "id": "listitem",
+   "impact": "serious",
+   "help": "<li> elements must be contained in a <ul> or <ol>",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/listitem?application=axeAPI",
+   "count": 4,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".slick-current",
+     "html": "<li class=\"p-homeJob__item slick-slide slick-current slick-active\" data-slick-index=\"1\" aria-hidden=\"false\" tabindex=\"0\" style=\"width: 360px;\">"
+    },
+    {
+     "target": "li[data-slick-index=\"2\"]",
+     "html": "<li class=\"p-homeJob__item slick-slide slick-active\" data-slick-index=\"2\" aria-hidden=\"false\" tabindex=\"0\" style=\"width: 360px;\">"
+    },
+    {
+     "target": "li[data-slick-index=\"3\"]",
+     "html": "<li class=\"p-homeJob__item slick-slide slick-active\" data-slick-index=\"3\" aria-hidden=\"false\" tabindex=\"0\" style=\"width: 360px;\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag131"
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 5,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".p-mainVisual",
+     "html": "<div class=\"p-mainVisual\">"
+    },
+    {
+     "target": ".wovn-lang-list",
+     "html": "<ul class=\"wovn-lang-list\">"
+    },
+    {
+     "target": ".wovn-current-lang",
+     "html": "<span class=\"wovn-current-lang\">Language</span>"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-24T23:40:18.520Z",
- "today": "2026-12-25",
+ "generatedAt": "2026-12-25T23:34:48.504Z",
+ "today": "2026-12-26",
  "nextThursday": "2026-12-31",
  "weekRange": {
   "from": "2026-12-25",
@@ -10,13 +10,13 @@
   "07595383cb10",
   "acae5bcac87b",
   "21c23a51b9ed",
-  "acb24402ed32",
-  "4efee959ee64"
+  "b5495bef1e32",
+  "afcbb09cf4d2"
  ],
  "queueLength": 0,
  "lastCollect": {
-  "date": "2026-12-25",
-  "at": "2026-12-24T23:27:22.757Z",
+  "date": "2026-12-26",
+  "at": "2026-12-25T23:26:21.255Z",
   "sources": [
    {
     "id": "good-web-design",
@@ -25,8 +25,9 @@
    },
    {
     "id": "minimal-gallery",
-    "found": 23,
-    "added": 4
+    "found": 0,
+    "added": 0,
+    "note": "セレクタが0件のため外部リンク全体から抽出（ギャラリー側の構造変更の可能性）"
    },
    {
     "id": "io3000",
@@ -36,32 +37,32 @@
    {
     "id": "webdesigngarden",
     "found": 10,
-    "added": 1
+    "added": 0
    },
    {
     "id": "1guu",
     "found": 20,
-    "added": 0
+    "added": 4
    },
    {
     "id": "sankoudesign",
     "found": 80,
-    "added": 1
+    "added": 0
    },
    {
     "id": "brilliantdesign",
     "found": 84,
-    "added": 1
+    "added": 0
    },
    {
     "id": "s5-style",
     "found": 119,
-    "added": 0
+    "added": 3
    },
    {
     "id": "muuuuu",
     "found": 95,
-    "added": 1
+    "added": 0
    },
    {
     "id": "901-design",
@@ -70,9 +71,9 @@
    },
    {
     "id": "prtimes",
-    "found": 15,
-    "added": 9,
-    "note": "タイトル条件に合うリリース 15件 "
+    "found": 12,
+    "added": 5,
+    "note": "タイトル条件に合うリリース 12件 "
    }
   ]
  },
@@ -123,6 +124,336 @@
   }
  ],
  "sites": [
+  {
+   "id": "b5495bef1e32",
+   "url": "https://www.jpn-energy.jp/",
+   "domain": "jpn-energy.jp",
+   "title": "TOP - 日本エネルギー総合システム株式会社",
+   "ogImage": "",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-26",
+   "discoveredAt": "2026-12-26",
+   "ok": true,
+   "score": 86,
+   "breakdown": {
+    "axe": 84,
+    "contrast": 100,
+    "keyboard": 90,
+    "structure": 100,
+    "motion": 45
+   },
+   "axeSevere": 1,
+   "bad": 2,
+   "warn": 3
+  },
+  {
+   "id": "afcbb09cf4d2",
+   "url": "https://www.re100-denryoku.jp/",
+   "domain": "re100-denryoku.jp",
+   "title": "トップページ - 【公式】RE100電力株式会社",
+   "ogImage": "https://www.re100-denryoku.jp/wp-content/uploads/2022/08/img_slide003.jpg",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-26",
+   "discoveredAt": "2026-12-26",
+   "ok": true,
+   "score": 85,
+   "breakdown": {
+    "axe": 67,
+    "contrast": 96,
+    "keyboard": 72,
+    "structure": 100,
+    "motion": 100
+   },
+   "axeSevere": 2,
+   "bad": 4,
+   "warn": 4
+  },
+  {
+   "id": "68fdb956362f",
+   "url": "https://www.bayflow.jp/topics/gobacktonature/",
+   "domain": "bayflow.jp",
+   "title": "GO BACK TO NATURE | BAYFLOW OUTDOOR CLUB and NANGA Mt.&Sea BAYFLOW",
+   "ogImage": "https://www.bayflow.jp/topics/gobacktonature/img/common/ogp.jpg",
+   "sources": [
+    "1guu"
+   ],
+   "manual": false,
+   "date": "2026-12-26",
+   "discoveredAt": "2026-12-26",
+   "ok": true,
+   "score": 83,
+   "breakdown": {
+    "axe": 73,
+    "contrast": 100,
+    "keyboard": 48,
+    "structure": 98,
+    "motion": 100
+   },
+   "axeSevere": 1,
+   "bad": 2,
+   "warn": 3
+  },
+  {
+   "id": "301f4a9f7009",
+   "url": "https://www.nakanoya.co.jp/",
+   "domain": "nakanoya.co.jp",
+   "title": "水回りリフォームならナカノヤ｜埼玉・東京で住まいを快適に",
+   "ogImage": "https://www.nakanoya.co.jp/wp-content/uploads/2026/10/ogp.png",
+   "sources": [
+    "901-design"
+   ],
+   "manual": false,
+   "date": "2026-12-26",
+   "discoveredAt": "2026-12-26",
+   "ok": true,
+   "score": 80,
+   "breakdown": {
+    "axe": 65,
+    "contrast": 69,
+    "keyboard": 80,
+    "structure": 100,
+    "motion": 100
+   },
+   "axeSevere": 1,
+   "bad": 2,
+   "warn": 5
+  },
+  {
+   "id": "43162884fcd3",
+   "url": "https://recruit.brain-staff.jp/2026_topics",
+   "domain": "recruit.brain-staff.jp",
+   "title": "ブレンスタッフ2026年の取り組みをご紹介！",
+   "ogImage": "https://storage.googleapis.com/production-os-assets/assets/c4fd913e-d013-4cfc-9b22-289b57892506",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-26",
+   "discoveredAt": "2026-12-26",
+   "ok": true,
+   "score": 66,
+   "breakdown": {
+    "axe": 70,
+    "contrast": 50,
+    "keyboard": 54,
+    "structure": 71,
+    "motion": 100
+   },
+   "axeSevere": 1,
+   "bad": 3,
+   "warn": 6
+  },
+  {
+   "id": "d4bc4423deb8",
+   "url": "https://ufufu-ufufu.com/",
+   "domain": "ufufu-ufufu.com",
+   "title": "金沢の手作りドーナツ｜ウフフドーナチュ",
+   "ogImage": "https://ufufu-ufufu.com/wufufu/wp-content/uploads/2021/08/ufufu_ogp.jpg",
+   "sources": [
+    "1guu"
+   ],
+   "manual": false,
+   "date": "2026-12-26",
+   "discoveredAt": "2026-12-26",
+   "ok": true,
+   "score": 65,
+   "breakdown": {
+    "axe": 31,
+    "contrast": 98,
+    "keyboard": 30,
+    "structure": 79,
+    "motion": 100
+   },
+   "axeSevere": 2,
+   "bad": 4,
+   "warn": 8
+  },
+  {
+   "id": "c5e7828a4624",
+   "url": "https://www.lakke.co.jp/",
+   "domain": "lakke.co.jp",
+   "title": "Lakke[ラッケ] - 東京都練馬区のLakkeは、二世帯住宅に特化した住宅設計・施工の会社です。「楽家＝楽のある家」をテーマに、マスオさん建築士がその家族ならではの家づくりをご提案しています。",
+   "ogImage": "https://www.lakke.co.jp/assets/img/common/ogp.jpg",
+   "sources": [
+    "s5-style"
+   ],
+   "manual": false,
+   "date": "2026-12-26",
+   "discoveredAt": "2026-12-26",
+   "ok": true,
+   "score": 63,
+   "breakdown": {
+    "axe": 9,
+    "contrast": 100,
+    "keyboard": 91,
+    "structure": 82,
+    "motion": 35
+   },
+   "axeSevere": 4,
+   "bad": 6,
+   "warn": 4
+  },
+  {
+   "id": "1aef2c42b9d9",
+   "url": "https://www.arkms.co.jp/",
+   "domain": "arkms.co.jp",
+   "title": "治験・臨床研究支援CRO | 30年以上の実績 – ArkMS株式会社",
+   "ogImage": "https://www.arkms.co.jp/wp-content/uploads/2026/03/ArkMS_OGP.jpg",
+   "sources": [
+    "s5-style"
+   ],
+   "manual": false,
+   "date": "2026-12-26",
+   "discoveredAt": "2026-12-26",
+   "ok": true,
+   "score": 59,
+   "breakdown": {
+    "axe": 0,
+    "contrast": 98,
+    "keyboard": 81,
+    "structure": 76,
+    "motion": 45
+   },
+   "axeSevere": 4,
+   "bad": 6,
+   "warn": 9
+  },
+  {
+   "id": "030ba5b9326b",
+   "url": "https://www.sanko.ac.jp/okinawa-ai/",
+   "domain": "sanko.ac.jp",
+   "title": "沖縄みらいAI&IT専門学校 | 沖縄のAIとITの専門学校",
+   "ogImage": "https://www.sanko.ac.jp/okinawa-ai/assets/img/common/ogp.jpg",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-26",
+   "discoveredAt": "2026-12-26",
+   "ok": true,
+   "score": 57,
+   "breakdown": {
+    "axe": 8,
+    "contrast": 50,
+    "keyboard": 64,
+    "structure": 100,
+    "motion": 100
+   },
+   "axeSevere": 5,
+   "bad": 8,
+   "warn": 4
+  },
+  {
+   "id": "4975504f2de9",
+   "url": "https://kominkan.world/",
+   "domain": "kominkan.world",
+   "title": "公民館のしあさって | 公民館のしあさって",
+   "ogImage": "http://kominkan.world/wp-content/uploads/2020/10/OGP_kominkan.jpg",
+   "sources": [
+    "1guu"
+   ],
+   "manual": false,
+   "date": "2026-12-26",
+   "discoveredAt": "2026-12-26",
+   "ok": true,
+   "score": 56,
+   "breakdown": {
+    "axe": 2,
+    "contrast": 70,
+    "keyboard": 48,
+    "structure": 89,
+    "motion": 100
+   },
+   "axeSevere": 5,
+   "bad": 7,
+   "warn": 4
+  },
+  {
+   "id": "32ae389daf0b",
+   "url": "https://heaven.dev/",
+   "domain": "heaven.dev",
+   "title": "Heaven — Fast, cheap, reliable sandboxes for agents",
+   "ogImage": "https://heaven.dev/site-home/heaven-daylight.png",
+   "sources": [
+    "io3000"
+   ],
+   "manual": false,
+   "date": "2026-12-26",
+   "discoveredAt": "2026-12-26",
+   "ok": false,
+   "error": "page.addScriptTag: Executing inline script violates the following Content Security Policy directive 'script-src 'self''. Either the 'unsafe-inline' keyword, a hash ('sha256-KTSJmUUM3yhJqOcLeRL8LahahJ2jnA0NU5T1HUqe2Vw='), or a nonce ('nonce-...') is required to enable inline execution. The action has",
+   "score": null,
+   "breakdown": null,
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 0
+  },
+  {
+   "id": "c46a86a62281",
+   "url": "https://numberz.jp/",
+   "domain": "numberz.jp",
+   "title": "ナンバーズ株式会社 │ 伴走型 新卒・中途採用支援",
+   "ogImage": "https://numberz.jp/numberz-corporate/wp-content/themes/numberz-corporate/assets/img/common/ogp.png",
+   "sources": [
+    "s5-style"
+   ],
+   "manual": false,
+   "date": "2026-12-26",
+   "discoveredAt": "2026-12-26",
+   "ok": false,
+   "error": "page.goto: Navigation to \"https://numberz.jp/\" is interrupted by another navigation to \"https://numberz.jp/\"\nCall log:\n  - navigating to \"https://numberz.jp/\", waiting until \"load\"\n",
+   "score": null,
+   "breakdown": null,
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 0
+  },
+  {
+   "id": "dbf510c21009",
+   "url": "https://www.j-tech.jp/recruit/",
+   "domain": "j-tech.jp",
+   "title": "",
+   "ogImage": "",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-26",
+   "discoveredAt": "2026-12-26",
+   "ok": false,
+   "error": "HTTP 403",
+   "score": null,
+   "breakdown": null,
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 0
+  },
+  {
+   "id": "f680087bf93c",
+   "url": "https://genki-zaitaku.jp/",
+   "domain": "genki-zaitaku.jp",
+   "title": "",
+   "ogImage": "",
+   "sources": [
+    "1guu"
+   ],
+   "manual": false,
+   "date": "2026-12-26",
+   "discoveredAt": "2026-12-26",
+   "ok": false,
+   "error": "HTTP 520",
+   "score": null,
+   "breakdown": null,
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 0
+  },
   {
    "id": "07595383cb10",
    "url": "https://hakajimai-db.com/",

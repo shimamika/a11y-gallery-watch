@@ -1,0 +1,265 @@
+{
+ "id": "b5495bef1e32",
+ "url": "https://www.jpn-energy.jp/",
+ "domain": "jpn-energy.jp",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-26",
+ "date": "2026-12-26",
+ "auditedAt": "2026-12-25T23:31:55.839Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.jpn-energy.jp/",
+ "static": {
+  "title": "TOP - 日本エネルギー総合システム株式会社",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "エネルギーの力で、暮らしと社会の未来をつくる。"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 18,
+  "imgNoAlt": 0,
+  "ogImage": "",
+  "description": ""
+ },
+ "axePC": [],
+ "motionReduced": {
+  "changedIntervals": 3,
+  "intervals": 3,
+  "maxArea": 100,
+  "videos": [
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 92.2
+   }
+  ]
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 1,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 52,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [
+   "a「企業理念をみる」(2.98:1)"
+  ],
+  "weakOutlineCount": 1,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 98,
+  "passAA": 98,
+  "passAAA": 88,
+  "min": 3.06,
+  "fails": []
+ },
+ "axeSP": [
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".projects-sp-prev",
+     "html": "<button type=\"button\" class=\"projects-sp-prev\" aria-label=\"前の事例\" disabled=\"\">← 前へ</button>"
+    },
+    {
+     "target": ".projects-sp-next",
+     "html": "<button type=\"button\" class=\"projects-sp-next\" aria-label=\"次の事例\">次へ →</button>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "メニューを開く",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": true,
+  "focusReturns": true
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 30
+  },
+  "scrollVideos": [
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 91.3
+   }
+  ],
+  "views": {
+   "first": {
+    "changedIntervals": 7,
+    "intervals": 7,
+    "maxArea": 98.8
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 7,
+   "intervals": 7,
+   "maxArea": 98.8
+  },
+  "videos": [
+   {
+    "autoplay": true,
+    "playing": true,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 28,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 21,
+    "src": "https://www.jpn-energy.jp/wp-content/themes/nichiene-site/static/assets/home/hero-20261224.mp4"
+   }
+  ],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 1,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 3,
+   "intervals": 3,
+   "maxArea": 100,
+   "videos": [
+    {
+     "started": true,
+     "stillPlaying": true,
+     "loop": true,
+     "controls": false,
+     "area": 92.2
+    }
+   ]
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー",
+   "スクロール先の動画"
+  ],
+  "reducedStillMoving": true,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 115,
+ "score": 86,
+ "breakdown": {
+  "axe": 84,
+  "contrast": 100,
+  "keyboard": 90,
+  "structure": 100,
+  "motion": 45
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must have their visible text as part of their accessible name（label-content-name-mismatch・2か所・スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビュー・スクロール先の動画で5秒を過ぎても動き続ける領域（画面の約98.8%）があり、止めるボタンが見つからない"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカス枠と背景のコントラストが3:1未満 1か所（例：a「企業理念をみる」(2.98:1)）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも動き続ける"
+  },
+  {
+   "level": "good",
+   "area": "コントラスト",
+   "text": "実画面で測った 98 個のテキストがすべてAA合格（AAA合格 88個）"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 52 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "スマホメニュー",
+   "text": "メニューボタン「メニューを開く」は開閉・フォーカス管理・Escまで正しく動く"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "count": 2,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".projects-sp-prev",
+     "html": "<button type=\"button\" class=\"projects-sp-prev\" aria-label=\"前の事例\" disabled=\"\">← 前へ</button>"
+    },
+    {
+     "target": ".projects-sp-next",
+     "html": "<button type=\"button\" class=\"projects-sp-next\" aria-label=\"次の事例\">次へ →</button>"
+    }
+   ],
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ]
+  }
+ ]
+}

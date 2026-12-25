@@ -1,0 +1,491 @@
+{
+ "id": "d4bc4423deb8",
+ "url": "https://ufufu-ufufu.com/",
+ "domain": "ufufu-ufufu.com",
+ "sources": [
+  "1guu"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-26",
+ "date": "2026-12-26",
+ "auditedAt": "2026-12-25T23:28:09.804Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://ufufu-ufufu.com/",
+ "static": {
+  "title": "金沢の手作りドーナツ｜ウフフドーナチュ",
+  "lang": "ja",
+  "h1Count": 2,
+  "h1Text": [
+   "ウフフドーナチュ",
+   "ドーナツの通販サイト ウフフドーナチュ"
+  ],
+  "hasMain": false,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 56,
+  "imgNoAlt": 1,
+  "ogImage": "https://ufufu-ufufu.com/wufufu/wp-content/uploads/2021/08/ufufu_ogp.jpg",
+  "description": "ママたちがこどものためにひとつひとつ愛情をこめてつくる手づくりドーナツ。保存料は無添加。水は霊峰白山などの伏流水。地元の新鮮な食材もいっぱい使う。手づくりだからちょっと、カタチがヘンテコかもしれません。そのかわり、たくさんのチューがこめられていまちゅ。"
+ },
+ "axePC": [
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".newsletter > img",
+     "html": "<img>"
+    }
+   ]
+  },
+  {
+   "id": "landmark-no-duplicate-banner",
+   "impact": "moderate",
+   "help": "Document should not have more than one banner landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-no-duplicate-banner?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".nav",
+     "html": "<header class=\"nav active\">"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".nav",
+     "html": "<header class=\"nav active\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 20,
+   "samples": [
+    {
+     "target": ".aboutimg01",
+     "html": "<img src=\"https://ufufu-ufufu.com/wufufu/wp-content/themes/ufufu/assets_uff_b/img/top/top_about_title.svg\" class=\"aboutimg01\" width=\"660\" height=\"118\" alt=\"ママが愛"
+    },
+    {
+     "target": ".abouttext",
+     "html": "<p class=\"abouttext\">ママがこどものために<br>愛情こめてつくったドーナツだから、ドーナチュ。<br>保存料は無添加。<br>卵は、大切に育てた鶏の卵。<br>地元の新鮮な食材もいっぱい使う。<br>手づくりだからちょっとカタチが<br class=\"sp_block\">ヘンテコかもしれません。<"
+    },
+    {
+     "target": ".chuthree_area",
+     "html": "<div class=\"chuthree_area\">"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 26,
+  "trapped": false,
+  "indicatorRatio": 0,
+  "noIndicator": [
+   "a「ドーナチュのこだわり」",
+   "a「みらいのために」",
+   "a「ウフフの工房」",
+   "a「2026.11.1 ｜ MEDIA Uwajimaya Seattleでの試食販」",
+   "a「2026.9.22 ｜ MEDIA ISICO PRESS 2026.9.22」",
+   "a「2026.9.22 ハロウィンドーナチュたち 2026.9.22」",
+   "a「2026.9.20 シルバーウィーク、いかがお過ごしですか？？ 2026.9.2」",
+   "a「2026.9.17 ウフフのハロウィン始まっています 2026.9.17」",
+   "a「すべての記事」",
+   "a「ウフフについて」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 48,
+  "passAA": 47,
+  "passAAA": 47,
+  "min": 2.7,
+  "fails": [
+   {
+    "text": "© UFUFU DOUGHNU-CHU / UFUFU Co., Ltd. Al",
+    "ratio": 2.7,
+    "fs": 10,
+    "large": false,
+    "color": "rgb(147,147,147)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".newsletter > img",
+     "html": "<img>"
+    }
+   ]
+  },
+  {
+   "id": "landmark-no-duplicate-banner",
+   "impact": "moderate",
+   "help": "Document should not have more than one banner landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-no-duplicate-banner?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".nav",
+     "html": "<header class=\"nav active\">"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".nav",
+     "html": "<header class=\"nav active\">"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 3,
+   "samples": [
+    {
+     "target": ".insta",
+     "html": "<a href=\"https://www.instagram.com/ufufudoughnuchu/\" target=\"_blank\" rel=\"noopener\" class=\"insta\" style=\"background-image: url(https://ufufu-ufufu.com/wufufu/wp"
+    },
+    {
+     "target": ".twitter",
+     "html": "<a href=\"https://twitter.com/ufufudoughnuchu\" target=\"_blank\" rel=\"noopener\" class=\"twitter\" style=\"background-image: url(https://ufufu-ufufu.com/wufufu/wp-cont"
+    },
+    {
+     "target": ".facebook",
+     "html": "<a href=\"https://www.facebook.com/ufufuufufudoughnuchu/\" target=\"_blank\" rel=\"noopener\" class=\"facebook\" style=\"background-image: url(https://ufufu-ufufu.com/wu"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 18,
+   "samples": [
+    {
+     "target": ".about_area",
+     "html": "<div class=\"about_area\">"
+    },
+    {
+     "target": ".chuthree_area",
+     "html": "<div class=\"chuthree_area\">"
+    },
+    {
+     "target": ".newslettertitle",
+     "html": "<div class=\"newslettertitle\">\n\t\t\t\t\t\t<h2><img class=\"news_title_img\" src=\"https://ufufu-ufufu.com/wufufu/wp-content/themes/ufufu/assets_uff_b/img/top/ufufutayori"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "MENU toggle navigation",
+  "hasExpanded": false,
+  "expandedToggles": false,
+  "opened": false,
+  "focusStays": null,
+  "escCloses": null,
+  "focusReturns": null
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 1,
+   "cells": 0,
+   "fps": 28
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "maxArea": 0,
+    "intervals": 7
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 7
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": []
+  },
+  "movingAfter5s": false,
+  "movingViews": [],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 53,
+ "score": 65,
+ "breakdown": {
+  "axe": 31,
+  "contrast": 98,
+  "keyboard": 30,
+  "structure": 79,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[致命的] Images must have alternative text（image-alt・1か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Links must have discernible text（link-name・3か所・スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 100%（例：a「ドーナチュのこだわり」、a「みらいのために」、a「ウフフの工房」）"
+  },
+  {
+   "level": "bad",
+   "area": "スマホメニュー",
+   "text": "Enterキーでメニューが開かない"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Document should not have more than one banner landmark（landmark-no-duplicate-banner・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Landmarks should have a unique role or role/label/title (i.e. accessible name) combination（landmark-unique・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・20か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 1/48 個のテキストがAA未満（例：「© UFUFU DOUGHN」2.7:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "h1 が 2 個ある"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "main ランドマークがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "alt 属性がない画像 1個"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "読み込み5秒後に動き続ける要素なし"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".newsletter > img",
+     "html": "<img>"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "count": 3,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".insta",
+     "html": "<a href=\"https://www.instagram.com/ufufudoughnuchu/\" target=\"_blank\" rel=\"noopener\" class=\"insta\" style=\"background-image: url(https://ufufu-ufufu.com/wufufu/wp"
+    },
+    {
+     "target": ".twitter",
+     "html": "<a href=\"https://twitter.com/ufufudoughnuchu\" target=\"_blank\" rel=\"noopener\" class=\"twitter\" style=\"background-image: url(https://ufufu-ufufu.com/wufufu/wp-cont"
+    },
+    {
+     "target": ".facebook",
+     "html": "<a href=\"https://www.facebook.com/ufufuufufudoughnuchu/\" target=\"_blank\" rel=\"noopener\" class=\"facebook\" style=\"background-image: url(https://ufufu-ufufu.com/wu"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "landmark-no-duplicate-banner",
+   "impact": "moderate",
+   "help": "Document should not have more than one banner landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-no-duplicate-banner?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".nav",
+     "html": "<header class=\"nav active\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".nav",
+     "html": "<header class=\"nav active\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 20,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".aboutimg01",
+     "html": "<img src=\"https://ufufu-ufufu.com/wufufu/wp-content/themes/ufufu/assets_uff_b/img/top/top_about_title.svg\" class=\"aboutimg01\" width=\"660\" height=\"118\" alt=\"ママが愛"
+    },
+    {
+     "target": ".abouttext",
+     "html": "<p class=\"abouttext\">ママがこどものために<br>愛情こめてつくったドーナツだから、ドーナチュ。<br>保存料は無添加。<br>卵は、大切に育てた鶏の卵。<br>地元の新鮮な食材もいっぱい使う。<br>手づくりだからちょっとカタチが<br class=\"sp_block\">ヘンテコかもしれません。<"
+    },
+    {
+     "target": ".chuthree_area",
+     "html": "<div class=\"chuthree_area\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

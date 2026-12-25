@@ -1,0 +1,664 @@
+{
+ "id": "c5e7828a4624",
+ "url": "https://www.lakke.co.jp/",
+ "domain": "lakke.co.jp",
+ "sources": [
+  "s5-style"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-26",
+ "date": "2026-12-26",
+ "auditedAt": "2026-12-25T23:29:02.777Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.lakke.co.jp/",
+ "static": {
+  "title": "Lakke[ラッケ] - 東京都練馬区のLakkeは、二世帯住宅に特化した住宅設計・施工の会社です。「楽家＝楽のある家」をテーマに、マスオさん建築士がその家族ならではの家づくりをご提案しています。",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "マスオ建築士だから二世帯住宅がわかるんです。MASUO  =  Professional for two-family housing"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 55,
+  "imgNoAlt": 0,
+  "ogImage": "https://www.lakke.co.jp/assets/img/common/ogp.jpg",
+  "description": "東京都練馬区にあるLakkeは、「楽」のある家づくりで、家族の生活を豊かにするパートナーです。マスオ建築士の自らの経験を生かした、二世帯住宅に特化した住宅設計・施工の会社で、家族が共有する時間と経験の質を向上させることをお手伝いしています。"
+ },
+ "axePC": [
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 3,
+   "samples": [
+    {
+     "target": ".menu__ham",
+     "html": "<button class=\"menu__ham\">"
+    },
+    {
+     "target": ".top-service__back",
+     "html": "<button class=\"top-service__back\">"
+    },
+    {
+     "target": ".top-service__next",
+     "html": "<button class=\"top-service__next\">"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 17,
+   "samples": [
+    {
+     "target": ".header__tel > a[href=\"tel:03-3930-8839\"]",
+     "html": "<a href=\"tel:03-3930-8839\"><img src=\"/assets/img/common/icon_tel.png\" alt=\"\" class=\"header__tel-icon\"></a>"
+    },
+    {
+     "target": ".header-menu__sns > li:nth-child(1) > .btn-sns[target=\"_blank\"]",
+     "html": "<a href=\"https://www.instagram.com/lakkejapan/\" target=\"_blank\" class=\"btn-sns\">"
+    },
+    {
+     "target": ".header-menu__sns > li:nth-child(2) > .btn-sns[href$=\"masuo3_lakke\"][target=\"_blank\"]",
+     "html": "<a href=\"https://x.com/masuo3_lakke\" target=\"_blank\" class=\"btn-sns\">"
+    }
+   ]
+  },
+  {
+   "id": "list",
+   "impact": "serious",
+   "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag131"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".top-contact__radio",
+     "html": "<ul class=\"top-contact__radio\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 5,
+   "samples": [
+    {
+     "target": ".menu-bg",
+     "html": "<div class=\"menu-bg\">\n    <div class=\"menu-bg__video\">\n      <video playsinline=\"\" autoplay=\"\" muted=\"\" loop=\"\">\n        <source src=\"/assets/video/bg_leaf.webm"
+    },
+    {
+     "target": ".header-menu__logo",
+     "html": "<div class=\"header-menu__logo\">\n      <a href=\"/\">\n        <img src=\"/assets/img/common/logo.png\" alt=\"次世代同居の家づくり Lakke\">\n      </a>\n    </div>"
+    },
+    {
+     "target": ".header-menu__nav",
+     "html": "<ul class=\"header-menu__nav\">"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 9,
+   "samples": [
+    {
+     "target": "li:nth-child(1) > a[href=\"/\"]",
+     "html": "<a href=\"/\">\n            <span>TOP</span>\n            <span>トップページ</span>\n          </a>"
+    },
+    {
+     "target": "li:nth-child(2) > a[href$=\"about/\"]",
+     "html": "<a href=\"/about/\">\n            <span>ABOUT</span>\n            <span>Lakkeについて</span>\n          </a>"
+    },
+    {
+     "target": "li:nth-child(5) > a[href$=\"blog/\"]",
+     "html": "<a href=\"/blog/\">\n            <span>BLOG</span>\n            <span>家づくりのイロハ</span>\n          </a>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 3,
+  "intervals": 3,
+  "maxArea": 40,
+  "videos": [
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 100
+   },
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 100
+   },
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 100
+   }
+  ]
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 3,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 70,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 40,
+  "passAA": 40,
+  "passAAA": 40,
+  "min": 9.4,
+  "fails": []
+ },
+ "axeSP": [
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 3,
+   "samples": [
+    {
+     "target": ".menu__ham",
+     "html": "<button class=\"menu__ham\">"
+    },
+    {
+     "target": ".top-service__back",
+     "html": "<button class=\"top-service__back\">"
+    },
+    {
+     "target": ".top-service__next",
+     "html": "<button class=\"top-service__next\">"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 17,
+   "samples": [
+    {
+     "target": ".header__tel > a[href=\"tel:03-3930-8839\"]",
+     "html": "<a href=\"tel:03-3930-8839\"><img src=\"/assets/img/common/icon_tel.png\" alt=\"\" class=\"header__tel-icon\"></a>"
+    },
+    {
+     "target": ".header-menu__sns > li:nth-child(1) > .btn-sns[target=\"_blank\"]",
+     "html": "<a href=\"https://www.instagram.com/lakkejapan/\" target=\"_blank\" class=\"btn-sns\">"
+    },
+    {
+     "target": ".header-menu__sns > li:nth-child(2) > .btn-sns[href$=\"masuo3_lakke\"][target=\"_blank\"]",
+     "html": "<a href=\"https://x.com/masuo3_lakke\" target=\"_blank\" class=\"btn-sns\">"
+    }
+   ]
+  },
+  {
+   "id": "list",
+   "impact": "serious",
+   "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag131"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".top-contact__radio",
+     "html": "<ul class=\"top-contact__radio\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 5,
+   "samples": [
+    {
+     "target": ".menu-bg",
+     "html": "<div class=\"menu-bg\">\n    <div class=\"menu-bg__video\">\n      <video playsinline=\"\" autoplay=\"\" muted=\"\" loop=\"\">\n        <source src=\"/assets/video/bg_leaf.webm"
+    },
+    {
+     "target": ".header-menu__logo",
+     "html": "<div class=\"header-menu__logo\">\n      <a href=\"/\">\n        <img src=\"/assets/img/common/logo.png\" alt=\"次世代同居の家づくり Lakke\">\n      </a>\n    </div>"
+    },
+    {
+     "target": ".header-menu__nav",
+     "html": "<ul class=\"header-menu__nav\">"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 11,
+   "samples": [
+    {
+     "target": "li:nth-child(1) > a[href=\"/\"]",
+     "html": "<a href=\"/\">\n            <span>TOP</span>\n            <span>トップページ</span>\n          </a>"
+    },
+    {
+     "target": "li:nth-child(2) > a[href$=\"about/\"]",
+     "html": "<a href=\"/about/\">\n            <span>ABOUT</span>\n            <span>Lakkeについて</span>\n          </a>"
+    },
+    {
+     "target": "li:nth-child(5) > a[href$=\"blog/\"]",
+     "html": "<a href=\"/blog/\">\n            <span>BLOG</span>\n            <span>家づくりのイロハ</span>\n          </a>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 4208,
+  "overflow": 3888
+ },
+ "media": {
+  "flash": {
+   "flashes": 1,
+   "cells": 0,
+   "fps": 10
+  },
+  "scrollVideos": [
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 100
+   },
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 100
+   },
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 100
+   }
+  ],
+  "views": {
+   "first": {
+    "changedIntervals": 5,
+    "intervals": 7,
+    "maxArea": 38.1
+   },
+   "second": {
+    "changedIntervals": 2,
+    "intervals": 2,
+    "maxArea": 38.8
+   }
+  },
+  "moving": {
+   "changedIntervals": 2,
+   "intervals": 2,
+   "maxArea": 38.8
+  },
+  "videos": [
+   {
+    "autoplay": true,
+    "playing": true,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 21,
+    "captions": false,
+    "audioBytes": 2046,
+    "playedSec": 13,
+    "src": "https://www.lakke.co.jp/assets/video/bg_leaf.webm"
+   },
+   {
+    "autoplay": true,
+    "playing": true,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 21,
+    "captions": false,
+    "audioBytes": 2055,
+    "playedSec": 13,
+    "src": "https://www.lakke.co.jp/assets/video/bg_leaf.webm"
+   },
+   {
+    "autoplay": true,
+    "playing": true,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 21,
+    "captions": false,
+    "audioBytes": 2055,
+    "playedSec": 13,
+    "src": "https://www.lakke.co.jp/assets/video/bg_leaf.webm"
+   }
+  ],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 7,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 3,
+   "intervals": 3,
+   "maxArea": 40,
+   "videos": [
+    {
+     "started": true,
+     "stillPlaying": true,
+     "loop": true,
+     "controls": false,
+     "area": 100
+    },
+    {
+     "started": true,
+     "stillPlaying": true,
+     "loop": true,
+     "controls": false,
+     "area": 100
+    },
+    {
+     "started": true,
+     "stillPlaying": true,
+     "loop": true,
+     "controls": false,
+     "area": 100
+    }
+   ]
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー",
+   "セカンドビュー",
+   "スクロール先の動画"
+  ],
+  "reducedStillMoving": true,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 119,
+ "score": 63,
+ "breakdown": {
+  "axe": 9,
+  "contrast": 100,
+  "keyboard": 91,
+  "structure": 82,
+  "motion": 35
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[致命的] Buttons must have discernible text（button-name・3か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Links must have discernible text（link-name・17か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] <ul> and <ol> must only directly contain <li>, <script> or <template> elements（list・1か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] All touch targets must be 24px large, or leave sufficient space（target-size・11か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "構造",
+   "text": "幅320pxで横スクロールが発生（3888pxはみ出し）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビュー・セカンドビュー・スクロール先の動画で5秒を過ぎても動き続ける領域（画面の約38.8%）があり、止めるボタンが見つからない"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・5か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも動き続ける"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "音声付きの可能性がある動画 3本に字幕トラックがない（内容により必要）"
+  },
+  {
+   "level": "good",
+   "area": "コントラスト",
+   "text": "実画面で測った 40 個のテキストがすべてAA合格（AAA合格 40個）"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 70 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+   "count": 3,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".menu__ham",
+     "html": "<button class=\"menu__ham\">"
+    },
+    {
+     "target": ".top-service__back",
+     "html": "<button class=\"top-service__back\">"
+    },
+    {
+     "target": ".top-service__next",
+     "html": "<button class=\"top-service__next\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "count": 17,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".header__tel > a[href=\"tel:03-3930-8839\"]",
+     "html": "<a href=\"tel:03-3930-8839\"><img src=\"/assets/img/common/icon_tel.png\" alt=\"\" class=\"header__tel-icon\"></a>"
+    },
+    {
+     "target": ".header-menu__sns > li:nth-child(1) > .btn-sns[target=\"_blank\"]",
+     "html": "<a href=\"https://www.instagram.com/lakkejapan/\" target=\"_blank\" class=\"btn-sns\">"
+    },
+    {
+     "target": ".header-menu__sns > li:nth-child(2) > .btn-sns[href$=\"masuo3_lakke\"][target=\"_blank\"]",
+     "html": "<a href=\"https://x.com/masuo3_lakke\" target=\"_blank\" class=\"btn-sns\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "list",
+   "impact": "serious",
+   "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".top-contact__radio",
+     "html": "<ul class=\"top-contact__radio\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag131"
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "count": 11,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "li:nth-child(1) > a[href=\"/\"]",
+     "html": "<a href=\"/\">\n            <span>TOP</span>\n            <span>トップページ</span>\n          </a>"
+    },
+    {
+     "target": "li:nth-child(2) > a[href$=\"about/\"]",
+     "html": "<a href=\"/about/\">\n            <span>ABOUT</span>\n            <span>Lakkeについて</span>\n          </a>"
+    },
+    {
+     "target": "li:nth-child(5) > a[href$=\"blog/\"]",
+     "html": "<a href=\"/blog/\">\n            <span>BLOG</span>\n            <span>家づくりのイロハ</span>\n          </a>"
+    }
+   ],
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 5,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".menu-bg",
+     "html": "<div class=\"menu-bg\">\n    <div class=\"menu-bg__video\">\n      <video playsinline=\"\" autoplay=\"\" muted=\"\" loop=\"\">\n        <source src=\"/assets/video/bg_leaf.webm"
+    },
+    {
+     "target": ".header-menu__logo",
+     "html": "<div class=\"header-menu__logo\">\n      <a href=\"/\">\n        <img src=\"/assets/img/common/logo.png\" alt=\"次世代同居の家づくり Lakke\">\n      </a>\n    </div>"
+    },
+    {
+     "target": ".header-menu__nav",
+     "html": "<ul class=\"header-menu__nav\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

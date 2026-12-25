@@ -1,0 +1,423 @@
+{
+ "id": "afcbb09cf4d2",
+ "url": "https://www.re100-denryoku.jp/",
+ "domain": "re100-denryoku.jp",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-26",
+ "date": "2026-12-26",
+ "auditedAt": "2026-12-25T23:31:01.872Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.re100-denryoku.jp/",
+ "static": {
+  "title": "トップページ - 【公式】RE100電力株式会社",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "再エネを広げ、暮らしと地球の未来を支える。"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 36,
+  "imgNoAlt": 0,
+  "ogImage": "https://www.re100-denryoku.jp/wp-content/uploads/2022/08/img_slide003.jpg",
+  "description": ""
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 4,
+   "samples": [
+    {
+     "target": "#newsResults > .news-card:nth-child(1) > .meta > .tag",
+     "html": "<span class=\"tag\">お知らせ</span>"
+    },
+    {
+     "target": "#newsResults > .news-card:nth-child(2) > .meta > .tag",
+     "html": "<span class=\"tag\">お知らせ</span>"
+    },
+    {
+     "target": "#newsResults > .news-card:nth-child(3) > .meta > .tag",
+     "html": "<span class=\"tag\">お知らせ</span>"
+    }
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 3,
+   "samples": [
+    {
+     "target": ".youtube-card-main",
+     "html": "<a class=\"youtube-card youtube-card-main\" href=\"https://www.youtube.com/watch?v=0l0pElRbjqc\" target=\"_blank\" rel=\"noopener\" aria-label=\"【RE100電力】需給調整市場の変動の理由（ワケ"
+    },
+    {
+     "target": ".youtube-card-sub.youtube-card[target=\"_blank\"]:nth-child(1)",
+     "html": "<a class=\"youtube-card youtube-card-sub\" href=\"https://www.youtube.com/watch?v=4uF3-wQ7sYA\" target=\"_blank\" rel=\"noopener\" aria-label=\"【なぜ防音壁が二重に？】住宅に近い系統用蓄電池の現"
+    },
+    {
+     "target": ".youtube-card-sub.youtube-card[target=\"_blank\"]:nth-child(2)",
+     "html": "<a class=\"youtube-card youtube-card-sub\" href=\"https://www.youtube.com/watch?v=nJmCSfpWRoA\" target=\"_blank\" rel=\"noopener\" aria-label=\"住宅地に隣接する蓄電所の騒音対策とは!?｜放電中の"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": [
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": true,
+    "controls": false,
+    "area": 90
+   },
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": true,
+    "controls": false,
+    "area": 43.6
+   }
+  ]
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 1,
+  "autoplayVideosReduced": 0,
+  "pauseControl": true
+ },
+ "keyboard": {
+  "stops": 29,
+  "trapped": true,
+  "indicatorRatio": 0.896551724137931,
+  "noIndicator": [
+   "iframe「RE100電力 会社紹介動画」",
+   "iframe「RE100電力 会社紹介動画」",
+   "iframe「RE100電力 会社紹介動画」"
+  ],
+  "weakOutline": [
+   "a「RE100電力 ホーム」(2.32:1)",
+   "button「事業・サービス」(2.32:1)",
+   "button「Media」(2.32:1)",
+   "a「系統用蓄電池チャンネル ↗」(2.32:1)",
+   "a「企業情報」(2.32:1)",
+   "a「会社概要 ↗」(2.32:1)",
+   "a「IR情報・実績」(2.32:1)",
+   "a「IR情報 ↗」(2.32:1)",
+   "a「求人情報」(2.32:1)",
+   "a「採用 TOP ↗」(2.32:1)"
+  ],
+  "weakOutlineCount": 21,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 92,
+  "passAA": 88,
+  "passAAA": 76,
+  "min": 3.16,
+  "fails": [
+   {
+    "text": "PHIROSOPHY",
+    "ratio": 3.16,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(0,160,64)"
+   },
+   {
+    "text": "お知らせ",
+    "ratio": 4.45,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(100,113,105)"
+   },
+   {
+    "text": "お知らせ",
+    "ratio": 4.45,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(100,113,105)"
+   },
+   {
+    "text": "お知らせ",
+    "ratio": 4.45,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(100,113,105)"
+   }
+  ]
+ },
+ "axeSP": [],
+ "menu": {
+  "found": true,
+  "name": "メニュー",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": true,
+  "focusReturns": true
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 1,
+   "cells": 0,
+   "fps": 34
+  },
+  "scrollVideos": [
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 88.8
+   },
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 47.7
+   }
+  ],
+  "views": {
+   "first": {
+    "changedIntervals": 7,
+    "intervals": 7,
+    "maxArea": 86.9
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 7,
+   "intervals": 7,
+   "maxArea": 86.9
+  },
+  "videos": [
+   {
+    "autoplay": true,
+    "playing": true,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 26,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 19,
+    "src": "https://www.re100-denryoku.jp/wp-content/themes/re100-renewal/static/assets/home-hero-v2.mp4"
+   },
+   {
+    "autoplay": true,
+    "playing": true,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 2,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 2,
+    "src": "https://www.re100-denryoku.jp/wp-content/themes/re100-renewal/static/assets/home-company-bess-trimmed.mp4"
+   }
+  ],
+  "audios": [],
+  "embeds": [
+   {
+    "host": "youtube",
+    "autoplay": false,
+    "muted": false,
+    "cc": false
+   }
+  ],
+  "pauseControl": "会社概要の動画を停止 Ⅱ",
+  "carousels": 0,
+  "infinite": 1,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": [
+    {
+     "started": false,
+     "stillPlaying": false,
+     "loop": true,
+     "controls": false,
+     "area": 90
+    },
+    {
+     "started": false,
+     "stillPlaying": false,
+     "loop": true,
+     "controls": false,
+     "area": 43.6
+    }
+   ]
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー",
+   "スクロール先の動画"
+  ],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 102,
+ "score": 85,
+ "breakdown": {
+  "axe": 67,
+  "contrast": 96,
+  "keyboard": 72,
+  "structure": 100,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・4か所・PC）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must have their visible text as part of their accessible name（label-content-name-mismatch・3か所・PC）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 10%（例：iframe「RE100電力 会社紹介動画」、iframe「RE100電力 会社紹介動画」、iframe「RE100電力 会社紹介動画」）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスが同じ要素から抜け出せない（キーボードトラップ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 4/92 個のテキストがAA未満（例：「PHIROSOPHY」3.16:1、「お知らせ」4.45:1、「お知らせ」4.45:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカス枠と背景のコントラストが3:1未満 21か所（例：a「RE100電力 ホーム」(2.32:1)、button「事業・サービス」(2.32:1)）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "埋め込み動画 1本（youtube）：字幕の有無は目視で確認"
+  },
+  {
+   "level": "good",
+   "area": "スマホメニュー",
+   "text": "メニューボタン「メニュー」は開閉・フォーカス管理・Escまで正しく動く"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "動き続ける要素があり、止めるボタン「会社概要の動画を停止 Ⅱ」がある"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "「動きを減らす」設定では動きが止まる"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 4,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": "#newsResults > .news-card:nth-child(1) > .meta > .tag",
+     "html": "<span class=\"tag\">お知らせ</span>"
+    },
+    {
+     "target": "#newsResults > .news-card:nth-child(2) > .meta > .tag",
+     "html": "<span class=\"tag\">お知らせ</span>"
+    },
+    {
+     "target": "#newsResults > .news-card:nth-child(3) > .meta > .tag",
+     "html": "<span class=\"tag\">お知らせ</span>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "count": 3,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": ".youtube-card-main",
+     "html": "<a class=\"youtube-card youtube-card-main\" href=\"https://www.youtube.com/watch?v=0l0pElRbjqc\" target=\"_blank\" rel=\"noopener\" aria-label=\"【RE100電力】需給調整市場の変動の理由（ワケ"
+    },
+    {
+     "target": ".youtube-card-sub.youtube-card[target=\"_blank\"]:nth-child(1)",
+     "html": "<a class=\"youtube-card youtube-card-sub\" href=\"https://www.youtube.com/watch?v=4uF3-wQ7sYA\" target=\"_blank\" rel=\"noopener\" aria-label=\"【なぜ防音壁が二重に？】住宅に近い系統用蓄電池の現"
+    },
+    {
+     "target": ".youtube-card-sub.youtube-card[target=\"_blank\"]:nth-child(2)",
+     "html": "<a class=\"youtube-card youtube-card-sub\" href=\"https://www.youtube.com/watch?v=nJmCSfpWRoA\" target=\"_blank\" rel=\"noopener\" aria-label=\"住宅地に隣接する蓄電所の騒音対策とは!?｜放電中の"
+    }
+   ],
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ]
+  }
+ ]
+}

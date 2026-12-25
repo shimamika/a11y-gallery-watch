@@ -1,0 +1,685 @@
+{
+ "id": "1aef2c42b9d9",
+ "url": "https://www.arkms.co.jp/",
+ "domain": "arkms.co.jp",
+ "sources": [
+  "s5-style"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-26",
+ "date": "2026-12-26",
+ "auditedAt": "2026-12-25T23:28:16.765Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.arkms.co.jp/",
+ "static": {
+  "title": "治験・臨床研究支援CRO | 30年以上の実績 – ArkMS株式会社",
+  "lang": "ja",
+  "h1Count": 0,
+  "h1Text": [],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 41,
+  "imgNoAlt": 5,
+  "ogImage": "https://www.arkms.co.jp/wp-content/uploads/2026/03/ArkMS_OGP.jpg",
+  "description": "ArkMS株式会社は、治験・臨床研究から製造販売後調査（PMS）やデータベース（DB）研究まで幅広く対応するCROです。30年以上の実績と豊富な専門知識で、医薬品・医療機器における信頼性の高いエビデンス構築を支援します。"
+ },
+ "axePC": [
+  {
+   "id": "aria-prohibited-attr",
+   "impact": "serious",
+   "help": "Elements must only use permitted ARIA attributes",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".md\\:mb-12",
+     "html": "<p class=\"mb-10 md:mb-12\" data-about-txt=\"\" aria-label=\"私たちは、医療に係る「折り紙」と、ArkMSという「船」をコンセプトに、\n              小さな折り目を積み重ね、\n              医薬品開発の課題解決への航路を切り拓きます。\">"
+    },
+    {
+     "target": "p[data-about-txt=\"\"]:nth-child(2)",
+     "html": "<p data-about-txt=\"\" aria-label=\"医薬品の開発支援から製造販売後まで、\n              挑戦する人々の力となり、\n              信頼できるデータとエビデンスを患者さんの未来へ、\n              そして次代の医療へつなぎます。\">"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 6,
+   "samples": [
+    {
+     "target": ".text-\\[\\#808080\\]",
+     "html": "<span class=\"rounded-sm text-[#808080] bg-lightgray size-8.5 md:size-7 inline-flex items-center justify-center\">JP</span>"
+    },
+    {
+     "target": ".md\\:leading-normal",
+     "html": "<p class=\"leading-loose tracking-widest mb-13 md:text-lg md:leading-normal md:mb-19\">⽇々変化する医薬品開発‧市販後調査の世界で、最新の知識、プロジェクトを通じて得た気づきや知見などを発信しています。</p>"
+    },
+    {
+     "target": "li:nth-child(1) > .media-card > .group > .media-card__title",
+     "html": "<h3 class=\"media-card__title\">医薬品業界におけるAIとは？活用が進む領域や導入の課題、今後の展望を解説</h3>"
+    }
+   ]
+  },
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ],
+   "count": 5,
+   "samples": [
+    {
+     "target": ".mb-14.md\\:mb-20.justify-between > .-ml-6.gap-3\\.5.md\\:gap-8 > .w-3.md\\:w-3\\.75",
+     "html": "<img src=\"https://www.arkms.co.jp/wp-content/themes/arkms/assets/img/common/icon_h2_light.png\" class=\"w-3 md:w-3.75\">"
+    },
+    {
+     "target": ".md\\:mb-16 > .w-3.md\\:w-3\\.75.mb-1",
+     "html": "<img src=\"https://www.arkms.co.jp/wp-content/themes/arkms/assets/img/common/icon_h2.png\" class=\"w-3 md:w-3.75 mb-1\">"
+    },
+    {
+     "target": ".-ml-2 > .w-3.md\\:w-3\\.75.mb-1",
+     "html": "<img src=\"https://www.arkms.co.jp/wp-content/themes/arkms/assets/img/common/icon_h2.png\" class=\"w-3 md:w-3.75 mb-1\">"
+    }
+   ]
+  },
+  {
+   "id": "image-redundant-alt",
+   "impact": "minor",
+   "help": "Alternative text of images should not be repeated as text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=axeAPI",
+   "wcag": [],
+   "count": 3,
+   "samples": [
+    {
+     "target": "li:nth-child(1) > .media-card > .group > .media-card__img > .media-mask > img",
+     "html": "<img src=\"https://www.arkms.co.jp/wp-content/themes/arkms/assets/img/ark-media/thumb-clinical-development-support.png\" alt=\"医薬品業界におけるAIとは？活用が進む領域や導入の課題、今後の展望を解説"
+    },
+    {
+     "target": "li:nth-child(2) > .media-card > .group > .media-card__img > .media-mask > img",
+     "html": "<img src=\"https://www.arkms.co.jp/wp-content/themes/arkms/assets/img/ark-media/thumb-pms.png\" alt=\"スイッチOTC医薬品とは？要指導医薬品との違い・分類・販売ルールをわかりやすく解説\" class=\"rounded-md\""
+    },
+    {
+     "target": "li:nth-child(3) > .media-card > .group > .media-card__img > .media-mask > img",
+     "html": "<img src=\"https://www.arkms.co.jp/wp-content/themes/arkms/assets/img/ark-media/thumb-event-2.png\" alt=\"「SCDM×CDISC Japan Conference 2026」にブース出展いたします\" class=\"rou"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".md\\:mt-4",
+     "html": "<nav class=\"items-center hidden gap-6 md:mt-4 ml-auto md:flex\">"
+    }
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja\" class=\"lenis\" style=\"--vw: 14.4px; --vh-rem: 56.25rem; overflow: visible;\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".header__nav > .gap-x-4.md\\:gap-x-8.items-center > .logo.md\\:\\[\\&_svg\\]\\:w-auto.\\[\\&_svg\\]\\:w-26\\.25 > .sr-only",
+     "html": "<span class=\"sr-only\">ArkMS</span>"
+    },
+    {
+     "target": ".header__nav > .gap-x-4.md\\:gap-x-8.items-center > .logo-alfresa.\\[\\&_svg\\]\\:w-23\\.5.md\\:\\[\\&_svg\\]\\:w-31\\.5 > .sr-only",
+     "html": "<span class=\"sr-only\">alfresa group</span>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 3,
+  "intervals": 3,
+  "maxArea": 18.1,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 2,
+  "infiniteNormal": 2,
+  "autoplayVideosReduced": 0,
+  "pauseControl": true
+ },
+ "keyboard": {
+  "stops": 80,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [
+   "input「」",
+   "a「ArkMS」",
+   "a「alfresa group」",
+   "a「Service」",
+   "a「Ark MEDIA」",
+   "a「News」",
+   "a「Recruit」",
+   "a「Contact」",
+   "button「PAGE TOP」"
+  ],
+  "hiddenFocusCount": 9,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 97,
+  "passAA": 95,
+  "passAAA": 95,
+  "min": 3.46,
+  "fails": [
+   {
+    "text": "JP",
+    "ratio": 3.46,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(128,128,128)"
+   },
+   {
+    "text": "Copyright © Ark Medical Solutions Inc. A",
+    "ratio": 3.53,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "aria-prohibited-attr",
+   "impact": "serious",
+   "help": "Elements must only use permitted ARIA attributes",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".md\\:mb-12",
+     "html": "<p class=\"mb-10 md:mb-12\" data-about-txt=\"\" aria-label=\"私たちは、医療に係る「折り紙」と、ArkMSという「船」をコンセプトに、\n              小さな折り目を積み重ね、\n              医薬品開発の課題解決への航路を切り拓きます。\">"
+    },
+    {
+     "target": "p[data-about-txt=\"\"]:nth-child(2)",
+     "html": "<p data-about-txt=\"\" aria-label=\"医薬品の開発支援から製造販売後まで、\n              挑戦する人々の力となり、\n              信頼できるデータとエビデンスを患者さんの未来へ、\n              そして次代の医療へつなぎます。\">"
+    }
+   ]
+  },
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".right-5",
+     "html": "<button class=\"fixed top-10 right-5 z-2 ml-auto size-11 rounded-sm bg-primary-darker gap-1.5 text-white grid place-content-center active:scale-90 transition-tra"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 5,
+   "samples": [
+    {
+     "target": ".md\\:leading-normal",
+     "html": "<p class=\"leading-loose tracking-widest mb-13 md:text-lg md:leading-normal md:mb-19\">⽇々変化する医薬品開発‧市販後調査の世界で、最新の知識、プロジェクトを通じて得た気づきや知見などを発信しています。</p>"
+    },
+    {
+     "target": "li:nth-child(1) > .media-card > .group > .media-card__title",
+     "html": "<h3 class=\"media-card__title\">医薬品業界におけるAIとは？活用が進む領域や導入の課題、今後の展望を解説</h3>"
+    },
+    {
+     "target": "li:nth-child(2) > .media-card > .group > .media-card__title",
+     "html": "<h3 class=\"media-card__title\">スイッチOTC医薬品とは？要指導医薬品との違い・分類・販売ルールをわかりやすく解説</h3>"
+    }
+   ]
+  },
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ],
+   "count": 5,
+   "samples": [
+    {
+     "target": ".mb-14.md\\:mb-20.justify-between > .-ml-6.gap-3\\.5.md\\:gap-8 > .w-3.md\\:w-3\\.75",
+     "html": "<img src=\"https://www.arkms.co.jp/wp-content/themes/arkms/assets/img/common/icon_h2_light.png\" class=\"w-3 md:w-3.75\">"
+    },
+    {
+     "target": ".md\\:mb-16 > .w-3.md\\:w-3\\.75.mb-1",
+     "html": "<img src=\"https://www.arkms.co.jp/wp-content/themes/arkms/assets/img/common/icon_h2.png\" class=\"w-3 md:w-3.75 mb-1\">"
+    },
+    {
+     "target": ".-ml-2 > .w-3.md\\:w-3\\.75.mb-1",
+     "html": "<img src=\"https://www.arkms.co.jp/wp-content/themes/arkms/assets/img/common/icon_h2.png\" class=\"w-3 md:w-3.75 mb-1\">"
+    }
+   ]
+  },
+  {
+   "id": "image-redundant-alt",
+   "impact": "minor",
+   "help": "Alternative text of images should not be repeated as text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=axeAPI",
+   "wcag": [],
+   "count": 3,
+   "samples": [
+    {
+     "target": "li:nth-child(1) > .media-card > .group > .media-card__img > .media-mask > img",
+     "html": "<img src=\"https://www.arkms.co.jp/wp-content/themes/arkms/assets/img/ark-media/thumb-clinical-development-support.png\" alt=\"医薬品業界におけるAIとは？活用が進む領域や導入の課題、今後の展望を解説"
+    },
+    {
+     "target": "li:nth-child(2) > .media-card > .group > .media-card__img > .media-mask > img",
+     "html": "<img src=\"https://www.arkms.co.jp/wp-content/themes/arkms/assets/img/ark-media/thumb-pms.png\" alt=\"スイッチOTC医薬品とは？要指導医薬品との違い・分類・販売ルールをわかりやすく解説\" class=\"rounded-md\""
+    },
+    {
+     "target": "li:nth-child(3) > .media-card > .group > .media-card__img > .media-mask > img",
+     "html": "<img src=\"https://www.arkms.co.jp/wp-content/themes/arkms/assets/img/ark-media/thumb-event-2.png\" alt=\"「SCDM×CDISC Japan Conference 2026」にブース出展いたします\" class=\"rou"
+    }
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja\" class=\"\" style=\"--vw: 3.9px; touch-action: pan-x pinch-zoom; --vh-rem: 50.72115384615385rem; overflow: visible;\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 30
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 7,
+    "intervals": 7,
+    "maxArea": 24.4
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 7,
+   "intervals": 7,
+   "maxArea": 24.4
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 2,
+  "infinite": 2,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 3,
+   "intervals": 3,
+   "maxArea": 18.1,
+   "videos": []
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー"
+  ],
+  "reducedStillMoving": true,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 148,
+ "score": 59,
+ "breakdown": {
+  "axe": 0,
+  "contrast": 98,
+  "keyboard": 81,
+  "structure": 76,
+  "motion": 45
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[致命的] Images must have alternative text（image-alt・5か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[致命的] Buttons must have discernible text（button-name・1か所・スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must only use permitted ARIA attributes（aria-prohibited-attr・2か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・6か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 9か所（例：input「」、a「ArkMS」）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビューで5秒を過ぎても動き続ける領域（画面の約24.4%）があり、止めるボタンが見つからない"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Landmarks should have a unique role or role/label/title (i.e. accessible name) combination（landmark-unique・1か所・PC）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Page should contain a level-one heading（page-has-heading-one・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・2か所・PC）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[軽微] Alternative text of images should not be repeated as text（image-redundant-alt・3か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 2/97 個のテキストがAA未満（例：「JP」3.46:1、「Copyright © Ar」3.53:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "h1 がない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "alt 属性がない画像 5個"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも動き続ける"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 80 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "count": 5,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".mb-14.md\\:mb-20.justify-between > .-ml-6.gap-3\\.5.md\\:gap-8 > .w-3.md\\:w-3\\.75",
+     "html": "<img src=\"https://www.arkms.co.jp/wp-content/themes/arkms/assets/img/common/icon_h2_light.png\" class=\"w-3 md:w-3.75\">"
+    },
+    {
+     "target": ".md\\:mb-16 > .w-3.md\\:w-3\\.75.mb-1",
+     "html": "<img src=\"https://www.arkms.co.jp/wp-content/themes/arkms/assets/img/common/icon_h2.png\" class=\"w-3 md:w-3.75 mb-1\">"
+    },
+    {
+     "target": ".-ml-2 > .w-3.md\\:w-3\\.75.mb-1",
+     "html": "<img src=\"https://www.arkms.co.jp/wp-content/themes/arkms/assets/img/common/icon_h2.png\" class=\"w-3 md:w-3.75 mb-1\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ]
+  },
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+   "count": 1,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".right-5",
+     "html": "<button class=\"fixed top-10 right-5 z-2 ml-auto size-11 rounded-sm bg-primary-darker gap-1.5 text-white grid place-content-center active:scale-90 transition-tra"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "aria-prohibited-attr",
+   "impact": "serious",
+   "help": "Elements must only use permitted ARIA attributes",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".md\\:mb-12",
+     "html": "<p class=\"mb-10 md:mb-12\" data-about-txt=\"\" aria-label=\"私たちは、医療に係る「折り紙」と、ArkMSという「船」をコンセプトに、\n              小さな折り目を積み重ね、\n              医薬品開発の課題解決への航路を切り拓きます。\">"
+    },
+    {
+     "target": "p[data-about-txt=\"\"]:nth-child(2)",
+     "html": "<p data-about-txt=\"\" aria-label=\"医薬品の開発支援から製造販売後まで、\n              挑戦する人々の力となり、\n              信頼できるデータとエビデンスを患者さんの未来へ、\n              そして次代の医療へつなぎます。\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 6,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".text-\\[\\#808080\\]",
+     "html": "<span class=\"rounded-sm text-[#808080] bg-lightgray size-8.5 md:size-7 inline-flex items-center justify-center\">JP</span>"
+    },
+    {
+     "target": ".md\\:leading-normal",
+     "html": "<p class=\"leading-loose tracking-widest mb-13 md:text-lg md:leading-normal md:mb-19\">⽇々変化する医薬品開発‧市販後調査の世界で、最新の知識、プロジェクトを通じて得た気づきや知見などを発信しています。</p>"
+    },
+    {
+     "target": "li:nth-child(1) > .media-card > .group > .media-card__title",
+     "html": "<h3 class=\"media-card__title\">医薬品業界におけるAIとは？活用が進む領域や導入の課題、今後の展望を解説</h3>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": ".md\\:mt-4",
+     "html": "<nav class=\"items-center hidden gap-6 md:mt-4 ml-auto md:flex\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja\" class=\"lenis\" style=\"--vw: 14.4px; --vh-rem: 56.25rem; overflow: visible;\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": ".header__nav > .gap-x-4.md\\:gap-x-8.items-center > .logo.md\\:\\[\\&_svg\\]\\:w-auto.\\[\\&_svg\\]\\:w-26\\.25 > .sr-only",
+     "html": "<span class=\"sr-only\">ArkMS</span>"
+    },
+    {
+     "target": ".header__nav > .gap-x-4.md\\:gap-x-8.items-center > .logo-alfresa.\\[\\&_svg\\]\\:w-23\\.5.md\\:\\[\\&_svg\\]\\:w-31\\.5 > .sr-only",
+     "html": "<span class=\"sr-only\">alfresa group</span>"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "image-redundant-alt",
+   "impact": "minor",
+   "help": "Alternative text of images should not be repeated as text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=axeAPI",
+   "count": 3,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "li:nth-child(1) > .media-card > .group > .media-card__img > .media-mask > img",
+     "html": "<img src=\"https://www.arkms.co.jp/wp-content/themes/arkms/assets/img/ark-media/thumb-clinical-development-support.png\" alt=\"医薬品業界におけるAIとは？活用が進む領域や導入の課題、今後の展望を解説"
+    },
+    {
+     "target": "li:nth-child(2) > .media-card > .group > .media-card__img > .media-mask > img",
+     "html": "<img src=\"https://www.arkms.co.jp/wp-content/themes/arkms/assets/img/ark-media/thumb-pms.png\" alt=\"スイッチOTC医薬品とは？要指導医薬品との違い・分類・販売ルールをわかりやすく解説\" class=\"rounded-md\""
+    },
+    {
+     "target": "li:nth-child(3) > .media-card > .group > .media-card__img > .media-mask > img",
+     "html": "<img src=\"https://www.arkms.co.jp/wp-content/themes/arkms/assets/img/ark-media/thumb-event-2.png\" alt=\"「SCDM×CDISC Japan Conference 2026」にブース出展いたします\" class=\"rou"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

@@ -1,0 +1,465 @@
+{
+ "id": "301f4a9f7009",
+ "url": "https://www.nakanoya.co.jp/",
+ "domain": "nakanoya.co.jp",
+ "sources": [
+  "901-design"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-26",
+ "date": "2026-12-26",
+ "auditedAt": "2026-12-25T23:30:57.832Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.nakanoya.co.jp/",
+ "static": {
+  "title": "水回りリフォームならナカノヤ｜埼玉・東京で住まいを快適に",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "ずっと、いちばん近くに。"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 111,
+  "imgNoAlt": 0,
+  "ogImage": "https://www.nakanoya.co.jp/wp-content/uploads/2026/10/ogp.png",
+  "description": "埼玉・東京・千葉でリフォームなら創業110年以上のナカノヤで。越谷市・浦和区・墨田区を拠点に、施工実績20,000件以上。お風呂・キッチン・トイレなど水回りからリノベーションまで、お客さまからの信頼に応える地元密着サービスを提供しています。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 28,
+   "samples": [
+    {
+     "target": ".l-header__review-title",
+     "html": "<p class=\"l-header__review-title\">Google口コミ評価</p>"
+    },
+    {
+     "target": ".l-header__nav-submenu-item:nth-child(1) > a",
+     "html": "<a href=\"https://www.nakanoya.co.jp/events/\">補助金・イベント情報</a>"
+    },
+    {
+     "target": ".l-header__nav-submenu-item:nth-child(2) > a",
+     "html": "<a href=\"https://www.nakanoya.co.jp/news/\">お知らせ・ブログ</a>"
+    }
+   ]
+  },
+  {
+   "id": "image-redundant-alt",
+   "impact": "minor",
+   "help": "Alternative text of images should not be repeated as text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=axeAPI",
+   "wcag": [],
+   "count": 12,
+   "samples": [
+    {
+     "target": ".c-service-menu__items > .c-service-menu__item:nth-child(1) > .c-service-menu__item-thumb > img[alt=\"トイレ交換\"][height=\"362\"][width=\"512\"]",
+     "html": "<img src=\"https://www.nakanoya...\" alt=\"トイレ交換\" srcset=\"https://www.nakanoya...\" sizes=\"auto, (max-width: 51...\" width=\"512\" height=\"362\" loading=\"lazy\" decoding"
+    },
+    {
+     "target": ".c-service-menu__item:nth-child(2) > .c-service-menu__item-thumb > img[alt=\"お風呂交換\"][height=\"509\"][width=\"512\"]",
+     "html": "<img src=\"https://www.nakanoya...\" alt=\"お風呂交換\" srcset=\"https://www.nakanoya...\" sizes=\"auto, (max-width: 51...\" width=\"512\" height=\"509\" loading=\"lazy\" decoding"
+    },
+    {
+     "target": ".c-service-menu__item:nth-child(3) > .c-service-menu__item-thumb > img[alt=\"キッチン交換\"][height=\"372\"][width=\"512\"]",
+     "html": "<img src=\"https://www.nakanoya...\" alt=\"キッチン交換\" srcset=\"https://www.nakanoya...\" sizes=\"auto, (max-width: 51...\" width=\"512\" height=\"372\" loading=\"lazy\" decodin"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 80,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 215,
+  "passAA": 148,
+  "passAAA": 105,
+  "min": 1.54,
+  "fails": [
+   {
+    "text": "4.8",
+    "ratio": 1.54,
+    "fs": 66,
+    "large": true,
+    "color": "rgb(242,189,56)"
+   },
+   {
+    "text": "4.8",
+    "ratio": 1.54,
+    "fs": 66,
+    "large": true,
+    "color": "rgb(242,189,56)"
+   },
+   {
+    "text": "4.7",
+    "ratio": 1.54,
+    "fs": 66,
+    "large": true,
+    "color": "rgb(242,189,56)"
+   },
+   {
+    "text": "5.0",
+    "ratio": 1.54,
+    "fs": 66,
+    "large": true,
+    "color": "rgb(242,189,56)"
+   },
+   {
+    "text": "LINEで",
+    "ratio": 2.26,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(6,199,85)"
+   },
+   {
+    "text": "相談する",
+    "ratio": 2.26,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(6,199,85)"
+   },
+   {
+    "text": "ちょっと話を聞いてみたいだけ、本格的にリノベーションやリフォームを相談したい、",
+    "ratio": 2.52,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "SERVICE",
+    "ratio": 2.64,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "COPYRIGHT© NAKANOYA ALL RIGHTS RESERVED.",
+    "ratio": 2.65,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(153,160,166)"
+   },
+   {
+    "text": "カスタマーハラスメントに対する基本方針",
+    "ratio": 2.65,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(153,160,166)"
+   },
+   {
+    "text": "プライバシーポリシー",
+    "ratio": 2.65,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(153,160,166)"
+   },
+   {
+    "text": "REASON 01",
+    "ratio": 2.67,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(29,159,214)"
+   },
+   {
+    "text": "REASON 02",
+    "ratio": 2.67,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(29,159,214)"
+   },
+   {
+    "text": "REASON 03",
+    "ratio": 2.67,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(29,159,214)"
+   },
+   {
+    "text": "WORKS",
+    "ratio": 2.67,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(29,159,214)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 28,
+   "samples": [
+    {
+     "target": ".c-main-visual__news-head > p",
+     "html": "<p>重要なお知らせ</p>"
+    },
+    {
+     "target": ".is-sp-center > .is-eng",
+     "html": "<span class=\"is-eng\">WHY NAKANOYA</span>"
+    },
+    {
+     "target": ".p-front-reason__column:nth-child(1) > .p-front-reason__label",
+     "html": "<p class=\"p-front-reason__label\">REASON 01</p>"
+    }
+   ]
+  },
+  {
+   "id": "image-redundant-alt",
+   "impact": "minor",
+   "help": "Alternative text of images should not be repeated as text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=axeAPI",
+   "wcag": [],
+   "count": 12,
+   "samples": [
+    {
+     "target": ".c-service-menu__items > .c-service-menu__item:nth-child(1) > .c-service-menu__item-thumb > img[alt=\"トイレ交換\"][height=\"362\"][width=\"512\"]",
+     "html": "<img src=\"https://www.nakanoya...\" alt=\"トイレ交換\" srcset=\"https://www.nakanoya...\" sizes=\"auto, (max-width: 51...\" width=\"512\" height=\"362\" loading=\"lazy\" decoding"
+    },
+    {
+     "target": ".c-service-menu__item:nth-child(2) > .c-service-menu__item-thumb > img[alt=\"お風呂交換\"][height=\"509\"][width=\"512\"]",
+     "html": "<img src=\"https://www.nakanoya...\" alt=\"お風呂交換\" srcset=\"https://www.nakanoya...\" sizes=\"auto, (max-width: 51...\" width=\"512\" height=\"509\" loading=\"lazy\" decoding"
+    },
+    {
+     "target": ".c-service-menu__item:nth-child(3) > .c-service-menu__item-thumb > img[alt=\"キッチン交換\"][height=\"372\"][width=\"512\"]",
+     "html": "<img src=\"https://www.nakanoya...\" alt=\"キッチン交換\" srcset=\"https://www.nakanoya...\" sizes=\"auto, (max-width: 51...\" width=\"512\" height=\"372\" loading=\"lazy\" decodin"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".is-estimate > .c-floating-cta__label",
+     "html": "<span class=\"c-floating-cta__label\">現地調査・お見積</span>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "メニューを開閉する",
+  "hasExpanded": false,
+  "expandedToggles": false,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": false,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 0
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "maxArea": 0,
+    "intervals": 7
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 7
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 24,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": []
+  },
+  "movingAfter5s": false,
+  "movingViews": [],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 58,
+ "score": 80,
+ "breakdown": {
+  "axe": 65,
+  "contrast": 69,
+  "keyboard": 80,
+  "structure": 100,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・28か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 67/215 個のテキストがAA未満（例：「4.8」1.54:1、「4.8」1.54:1、「4.7」1.54:1）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・1か所・スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[軽微] Alternative text of images should not be repeated as text（image-redundant-alt・12か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューボタンに aria-expanded がない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escキーでメニューが閉じない"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 80 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "読み込み5秒後に動き続ける要素なし"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 28,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".l-header__review-title",
+     "html": "<p class=\"l-header__review-title\">Google口コミ評価</p>"
+    },
+    {
+     "target": ".l-header__nav-submenu-item:nth-child(1) > a",
+     "html": "<a href=\"https://www.nakanoya.co.jp/events/\">補助金・イベント情報</a>"
+    },
+    {
+     "target": ".l-header__nav-submenu-item:nth-child(2) > a",
+     "html": "<a href=\"https://www.nakanoya.co.jp/news/\">お知らせ・ブログ</a>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 1,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".is-estimate > .c-floating-cta__label",
+     "html": "<span class=\"c-floating-cta__label\">現地調査・お見積</span>"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "image-redundant-alt",
+   "impact": "minor",
+   "help": "Alternative text of images should not be repeated as text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=axeAPI",
+   "count": 12,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".c-service-menu__items > .c-service-menu__item:nth-child(1) > .c-service-menu__item-thumb > img[alt=\"トイレ交換\"][height=\"362\"][width=\"512\"]",
+     "html": "<img src=\"https://www.nakanoya...\" alt=\"トイレ交換\" srcset=\"https://www.nakanoya...\" sizes=\"auto, (max-width: 51...\" width=\"512\" height=\"362\" loading=\"lazy\" decoding"
+    },
+    {
+     "target": ".c-service-menu__item:nth-child(2) > .c-service-menu__item-thumb > img[alt=\"お風呂交換\"][height=\"509\"][width=\"512\"]",
+     "html": "<img src=\"https://www.nakanoya...\" alt=\"お風呂交換\" srcset=\"https://www.nakanoya...\" sizes=\"auto, (max-width: 51...\" width=\"512\" height=\"509\" loading=\"lazy\" decoding"
+    },
+    {
+     "target": ".c-service-menu__item:nth-child(3) > .c-service-menu__item-thumb > img[alt=\"キッチン交換\"][height=\"372\"][width=\"512\"]",
+     "html": "<img src=\"https://www.nakanoya...\" alt=\"キッチン交換\" srcset=\"https://www.nakanoya...\" sizes=\"auto, (max-width: 51...\" width=\"512\" height=\"372\" loading=\"lazy\" decodin"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

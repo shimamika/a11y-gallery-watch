@@ -1,0 +1,17 @@
+{
+ "id": "dbf510c21009",
+ "url": "https://www.j-tech.jp/recruit/",
+ "domain": "j-tech.jp",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-26",
+ "date": "2026-12-26",
+ "auditedAt": "2026-12-25T23:32:44.134Z",
+ "ok": false,
+ "status": 403,
+ "finalUrl": "https://www.j-tech.jp/recruit/",
+ "error": "HTTP 403",
+ "durationSec": 2
+}

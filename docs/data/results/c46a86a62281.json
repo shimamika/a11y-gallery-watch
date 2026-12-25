@@ -1,0 +1,97 @@
+{
+ "id": "c46a86a62281",
+ "url": "https://numberz.jp/",
+ "domain": "numberz.jp",
+ "sources": [
+  "s5-style"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-26",
+ "date": "2026-12-26",
+ "auditedAt": "2026-12-25T23:30:44.721Z",
+ "ok": false,
+ "status": 200,
+ "finalUrl": "https://numberz.jp/",
+ "static": {
+  "title": "ナンバーズ株式会社 │ 伴走型 新卒・中途採用支援",
+  "lang": "ja",
+  "h1Count": 2,
+  "h1Text": [
+   "これからの人事・採用に、選択枠を。",
+   "お問い合わせ お問い合わせ"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 35,
+  "imgNoAlt": 0,
+  "ogImage": "https://numberz.jp/numberz-corporate/wp-content/themes/numberz-corporate/assets/img/common/ogp.png",
+  "description": "ナンバーズ株式会社は、企業の人事・採用課題に向き合う採用支援会社です。新卒・中途採用における戦略設計、母集団形成、採用広報、選考運用などを通じ、採用の成果につながる実行支援を提供します。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 11,
+   "samples": [
+    {
+     "target": "time[datetime=\"2026-12-23T12:34:42+09:00\"]",
+     "html": "<time class=\"c-card-link__date\" datetime=\"2026-12-23T12:34:42+09:00\">\n                  2026.12.23                </time>"
+    },
+    {
+     "target": "time[datetime=\"2026-12-04T09:00:00+09:00\"]",
+     "html": "<time class=\"c-card-link__date\" datetime=\"2026-12-04T09:00:00+09:00\">\n                  2026.12.4                </time>"
+    },
+    {
+     "target": "time[datetime=\"2026-07-31T18:47:00+09:00\"]",
+     "html": "<time class=\"c-card-link__date\" datetime=\"2026-07-31T18:47:00+09:00\">\n                  2026.7.31                </time>"
+    }
+   ]
+  },
+  {
+   "id": "image-redundant-alt",
+   "impact": "minor",
+   "help": "Alternative text of images should not be repeated as text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=axeAPI",
+   "wcag": [],
+   "count": 4,
+   "samples": [
+    {
+     "target": "img[alt=\"弊社のメンター制度についてインタビューしました！\"]",
+     "html": "<img src=\"https://assets.st-note.com/production/uploads/images/201383581/rectangle_large_type_2_7fa4e02eefda5187f7920d12e270c827.png?width=800\" alt=\"弊社のメンター制度につ"
+    },
+    {
+     "target": "img[alt=\"研修中の新入社員へのインタビューを実施しました！\"]",
+     "html": "<img src=\"https://assets.st-note.com/production/uploads/images/201182039/rectangle_large_type_2_52179f875579606e30b8dff1db339977.jpeg?width=800\" alt=\"研修中の新入社員への"
+    },
+    {
+     "target": ".c-card-link--interview.c-card-link--white.c-card-link:nth-child(3) > .c-card-link__anchor[target=\"_blank\"][rel=\"noopener noreferrer\"] > .c-card-link__image > picture > img[loading=\"lazy\"][decoding=\"async\"]",
+     "html": "<img src=\"https://assets.st-note.com/production/uploads/images/145257055/rectangle_large_type_2_56672a0cab472a6b12acf5e4a0a08441.png?width=800\" alt=\"「ナンバーズグループで"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 3,
+  "intervals": 3,
+  "maxArea": 99.4,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 2,
+  "infiniteNormal": 2,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "error": "page.evaluate: Execution context was destroyed, most likely because of a navigation"
+ },
+ "error": "page.goto: Navigation to \"https://numberz.jp/\" is interrupted by another navigation to \"https://numberz.jp/\"\nCall log:\n  - navigating to \"https://numberz.jp/\", waiting until \"load\"\n",
+ "durationSec": 13
+}

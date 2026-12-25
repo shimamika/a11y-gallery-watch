@@ -1,0 +1,696 @@
+{
+ "id": "4975504f2de9",
+ "url": "https://kominkan.world/",
+ "domain": "kominkan.world",
+ "sources": [
+  "1guu"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-26",
+ "date": "2026-12-26",
+ "auditedAt": "2026-12-25T23:27:13.649Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://kominkan.world/",
+ "static": {
+  "title": "公民館のしあさって | 公民館のしあさって",
+  "lang": "ja",
+  "h1Count": 7,
+  "h1Text": [
+   "PROJECT",
+   "TALK",
+   "CARAVAN",
+   "PEOPLE",
+   "NEWS&REPORT",
+   "BOOK",
+   "RELATION"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 68,
+  "imgNoAlt": 2,
+  "ogImage": "http://kominkan.world/wp-content/uploads/2020/10/OGP_kominkan.jpg",
+  "description": "公民館のしあさって"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 5,
+   "samples": [
+    {
+     "target": ".active.owl-item:nth-child(1) > .people_slide_box > .people_slide_context > .people_slide_profile > a",
+     "html": "<a href=\"https://kominkan.world/people#371\">ー続きを読むー</a>"
+    },
+    {
+     "target": ".active.owl-item:nth-child(2) > .people_slide_box > .people_slide_context > .people_slide_profile > a",
+     "html": "<a href=\"https://kominkan.world/people#328\">ー続きを読むー</a>"
+    },
+    {
+     "target": ".active.owl-item:nth-child(3) > .people_slide_box > .people_slide_context > .people_slide_profile > a",
+     "html": "<a href=\"https://kominkan.world/people#306\">ー続きを読むー</a>"
+    }
+   ]
+  },
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".sec3_title > div:nth-child(2) > img",
+     "html": "<img src=\"https://kominkan.world/wp-content/themes/kominkan/assets/img/top/sec3_icon_caravan.svg\">"
+    },
+    {
+     "target": ".insta_link > a[target=\"_blank\"] > img",
+     "html": "<img src=\"https://kominkan.world/wp-content/themes/kominkan/assets/img/common/icon_insta.png\">"
+    }
+   ]
+  },
+  {
+   "id": "image-redundant-alt",
+   "impact": "minor",
+   "help": "Alternative text of images should not be repeated as text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=axeAPI",
+   "wcag": [],
+   "count": 8,
+   "samples": [
+    {
+     "target": "img[alt=\"グローバル公民館\"]",
+     "html": "<img src=\"https://kominkan.world/wp-content/uploads/2020/09/relation_logo_globalkouminkan-1.jpg\" alt=\"グローバル公民館\">"
+    },
+    {
+     "target": "img[alt=\"NPO法人 １万人井戸端会議\"]",
+     "html": "<img src=\"https://kominkan.world/wp-content/uploads/2020/09/relation_logo_idobata.jpg\" alt=\"NPO法人 １万人井戸端会議\">"
+    },
+    {
+     "target": "img[alt=\"繁多川公民館\"]",
+     "html": "<img src=\"https://kominkan.world/wp-content/uploads/2020/09/relation_logo_hantagawa.jpg\" alt=\"繁多川公民館\">"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 3,
+   "samples": [
+    {
+     "target": ".sec6_links > a:nth-child(1)",
+     "html": "<a href=\"https://kominkan-world.stores.jp/\"><img src=\"http://kominkan.world/wp-content/uploads/2021/06/sec6_bnr2.png\" alt=\"\"></a>"
+    },
+    {
+     "target": "a[href$=\"borderink.com/\"]",
+     "html": "<a href=\"https://borderink.com/\"><img src=\"https://kominkan.world/wp-content/themes/kominkan/assets/img/top/sec6_bnr1.png\" alt=\"\"></a>"
+    },
+    {
+     "target": "#bfb_content_pc > a[rel=\"noopener \"][bfb-memo=\"\"][bfb-optimize-id=\"\"]",
+     "html": "<a href=\"https://kominkan-world.stores.jp/\" target=\"_blank\" rel=\"noopener \" bfb-memo=\"\" bfb-optimize-id=\"\" bfb-optimize-type=\"\"><img src=\"http://kominkan.world/"
+    }
+   ]
+  },
+  {
+   "id": "list",
+   "impact": "serious",
+   "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag131"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".sec6_links",
+     "html": "<ul class=\"sec6_links\">"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 73,
+  "trapped": false,
+  "indicatorRatio": 0,
+  "noIndicator": [
+   "a「公民館のしあさって」",
+   "a「TOP」",
+   "a「TALK」",
+   "a「CARAVAN」",
+   "a「PEOPLE」",
+   "a「NEWS&REPORT」",
+   "a「PROJECT」",
+   "a「開催情報一覧」",
+   "a「参加受付中のイベントはこちらから ＞」",
+   "a「Vol.1 公民館はすごい。 しあさっての公民館を語る会 これまでの公民館を知り」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 108,
+  "passAA": 76,
+  "passAAA": 76,
+  "min": 2.38,
+  "fails": [
+   {
+    "text": "NEWS",
+    "ratio": 2.38,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(167,168,168)"
+   },
+   {
+    "text": "NEWS",
+    "ratio": 2.38,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(167,168,168)"
+   },
+   {
+    "text": "NEWS",
+    "ratio": 2.38,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(167,168,168)"
+   },
+   {
+    "text": "NEWS",
+    "ratio": 2.38,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(167,168,168)"
+   },
+   {
+    "text": "NEWS",
+    "ratio": 2.38,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(167,168,168)"
+   },
+   {
+    "text": "NEWS",
+    "ratio": 2.38,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(167,168,168)"
+   },
+   {
+    "text": "ー続きを読むー",
+    "ratio": 4.08,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(18,134,187)"
+   },
+   {
+    "text": "ー続きを読むー",
+    "ratio": 4.08,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(18,134,187)"
+   },
+   {
+    "text": "ー続きを読むー",
+    "ratio": 4.08,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(18,134,187)"
+   },
+   {
+    "text": "#しあさって新聞",
+    "ratio": 4.08,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(18,134,187)"
+   },
+   {
+    "text": "#公民館のしあさって",
+    "ratio": 4.08,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(18,134,187)"
+   },
+   {
+    "text": "#社会教育",
+    "ratio": 4.08,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(18,134,187)"
+   },
+   {
+    "text": "ー続きを読むー",
+    "ratio": 4.08,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(18,134,187)"
+   },
+   {
+    "text": "#公民館",
+    "ratio": 4.08,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(18,134,187)"
+   },
+   {
+    "text": "#公民館のしあさって",
+    "ratio": 4.08,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(18,134,187)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 3,
+   "samples": [
+    {
+     "target": ".active.owl-item > .people_slide_box > .people_slide_context > .people_slide_profile > a",
+     "html": "<a href=\"https://kominkan.world/people#371\">ー続きを読むー</a>"
+    },
+    {
+     "target": ".footer_left > .footer_copyright",
+     "html": "<div class=\"footer_copyright\">公民館のしあさってプロジェクト</div>"
+    },
+    {
+     "target": ".footer_left > .footer_list > li > a[href$=\"project\"]",
+     "html": "<a href=\"https://kominkan.world/project\">お問い合わせ</a>"
+    }
+   ]
+  },
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".insta_link > a[target=\"_blank\"] > img",
+     "html": "<img src=\"https://kominkan.world/wp-content/themes/kominkan/assets/img/common/icon_insta.png\">"
+    }
+   ]
+  },
+  {
+   "id": "image-redundant-alt",
+   "impact": "minor",
+   "help": "Alternative text of images should not be repeated as text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=axeAPI",
+   "wcag": [],
+   "count": 8,
+   "samples": [
+    {
+     "target": "img[alt=\"グローバル公民館\"]",
+     "html": "<img src=\"https://kominkan.world/wp-content/uploads/2020/09/relation_logo_globalkouminkan-1.jpg\" alt=\"グローバル公民館\">"
+    },
+    {
+     "target": "img[alt=\"NPO法人 １万人井戸端会議\"]",
+     "html": "<img src=\"https://kominkan.world/wp-content/uploads/2020/09/relation_logo_idobata.jpg\" alt=\"NPO法人 １万人井戸端会議\">"
+    },
+    {
+     "target": "img[alt=\"繁多川公民館\"]",
+     "html": "<img src=\"https://kominkan.world/wp-content/uploads/2020/09/relation_logo_hantagawa.jpg\" alt=\"繁多川公民館\">"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 3,
+   "samples": [
+    {
+     "target": ".sec6_links > a:nth-child(1)",
+     "html": "<a href=\"https://kominkan-world.stores.jp/\"><img src=\"http://kominkan.world/wp-content/uploads/2021/06/sec6_bnr2.png\" alt=\"\"></a>"
+    },
+    {
+     "target": "a[href$=\"borderink.com/\"]",
+     "html": "<a href=\"https://borderink.com/\"><img src=\"https://kominkan.world/wp-content/themes/kominkan/assets/img/top/sec6_bnr1.png\" alt=\"\"></a>"
+    },
+    {
+     "target": "#bfb_content_sp > a[rel=\"noopener \"][bfb-memo=\"\"][bfb-optimize-id=\"\"]",
+     "html": "<a href=\"https://kominkan-world.stores.jp/\" target=\"_blank\" rel=\"noopener \" bfb-memo=\"\" bfb-optimize-id=\"\" bfb-optimize-type=\"\"><img src=\"http://kominkan.world/"
+    }
+   ]
+  },
+  {
+   "id": "list",
+   "impact": "serious",
+   "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag131"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".sec6_links",
+     "html": "<ul class=\"sec6_links\">"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#category_19 > a",
+     "html": "<a href=\"https://kominkan.world/category/report/\">レポート</a>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 0
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "maxArea": 0,
+    "intervals": 7
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 7
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 2,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": []
+  },
+  "movingAfter5s": false,
+  "movingViews": [],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 63,
+ "score": 56,
+ "breakdown": {
+  "axe": 2,
+  "contrast": 70,
+  "keyboard": 48,
+  "structure": 89,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[致命的] Images must have alternative text（image-alt・2か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・5か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Links must have discernible text（link-name・3か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] <ul> and <ol> must only directly contain <li>, <script> or <template> elements（list・1か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] All touch targets must be 24px large, or leave sufficient space（target-size・1か所・スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 32/108 個のテキストがAA未満（例：「NEWS」2.38:1、「NEWS」2.38:1、「NEWS」2.38:1）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 100%（例：a「公民館のしあさって」、a「TOP」、a「TALK」）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[軽微] Alternative text of images should not be repeated as text（image-redundant-alt・8か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "h1 が 7 個ある"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "alt 属性がない画像 2個"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "読み込み5秒後に動き続ける要素なし"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".sec3_title > div:nth-child(2) > img",
+     "html": "<img src=\"https://kominkan.world/wp-content/themes/kominkan/assets/img/top/sec3_icon_caravan.svg\">"
+    },
+    {
+     "target": ".insta_link > a[target=\"_blank\"] > img",
+     "html": "<img src=\"https://kominkan.world/wp-content/themes/kominkan/assets/img/common/icon_insta.png\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 5,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".active.owl-item:nth-child(1) > .people_slide_box > .people_slide_context > .people_slide_profile > a",
+     "html": "<a href=\"https://kominkan.world/people#371\">ー続きを読むー</a>"
+    },
+    {
+     "target": ".active.owl-item:nth-child(2) > .people_slide_box > .people_slide_context > .people_slide_profile > a",
+     "html": "<a href=\"https://kominkan.world/people#328\">ー続きを読むー</a>"
+    },
+    {
+     "target": ".active.owl-item:nth-child(3) > .people_slide_box > .people_slide_context > .people_slide_profile > a",
+     "html": "<a href=\"https://kominkan.world/people#306\">ー続きを読むー</a>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "count": 3,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".sec6_links > a:nth-child(1)",
+     "html": "<a href=\"https://kominkan-world.stores.jp/\"><img src=\"http://kominkan.world/wp-content/uploads/2021/06/sec6_bnr2.png\" alt=\"\"></a>"
+    },
+    {
+     "target": "a[href$=\"borderink.com/\"]",
+     "html": "<a href=\"https://borderink.com/\"><img src=\"https://kominkan.world/wp-content/themes/kominkan/assets/img/top/sec6_bnr1.png\" alt=\"\"></a>"
+    },
+    {
+     "target": "#bfb_content_pc > a[rel=\"noopener \"][bfb-memo=\"\"][bfb-optimize-id=\"\"]",
+     "html": "<a href=\"https://kominkan-world.stores.jp/\" target=\"_blank\" rel=\"noopener \" bfb-memo=\"\" bfb-optimize-id=\"\" bfb-optimize-type=\"\"><img src=\"http://kominkan.world/"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "list",
+   "impact": "serious",
+   "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/list?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".sec6_links",
+     "html": "<ul class=\"sec6_links\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag131"
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "count": 1,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#category_19 > a",
+     "html": "<a href=\"https://kominkan.world/category/report/\">レポート</a>"
+    }
+   ],
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ]
+  },
+  {
+   "id": "image-redundant-alt",
+   "impact": "minor",
+   "help": "Alternative text of images should not be repeated as text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=axeAPI",
+   "count": 8,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "img[alt=\"グローバル公民館\"]",
+     "html": "<img src=\"https://kominkan.world/wp-content/uploads/2020/09/relation_logo_globalkouminkan-1.jpg\" alt=\"グローバル公民館\">"
+    },
+    {
+     "target": "img[alt=\"NPO法人 １万人井戸端会議\"]",
+     "html": "<img src=\"https://kominkan.world/wp-content/uploads/2020/09/relation_logo_idobata.jpg\" alt=\"NPO法人 １万人井戸端会議\">"
+    },
+    {
+     "target": "img[alt=\"繁多川公民館\"]",
+     "html": "<img src=\"https://kominkan.world/wp-content/uploads/2020/09/relation_logo_hantagawa.jpg\" alt=\"繁多川公民館\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}
