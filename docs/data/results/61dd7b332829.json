@@ -1,0 +1,508 @@
+{
+ "id": "61dd7b332829",
+ "url": "https://recruit.sa-nu.com/",
+ "domain": "recruit.sa-nu.com",
+ "sources": [
+  "webdesigngarden"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-27",
+ "date": "2026-12-27",
+ "auditedAt": "2026-12-26T22:48:40.271Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://recruit.sa-nu.com/",
+ "static": {
+  "title": "株式会社SANU 採用サイト｜人と自然の未来を、明るく創ろう。",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "人と自然の未来を、明るく創ろう。"
+  ],
+  "hasMain": true,
+  "skipLink": "本文へ",
+  "zoomBlocked": false,
+  "imgTotal": 51,
+  "imgNoAlt": 0,
+  "ogImage": "https://recruit.sa-nu.com/recruit/og.png",
+  "description": "人と自然が共生する社会を目指すライフスタイルブランド、SANUの採用サイトです。建築、エンジニア、運営、セールスなど幅広い職種で、「Live with nature.」に共に挑戦する仲間を募集しています。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 79,
+   "samples": [
+    {
+     "target": ".rh__nav > .rh__btns[data-astro-cid-jhggsbkw=\"\"] > .pill--stahl.pill.pill--fixed > .pill__label[data-astro-cid-kbzf757c=\"\"][lang=\"en\"] > .slot-w > .slot-a",
+     "html": "<span class=\"slot-a\">Entry</span>"
+    },
+    {
+     "target": ".rfv__role",
+     "html": "<p class=\"rfv__role\" data-astro-cid-sgzooo7v=\"\">建築部 プロデュースグループ</p>"
+    },
+    {
+     "target": ".rfv__name",
+     "html": "<p class=\"rfv__name\" data-ext=\"\" data-astro-cid-sgzooo7v=\"\">小林圭介</p>"
+    }
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".rfv__person",
+     "html": "<a class=\"rfv__person\" data-analytics-id=\"home_fv_clicked_pers...\" href=\"https://note.com/san...\" target=\"_blank\" rel=\"noopener\" data-people=\"[{\"catch\":\"“愛される建築"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 7,
+   "samples": [
+    {
+     "target": "a[href$=\"corp.sa-nu.com\"]",
+     "html": "<a href=\"https://corp.sa-nu.com\" target=\"_blank\" rel=\"noopener\" data-analytics-id=\"global_footer_clicked_sub_entry\" data-slot=\"true\" data-astro-cid-gtrh7r5q=\"tr"
+    },
+    {
+     "target": "a[href$=\"sa-nu.com/\"]",
+     "html": "<a href=\"https://www.sa-nu.com/\" target=\"_blank\" rel=\"noopener\" data-analytics-id=\"global_footer_clicked_sub_entry\" data-slot=\"true\" data-astro-cid-gtrh7r5q=\"tr"
+    },
+    {
+     "target": ".site-footer__links > li[data-astro-cid-gtrh7r5q=\"\"]:nth-child(3) > a[data-astro-cid-gtrh7r5q=\"true\"][target=\"_blank\"][rel=\"noopener\"]",
+     "html": "<a href=\"https://corp.sa-nu.com/privacy-policy\" target=\"_blank\" rel=\"noopener\" data-analytics-id=\"global_footer_clicked_sub_entry\" data-slot=\"true\" data-astro-c"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 1,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 52,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [
+   "summary「02どのように「社会での実現」を目指すのか？」(2.74:1)",
+   "a「SANUが挑むリノベーションの最前線。既存建築の「記憶」を継承し、そこでしか出会」(2.74:1)",
+   "a「「いまここに建築は必要か？」──建築の存在意義に挑むSANU ARCHITECT」(2.74:1)",
+   "a「地球がもうひとつの家になる。建築を「完成品」から「進化し続けるプロダクト」へ（T」(2.74:1)",
+   "a「音なき声に、耳をかたむける。SANU ARCHITECTSで向き合った、2つのリ」(2.74:1)",
+   "a「天職は、探すものじゃない。 人生の選択肢に悩む、大学生の皆さんへ代表取締役 Co」(2.74:1)",
+   "a「東京の会社に就職したけど、25歳で軽井沢に移住して働く理由エリアマネジメント部 」(2.74:1)"
+  ],
+  "weakOutlineCount": 7,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 133,
+  "passAA": 41,
+  "passAAA": 0,
+  "min": 1.25,
+  "fails": [
+   {
+    "text": "2",
+    "ratio": 1.25,
+    "fs": 20,
+    "large": true,
+    "color": "rgb(236,87,46)"
+   },
+   {
+    "text": "3",
+    "ratio": 1.25,
+    "fs": 20,
+    "large": true,
+    "color": "rgb(236,87,46)"
+   },
+   {
+    "text": "4",
+    "ratio": 1.25,
+    "fs": 20,
+    "large": true,
+    "color": "rgb(236,87,46)"
+   },
+   {
+    "text": "5",
+    "ratio": 1.25,
+    "fs": 20,
+    "large": true,
+    "color": "rgb(236,87,46)"
+   },
+   {
+    "text": "開業拠点数",
+    "ratio": 2.74,
+    "fs": 20,
+    "large": false,
+    "color": "rgb(236,87,46)"
+   },
+   {
+    "text": "46",
+    "ratio": 2.74,
+    "fs": 96,
+    "large": true,
+    "color": "rgb(236,87,46)"
+   },
+   {
+    "text": "28",
+    "ratio": 2.74,
+    "fs": 48,
+    "large": true,
+    "color": "rgb(236,87,46)"
+   },
+   {
+    "text": "拠点",
+    "ratio": 2.74,
+    "fs": 24,
+    "large": true,
+    "color": "rgb(236,87,46)"
+   },
+   {
+    "text": "延べ宿泊人数",
+    "ratio": 2.74,
+    "fs": 20,
+    "large": false,
+    "color": "rgb(236,87,46)"
+   },
+   {
+    "text": "240,000",
+    "ratio": 2.74,
+    "fs": 88,
+    "large": true,
+    "color": "rgb(236,87,46)"
+   },
+   {
+    "text": "人",
+    "ratio": 2.74,
+    "fs": 24,
+    "large": true,
+    "color": "rgb(236,87,46)"
+   },
+   {
+    "text": "社員数",
+    "ratio": 2.74,
+    "fs": 20,
+    "large": false,
+    "color": "rgb(236,87,46)"
+   },
+   {
+    "text": "220",
+    "ratio": 2.74,
+    "fs": 96,
+    "large": true,
+    "color": "rgb(236,87,46)"
+   },
+   {
+    "text": "60",
+    "ratio": 2.74,
+    "fs": 48,
+    "large": true,
+    "color": "rgb(236,87,46)"
+   },
+   {
+    "text": "人",
+    "ratio": 2.74,
+    "fs": 24,
+    "large": true,
+    "color": "rgb(236,87,46)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 85,
+   "samples": [
+    {
+     "target": "a[href$=\"#about\"] > .rmsg__ja[data-astro-cid-ej7c2zpa=\"\"] > .slot-w > .slot-a",
+     "html": "<span class=\"slot-a\">SANUについて</span>"
+    },
+    {
+     "target": "a[href$=\"#about\"] > .rmsg__ja[data-astro-cid-ej7c2zpa=\"\"] > .slot-w > .slot-b[aria-hidden=\"true\"]",
+     "html": "<span class=\"slot-b\" aria-hidden=\"true\">SANUについて</span>"
+    },
+    {
+     "target": "a[href$=\"#about\"] > .rmsg__en[data-astro-cid-ej7c2zpa=\"\"][lang=\"en\"] > .slot-w > .slot-a",
+     "html": "<span class=\"slot-a\">About  SANU</span>"
+    }
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 4,
+   "samples": [
+    {
+     "target": "a[aria-label=\"More SANUについて\"]",
+     "html": "<a class=\"button button--orange button--ui\" data-slot=\"\" href=\"/about\" aria-label=\"More SANUについて\" data-analytics-id=\"home_about_clicked_about\" data-astro-cid-eg"
+    },
+    {
+     "target": "a[aria-label=\"More 事業について\"]",
+     "html": "<a class=\"button button--orange button--ui\" data-slot=\"\" href=\"/business\" aria-label=\"More 事業について\" data-astro-cid-b3cssgxg=\"true\" data-astro-cid-y4d5lrkn=\"\">"
+    },
+    {
+     "target": "a[aria-label=\"More 募集ポジション\"]",
+     "html": "<a class=\"button button--orange button--ui\" data-slot=\"\" href=\"/positions\" aria-label=\"More 募集ポジション\" data-analytics-id=\"home_positions_clicked_positions\" data-a"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".site-footer__links > li[data-astro-cid-gtrh7r5q=\"\"]:nth-child(3) > a[data-astro-cid-gtrh7r5q=\"true\"][target=\"_blank\"][rel=\"noopener\"]",
+     "html": "<a href=\"https://corp.sa-nu.com/privacy-policy\" target=\"_blank\" rel=\"noopener\" data-analytics-id=\"global_footer_clicked_sub_entry\" data-slot=\"true\" data-astro-c"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "Menu(メニューを開く)",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": true,
+  "focusReturns": true
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 1,
+   "cells": 0,
+   "fps": 12
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 4,
+    "intervals": 7,
+    "maxArea": 30
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 4,
+   "intervals": 7,
+   "maxArea": 30
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 1,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": []
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー"
+  ],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 56,
+ "score": 64,
+ "breakdown": {
+  "axe": 45,
+  "contrast": 31,
+  "keyboard": 93,
+  "structure": 100,
+  "motion": 75
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・85か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must have their visible text as part of their accessible name（label-content-name-mismatch・4か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] All touch targets must be 24px large, or leave sufficient space（target-size・7か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 92/133 個のテキストがAA未満（例：「2」1.25:1、「3」1.25:1、「4」1.25:1）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビューで5秒を過ぎても動き続ける領域（画面の約30%）があり、止めるボタンが見つからない（「動きを減らす」設定では止まる）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカス枠と背景のコントラストが3:1未満 7か所（例：summary「02どのように「社会での実現」を目指すのか？」(2.74:1)、a「SANUが挑むリノベーションの最前線。既存建築の「記憶」を継承し、そこでしか出会」(2.74:1)）"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 52 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "スマホメニュー",
+   "text": "メニューボタン「Menu(メニューを開く)」は開閉・フォーカス管理・Escまで正しく動く"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 85,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".rh__nav > .rh__btns[data-astro-cid-jhggsbkw=\"\"] > .pill--stahl.pill.pill--fixed > .pill__label[data-astro-cid-kbzf757c=\"\"][lang=\"en\"] > .slot-w > .slot-a",
+     "html": "<span class=\"slot-a\">Entry</span>"
+    },
+    {
+     "target": ".rfv__role",
+     "html": "<p class=\"rfv__role\" data-astro-cid-sgzooo7v=\"\">建築部 プロデュースグループ</p>"
+    },
+    {
+     "target": ".rfv__name",
+     "html": "<p class=\"rfv__name\" data-ext=\"\" data-astro-cid-sgzooo7v=\"\">小林圭介</p>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "count": 4,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".rfv__person",
+     "html": "<a class=\"rfv__person\" data-analytics-id=\"home_fv_clicked_pers...\" href=\"https://note.com/san...\" target=\"_blank\" rel=\"noopener\" data-people=\"[{\"catch\":\"“愛される建築"
+    }
+   ],
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "count": 7,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "a[href$=\"corp.sa-nu.com\"]",
+     "html": "<a href=\"https://corp.sa-nu.com\" target=\"_blank\" rel=\"noopener\" data-analytics-id=\"global_footer_clicked_sub_entry\" data-slot=\"true\" data-astro-cid-gtrh7r5q=\"tr"
+    },
+    {
+     "target": "a[href$=\"sa-nu.com/\"]",
+     "html": "<a href=\"https://www.sa-nu.com/\" target=\"_blank\" rel=\"noopener\" data-analytics-id=\"global_footer_clicked_sub_entry\" data-slot=\"true\" data-astro-cid-gtrh7r5q=\"tr"
+    },
+    {
+     "target": ".site-footer__links > li[data-astro-cid-gtrh7r5q=\"\"]:nth-child(3) > a[data-astro-cid-gtrh7r5q=\"true\"][target=\"_blank\"][rel=\"noopener\"]",
+     "html": "<a href=\"https://corp.sa-nu.com/privacy-policy\" target=\"_blank\" rel=\"noopener\" data-analytics-id=\"global_footer_clicked_sub_entry\" data-slot=\"true\" data-astro-c"
+    }
+   ],
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ]
+  }
+ ]
+}

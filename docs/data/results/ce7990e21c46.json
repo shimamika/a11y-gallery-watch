@@ -1,0 +1,191 @@
+{
+ "id": "ce7990e21c46",
+ "url": "https://lab.daikifujita.com/",
+ "domain": "lab.daikifujita.com",
+ "sources": [
+  "s5-style"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-27",
+ "date": "2026-12-27",
+ "auditedAt": "2026-12-26T22:49:05.159Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://lab.daikifujita.com/",
+ "static": {
+  "title": "D-LAB — Daiki Fujita",
+  "lang": "en",
+  "h1Count": 1,
+  "h1Text": [
+   "D-LAB"
+  ],
+  "hasMain": false,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 0,
+  "imgNoAlt": 0,
+  "ogImage": "https://lab.daikifujita.com/img/d-lab-halo.jpg?v=11",
+  "description": "Daiki Fujita’s playground. Experiments in digital creativity."
+ },
+ "axePC": [
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".counter-source",
+     "html": "<span role=\"progressbar\" aria-valuenow=\"2\" aria-label=\"Loading D-LAB\" class=\"counter-source\" data-value=\"2\">2</span>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "intervals": 3,
+  "maxArea": 0,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 0,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 0,
+  "items": []
+ },
+ "axeSP": [
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".counter-source",
+     "html": "<span role=\"progressbar\" aria-valuenow=\"28\" aria-label=\"Loading D-LAB\" class=\"counter-source\" data-value=\"28\">28</span>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 1
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "intervals": 7,
+    "maxArea": 0
+   },
+   "second": null
+  },
+  "moving": {
+   "changedIntervals": 0,
+   "intervals": 7,
+   "maxArea": 0
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "intervals": 3,
+   "maxArea": 0,
+   "videos": []
+  },
+  "movingAfter5s": false,
+  "movingViews": [],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 87,
+ "score": 82,
+ "breakdown": {
+  "axe": 93,
+  "contrast": 50,
+  "keyboard": 91,
+  "structure": 88,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "テキストを測定できませんでした（ローディング画面や重なった要素で文字が隠れている可能性）。目視での確認を推奨"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "main ランドマークがない"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "読み込み5秒後に動き続ける要素なし"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".counter-source",
+     "html": "<span role=\"progressbar\" aria-valuenow=\"2\" aria-label=\"Loading D-LAB\" class=\"counter-source\" data-value=\"2\">2</span>"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

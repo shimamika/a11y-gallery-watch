@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-25T23:34:48.504Z",
- "today": "2026-12-26",
+ "generatedAt": "2026-12-26T22:52:27.160Z",
+ "today": "2026-12-27",
  "nextThursday": "2026-12-31",
  "weekRange": {
   "from": "2026-12-25",
@@ -10,13 +10,13 @@
   "07595383cb10",
   "acae5bcac87b",
   "21c23a51b9ed",
-  "b5495bef1e32",
-  "afcbb09cf4d2"
+  "c0b91d53f706",
+  "b5495bef1e32"
  ],
  "queueLength": 0,
  "lastCollect": {
-  "date": "2026-12-26",
-  "at": "2026-12-25T23:26:21.255Z",
+  "date": "2026-12-27",
+  "at": "2026-12-26T22:46:37.888Z",
   "sources": [
    {
     "id": "good-web-design",
@@ -25,24 +25,23 @@
    },
    {
     "id": "minimal-gallery",
-    "found": 0,
-    "added": 0,
-    "note": "セレクタが0件のため外部リンク全体から抽出（ギャラリー側の構造変更の可能性）"
+    "found": 23,
+    "added": 3
    },
    {
     "id": "io3000",
     "found": 12,
-    "added": 1
+    "added": 0
    },
    {
     "id": "webdesigngarden",
     "found": 10,
-    "added": 0
+    "added": 1
    },
    {
     "id": "1guu",
     "found": 20,
-    "added": 4
+    "added": 0
    },
    {
     "id": "sankoudesign",
@@ -57,23 +56,23 @@
    {
     "id": "s5-style",
     "found": 119,
-    "added": 3
+    "added": 1
    },
    {
     "id": "muuuuu",
     "found": 95,
-    "added": 0
+    "added": 1
    },
    {
     "id": "901-design",
     "found": 12,
-    "added": 1
+    "added": 0
    },
    {
     "id": "prtimes",
-    "found": 12,
-    "added": 5,
-    "note": "タイトル条件に合うリリース 12件 "
+    "found": 14,
+    "added": 2,
+    "note": "タイトル条件に合うリリース 14件 "
    }
   ]
  },
@@ -124,6 +123,206 @@
   }
  ],
  "sites": [
+  {
+   "id": "c0b91d53f706",
+   "url": "https://www.dejiajetomobi.com/",
+   "domain": "dejiajetomobi.com",
+   "title": "Deji Ajetomobi — Designer",
+   "ogImage": "https://dejiajetomobi.com/opengraph/about-2026-09.webp",
+   "sources": [
+    "minimal-gallery"
+   ],
+   "manual": false,
+   "date": "2026-12-27",
+   "discoveredAt": "2026-12-27",
+   "ok": true,
+   "score": 90,
+   "breakdown": {
+    "axe": 76,
+    "contrast": 100,
+    "keyboard": 91,
+    "structure": 82,
+    "motion": 100
+   },
+   "axeSevere": 1,
+   "bad": 1,
+   "warn": 3
+  },
+  {
+   "id": "ddc6ed852782",
+   "url": "https://www.tacaloa.com/",
+   "domain": "tacaloa.com",
+   "title": "Tacaloa",
+   "ogImage": "",
+   "sources": [
+    "minimal-gallery"
+   ],
+   "manual": false,
+   "date": "2026-12-27",
+   "discoveredAt": "2026-12-27",
+   "ok": true,
+   "score": 84,
+   "breakdown": {
+    "axe": 56,
+    "contrast": 98,
+    "keyboard": 91,
+    "structure": 88,
+    "motion": 92
+   },
+   "axeSevere": 1,
+   "bad": 1,
+   "warn": 7
+  },
+  {
+   "id": "ce7990e21c46",
+   "url": "https://lab.daikifujita.com/",
+   "domain": "lab.daikifujita.com",
+   "title": "D-LAB — Daiki Fujita",
+   "ogImage": "https://lab.daikifujita.com/img/d-lab-halo.jpg?v=11",
+   "sources": [
+    "s5-style"
+   ],
+   "manual": false,
+   "date": "2026-12-27",
+   "discoveredAt": "2026-12-27",
+   "ok": true,
+   "score": 82,
+   "breakdown": {
+    "axe": 93,
+    "contrast": 50,
+    "keyboard": 91,
+    "structure": 88,
+    "motion": 100
+   },
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 4
+  },
+  {
+   "id": "c8a1d33cadea",
+   "url": "https://www.hibrido.co/",
+   "domain": "hibrido.co",
+   "title": "Hibrido",
+   "ogImage": "",
+   "sources": [
+    "minimal-gallery"
+   ],
+   "manual": false,
+   "date": "2026-12-27",
+   "discoveredAt": "2026-12-27",
+   "ok": true,
+   "score": 75,
+   "breakdown": {
+    "axe": 71,
+    "contrast": 56,
+    "keyboard": 81,
+    "structure": 82,
+    "motion": 100
+   },
+   "axeSevere": 1,
+   "bad": 3,
+   "warn": 5
+  },
+  {
+   "id": "eab21211f3c2",
+   "url": "https://www.osborne-systems.com/",
+   "domain": "osborne-systems.com",
+   "title": "Osborne Systems | Digitizing Measurement System Design",
+   "ogImage": "https://cdn.prod.website-files.com/69c07cd797cd2c9aceeaa9ef/6abac76be4e54ac8121a084a_Social%20previewV2.avif",
+   "sources": [
+    "muuuuu"
+   ],
+   "manual": false,
+   "date": "2026-12-27",
+   "discoveredAt": "2026-12-27",
+   "ok": true,
+   "score": 65,
+   "breakdown": {
+    "axe": 37,
+    "contrast": 75,
+    "keyboard": 91,
+    "structure": 82,
+    "motion": 45
+   },
+   "axeSevere": 2,
+   "bad": 5,
+   "warn": 5
+  },
+  {
+   "id": "61dd7b332829",
+   "url": "https://recruit.sa-nu.com/",
+   "domain": "recruit.sa-nu.com",
+   "title": "株式会社SANU 採用サイト｜人と自然の未来を、明るく創ろう。",
+   "ogImage": "https://recruit.sa-nu.com/recruit/og.png",
+   "sources": [
+    "webdesigngarden"
+   ],
+   "manual": false,
+   "date": "2026-12-27",
+   "discoveredAt": "2026-12-27",
+   "ok": true,
+   "score": 64,
+   "breakdown": {
+    "axe": 45,
+    "contrast": 31,
+    "keyboard": 93,
+    "structure": 100,
+    "motion": 75
+   },
+   "axeSevere": 3,
+   "bad": 5,
+   "warn": 1
+  },
+  {
+   "id": "e729a3a53563",
+   "url": "https://kinoshita-reon.jp/blog/index.php/2026/12/18/graph-2027/",
+   "domain": "kinoshita-reon.jp",
+   "title": "2027年の運勢｜運気が高まるのは何月？木下レオンが占う『2027年運勢グラフ』 – 帝王占術◆木下レオン",
+   "ogImage": "",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-27",
+   "discoveredAt": "2026-12-27",
+   "ok": true,
+   "score": 63,
+   "breakdown": {
+    "axe": 0,
+    "contrast": 95,
+    "keyboard": 60,
+    "structure": 81,
+    "motion": 100
+   },
+   "axeSevere": 3,
+   "bad": 4,
+   "warn": 9
+  },
+  {
+   "id": "28d4fc142e72",
+   "url": "https://www.newmed.co.jp/shin-iryo/n2701",
+   "domain": "newmed.co.jp",
+   "title": "月刊新医療 2027年1月号 | バックナンバー | 月刊新医療",
+   "ogImage": "https://www.newmed.co.jp/wp-content/uploads/2026/12/n2701.jpg",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-27",
+   "discoveredAt": "2026-12-27",
+   "ok": true,
+   "score": 61,
+   "breakdown": {
+    "axe": 24,
+    "contrast": 95,
+    "keyboard": 29,
+    "structure": 71,
+    "motion": 100
+   },
+   "axeSevere": 2,
+   "bad": 6,
+   "warn": 7
+  },
   {
    "id": "b5495bef1e32",
    "url": "https://www.jpn-energy.jp/",

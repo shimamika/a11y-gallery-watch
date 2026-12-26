@@ -1,0 +1,281 @@
+{
+ "id": "c0b91d53f706",
+ "url": "https://www.dejiajetomobi.com/",
+ "domain": "dejiajetomobi.com",
+ "sources": [
+  "minimal-gallery"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-27",
+ "date": "2026-12-27",
+ "auditedAt": "2026-12-26T22:47:36.698Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.dejiajetomobi.com/",
+ "static": {
+  "title": "Deji Ajetomobi — Designer",
+  "lang": "en",
+  "h1Count": 0,
+  "h1Text": [],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 0,
+  "imgNoAlt": 0,
+  "ogImage": "https://dejiajetomobi.com/opengraph/about-2026-09.webp",
+  "description": "London-based designer with experience across brand and product design, currently working in the design systems team at Wise."
+ },
+ "axePC": [
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"en\">"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 4,
+   "samples": [
+    {
+     "target": ".inline-link:nth-child(7)",
+     "html": "<a href=\"/design/ams-sma-media-6?from=about\" class=\"inline-link\">AMS &amp; SMA</a>"
+    },
+    {
+     "target": "a[href=\"/design?filter=Case%20studies\"]",
+     "html": "<a href=\"/design?filter=Case%20studies\" class=\"inline-link\">See more..</a>"
+    },
+    {
+     "target": ".inline-link[target=\"_blank\"][rel=\"noopener noreferrer\"]:nth-child(1)",
+     "html": "<a class=\"inline-link\" href=\"https://www.creativeboom.com/inspiration/deji-ajetomobi-on-how-the-torsche-is-illuminating-africas-design-landscape/\" target=\"_blan"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 21,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 28,
+  "passAA": 28,
+  "passAAA": 25,
+  "min": 4.54,
+  "fails": []
+ },
+ "axeSP": [
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"en\">"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 4,
+   "samples": [
+    {
+     "target": ".inline-link:nth-child(7)",
+     "html": "<a href=\"/design/ams-sma-media-6?from=about\" class=\"inline-link\">AMS &amp; SMA</a>"
+    },
+    {
+     "target": "a[href=\"/design?filter=Case%20studies\"]",
+     "html": "<a href=\"/design?filter=Case%20studies\" class=\"inline-link\">See more..</a>"
+    },
+    {
+     "target": ".inline-link[target=\"_blank\"][rel=\"noopener noreferrer\"]:nth-child(1)",
+     "html": "<a class=\"inline-link\" href=\"https://www.creativeboom.com/inspiration/deji-ajetomobi-on-how-the-torsche-is-illuminating-africas-design-landscape/\" target=\"_blan"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 0
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "maxArea": 0,
+    "intervals": 7
+   },
+   "second": null
+  },
+  "moving": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 7
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": []
+  },
+  "movingAfter5s": false,
+  "movingViews": [],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 41,
+ "score": 90,
+ "breakdown": {
+  "axe": 76,
+  "contrast": 100,
+  "keyboard": 91,
+  "structure": 82,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] All touch targets must be 24px large, or leave sufficient space（target-size・4か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Page should contain a level-one heading（page-has-heading-one・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "h1 がない"
+  },
+  {
+   "level": "good",
+   "area": "コントラスト",
+   "text": "実画面で測った 28 個のテキストがすべてAA合格（AAA合格 25個）"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 21 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "読み込み5秒後に動き続ける要素なし"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "count": 4,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".inline-link:nth-child(7)",
+     "html": "<a href=\"/design/ams-sma-media-6?from=about\" class=\"inline-link\">AMS &amp; SMA</a>"
+    },
+    {
+     "target": "a[href=\"/design?filter=Case%20studies\"]",
+     "html": "<a href=\"/design?filter=Case%20studies\" class=\"inline-link\">See more..</a>"
+    },
+    {
+     "target": ".inline-link[target=\"_blank\"][rel=\"noopener noreferrer\"]:nth-child(1)",
+     "html": "<a class=\"inline-link\" href=\"https://www.creativeboom.com/inspiration/deji-ajetomobi-on-how-the-torsche-is-illuminating-africas-design-landscape/\" target=\"_blan"
+    }
+   ],
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"en\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

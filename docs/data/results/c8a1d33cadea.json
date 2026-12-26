@@ -1,0 +1,387 @@
+{
+ "id": "c8a1d33cadea",
+ "url": "https://www.hibrido.co/",
+ "domain": "hibrido.co",
+ "sources": [
+  "minimal-gallery"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-27",
+ "date": "2026-12-27",
+ "auditedAt": "2026-12-26T22:48:17.767Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.hibrido.co/",
+ "static": {
+  "title": "Hibrido",
+  "lang": "en",
+  "h1Count": 1,
+  "h1Text": [
+   ""
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 5,
+  "imgNoAlt": 0,
+  "ogImage": "",
+  "description": "This is Híbrido®, an audiovisual creative studio and production company based in Medellín, Colombia. We focus on telling bold stories that transcend, collaborat"
+ },
+ "axePC": [
+  {
+   "id": "empty-heading",
+   "impact": "minor",
+   "help": "Headings should not be empty",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/empty-heading?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "h1",
+     "html": "<h1>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 17,
+  "trapped": false,
+  "indicatorRatio": 0.7647058823529411,
+  "noIndicator": [
+   "iframe「REEL HIBRIDO® 2026」",
+   "iframe「Nowhere (Preview)」",
+   "iframe「Preview_Fiebre」",
+   "iframe「objects(Preview) mp4」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 16,
+  "passAA": 9,
+  "passAAA": 9,
+  "min": 3.6,
+  "fails": [
+   {
+    "text": "Powered by",
+    "ratio": 3.6,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "margotstudio",
+    "ratio": 3.6,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "contra studio",
+    "ratio": 3.6,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "Privacy policy",
+    "ratio": 3.6,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "Vimeo",
+    "ratio": 3.6,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "Instagram",
+    "ratio": 3.6,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "® Híbrido 2023. All rights reserved.",
+    "ratio": 3.6,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 7,
+   "samples": [
+    {
+     "target": "footer[data-invert=\"true\"] > .FooterMobile_top__1GR59 > p:nth-child(1)",
+     "html": "<p>Powered by <a href=\"https://margotestudio.co/\" target=\"_blank\">margotstudio</a> &amp; <a href=\"https://studiocontra.co\" target=\"_blank\">contra studio</a></p>"
+    },
+    {
+     "target": "footer[data-invert=\"true\"] > .FooterMobile_top__1GR59 > p:nth-child(1) > a[href$=\"margotestudio.co/\"][target=\"_blank\"]",
+     "html": "<a href=\"https://margotestudio.co/\" target=\"_blank\">margotstudio</a>"
+    },
+    {
+     "target": "footer[data-invert=\"true\"] > .FooterMobile_top__1GR59 > p:nth-child(1) > a[href$=\"studiocontra.co\"][target=\"_blank\"]",
+     "html": "<a href=\"https://studiocontra.co\" target=\"_blank\">contra studio</a>"
+    }
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"en\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 0
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "maxArea": 0,
+    "intervals": 7
+   },
+   "second": null
+  },
+  "moving": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 7
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [
+   {
+    "host": "vimeo",
+    "autoplay": false,
+    "muted": false,
+    "cc": true
+   },
+   {
+    "host": "vimeo",
+    "autoplay": false,
+    "muted": false,
+    "cc": true
+   },
+   {
+    "host": "vimeo",
+    "autoplay": false,
+    "muted": false,
+    "cc": true
+   },
+   {
+    "host": "vimeo",
+    "autoplay": false,
+    "muted": false,
+    "cc": true
+   },
+   {
+    "host": "vimeo",
+    "autoplay": false,
+    "muted": false,
+    "cc": true
+   },
+   {
+    "host": "vimeo",
+    "autoplay": false,
+    "muted": false,
+    "cc": true
+   },
+   {
+    "host": "vimeo",
+    "autoplay": false,
+    "muted": false,
+    "cc": true
+   },
+   {
+    "host": "vimeo",
+    "autoplay": false,
+    "muted": false,
+    "cc": true
+   }
+  ],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": []
+  },
+  "movingAfter5s": false,
+  "movingViews": [],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 47,
+ "score": 75,
+ "breakdown": {
+  "axe": 71,
+  "contrast": 56,
+  "keyboard": 81,
+  "structure": 82,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・7か所・スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 7/16 個のテキストがAA未満（例：「Powered by」3.6:1、「margotstudio」3.6:1、「contra studio」3.6:1）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 24%（例：iframe「REEL HIBRIDO® 2026」、iframe「Nowhere (Preview)」、iframe「Preview_Fiebre」）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Page should contain a level-one heading（page-has-heading-one・1か所・スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[軽微] Headings should not be empty（empty-heading・1か所・PC）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "h1 の中身が空（読み上げられる名前がない）"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "埋め込み動画 8本（vimeo）：字幕の有無は目視で確認"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "読み込み5秒後に動き続ける要素なし"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 7,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "footer[data-invert=\"true\"] > .FooterMobile_top__1GR59 > p:nth-child(1)",
+     "html": "<p>Powered by <a href=\"https://margotestudio.co/\" target=\"_blank\">margotstudio</a> &amp; <a href=\"https://studiocontra.co\" target=\"_blank\">contra studio</a></p>"
+    },
+    {
+     "target": "footer[data-invert=\"true\"] > .FooterMobile_top__1GR59 > p:nth-child(1) > a[href$=\"margotestudio.co/\"][target=\"_blank\"]",
+     "html": "<a href=\"https://margotestudio.co/\" target=\"_blank\">margotstudio</a>"
+    },
+    {
+     "target": "footer[data-invert=\"true\"] > .FooterMobile_top__1GR59 > p:nth-child(1) > a[href$=\"studiocontra.co\"][target=\"_blank\"]",
+     "html": "<a href=\"https://studiocontra.co\" target=\"_blank\">contra studio</a>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "count": 1,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"en\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "empty-heading",
+   "impact": "minor",
+   "help": "Headings should not be empty",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/empty-heading?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": "h1",
+     "html": "<h1>"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

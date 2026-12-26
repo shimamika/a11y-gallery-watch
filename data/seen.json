@@ -2195,7 +2195,8 @@
  "https://www.aspensearch.com/": {
   "firstSeen": "2026-12-09",
   "sources": [
-   "muuuuu"
+   "muuuuu",
+   "brilliantdesign"
   ]
  },
  "https://mrblack-case.dolganev.com/": {
@@ -2879,7 +2880,8 @@
  "https://www.sawayaka-musen.net/": {
   "firstSeen": "2026-12-16",
   "sources": [
-   "s5-style"
+   "s5-style",
+   "901-design"
   ]
  },
  "https://oishiru-career.jp/": {
@@ -3540,6 +3542,54 @@
  },
  "https://www.sanko.ac.jp/okinawa-ai/": {
   "firstSeen": "2026-12-26",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://www.dejiajetomobi.com/": {
+  "firstSeen": "2026-12-27",
+  "sources": [
+   "minimal-gallery"
+  ]
+ },
+ "https://www.tacaloa.com/": {
+  "firstSeen": "2026-12-27",
+  "sources": [
+   "minimal-gallery"
+  ]
+ },
+ "https://www.hibrido.co/": {
+  "firstSeen": "2026-12-27",
+  "sources": [
+   "minimal-gallery"
+  ]
+ },
+ "https://recruit.sa-nu.com/": {
+  "firstSeen": "2026-12-27",
+  "sources": [
+   "webdesigngarden"
+  ]
+ },
+ "https://lab.daikifujita.com/": {
+  "firstSeen": "2026-12-27",
+  "sources": [
+   "s5-style"
+  ]
+ },
+ "https://www.osborne-systems.com/": {
+  "firstSeen": "2026-12-27",
+  "sources": [
+   "muuuuu"
+  ]
+ },
+ "https://kinoshita-reon.jp/blog/index.php/2026/12/18/graph-2027/": {
+  "firstSeen": "2026-12-27",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://www.newmed.co.jp/shin-iryo/n2701": {
+  "firstSeen": "2026-12-27",
   "sources": [
    "prtimes"
   ]

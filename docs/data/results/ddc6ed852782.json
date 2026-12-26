@@ -1,0 +1,472 @@
+{
+ "id": "ddc6ed852782",
+ "url": "https://www.tacaloa.com/",
+ "domain": "tacaloa.com",
+ "sources": [
+  "minimal-gallery"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-27",
+ "date": "2026-12-27",
+ "auditedAt": "2026-12-26T22:47:36.698Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.tacaloa.com/",
+ "static": {
+  "title": "Tacaloa",
+  "lang": "en",
+  "h1Count": 1,
+  "h1Text": [
+   "Comedor de TACOS Y TORTILLAS DE COL & MX"
+  ],
+  "hasMain": false,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 19,
+  "imgNoAlt": 0,
+  "ogImage": "",
+  "description": ""
+ },
+ "axePC": [
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".navbar",
+     "html": "<nav bind=\"4a3ac758-92a1-2bdf-7850-722fb61e2e33\" class=\"navbar\" style=\"will-change: transform, opacity; transform: translate3d(0px, -101%, 0px) scale3d(1, 1, 1)"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 7,
+   "samples": [
+    {
+     "target": ".brand",
+     "html": "<a href=\"/\" aria-current=\"page\" class=\"brand w-nav-brand w--current\">"
+    },
+    {
+     "target": ".reserva",
+     "html": "<a bind=\"f1683647-0c4f-44fe-d808-da27db314903\" option:url=\"link-reserva\" section=\"reserva\" href=\"https://www.apparta.co/tacaloa/reservas\" class=\"reserva w-inlin"
+    },
+    {
+     "target": "#w-node-a1a2b588-9e46-2823-34e3-923b612c5ff7-6e5205b2",
+     "html": "<a id=\"w-node-a1a2b588-9e46-2823-34e3-923b612c5ff7-6e5205b2\" href=\"https://www.instagram.com/p/DI1mkXjuKFe/\" target=\"_blank\" class=\"collection-item w-inline-blo"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 7,
+   "samples": [
+    {
+     "target": ".entrada-184",
+     "html": "<section section=\"hero-section\" class=\"section_auto entrada-184\">"
+    },
+    {
+     "target": ".no_top-mpad",
+     "html": "<section section=\"seccion 2\" class=\"section_auto no_top-mpad\">"
+    },
+    {
+     "target": "section[section=\"seccion 3\"]",
+     "html": "<section section=\"seccion 3\" class=\"section_auto\">"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": [
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": true,
+    "controls": false,
+    "area": 1.8
+   },
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": true,
+    "controls": false,
+    "area": 1.8
+   }
+  ]
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 27,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 49,
+  "passAA": 48,
+  "passAAA": 39,
+  "min": 4.39,
+  "fails": [
+   {
+    "text": "cONOCE MÁS",
+    "ratio": 4.39,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(217,193,72)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "help": "Document should have one main landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html data-wf-page=\"68095a034f627f2256cd...\" data-wf-site=\"68095a034f627f2256cd...\" lang=\"en\" class=\"w-mod-js w-mod-touch...\">"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 7,
+   "samples": [
+    {
+     "target": ".brand",
+     "html": "<a href=\"/\" aria-current=\"page\" class=\"brand w-nav-brand w--current\">"
+    },
+    {
+     "target": ".reserva",
+     "html": "<a bind=\"f1683647-0c4f-44fe-d808-da27db314903\" option:url=\"link-reserva\" section=\"reserva\" href=\"https://www.apparta.co/tacaloa/reservas\" class=\"reserva w-inlin"
+    },
+    {
+     "target": "#w-node-a1a2b588-9e46-2823-34e3-923b612c5ff7-6e5205b2",
+     "html": "<a id=\"w-node-a1a2b588-9e46-2823-34e3-923b612c5ff7-6e5205b2\" href=\"https://www.instagram.com/p/DI1mkXjuKFe/\" target=\"_blank\" class=\"collection-item w-inline-blo"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 7,
+   "samples": [
+    {
+     "target": ".entrada-184",
+     "html": "<section section=\"hero-section\" class=\"section_auto entrada-184\">"
+    },
+    {
+     "target": ".no_top-mpad",
+     "html": "<section section=\"seccion 2\" class=\"section_auto no_top-mpad\">"
+    },
+    {
+     "target": "section[section=\"seccion 3\"]",
+     "html": "<section section=\"seccion 3\" class=\"section_auto\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 0
+  },
+  "scrollVideos": [
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 1.4
+   },
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 1.4
+   }
+  ],
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "maxArea": 0,
+    "intervals": 7
+   },
+   "second": {
+    "changedIntervals": 2,
+    "intervals": 2,
+    "maxArea": 1.9
+   }
+  },
+  "moving": {
+   "changedIntervals": 2,
+   "intervals": 2,
+   "maxArea": 1.9
+  },
+  "videos": [
+   {
+    "autoplay": true,
+    "playing": true,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 4,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 4,
+    "src": "https://www.tacaloa.com/videos/text-1-transcode.mp4"
+   },
+   {
+    "autoplay": true,
+    "playing": true,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 6,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 6,
+    "src": "https://www.tacaloa.com/videos/text-2-transcode.mp4"
+   }
+  ],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": [
+    {
+     "started": false,
+     "stillPlaying": false,
+     "loop": true,
+     "controls": false,
+     "area": 1.8
+    },
+    {
+     "started": false,
+     "stillPlaying": false,
+     "loop": true,
+     "controls": false,
+     "area": 1.8
+    }
+   ]
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "セカンドビュー",
+   "スクロール先の動画"
+  ],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 64,
+ "score": 84,
+ "breakdown": {
+  "axe": 56,
+  "contrast": 98,
+  "keyboard": 91,
+  "structure": 88,
+  "motion": 92
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Links must have discernible text（link-name・7か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Landmarks should have a unique role or role/label/title (i.e. accessible name) combination（landmark-unique・1か所・PC）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・7か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Document should have one main landmark（landmark-one-main・1か所・スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 1/49 個のテキストがAA未満（例：「cONOCE MÁS」4.39:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "main ランドマークがない"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "セカンドビュー・スクロール先の動画で5秒を過ぎても動き続ける領域（画面の約1.9%）があり、止めるボタンが見つからない（「動きを減らす」設定では止まる）"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 27 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "count": 7,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".brand",
+     "html": "<a href=\"/\" aria-current=\"page\" class=\"brand w-nav-brand w--current\">"
+    },
+    {
+     "target": ".reserva",
+     "html": "<a bind=\"f1683647-0c4f-44fe-d808-da27db314903\" option:url=\"link-reserva\" section=\"reserva\" href=\"https://www.apparta.co/tacaloa/reservas\" class=\"reserva w-inlin"
+    },
+    {
+     "target": "#w-node-a1a2b588-9e46-2823-34e3-923b612c5ff7-6e5205b2",
+     "html": "<a id=\"w-node-a1a2b588-9e46-2823-34e3-923b612c5ff7-6e5205b2\" href=\"https://www.instagram.com/p/DI1mkXjuKFe/\" target=\"_blank\" class=\"collection-item w-inline-blo"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": ".navbar",
+     "html": "<nav bind=\"4a3ac758-92a1-2bdf-7850-722fb61e2e33\" class=\"navbar\" style=\"will-change: transform, opacity; transform: translate3d(0px, -101%, 0px) scale3d(1, 1, 1)"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 7,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".entrada-184",
+     "html": "<section section=\"hero-section\" class=\"section_auto entrada-184\">"
+    },
+    {
+     "target": ".no_top-mpad",
+     "html": "<section section=\"seccion 2\" class=\"section_auto no_top-mpad\">"
+    },
+    {
+     "target": "section[section=\"seccion 3\"]",
+     "html": "<section section=\"seccion 3\" class=\"section_auto\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "help": "Document should have one main landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+   "count": 1,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html data-wf-page=\"68095a034f627f2256cd...\" data-wf-site=\"68095a034f627f2256cd...\" lang=\"en\" class=\"w-mod-js w-mod-touch...\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

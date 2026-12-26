@@ -1,0 +1,653 @@
+{
+ "id": "eab21211f3c2",
+ "url": "https://www.osborne-systems.com/",
+ "domain": "osborne-systems.com",
+ "sources": [
+  "muuuuu"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-27",
+ "date": "2026-12-27",
+ "auditedAt": "2026-12-26T22:49:36.111Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.osborne-systems.com/",
+ "static": {
+  "title": "Osborne Systems | Digitizing Measurement System Design",
+  "lang": "en",
+  "h1Count": 1,
+  "h1Text": [
+   "Digitizing the engineering studies for measurement systems"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 59,
+  "imgNoAlt": 0,
+  "ogImage": "https://cdn.prod.website-files.com/69c07cd797cd2c9aceeaa9ef/6abac76be4e54ac8121a084a_Social%20previewV2.avif",
+  "description": "AI platform digitizing design engineering for measurement systems in oil, gas, CO2 and water - faster tenders, lower costs, better accuracy, decarbonisation."
+ },
+ "axePC": [
+  {
+   "id": "aria-prohibited-attr",
+   "impact": "serious",
+   "help": "Elements must only use permitted ARIA attributes",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 10,
+   "samples": [
+    {
+     "target": ".title-brand",
+     "html": "<div class=\"title title-brand\" aria-label=\"Osborne Systems\">"
+    },
+    {
+     "target": ".hero-text > p",
+     "html": "<p aria-label=\"A digital platform powered by four strategic pillars: Tender Acceleration, Cost Reduction, Enhanced Accuracy, and Decarbonisation.\">"
+    },
+    {
+     "target": "div[aria-label=\"Energy moves the world\"]",
+     "html": "<div class=\"title lg\" aria-label=\"Energy moves the world\">"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 11,
+   "samples": [
+    {
+     "target": ".navlist-item.w-inline-block[href$=\"/#intro\"] > .navlist-item-title",
+     "html": "<div class=\"navlist-item-title\">Intro</div>"
+    },
+    {
+     "target": ".navlist-item.w-inline-block[href$=\"/#howItWorks\"] > .navlist-item-title",
+     "html": "<div class=\"navlist-item-title\">Our Solution</div>"
+    },
+    {
+     "target": ".navlist-item.w-inline-block[href$=\"/#team\"] > .navlist-item-title",
+     "html": "<div class=\"navlist-item-title\">Team</div>"
+    }
+   ]
+  },
+  {
+   "id": "empty-heading",
+   "impact": "minor",
+   "help": "Headings should not be empty",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/empty-heading?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "h1",
+     "html": "<h1 class=\"hero-title-h1\">"
+    }
+   ]
+  },
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "help": "Heading levels should only increase by one",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axeAPI",
+   "wcag": [],
+   "count": 2,
+   "samples": [
+    {
+     "target": "h3[aria-label=\"Inputs\"]",
+     "html": "<h3 class=\"title title-xl\" aria-label=\"Inputs\">"
+    },
+    {
+     "target": ".teamcard:nth-child(1) > .teamcard-infos > h4",
+     "html": "<h4 class=\"title sm\">Dr. Marie Feroux</h4>"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 13,
+   "samples": [
+    {
+     "target": ".loader-brand_text:nth-child(1)",
+     "html": "<div class=\"loader-brand_text\" style=\"opacity: 1; visibility: inherit; translate: none; rotate: none; scale: none; transform: translate(-591.953px, 0px);\"><div>"
+    },
+    {
+     "target": ".loader-brand_text:nth-child(3)",
+     "html": "<div class=\"loader-brand_text\" style=\"opacity: 1; visibility: inherit; translate: none; rotate: none; scale: none; transform: translate(591.969px, 0px);\"><div>S"
+    },
+    {
+     "target": ".loader-value",
+     "html": "<div class=\"loader-value\"><div data-loader-value=\"\" class=\"font-lcd\" style=\"translate: none; rotate: none; scale: none; opacity: 1; visibility: inherit; transfo"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 3,
+  "intervals": 3,
+  "maxArea": 91.3,
+  "videos": [
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": false,
+    "controls": false,
+    "area": 100
+   },
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": true,
+    "controls": false,
+    "area": 23.9
+   },
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": true,
+    "controls": false,
+    "area": 23.9
+   },
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": true,
+    "controls": false,
+    "area": 23.9
+   }
+  ]
+ },
+ "motion": {
+  "infiniteReduced": 15,
+  "infiniteNormal": 15,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 16,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 12,
+  "passAA": 9,
+  "passAAA": 8,
+  "min": 2.15,
+  "fails": [
+   {
+    "text": "Gas",
+    "ratio": 2.15,
+    "fs": 24,
+    "large": true,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "CO2",
+    "ratio": 2.15,
+    "fs": 24,
+    "large": true,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "Water",
+    "ratio": 2.15,
+    "fs": 24,
+    "large": true,
+    "color": "rgb(0,0,0)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "aria-prohibited-attr",
+   "impact": "serious",
+   "help": "Elements must only use permitted ARIA attributes",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 10,
+   "samples": [
+    {
+     "target": ".title-brand",
+     "html": "<div class=\"title title-brand\" aria-label=\"Osborne Systems\">"
+    },
+    {
+     "target": ".hero-text > p",
+     "html": "<p aria-label=\"A digital platform powered by four strategic pillars: Tender Acceleration, Cost Reduction, Enhanced Accuracy, and Decarbonisation.\">"
+    },
+    {
+     "target": "div[aria-label=\"Energy moves the world\"]",
+     "html": "<div class=\"title lg\" aria-label=\"Energy moves the world\">"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 4,
+   "samples": [
+    {
+     "target": ".howitworks-navitem:nth-child(2) > .font-lcd",
+     "html": "<div class=\"font-lcd\">Core Engine</div>"
+    },
+    {
+     "target": ".howitworks-navitem:nth-child(3) > .font-lcd",
+     "html": "<div class=\"font-lcd\">Proposal </div>"
+    },
+    {
+     "target": ".is-disabled > .font-lcd",
+     "html": "<div class=\"font-lcd\">Cost Estimation</div>"
+    }
+   ]
+  },
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "help": "Heading levels should only increase by one",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axeAPI",
+   "wcag": [],
+   "count": 2,
+   "samples": [
+    {
+     "target": "h3[aria-label=\"Inputs\"]",
+     "html": "<h3 class=\"title title-xl\" aria-label=\"Inputs\">"
+    },
+    {
+     "target": ".teamcard:nth-child(1) > .teamcard-infos > h4",
+     "html": "<h4 class=\"title sm\">Dr. Marie Feroux</h4>"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 11,
+   "samples": [
+    {
+     "target": ".headerbrand",
+     "html": "<a aria-label=\"Osborne Systems\" data-no-swup=\"\" href=\"/\" aria-current=\"page\" class=\"headerbrand w-inline-block w--current\" style=\"translate: none; rotate: none;"
+    },
+    {
+     "target": ".navtoggle-text",
+     "html": "<div class=\"navtoggle-text\"><div class=\"navtoggle-text-wrapper\"><div data-current-section=\"\" class=\"font-lcd\">home</div><div class=\"navtoggle-close\"><div class="
+    },
+    {
+     "target": ".navcontent",
+     "html": "<div class=\"w-layout-vflex navcontent bg-blur\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 372,
+  "overflow": 52
+ },
+ "media": {
+  "flash": {
+   "flashes": 1,
+   "cells": 0,
+   "fps": 59
+  },
+  "scrollVideos": [
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": false,
+    "controls": false,
+    "area": 100
+   },
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": true,
+    "controls": false,
+    "area": 23.9
+   },
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": true,
+    "controls": false,
+    "area": 23.9
+   },
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": true,
+    "controls": false,
+    "area": 23.9
+   }
+  ],
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "maxArea": 0,
+    "intervals": 7
+   },
+   "second": {
+    "changedIntervals": 2,
+    "intervals": 2,
+    "maxArea": 45
+   }
+  },
+  "moving": {
+   "changedIntervals": 2,
+   "intervals": 2,
+   "maxArea": 45
+  },
+  "videos": [
+   {
+    "autoplay": false,
+    "playing": true,
+    "muted": true,
+    "loop": false,
+    "controls": false,
+    "duration": null,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://osborne-systems.b-cdn.net/videos/hero.mp4"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": null,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://cdn.prod.website-files.com/69c07cd797cd2c9aceeaa9ef%2F6a3e7cbd91fcf0d62e9d06dd_new_01_mp4.mp4"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": null,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://cdn.prod.website-files.com/69c07cd797cd2c9aceeaa9ef%2F6a3e7e3abee86e67887de7ca_news_02_mp4.mp4"
+   }
+  ],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 2,
+  "infinite": 15,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 3,
+   "intervals": 3,
+   "maxArea": 91.3,
+   "videos": [
+    {
+     "started": true,
+     "stillPlaying": true,
+     "loop": false,
+     "controls": false,
+     "area": 100
+    },
+    {
+     "started": false,
+     "stillPlaying": false,
+     "loop": true,
+     "controls": false,
+     "area": 23.9
+    },
+    {
+     "started": false,
+     "stillPlaying": false,
+     "loop": true,
+     "controls": false,
+     "area": 23.9
+    },
+    {
+     "started": false,
+     "stillPlaying": false,
+     "loop": true,
+     "controls": false,
+     "area": 23.9
+    }
+   ]
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "セカンドビュー",
+   "スクロール先の動画"
+  ],
+  "reducedStillMoving": true,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 146,
+ "score": 65,
+ "breakdown": {
+  "axe": 37,
+  "contrast": 75,
+  "keyboard": 91,
+  "structure": 82,
+  "motion": 45
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must only use permitted ARIA attributes（aria-prohibited-attr・10か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・11か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 3/12 個のテキストがAA未満（例：「Gas」2.15:1、「CO2」2.15:1、「Water」2.15:1）"
+  },
+  {
+   "level": "bad",
+   "area": "構造",
+   "text": "幅320pxで横スクロールが発生（52pxはみ出し）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "セカンドビュー・スクロール先の動画で5秒を過ぎても動き続ける領域（画面の約45%）があり、止めるボタンが見つからない"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Heading levels should only increase by one（heading-order・2か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・13か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[軽微] Headings should not be empty（empty-heading・1か所・PC）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも動き続ける"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 16 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "aria-prohibited-attr",
+   "impact": "serious",
+   "help": "Elements must only use permitted ARIA attributes",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axeAPI",
+   "count": 10,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".title-brand",
+     "html": "<div class=\"title title-brand\" aria-label=\"Osborne Systems\">"
+    },
+    {
+     "target": ".hero-text > p",
+     "html": "<p aria-label=\"A digital platform powered by four strategic pillars: Tender Acceleration, Cost Reduction, Enhanced Accuracy, and Decarbonisation.\">"
+    },
+    {
+     "target": "div[aria-label=\"Energy moves the world\"]",
+     "html": "<div class=\"title lg\" aria-label=\"Energy moves the world\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 11,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".navlist-item.w-inline-block[href$=\"/#intro\"] > .navlist-item-title",
+     "html": "<div class=\"navlist-item-title\">Intro</div>"
+    },
+    {
+     "target": ".navlist-item.w-inline-block[href$=\"/#howItWorks\"] > .navlist-item-title",
+     "html": "<div class=\"navlist-item-title\">Our Solution</div>"
+    },
+    {
+     "target": ".navlist-item.w-inline-block[href$=\"/#team\"] > .navlist-item-title",
+     "html": "<div class=\"navlist-item-title\">Team</div>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "help": "Heading levels should only increase by one",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "h3[aria-label=\"Inputs\"]",
+     "html": "<h3 class=\"title title-xl\" aria-label=\"Inputs\">"
+    },
+    {
+     "target": ".teamcard:nth-child(1) > .teamcard-infos > h4",
+     "html": "<h4 class=\"title sm\">Dr. Marie Feroux</h4>"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 13,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".loader-brand_text:nth-child(1)",
+     "html": "<div class=\"loader-brand_text\" style=\"opacity: 1; visibility: inherit; translate: none; rotate: none; scale: none; transform: translate(-591.953px, 0px);\"><div>"
+    },
+    {
+     "target": ".loader-brand_text:nth-child(3)",
+     "html": "<div class=\"loader-brand_text\" style=\"opacity: 1; visibility: inherit; translate: none; rotate: none; scale: none; transform: translate(591.969px, 0px);\"><div>S"
+    },
+    {
+     "target": ".loader-value",
+     "html": "<div class=\"loader-value\"><div data-loader-value=\"\" class=\"font-lcd\" style=\"translate: none; rotate: none; scale: none; opacity: 1; visibility: inherit; transfo"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "empty-heading",
+   "impact": "minor",
+   "help": "Headings should not be empty",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/empty-heading?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": "h1",
+     "html": "<h1 class=\"hero-title-h1\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}
