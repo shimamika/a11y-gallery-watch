@@ -2862,7 +2862,8 @@
   "firstSeen": "2026-12-16",
   "sources": [
    "sankoudesign",
-   "good-web-design"
+   "good-web-design",
+   "webdesigngarden"
   ]
  },
  "https://sumire-totalbeauty.jp/": {
@@ -3164,7 +3165,8 @@
  "https://fujita.worklog-inc.com/": {
   "firstSeen": "2026-12-22",
   "sources": [
-   "s5-style"
+   "s5-style",
+   "webdesigngarden"
   ]
  },
  "https://nativejapan.qew.design/": {
@@ -3590,6 +3592,36 @@
  },
  "https://www.newmed.co.jp/shin-iryo/n2701": {
   "firstSeen": "2026-12-27",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://kuuchedesign.com/": {
+  "firstSeen": "2026-12-28",
+  "sources": [
+   "brilliantdesign"
+  ]
+ },
+ "https://corp.dsp.co.jp/": {
+  "firstSeen": "2026-12-28",
+  "sources": [
+   "s5-style"
+  ]
+ },
+ "https://outer-space.qew.design/": {
+  "firstSeen": "2026-12-28",
+  "sources": [
+   "s5-style"
+  ]
+ },
+ "https://nadnova.com/": {
+  "firstSeen": "2026-12-28",
+  "sources": [
+   "muuuuu"
+  ]
+ },
+ "https://suisho-tamako.jp/blog/index.php/2026/12/14/graph-2027/": {
+  "firstSeen": "2026-12-28",
   "sources": [
    "prtimes"
   ]

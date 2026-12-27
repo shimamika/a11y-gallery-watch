@@ -1,0 +1,512 @@
+{
+ "id": "e178536820b8",
+ "url": "https://kuuchedesign.com/",
+ "domain": "kuuchedesign.com",
+ "sources": [
+  "brilliantdesign"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-28",
+ "date": "2026-12-28",
+ "auditedAt": "2026-12-27T22:53:07.539Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://kuuchedesign.com/",
+ "static": {
+  "title": "愛媛・新居浜のデザイン会社｜パッケージ・ロゴ・ブランディング｜株式会社クーチェデザイン",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "株式会社クーチェデザイン"
+  ],
+  "hasMain": false,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 35,
+  "imgNoAlt": 0,
+  "ogImage": "https://kuuchedesign.com/ogp.png",
+  "description": "愛媛県新居浜市のデザイン会社、株式会社クーチェデザイン。生産者、作り手、地域の事業者のブランドづくりに伴走し、パッケージデザイン、ロゴ制作、パンフレット、Web、写真・動画まで一貫して手がけます。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 8,
+   "samples": [
+    {
+     "target": "a[href$=\"da_kiku\"][target=\"_blank\"] > span",
+     "html": "<span data-astro-cid-lcdefpme=\"\">記事一覧へ</span>"
+    },
+    {
+     "target": ".footer-company",
+     "html": "<p class=\"footer-company\" data-astro-cid-svdwjz6q=\"\">株式会社クーチェデザイン/ Kuuche Design Inc.</p>"
+    },
+    {
+     "target": "div[data-astro-cid-svdwjz6q=\"\"]:nth-child(1) > address",
+     "html": "<address class=\"\" data-astro-cid-svdwjz6q=\"\">〒792-0003 愛媛県新居浜市新田町1丁目8-56<br data-astro-cid-svdwjz6q=\"\">090-8360-8682</address>"
+    }
+   ]
+  },
+  {
+   "id": "image-redundant-alt",
+   "impact": "minor",
+   "help": "Alternative text of images should not be repeated as text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=axeAPI",
+   "wcag": [],
+   "count": 6,
+   "samples": [
+    {
+     "target": "img[alt=\"地元を好きな理由は、太鼓祭りにある\"]",
+     "html": "<img src=\"https://assets.st-note.com/production/uploads/images/89312732/rectangle_large_type_2_bceb6e72192ab81905a71a21da99d736.png?width=800\" alt=\"地元を好きな理由は、太鼓"
+    },
+    {
+     "target": "img[alt=\"かき氷で、デザインの楽しさを知る\"]",
+     "html": "<img src=\"https://assets.st-note.com/production/uploads/images/82240845/rectangle_large_type_2_e5fb7cb70c227bb2a90c5a80101f5f35.jpeg?width=800\" alt=\"かき氷で、デザインの楽"
+    },
+    {
+     "target": "img[alt=\"ものを作るということ\"]",
+     "html": "<img src=\"https://assets.st-note.com/production/uploads/images/61394538/rectangle_large_type_2_b7d7a854b37959dc350d95dd0d93eb24.jpg?width=800\" alt=\"ものを作るということ\" "
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 10,
+   "samples": [
+    {
+     "target": ".js-heroLogo",
+     "html": "<img class=\"hero-logoPrimary js-heroLogo\" src=\"/_astro/logo-primary.JJMt7d_g.svg\" alt=\"株式会社クーチェデザイン\" data-astro-cid-lcdefpme=\"\">"
+    },
+    {
+     "target": ".hero",
+     "html": "<div class=\"hero\" data-astro-cid-lcdefpme=\"\">"
+    },
+    {
+     "target": ".hero__intro-text > .visually-hidden",
+     "html": "<p class=\"visually-hidden\" data-astro-cid-lcdefpme=\"\">これまでを結び、これからをつくる。愛媛を拠点に、生産者、作り手、事業者のまだ伝えきれていない価値を、より人の心に届くかたちへ。株式会社クーチェデザインは、ブランド設計から伴走します。</p>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 3,
+  "intervals": 3,
+  "maxArea": 100,
+  "videos": [
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 100
+   }
+  ]
+ },
+ "motion": {
+  "infiniteReduced": 1,
+  "infiniteNormal": 1,
+  "autoplayVideosReduced": 2,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 34,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 34,
+  "passAA": 25,
+  "passAAA": 24,
+  "min": 1.1,
+  "fails": [
+   {
+    "text": "かき氷で、デザインの楽しさを知る",
+    "ratio": 1.1,
+    "fs": 24,
+    "large": true,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "記事一覧へ",
+    "ratio": 1.34,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(70,254,110)"
+   },
+   {
+    "text": "株式会社クーチェデザイン/ Kuuche Design Inc.",
+    "ratio": 1.34,
+    "fs": 20,
+    "large": false,
+    "color": "rgb(70,254,110)"
+   },
+   {
+    "text": "〒792-0003 愛媛県新居浜市新田町1丁目8-56",
+    "ratio": 1.34,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(70,254,110)"
+   },
+   {
+    "text": "志 about",
+    "ratio": 1.34,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(70,254,110)"
+   },
+   {
+    "text": "実例 project",
+    "ratio": 1.34,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(70,254,110)"
+   },
+   {
+    "text": "問合 contact",
+    "ratio": 1.34,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(70,254,110)"
+   },
+   {
+    "text": "Instagram",
+    "ratio": 1.34,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(70,254,110)"
+   },
+   {
+    "text": "note",
+    "ratio": 1.34,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(70,254,110)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 8,
+   "samples": [
+    {
+     "target": "a[href$=\"da_kiku\"][target=\"_blank\"] > span",
+     "html": "<span data-astro-cid-lcdefpme=\"\">記事一覧へ</span>"
+    },
+    {
+     "target": ".footer-company",
+     "html": "<p class=\"footer-company\" data-astro-cid-svdwjz6q=\"\">株式会社クーチェデザイン/ Kuuche Design Inc.</p>"
+    },
+    {
+     "target": "div[data-astro-cid-svdwjz6q=\"\"]:nth-child(1) > address",
+     "html": "<address class=\"\" data-astro-cid-svdwjz6q=\"\">〒792-0003 愛媛県新居浜市新田町1丁目8-56<br data-astro-cid-svdwjz6q=\"\">090-8360-8682</address>"
+    }
+   ]
+  },
+  {
+   "id": "image-redundant-alt",
+   "impact": "minor",
+   "help": "Alternative text of images should not be repeated as text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=axeAPI",
+   "wcag": [],
+   "count": 6,
+   "samples": [
+    {
+     "target": "img[alt=\"地元を好きな理由は、太鼓祭りにある\"]",
+     "html": "<img src=\"https://assets.st-note.com/production/uploads/images/89312732/rectangle_large_type_2_bceb6e72192ab81905a71a21da99d736.png?width=800\" alt=\"地元を好きな理由は、太鼓"
+    },
+    {
+     "target": "img[alt=\"かき氷で、デザインの楽しさを知る\"]",
+     "html": "<img src=\"https://assets.st-note.com/production/uploads/images/82240845/rectangle_large_type_2_e5fb7cb70c227bb2a90c5a80101f5f35.jpeg?width=800\" alt=\"かき氷で、デザインの楽"
+    },
+    {
+     "target": "img[alt=\"ものを作るということ\"]",
+     "html": "<img src=\"https://assets.st-note.com/production/uploads/images/61394538/rectangle_large_type_2_b7d7a854b37959dc350d95dd0d93eb24.jpg?width=800\" alt=\"ものを作るということ\" "
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 10,
+   "samples": [
+    {
+     "target": ".js-heroLogo",
+     "html": "<img class=\"hero-logoPrimary js-heroLogo\" src=\"/_astro/logo-primary.JJMt7d_g.svg\" alt=\"株式会社クーチェデザイン\" data-astro-cid-lcdefpme=\"\">"
+    },
+    {
+     "target": ".hero",
+     "html": "<div class=\"hero\" data-astro-cid-lcdefpme=\"\">"
+    },
+    {
+     "target": ".hero__intro-text > .visually-hidden",
+     "html": "<p class=\"visually-hidden\" data-astro-cid-lcdefpme=\"\">これまでを結び、これからをつくる。愛媛を拠点に、生産者、作り手、事業者のまだ伝えきれていない価値を、より人の心に届くかたちへ。株式会社クーチェデザインは、ブランド設計から伴走します。</p>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "メニューを開閉する",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": true,
+  "focusReturns": true
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 1,
+   "cells": 0,
+   "fps": 20
+  },
+  "scrollVideos": [
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 100
+   }
+  ],
+  "views": {
+   "first": {
+    "changedIntervals": 6,
+    "intervals": 7,
+    "maxArea": 100
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 6,
+   "intervals": 7,
+   "maxArea": 100
+  },
+  "videos": [
+   {
+    "autoplay": true,
+    "playing": true,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 30,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 18,
+    "src": "https://kuuchedesign.com/_astro/mv_pc.icf2QOJF.mp4"
+   }
+  ],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 43,
+  "infinite": 1,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 3,
+   "intervals": 3,
+   "maxArea": 100,
+   "videos": [
+    {
+     "started": true,
+     "stillPlaying": true,
+     "loop": true,
+     "controls": false,
+     "area": 100
+    }
+   ]
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー",
+   "スクロール先の動画"
+  ],
+  "reducedStillMoving": true,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 89,
+ "score": 72,
+ "breakdown": {
+  "axe": 63,
+  "contrast": 74,
+  "keyboard": 91,
+  "structure": 88,
+  "motion": 45
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・8か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 9/34 個のテキストがAA未満（例：「かき氷で、デザインの楽しさを」1.1:1、「記事一覧へ」1.34:1、「株式会社クーチェデザイン/ 」1.34:1）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビュー・スクロール先の動画で5秒を過ぎても動き続ける領域（画面の約100%）があり、止めるボタンが見つからない"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・10か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[軽微] Alternative text of images should not be repeated as text（image-redundant-alt・6か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "main ランドマークがない"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも動き続ける"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 34 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "スマホメニュー",
+   "text": "メニューボタン「メニューを開閉する」は開閉・フォーカス管理・Escまで正しく動く"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 8,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "a[href$=\"da_kiku\"][target=\"_blank\"] > span",
+     "html": "<span data-astro-cid-lcdefpme=\"\">記事一覧へ</span>"
+    },
+    {
+     "target": ".footer-company",
+     "html": "<p class=\"footer-company\" data-astro-cid-svdwjz6q=\"\">株式会社クーチェデザイン/ Kuuche Design Inc.</p>"
+    },
+    {
+     "target": "div[data-astro-cid-svdwjz6q=\"\"]:nth-child(1) > address",
+     "html": "<address class=\"\" data-astro-cid-svdwjz6q=\"\">〒792-0003 愛媛県新居浜市新田町1丁目8-56<br data-astro-cid-svdwjz6q=\"\">090-8360-8682</address>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 10,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".js-heroLogo",
+     "html": "<img class=\"hero-logoPrimary js-heroLogo\" src=\"/_astro/logo-primary.JJMt7d_g.svg\" alt=\"株式会社クーチェデザイン\" data-astro-cid-lcdefpme=\"\">"
+    },
+    {
+     "target": ".hero",
+     "html": "<div class=\"hero\" data-astro-cid-lcdefpme=\"\">"
+    },
+    {
+     "target": ".hero__intro-text > .visually-hidden",
+     "html": "<p class=\"visually-hidden\" data-astro-cid-lcdefpme=\"\">これまでを結び、これからをつくる。愛媛を拠点に、生産者、作り手、事業者のまだ伝えきれていない価値を、より人の心に届くかたちへ。株式会社クーチェデザインは、ブランド設計から伴走します。</p>"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "image-redundant-alt",
+   "impact": "minor",
+   "help": "Alternative text of images should not be repeated as text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=axeAPI",
+   "count": 6,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "img[alt=\"地元を好きな理由は、太鼓祭りにある\"]",
+     "html": "<img src=\"https://assets.st-note.com/production/uploads/images/89312732/rectangle_large_type_2_bceb6e72192ab81905a71a21da99d736.png?width=800\" alt=\"地元を好きな理由は、太鼓"
+    },
+    {
+     "target": "img[alt=\"かき氷で、デザインの楽しさを知る\"]",
+     "html": "<img src=\"https://assets.st-note.com/production/uploads/images/82240845/rectangle_large_type_2_e5fb7cb70c227bb2a90c5a80101f5f35.jpeg?width=800\" alt=\"かき氷で、デザインの楽"
+    },
+    {
+     "target": "img[alt=\"ものを作るということ\"]",
+     "html": "<img src=\"https://assets.st-note.com/production/uploads/images/61394538/rectangle_large_type_2_b7d7a854b37959dc350d95dd0d93eb24.jpg?width=800\" alt=\"ものを作るということ\" "
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

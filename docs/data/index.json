@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-26T22:52:27.160Z",
- "today": "2026-12-27",
+ "generatedAt": "2026-12-27T22:56:45.514Z",
+ "today": "2026-12-28",
  "nextThursday": "2026-12-31",
  "weekRange": {
   "from": "2026-12-25",
@@ -15,8 +15,8 @@
  ],
  "queueLength": 0,
  "lastCollect": {
-  "date": "2026-12-27",
-  "at": "2026-12-26T22:46:37.888Z",
+  "date": "2026-12-28",
+  "at": "2026-12-27T22:52:05.558Z",
   "sources": [
    {
     "id": "good-web-design",
@@ -25,8 +25,9 @@
    },
    {
     "id": "minimal-gallery",
-    "found": 23,
-    "added": 3
+    "found": 0,
+    "added": 0,
+    "note": "セレクタが0件のため外部リンク全体から抽出（ギャラリー側の構造変更の可能性）"
    },
    {
     "id": "io3000",
@@ -36,7 +37,7 @@
    {
     "id": "webdesigngarden",
     "found": 10,
-    "added": 1
+    "added": 0
    },
    {
     "id": "1guu",
@@ -45,18 +46,17 @@
    },
    {
     "id": "sankoudesign",
-    "found": 80,
-    "added": 0
+    "error": "HTTP 403"
    },
    {
     "id": "brilliantdesign",
     "found": 84,
-    "added": 0
+    "added": 1
    },
    {
     "id": "s5-style",
     "found": 119,
-    "added": 1
+    "added": 2
    },
    {
     "id": "muuuuu",
@@ -70,9 +70,9 @@
    },
    {
     "id": "prtimes",
-    "found": 14,
-    "added": 2,
-    "note": "タイトル条件に合うリリース 14件 "
+    "found": 15,
+    "added": 1,
+    "note": "タイトル条件に合うリリース 15件 "
    }
   ]
  },
@@ -123,6 +123,131 @@
   }
  ],
  "sites": [
+  {
+   "id": "8e2297b44e65",
+   "url": "https://nadnova.com/",
+   "domain": "nadnova.com",
+   "title": "Nadnova Studio: websites, UI/UX and identity design",
+   "ogImage": "https://nadnova.com/assets/og/og-home.8b6b811e.jpg",
+   "sources": [
+    "muuuuu"
+   ],
+   "manual": false,
+   "date": "2026-12-28",
+   "discoveredAt": "2026-12-28",
+   "ok": true,
+   "score": 84,
+   "breakdown": {
+    "axe": 73,
+    "contrast": 88,
+    "keyboard": 86,
+    "structure": 100,
+    "motion": 75
+   },
+   "axeSevere": 1,
+   "bad": 2,
+   "warn": 5
+  },
+  {
+   "id": "7572862598d2",
+   "url": "https://corp.dsp.co.jp/",
+   "domain": "corp.dsp.co.jp",
+   "title": "株式会社デジタルスケープ | Web・CG・映像・ゲームの人材サービスと制作",
+   "ogImage": "https://corp.dsp.co.jp/app/uploads/2026/10/ogp.png",
+   "sources": [
+    "s5-style"
+   ],
+   "manual": false,
+   "date": "2026-12-28",
+   "discoveredAt": "2026-12-28",
+   "ok": true,
+   "score": 80,
+   "breakdown": {
+    "axe": 74,
+    "contrast": 79,
+    "keyboard": 81,
+    "structure": 92,
+    "motion": 75
+   },
+   "axeSevere": 1,
+   "bad": 3,
+   "warn": 4
+  },
+  {
+   "id": "e9665116dd71",
+   "url": "https://outer-space.qew.design/",
+   "domain": "outer-space.qew.design",
+   "title": "VOYAGE THROUGH OUTER SPACE｜太陽系を3Dで旅する",
+   "ogImage": "https://outer-space.qew.design/ogp.jpg",
+   "sources": [
+    "s5-style"
+   ],
+   "manual": false,
+   "date": "2026-12-28",
+   "discoveredAt": "2026-12-28",
+   "ok": true,
+   "score": 79,
+   "breakdown": {
+    "axe": 76,
+    "contrast": 50,
+    "keyboard": 91,
+    "structure": 92,
+    "motion": 100
+   },
+   "axeSevere": 1,
+   "bad": 1,
+   "warn": 4
+  },
+  {
+   "id": "e178536820b8",
+   "url": "https://kuuchedesign.com/",
+   "domain": "kuuchedesign.com",
+   "title": "愛媛・新居浜のデザイン会社｜パッケージ・ロゴ・ブランディング｜株式会社クーチェデザイン",
+   "ogImage": "https://kuuchedesign.com/ogp.png",
+   "sources": [
+    "brilliantdesign"
+   ],
+   "manual": false,
+   "date": "2026-12-28",
+   "discoveredAt": "2026-12-28",
+   "ok": true,
+   "score": 72,
+   "breakdown": {
+    "axe": 63,
+    "contrast": 74,
+    "keyboard": 91,
+    "structure": 88,
+    "motion": 45
+   },
+   "axeSevere": 1,
+   "bad": 3,
+   "warn": 5
+  },
+  {
+   "id": "59882c19879b",
+   "url": "https://suisho-tamako.jp/blog/index.php/2026/12/14/graph-2027/",
+   "domain": "suisho-tamako.jp",
+   "title": "運気が高まるのは何月？水晶玉子が占う『2027年運勢グラフ』 - 水晶玉子 | エレメンタル占星術",
+   "ogImage": "https://rensa.s3.ap-southeast-1.amazonaws.com/images/capo_blog/2021/11/suisho.png",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-28",
+   "discoveredAt": "2026-12-28",
+   "ok": true,
+   "score": 65,
+   "breakdown": {
+    "axe": 0,
+    "contrast": 98,
+    "keyboard": 65,
+    "structure": 85,
+    "motion": 100
+   },
+   "axeSevere": 5,
+   "bad": 6,
+   "warn": 7
+  },
   {
    "id": "c0b91d53f706",
    "url": "https://www.dejiajetomobi.com/",

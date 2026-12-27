@@ -1,0 +1,620 @@
+{
+ "id": "7572862598d2",
+ "url": "https://corp.dsp.co.jp/",
+ "domain": "corp.dsp.co.jp",
+ "sources": [
+  "s5-style"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-28",
+ "date": "2026-12-28",
+ "auditedAt": "2026-12-27T22:53:07.539Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://corp.dsp.co.jp/",
+ "static": {
+  "title": "株式会社デジタルスケープ | Web・CG・映像・ゲームの人材サービスと制作",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "デジタルクリエイティブを、至るところに"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 47,
+  "imgNoAlt": 0,
+  "ogImage": "https://corp.dsp.co.jp/app/uploads/2026/10/ogp.png",
+  "description": "株式会社デジタルスケープは、Web・CG・映像・ゲーム業界に特化した人材派遣・人材紹介、新卒クリエイターの採用支援、Webサイトの制作・運用を手がけています。クリエイターの育成と供給を通じて、クリエイティブ業界の発展に貢献します。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 5,
+   "samples": [
+    {
+     "target": "#datasign_cmp__host,.datasign__dialogButtonTheme--index-module",
+     "html": "<button aria-expanded=\"false\" aria-controls=\"datasign_cmp__cmp_content\" class=\"datasign__dialogButtonTheme--index-module datasign__lightDialogButtonTheme--index"
+    },
+    {
+     "target": ".c-lang-switch__link.-current[aria-current=\"true\"] > span[aria-hidden=\"true\"]",
+     "html": "<span aria-hidden=\"true\">JP</span>"
+    },
+    {
+     "target": ".c-hero-news__count-current",
+     "html": "<span class=\"c-hero-news__count-current\" data-js=\"hero-news-current\">01</span>"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 3,
+   "samples": [
+    {
+     "target": "#datasign_cmp__host,.datasign__dialogP--index-module",
+     "html": "<p class=\"datasign__dialogP--index-module\">ウェブサイトの利便性向上や広告配信などのためにサイトご利用者さまの端末情報などを利用しています。利用目的や送信先などの詳細は「確認する」よりご確認ください。</p>"
+    },
+    {
+     "target": ".c-contact__body",
+     "html": "<div class=\"c-contact__body\">"
+    },
+    {
+     "target": ".c-contact__cta > .c-cta-link__label",
+     "html": "<span class=\"c-cta-link__label\">お問い合わせ・ご相談はこちら</span>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": [
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": false,
+    "controls": false,
+    "area": 50.2
+   },
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": false,
+    "controls": false,
+    "area": 50.5
+   },
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": false,
+    "controls": false,
+    "area": 50.2
+   },
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": false,
+    "controls": false,
+    "area": 55.8
+   }
+  ]
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 2,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 41,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [
+   "a「」(1.4:1)",
+   "a「Top」(2.26:1)",
+   "a「About」(2.26:1)",
+   "a「Service」(2.26:1)",
+   "a「News」(2.26:1)",
+   "a「Company」(2.26:1)",
+   "a「Recruit」(2.26:1)",
+   "a「Contact」(2.26:1)",
+   "a「EN English」(1.4:1)",
+   "a「イベント 2026.12.21 『カラーグレーディングはAIにどこまで任せられる」(1.4:1)"
+  ],
+  "weakOutlineCount": 41,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 53,
+  "passAA": 42,
+  "passAAA": 40,
+  "min": 2.46,
+  "fails": [
+   {
+    "text": "お問い合わせ",
+    "ratio": 2.46,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "まずはお気軽に",
+    "ratio": 2.62,
+    "fs": 18,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "2026/12/16",
+    "ratio": 2.83,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "2026/07/24",
+    "ratio": 2.83,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "2026/12/21",
+    "ratio": 2.84,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "2026.12.21",
+    "ratio": 3.19,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(132,141,140)"
+   },
+   {
+    "text": "Top",
+    "ratio": 3.24,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "01",
+    "ratio": 3.24,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(64,157,149)"
+   },
+   {
+    "text": "お問い合わせ・ご相談はこちら",
+    "ratio": 3.24,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "© DIGITALSCAPE Co., Ltd.",
+    "ratio": 3.25,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "02",
+    "ratio": 3.4,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(132,141,140)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 3,
+   "samples": [
+    {
+     "target": "#datasign_cmp__host,.datasign__dialogButtonTheme--index-module",
+     "html": "<button aria-expanded=\"false\" aria-controls=\"datasign_cmp__cmp_content\" class=\"datasign__dialogButtonTheme--index-module datasign__lightDialogButtonTheme--index"
+    },
+    {
+     "target": ".c-hero-news__count-current",
+     "html": "<span class=\"c-hero-news__count-current\" data-js=\"hero-news-current\">02</span>"
+    },
+    {
+     "target": ".c-hero-news__count-total",
+     "html": "<span class=\"c-hero-news__count-total\">02</span>"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 3,
+   "samples": [
+    {
+     "target": "#datasign_cmp__host,.datasign__dialogP--index-module",
+     "html": "<p class=\"datasign__dialogP--index-module\">ウェブサイトの利便性向上や広告配信などのためにサイトご利用者さまの端末情報などを利用しています。利用目的や送信先などの詳細は「確認する」よりご確認ください。</p>"
+    },
+    {
+     "target": ".c-contact__body",
+     "html": "<div class=\"c-contact__body\">"
+    },
+    {
+     "target": ".c-contact__cta > .c-cta-link__label",
+     "html": "<span class=\"c-cta-link__label\">お問い合わせ・ご相談はこちら</span>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "メニュー",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": true,
+  "focusReturns": true
+ },
+ "reflow": {
+  "width320": 331,
+  "overflow": 11
+ },
+ "media": {
+  "flash": {
+   "flashes": 3,
+   "cells": 0,
+   "fps": 30
+  },
+  "scrollVideos": [
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": true,
+    "controls": false,
+    "area": 50.2
+   },
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": true,
+    "controls": false,
+    "area": 50.5
+   },
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": true,
+    "controls": false,
+    "area": 50.2
+   },
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": true,
+    "controls": false,
+    "area": 55.8
+   }
+  ],
+  "views": {
+   "first": {
+    "changedIntervals": 7,
+    "intervals": 7,
+    "maxArea": 96.9
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 7,
+   "intervals": 7,
+   "maxArea": 96.9
+  },
+  "videos": [
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 6,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 6,
+    "src": "https://corp.dsp.co.jp/app/themes/starter/assets/videos/front/pc/01_1.av1.mp4"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 6,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 6,
+    "src": "https://corp.dsp.co.jp/app/themes/starter/assets/videos/front/pc/01_2.av1.mp4"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 6,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 6,
+    "src": "https://corp.dsp.co.jp/app/themes/starter/assets/videos/front/pc/01_3.av1.mp4"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 6,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 6,
+    "src": "https://corp.dsp.co.jp/app/themes/starter/assets/videos/front/pc/02_1.av1.mp4"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 6,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 6,
+    "src": "https://corp.dsp.co.jp/app/themes/starter/assets/videos/front/pc/02_2.av1.mp4"
+   },
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 6,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 6,
+    "src": "https://corp.dsp.co.jp/app/themes/starter/assets/videos/front/pc/02_3.av1.mp4"
+   },
+   {
+    "autoplay": true,
+    "playing": true,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 6,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 3,
+    "src": "https://corp.dsp.co.jp/app/themes/starter/assets/videos/front/pc/03_1.av1.mp4"
+   },
+   {
+    "autoplay": true,
+    "playing": true,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 6,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 3,
+    "src": "https://corp.dsp.co.jp/app/themes/starter/assets/videos/front/pc/03_2.av1.mp4"
+   },
+   {
+    "autoplay": true,
+    "playing": true,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 6,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 3,
+    "src": "https://corp.dsp.co.jp/app/themes/starter/assets/videos/front/pc/03_3.av1.mp4"
+   }
+  ],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 5,
+  "infinite": 2,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": [
+    {
+     "started": false,
+     "stillPlaying": false,
+     "loop": false,
+     "controls": false,
+     "area": 50.2
+    },
+    {
+     "started": false,
+     "stillPlaying": false,
+     "loop": false,
+     "controls": false,
+     "area": 50.5
+    },
+    {
+     "started": false,
+     "stillPlaying": false,
+     "loop": false,
+     "controls": false,
+     "area": 50.2
+    },
+    {
+     "started": false,
+     "stillPlaying": false,
+     "loop": false,
+     "controls": false,
+     "area": 55.8
+    }
+   ]
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー"
+  ],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 73,
+ "score": 80,
+ "breakdown": {
+  "axe": 74,
+  "contrast": 79,
+  "keyboard": 81,
+  "structure": 92,
+  "motion": 75
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・5か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 11/53 個のテキストがAA未満（例：「お問い合わせ」2.46:1、「まずはお気軽に」2.62:1、「2026/12/16」2.83:1）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビューで5秒を過ぎても動き続ける領域（画面の約96.9%）があり、止めるボタンが見つからない（「動きを減らす」設定では止まる）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・3か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカス枠と背景のコントラストが3:1未満 41か所（例：a「」(1.4:1)、a「Top」(2.26:1)）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "幅320pxで横スクロールが発生（11pxはみ出し）"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 41 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "スマホメニュー",
+   "text": "メニューボタン「メニュー」は開閉・フォーカス管理・Escまで正しく動く"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 5,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#datasign_cmp__host,.datasign__dialogButtonTheme--index-module",
+     "html": "<button aria-expanded=\"false\" aria-controls=\"datasign_cmp__cmp_content\" class=\"datasign__dialogButtonTheme--index-module datasign__lightDialogButtonTheme--index"
+    },
+    {
+     "target": ".c-lang-switch__link.-current[aria-current=\"true\"] > span[aria-hidden=\"true\"]",
+     "html": "<span aria-hidden=\"true\">JP</span>"
+    },
+    {
+     "target": ".c-hero-news__count-current",
+     "html": "<span class=\"c-hero-news__count-current\" data-js=\"hero-news-current\">01</span>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 3,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#datasign_cmp__host,.datasign__dialogP--index-module",
+     "html": "<p class=\"datasign__dialogP--index-module\">ウェブサイトの利便性向上や広告配信などのためにサイトご利用者さまの端末情報などを利用しています。利用目的や送信先などの詳細は「確認する」よりご確認ください。</p>"
+    },
+    {
+     "target": ".c-contact__body",
+     "html": "<div class=\"c-contact__body\">"
+    },
+    {
+     "target": ".c-contact__cta > .c-cta-link__label",
+     "html": "<span class=\"c-cta-link__label\">お問い合わせ・ご相談はこちら</span>"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

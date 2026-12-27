@@ -1,0 +1,257 @@
+{
+ "id": "e9665116dd71",
+ "url": "https://outer-space.qew.design/",
+ "domain": "outer-space.qew.design",
+ "sources": [
+  "s5-style"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-28",
+ "date": "2026-12-28",
+ "auditedAt": "2026-12-27T22:54:20.623Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://outer-space.qew.design/",
+ "static": {
+  "title": "VOYAGE THROUGH OUTER SPACE｜太陽系を3Dで旅する",
+  "lang": "en",
+  "h1Count": 6,
+  "h1Text": [
+   "OUTER SPACE",
+   "",
+   "",
+   "Index",
+   "",
+   "Take the wheel"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 0,
+  "imgNoAlt": 0,
+  "ogImage": "https://outer-space.qew.design/ogp.jpg",
+  "description": "太陽系の惑星と衛星を、ひとつの宇宙の中で旅する3Dサイト。惑星のすぐそばを飛び、地表に降り立ち、内部を切り開き、探査機の軌道をたどる。"
+ },
+ "axePC": [
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 2,
+   "samples": [
+    {
+     "target": "canvas",
+     "html": "<canvas data-engine=\"three.js r180\" width=\"1440\" height=\"900\" style=\"display: block; touch-action: none;\"></canvas>"
+    },
+    {
+     "target": "#boot",
+     "html": "<div id=\"boot\" role=\"progressbar\" aria-label=\"Loading\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"68\">"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "intervals": 3,
+  "maxArea": 0,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 0,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 1,
+  "passAA": 1,
+  "passAAA": 1,
+  "min": 20.45,
+  "fails": []
+ },
+ "axeSP": [
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": "button[data-l=\"en\"]",
+     "html": "<button data-l=\"en\" aria-label=\"English\" aria-pressed=\"true\">EN</button>"
+    },
+    {
+     "target": "button[data-l=\"ja\"]",
+     "html": "<button data-l=\"ja\" aria-label=\"日本語\" lang=\"ja\" aria-pressed=\"false\">JP</button>"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "canvas",
+     "html": "<canvas data-engine=\"three.js r180\" style=\"display: block; touch-action: none;\" width=\"319\" height=\"692\"></canvas>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 2
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "intervals": 7,
+    "maxArea": 0
+   },
+   "second": null
+  },
+  "moving": {
+   "changedIntervals": 0,
+   "intervals": 7,
+   "maxArea": 0
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "intervals": 3,
+   "maxArea": 0,
+   "videos": []
+  },
+  "movingAfter5s": false,
+  "movingViews": [],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 101,
+ "score": 79,
+ "breakdown": {
+  "axe": 76,
+  "contrast": 50,
+  "keyboard": 91,
+  "structure": 92,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must have their visible text as part of their accessible name（label-content-name-mismatch・2か所・スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・2か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "測定できたテキストが 1 個だけでした（canvas・画像中心のサイトの可能性）。目視での確認を推奨"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "h1 が 6 個ある"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "読み込み5秒後に動き続ける要素なし"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "count": 2,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "button[data-l=\"en\"]",
+     "html": "<button data-l=\"en\" aria-label=\"English\" aria-pressed=\"true\">EN</button>"
+    },
+    {
+     "target": "button[data-l=\"ja\"]",
+     "html": "<button data-l=\"ja\" aria-label=\"日本語\" lang=\"ja\" aria-pressed=\"false\">JP</button>"
+    }
+   ],
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "canvas",
+     "html": "<canvas data-engine=\"three.js r180\" width=\"1440\" height=\"900\" style=\"display: block; touch-action: none;\"></canvas>"
+    },
+    {
+     "target": "#boot",
+     "html": "<div id=\"boot\" role=\"progressbar\" aria-label=\"Loading\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"68\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

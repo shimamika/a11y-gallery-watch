@@ -1,0 +1,398 @@
+{
+ "id": "8e2297b44e65",
+ "url": "https://nadnova.com/",
+ "domain": "nadnova.com",
+ "sources": [
+  "muuuuu"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-28",
+ "date": "2026-12-28",
+ "auditedAt": "2026-12-27T22:54:36.529Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://nadnova.com/",
+ "static": {
+  "title": "Nadnova Studio: websites, UI/UX and identity design",
+  "lang": "en",
+  "h1Count": 1,
+  "h1Text": [
+   "Shaping brand perception through considered design"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 55,
+  "imgNoAlt": 0,
+  "ogImage": "https://nadnova.com/assets/og/og-home.8b6b811e.jpg",
+  "description": "Nadnova is a design studio for websites, UI/UX and identity. 5 years, 100+ projects for agencies, fintech, Web3 and CPA networks, from strategy to launch."
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 7,
+   "samples": [
+    {
+     "target": ".ks-free",
+     "html": "<span class=\"ks-free\"><i></i>Available</span>"
+    },
+    {
+     "target": ".cf-f:nth-child(1) > .cf-n",
+     "html": "<span class=\"cf-n\">[01]</span>"
+    },
+    {
+     "target": ".cf-f:nth-child(2) > .cf-n",
+     "html": "<span class=\"cf-n\">[02]</span>"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 3,
+   "samples": [
+    {
+     "target": ".logo",
+     "html": "<a class=\"logo hdr-fixed\" href=\"#\" aria-label=\"Nadnova studio, home\" data-lg=\"b\"><svg><use href=\"#mark\"></use></svg><div><span>Nadnova</span> <span>studio</span"
+    },
+    {
+     "target": "img[alt=\"Semyon, founder of Nadnova\"]",
+     "html": "<img src=\"/assets/semen-red.47195921.webp\" alt=\"Semyon, founder of Nadnova\" decoding=\"async\" width=\"276\" height=\"276\">"
+    },
+    {
+     "target": ".touch > span > .rl-sr",
+     "html": "<span class=\"rl-sr\">Get in touch</span>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": true
+ },
+ "keyboard": {
+  "stops": 51,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [
+   "button「MenuMMeennuu」(1:1)"
+  ],
+  "weakOutlineCount": 1,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 104,
+  "passAA": 91,
+  "passAAA": 80,
+  "min": 1.99,
+  "fails": [
+   {
+    "text": "Together, we design the side that gets y",
+    "ratio": 1.99,
+    "fs": 52,
+    "large": true,
+    "color": "rgb(17,17,17)"
+   },
+   {
+    "text": "Agencies",
+    "ratio": 2.08,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "Web3",
+    "ratio": 2.08,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "AI products",
+    "ratio": 2.08,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "SaaS",
+    "ratio": 2.08,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "Machine",
+    "ratio": 3.84,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(0,0,0)"
+   },
+   {
+    "text": "Available",
+    "ratio": 4.08,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(229,25,15)"
+   },
+   {
+    "text": "[01]",
+    "ratio": 4.19,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(229,25,15)"
+   },
+   {
+    "text": "[02]",
+    "ratio": 4.19,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(229,25,15)"
+   },
+   {
+    "text": "[03]",
+    "ratio": 4.19,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(229,25,15)"
+   },
+   {
+    "text": "[04]",
+    "ratio": 4.19,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(229,25,15)"
+   },
+   {
+    "text": "[05]",
+    "ratio": 4.19,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(229,25,15)"
+   },
+   {
+    "text": "[06]",
+    "ratio": 4.19,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(229,25,15)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".logo",
+     "html": "<a class=\"logo hdr-fixed\" href=\"#\" aria-label=\"Nadnova studio, home\" data-lg=\"b\"><svg><use href=\"#mark\"></use></svg><div><span>Nadnova</span> <span>studio</span"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "Menu",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": true,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 16
+  },
+  "scrollVideos": [
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 26.1
+   }
+  ],
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "intervals": 7,
+    "maxArea": 0
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 0,
+   "intervals": 7,
+   "maxArea": 26.1
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": []
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "スクロール先の動画"
+  ],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 61,
+ "score": 84,
+ "breakdown": {
+  "axe": 73,
+  "contrast": 88,
+  "keyboard": 86,
+  "structure": 100,
+  "motion": 75
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・7か所・PC）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "スクロール先の動画で5秒を過ぎても動き続ける領域（画面の約26.1%）があり、止めるボタンが見つからない（「動きを減らす」設定では止まる）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・3か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 13/104 個のテキストがAA未満（例：「Together, we d」1.99:1、「Agencies」2.08:1、「Web3」2.08:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカス枠と背景のコントラストが3:1未満 1か所（例：button「MenuMMeennuu」(1:1)）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escで閉じた後、フォーカスがメニューボタンに戻らない"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 51 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 7,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": ".ks-free",
+     "html": "<span class=\"ks-free\"><i></i>Available</span>"
+    },
+    {
+     "target": ".cf-f:nth-child(1) > .cf-n",
+     "html": "<span class=\"cf-n\">[01]</span>"
+    },
+    {
+     "target": ".cf-f:nth-child(2) > .cf-n",
+     "html": "<span class=\"cf-n\">[02]</span>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 3,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".logo",
+     "html": "<a class=\"logo hdr-fixed\" href=\"#\" aria-label=\"Nadnova studio, home\" data-lg=\"b\"><svg><use href=\"#mark\"></use></svg><div><span>Nadnova</span> <span>studio</span"
+    },
+    {
+     "target": "img[alt=\"Semyon, founder of Nadnova\"]",
+     "html": "<img src=\"/assets/semen-red.47195921.webp\" alt=\"Semyon, founder of Nadnova\" decoding=\"async\" width=\"276\" height=\"276\">"
+    },
+    {
+     "target": ".touch > span > .rl-sr",
+     "html": "<span class=\"rl-sr\">Get in touch</span>"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

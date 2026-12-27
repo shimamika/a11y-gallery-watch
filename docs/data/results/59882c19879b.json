@@ -1,0 +1,756 @@
+{
+ "id": "59882c19879b",
+ "url": "https://suisho-tamako.jp/blog/index.php/2026/12/14/graph-2027/",
+ "domain": "suisho-tamako.jp",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-28",
+ "date": "2026-12-28",
+ "auditedAt": "2026-12-27T22:55:37.850Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://suisho-tamako.jp/blog/index.php/2026/12/14/graph-2027/",
+ "static": {
+  "title": "運気が高まるのは何月？水晶玉子が占う『2027年運勢グラフ』 - 水晶玉子 | エレメンタル占星術",
+  "lang": "ja",
+  "h1Count": 2,
+  "h1Text": [
+   "ブログ",
+   "運気が高まるのは何月？水晶玉子が占う『2027年運勢グラフ』"
+  ],
+  "hasMain": true,
+  "skipLink": "コンテンツへスキップ",
+  "zoomBlocked": false,
+  "imgTotal": 28,
+  "imgNoAlt": 6,
+  "ogImage": "https://rensa.s3.ap-southeast-1.amazonaws.com/images/capo_blog/2021/11/suisho.png",
+  "description": "日本一当たると話題の占い師、水晶玉子先生が2027年の運勢をグラフにしてお届け。あなたの運勢はこれからどうなっ"
+ },
+ "axePC": [
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "help": "Heading levels should only increase by one",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#custom_html-3 > h4",
+     "html": "<h4 class=\"widget-title\">新着記事</h4>"
+    }
+   ]
+  },
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".\\32 022:nth-child(10) > div:nth-child(2) > p:nth-child(1) > .no-lightbox > img[decoding=\"async\"]",
+     "html": "<img decoding=\"async\" src=\"https://rensa.s3.ap-southeast-1.amazonaws.com/images/capo_blog/2021/12/banner3.jpg\">"
+    },
+    {
+     "target": ".\\32 022:nth-child(11) > div:nth-child(2) > p:nth-child(1) > .no-lightbox > img[decoding=\"async\"]",
+     "html": "<img decoding=\"async\" src=\"https://rensa.s3.ap-southeast-1.amazonaws.com/images/capo_blog/2021/12/banner7.jpg\">"
+    }
+   ]
+  },
+  {
+   "id": "landmark-contentinfo-is-top-level",
+   "impact": "moderate",
+   "help": "Contentinfo landmark should not be contained in another landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-contentinfo-is-top-level?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#copyright",
+     "html": "<div id=\"copyright\" class=\"clr\" role=\"contentinfo\">\n\t\t\t\t<a href=\"https://rensa.co.jp\"><u>(C) Rensa Co., Ltd.</u></a>\t\t\t</div>"
+    }
+   ]
+  },
+  {
+   "id": "landmark-no-duplicate-contentinfo",
+   "impact": "moderate",
+   "help": "Document should not have more than one contentinfo landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-no-duplicate-contentinfo?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#footer",
+     "html": "<footer id=\"footer\" class=\"site-footer\" itemscope=\"itemscope\" itemtype=\"https://schema.org/WPFooter\" role=\"contentinfo\">"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#footer",
+     "html": "<footer id=\"footer\" class=\"site-footer\" itemscope=\"itemscope\" itemtype=\"https://schema.org/WPFooter\" role=\"contentinfo\">"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 8,
+   "samples": [
+    {
+     "target": ".\\32 022:nth-child(10) > div:nth-child(2) > p:nth-child(1) > .no-lightbox",
+     "html": "<a href=\"https://suisho-tamako.jp/pre/love520\" class=\"no-lightbox\"><img decoding=\"async\" src=\"https://rensa.s3.ap-southeast-1.amazonaws.com/images/capo_blog/202"
+    },
+    {
+     "target": ".\\32 022:nth-child(11) > div:nth-child(2) > p:nth-child(1) > .no-lightbox",
+     "html": "<a href=\"https://suisho-tamako.jp/pre/marriage520\" class=\"no-lightbox\"><img decoding=\"async\" src=\"https://rensa.s3.ap-southeast-1.amazonaws.com/images/capo_blog"
+    },
+    {
+     "target": "#pt-cv-view-4ff26cd71y > .pt-cv-page[data-id=\"pt-cv-page-1\"][data-cvc=\"1\"] > .col-md-12.col-sm-12.col-xs-12:nth-child(1) > .pt-cv-ifield > .pt-cv-href-thumbnail.pt-cv-thumb-left._self",
+     "html": "<a href=\"https://suisho-tamako.jp/blog/index.php/2026/12/14/graph-2027/\" class=\"_self pt-cv-href-thumbnail pt-cv-thumb-left\" target=\"_self\"></a>"
+    }
+   ]
+  },
+  {
+   "id": "select-name",
+   "impact": "critical",
+   "help": "Select element must have an accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/select-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 3,
+   "samples": [
+    {
+     "target": ".birthYear",
+     "html": "<select style=\"width: 10rem;\" class=\"birthYear\" name=\"birthYear\" onchange=\"changeBirthday(this);\">"
+    },
+    {
+     "target": ".birthMonth",
+     "html": "<select style=\"width: 6rem;\" class=\"birthMonth\" name=\"birthMonth\" onchange=\"changeBirthday(this);\">"
+    },
+    {
+     "target": ".birthDay",
+     "html": "<select style=\"width: 6rem;\" class=\"birthDay\" name=\"birthDay\" onchange=\"changeBirthday(this);\">"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 80,
+  "trapped": false,
+  "indicatorRatio": 0.175,
+  "noIndicator": [
+   "a「水晶玉子 | エレメンタル占星術」",
+   "a「人生」",
+   "a「水晶玉子」",
+   "input「」",
+   "select「1970 1941 1942 1943 1944 1945 1946 1947 」",
+   "select「1 2 3 4 5 6 7 8 9 10 11 12」",
+   "select「1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 1」",
+   "input「」",
+   "a「」",
+   "a「運気が高まるのは何月？水晶玉子が占う『2027年運勢グラフ』」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 230,
+  "passAA": 226,
+  "passAAA": 218,
+  "min": 4.22,
+  "fails": [
+   {
+    "text": "2027年あなたの運勢を占う",
+    "ratio": 4.22,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(243,243,243)"
+   },
+   {
+    "text": "あなたの恋愛運を占う",
+    "ratio": 4.22,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(243,243,243)"
+   },
+   {
+    "text": "あなたの結婚運を占う",
+    "ratio": 4.22,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(243,243,243)"
+   },
+   {
+    "text": "無料で運勢を占う",
+    "ratio": 4.22,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(243,243,243)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 4,
+   "samples": [
+    {
+     "target": "div:nth-child(7) > a > button",
+     "html": "<button style=\"border-radius: 12px; border: none; background-color: #3366ff; margin: 0 0 10% 0; padding: 13px 40px; color: #f3f3f3;\">2027年あなたの運勢を占う</button>"
+    },
+    {
+     "target": ".\\32 022:nth-child(10) > div:nth-child(6) > a > button",
+     "html": "<button style=\"border-radius: 12px; border: none; background-color: #3366ff; margin: 0 0 10% 0; padding: 13px 40px; color: #f3f3f3;\">あなたの恋愛運を占う</button>"
+    },
+    {
+     "target": ".\\32 022:nth-child(11) > div:nth-child(6) > a > button",
+     "html": "<button style=\"border-radius: 12px; border: none; background-color: #3366ff; margin: 0 0 10% 0; padding: 13px 40px; color: #f3f3f3;\">あなたの結婚運を占う</button>"
+    }
+   ]
+  },
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "help": "Heading levels should only increase by one",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#custom_html-3 > h4",
+     "html": "<h4 class=\"widget-title\">新着記事</h4>"
+    }
+   ]
+  },
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".\\32 022:nth-child(10) > div:nth-child(2) > p:nth-child(1) > .no-lightbox > img[decoding=\"async\"]",
+     "html": "<img decoding=\"async\" src=\"https://rensa.s3.ap-southeast-1.amazonaws.com/images/capo_blog/2021/12/banner3.jpg\">"
+    },
+    {
+     "target": ".\\32 022:nth-child(11) > div:nth-child(2) > p:nth-child(1) > .no-lightbox > img[decoding=\"async\"]",
+     "html": "<img decoding=\"async\" src=\"https://rensa.s3.ap-southeast-1.amazonaws.com/images/capo_blog/2021/12/banner7.jpg\">"
+    }
+   ]
+  },
+  {
+   "id": "landmark-contentinfo-is-top-level",
+   "impact": "moderate",
+   "help": "Contentinfo landmark should not be contained in another landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-contentinfo-is-top-level?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#copyright",
+     "html": "<div id=\"copyright\" class=\"clr\" role=\"contentinfo\">\n\t\t\t\t<a href=\"https://rensa.co.jp\"><u>(C) Rensa Co., Ltd.</u></a>\t\t\t</div>"
+    }
+   ]
+  },
+  {
+   "id": "landmark-no-duplicate-contentinfo",
+   "impact": "moderate",
+   "help": "Document should not have more than one contentinfo landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-no-duplicate-contentinfo?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#footer",
+     "html": "<footer id=\"footer\" class=\"site-footer\" itemscope=\"itemscope\" itemtype=\"https://schema.org/WPFooter\" role=\"contentinfo\">"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#footer",
+     "html": "<footer id=\"footer\" class=\"site-footer\" itemscope=\"itemscope\" itemtype=\"https://schema.org/WPFooter\" role=\"contentinfo\">"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 8,
+   "samples": [
+    {
+     "target": ".\\32 022:nth-child(10) > div:nth-child(2) > p:nth-child(1) > .no-lightbox",
+     "html": "<a href=\"https://suisho-tamako.jp/pre/love520\" class=\"no-lightbox\"><img decoding=\"async\" src=\"https://rensa.s3.ap-southeast-1.amazonaws.com/images/capo_blog/202"
+    },
+    {
+     "target": ".\\32 022:nth-child(11) > div:nth-child(2) > p:nth-child(1) > .no-lightbox",
+     "html": "<a href=\"https://suisho-tamako.jp/pre/marriage520\" class=\"no-lightbox\"><img decoding=\"async\" src=\"https://rensa.s3.ap-southeast-1.amazonaws.com/images/capo_blog"
+    },
+    {
+     "target": "#pt-cv-view-4ff26cd71y > .pt-cv-page[data-id=\"pt-cv-page-1\"][data-cvc=\"1\"] > .col-md-12.col-sm-12.col-xs-12:nth-child(1) > .pt-cv-ifield > .pt-cv-href-thumbnail.pt-cv-thumb-left._self",
+     "html": "<a href=\"https://suisho-tamako.jp/blog/index.php/2026/12/14/graph-2027/\" class=\"_self pt-cv-href-thumbnail pt-cv-thumb-left\" target=\"_self\"></a>"
+    }
+   ]
+  },
+  {
+   "id": "select-name",
+   "impact": "critical",
+   "help": "Select element must have an accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/select-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 3,
+   "samples": [
+    {
+     "target": ".birthYear",
+     "html": "<select style=\"width: 10rem;\" class=\"birthYear\" name=\"birthYear\" onchange=\"changeBirthday(this);\">"
+    },
+    {
+     "target": ".birthMonth",
+     "html": "<select style=\"width: 6rem;\" class=\"birthMonth\" name=\"birthMonth\" onchange=\"changeBirthday(this);\">"
+    },
+    {
+     "target": ".birthDay",
+     "html": "<select style=\"width: 6rem;\" class=\"birthDay\" name=\"birthDay\" onchange=\"changeBirthday(this);\">"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 3,
+   "samples": [
+    {
+     "target": ".\\32 022:nth-child(10) > div:nth-child(6) > a",
+     "html": "<a style=\"display: flex; justify-content: center; text-decoration: none;\" href=\"https://suisho-tamako.jp/guest_category_menu/gachi_love\">"
+    },
+    {
+     "target": ".\\32 022:nth-child(11) > div:nth-child(6) > a",
+     "html": "<a style=\"display: flex; justify-content: center; text-decoration: none;\" href=\"https://suisho-tamako.jp/guest_category_menu/marriage\"><br><button style=\"border"
+    },
+    {
+     "target": "div:nth-child(16) > div > a",
+     "html": "<a style=\"display: flex; justify-content: center; text-decoration: none;\" href=\"https://suisho-tamako.jp/guest_category_menu/2027\"><br><button style=\"border-rad"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 0
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "maxArea": 0,
+    "intervals": 7
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 7
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": []
+  },
+  "movingAfter5s": false,
+  "movingViews": [],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 67,
+ "score": 65,
+ "breakdown": {
+  "axe": 0,
+  "contrast": 98,
+  "keyboard": 65,
+  "structure": 85,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[致命的] Images must have alternative text（image-alt・2か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[致命的] Select element must have an accessible name（select-name・3か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Links must have discernible text（link-name・8か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・4か所・スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] All touch targets must be 24px large, or leave sufficient space（target-size・3か所・スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 83%（例：a「水晶玉子 | エレメンタル占星術」、a「人生」、a「水晶玉子」）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Heading levels should only increase by one（heading-order・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Contentinfo landmark should not be contained in another landmark（landmark-contentinfo-is-top-level・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Document should not have more than one contentinfo landmark（landmark-no-duplicate-contentinfo・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Landmarks should have a unique role or role/label/title (i.e. accessible name) combination（landmark-unique・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 4/230 個のテキストがAA未満（例：「2027年あなたの運勢を占う」4.22:1、「あなたの恋愛運を占う」4.22:1、「あなたの結婚運を占う」4.22:1）"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "h1 が 2 個ある"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "alt 属性がない画像 6個"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "読み込み5秒後に動き続ける要素なし"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".\\32 022:nth-child(10) > div:nth-child(2) > p:nth-child(1) > .no-lightbox > img[decoding=\"async\"]",
+     "html": "<img decoding=\"async\" src=\"https://rensa.s3.ap-southeast-1.amazonaws.com/images/capo_blog/2021/12/banner3.jpg\">"
+    },
+    {
+     "target": ".\\32 022:nth-child(11) > div:nth-child(2) > p:nth-child(1) > .no-lightbox > img[decoding=\"async\"]",
+     "html": "<img decoding=\"async\" src=\"https://rensa.s3.ap-southeast-1.amazonaws.com/images/capo_blog/2021/12/banner7.jpg\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ]
+  },
+  {
+   "id": "select-name",
+   "impact": "critical",
+   "help": "Select element must have an accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/select-name?application=axeAPI",
+   "count": 3,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".birthYear",
+     "html": "<select style=\"width: 10rem;\" class=\"birthYear\" name=\"birthYear\" onchange=\"changeBirthday(this);\">"
+    },
+    {
+     "target": ".birthMonth",
+     "html": "<select style=\"width: 6rem;\" class=\"birthMonth\" name=\"birthMonth\" onchange=\"changeBirthday(this);\">"
+    },
+    {
+     "target": ".birthDay",
+     "html": "<select style=\"width: 6rem;\" class=\"birthDay\" name=\"birthDay\" onchange=\"changeBirthday(this);\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "count": 8,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".\\32 022:nth-child(10) > div:nth-child(2) > p:nth-child(1) > .no-lightbox",
+     "html": "<a href=\"https://suisho-tamako.jp/pre/love520\" class=\"no-lightbox\"><img decoding=\"async\" src=\"https://rensa.s3.ap-southeast-1.amazonaws.com/images/capo_blog/202"
+    },
+    {
+     "target": ".\\32 022:nth-child(11) > div:nth-child(2) > p:nth-child(1) > .no-lightbox",
+     "html": "<a href=\"https://suisho-tamako.jp/pre/marriage520\" class=\"no-lightbox\"><img decoding=\"async\" src=\"https://rensa.s3.ap-southeast-1.amazonaws.com/images/capo_blog"
+    },
+    {
+     "target": "#pt-cv-view-4ff26cd71y > .pt-cv-page[data-id=\"pt-cv-page-1\"][data-cvc=\"1\"] > .col-md-12.col-sm-12.col-xs-12:nth-child(1) > .pt-cv-ifield > .pt-cv-href-thumbnail.pt-cv-thumb-left._self",
+     "html": "<a href=\"https://suisho-tamako.jp/blog/index.php/2026/12/14/graph-2027/\" class=\"_self pt-cv-href-thumbnail pt-cv-thumb-left\" target=\"_self\"></a>"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 4,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "div:nth-child(7) > a > button",
+     "html": "<button style=\"border-radius: 12px; border: none; background-color: #3366ff; margin: 0 0 10% 0; padding: 13px 40px; color: #f3f3f3;\">2027年あなたの運勢を占う</button>"
+    },
+    {
+     "target": ".\\32 022:nth-child(10) > div:nth-child(6) > a > button",
+     "html": "<button style=\"border-radius: 12px; border: none; background-color: #3366ff; margin: 0 0 10% 0; padding: 13px 40px; color: #f3f3f3;\">あなたの恋愛運を占う</button>"
+    },
+    {
+     "target": ".\\32 022:nth-child(11) > div:nth-child(6) > a > button",
+     "html": "<button style=\"border-radius: 12px; border: none; background-color: #3366ff; margin: 0 0 10% 0; padding: 13px 40px; color: #f3f3f3;\">あなたの結婚運を占う</button>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "count": 3,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".\\32 022:nth-child(10) > div:nth-child(6) > a",
+     "html": "<a style=\"display: flex; justify-content: center; text-decoration: none;\" href=\"https://suisho-tamako.jp/guest_category_menu/gachi_love\">"
+    },
+    {
+     "target": ".\\32 022:nth-child(11) > div:nth-child(6) > a",
+     "html": "<a style=\"display: flex; justify-content: center; text-decoration: none;\" href=\"https://suisho-tamako.jp/guest_category_menu/marriage\"><br><button style=\"border"
+    },
+    {
+     "target": "div:nth-child(16) > div > a",
+     "html": "<a style=\"display: flex; justify-content: center; text-decoration: none;\" href=\"https://suisho-tamako.jp/guest_category_menu/2027\"><br><button style=\"border-rad"
+    }
+   ],
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ]
+  },
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "help": "Heading levels should only increase by one",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#custom_html-3 > h4",
+     "html": "<h4 class=\"widget-title\">新着記事</h4>"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "landmark-contentinfo-is-top-level",
+   "impact": "moderate",
+   "help": "Contentinfo landmark should not be contained in another landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-contentinfo-is-top-level?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#copyright",
+     "html": "<div id=\"copyright\" class=\"clr\" role=\"contentinfo\">\n\t\t\t\t<a href=\"https://rensa.co.jp\"><u>(C) Rensa Co., Ltd.</u></a>\t\t\t</div>"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "landmark-no-duplicate-contentinfo",
+   "impact": "moderate",
+   "help": "Document should not have more than one contentinfo landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-no-duplicate-contentinfo?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#footer",
+     "html": "<footer id=\"footer\" class=\"site-footer\" itemscope=\"itemscope\" itemtype=\"https://schema.org/WPFooter\" role=\"contentinfo\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#footer",
+     "html": "<footer id=\"footer\" class=\"site-footer\" itemscope=\"itemscope\" itemtype=\"https://schema.org/WPFooter\" role=\"contentinfo\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}
