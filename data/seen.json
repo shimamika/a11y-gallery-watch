@@ -2408,7 +2408,8 @@
   "firstSeen": "2026-12-10",
   "sources": [
    "s5-style",
-   "sankoudesign"
+   "sankoudesign",
+   "good-web-design"
   ]
  },
  "https://mirapro.miraillu.co.jp/": {
@@ -3569,7 +3570,9 @@
  "https://recruit.sa-nu.com/": {
   "firstSeen": "2026-12-27",
   "sources": [
-   "webdesigngarden"
+   "webdesigngarden",
+   "good-web-design",
+   "muuuuu"
   ]
  },
  "https://lab.daikifujita.com/": {
@@ -3622,6 +3625,66 @@
  },
  "https://suisho-tamako.jp/blog/index.php/2026/12/14/graph-2027/": {
   "firstSeen": "2026-12-28",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://picryl.com/": {
+  "firstSeen": "2026-12-29",
+  "sources": [
+   "good-web-design"
+  ]
+ },
+ "https://www.eco-oirase.com/": {
+  "firstSeen": "2026-12-29",
+  "sources": [
+   "io3000"
+  ]
+ },
+ "https://www.meisei-u.ac.jp/": {
+  "firstSeen": "2026-12-29",
+  "sources": [
+   "io3000"
+  ]
+ },
+ "https://giordanobetti.com/": {
+  "firstSeen": "2026-12-29",
+  "sources": [
+   "brilliantdesign"
+  ]
+ },
+ "https://akarieda.com/": {
+  "firstSeen": "2026-12-29",
+  "sources": [
+   "brilliantdesign"
+  ]
+ },
+ "https://copia-group.co.jp/": {
+  "firstSeen": "2026-12-29",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://www.skword.co.jp/": {
+  "firstSeen": "2026-12-29",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://kozarie.com/": {
+  "firstSeen": "2026-12-29",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://www.jwasugito.com/": {
+  "firstSeen": "2026-12-29",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://tanigawa-group.com/lp/mukumuku56/": {
+  "firstSeen": "2026-12-29",
   "sources": [
    "prtimes"
   ]

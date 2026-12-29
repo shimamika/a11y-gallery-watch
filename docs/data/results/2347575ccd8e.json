@@ -1,0 +1,601 @@
+{
+ "id": "2347575ccd8e",
+ "url": "https://www.jwasugito.com/",
+ "domain": "jwasugito.com",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-29",
+ "date": "2026-12-29",
+ "auditedAt": "2026-12-29T02:29:22.387Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.jwasugito.com/",
+ "static": {
+  "title": "放課後等デイサービス・児童発達支援｜埼玉県杉戸町｜児童デイすぎと",
+  "lang": "ja",
+  "h1Count": 0,
+  "h1Text": [],
+  "hasMain": false,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 19,
+  "imgNoAlt": 0,
+  "ogImage": "https://www.jwasugito.com/sys/wp-content/uploads/2017/12/17db4d00d4b3ca1a66b8444ce0d7cff6.jpg",
+  "description": "杉戸町の放課後等デイサービス・児童発達支援「児童デイすぎと」です。今しかない大切な時期だからこそ、ひとりひとりの発達や特性に合わせた７つのスキルアッププログラムで、「遊ぶこと」で様々な感覚を学び、「体験すること」で豊かな感性を育み、「役割を持つこと」で自立心自尊心を育て、将来が見通せるよう精一杯支援しています。お気軽に"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 20,
+   "samples": [
+    {
+     "target": "header > div:nth-child(1)",
+     "html": "<div style=\"background:var(--green);color:#fff;font-size:13px;padding:6px 16px;text-align:center;font-weight:700\">お電話 0480-53-6719（FAX兼用）｜受付 月〜金 10:00〜18:00（土日祝"
+    },
+    {
+     "target": "a[href$=\"jwasugito.com/\"] > div:nth-child(3)",
+     "html": "<div style=\"font-size:11px;color:var(--green);font-weight:700;letter-spacing:.08em\">GROW TOGETHER, STEP BY STEP.</div>"
+    },
+    {
+     "target": "#about > h2 > em",
+     "html": "<em>寄り添う場所。</em>"
+    }
+   ]
+  },
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "help": "Document should have one main landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html dir=\"ltr\" lang=\"ja\" prefix=\"og: https://ogp.me/ns#\">"
+    }
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html dir=\"ltr\" lang=\"ja\" prefix=\"og: https://ogp.me/ns#\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 22,
+   "samples": [
+    {
+     "target": "#about > h2",
+     "html": "<h2 class=\"h2\">「やってみたい」に、<em>寄り添う場所。</em></h2>"
+    },
+    {
+     "target": "#about > .lead",
+     "html": "<p class=\"lead\">遊びも、学びも、一人ひとりのペースで。毎日の小さな成長を、ご家族と一緒に育てます。</p>"
+    },
+    {
+     "target": "#about > .grid",
+     "html": "<div class=\"grid\" style=\"align-items:center\">"
+    }
+   ]
+  },
+  {
+   "id": "scrollable-region-focusable",
+   "impact": "serious",
+   "help": "Scrollable region must have keyboard access",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag211",
+    "wcag213"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#jw-hero",
+     "html": "<div id=\"jw-hero\" style=\"display:flex;overflow-x:auto;scrollbar-width:none;scroll-snap-type:x mandatory;gap:12px;border-radius:24px\">"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 28,
+  "trapped": true,
+  "indicatorRatio": 0.8928571428571429,
+  "noIndicator": [
+   "iframe「児童デイすぎとの地図」",
+   "iframe「児童デイすぎとの地図」",
+   "iframe「児童デイすぎとの地図」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 112,
+  "passAA": 80,
+  "passAAA": 65,
+  "min": 1.79,
+  "fails": [
+   {
+    "text": "お気軽に",
+    "ratio": 1.79,
+    "fs": 40,
+    "large": true,
+    "color": "rgb(252,211,77)"
+   },
+   {
+    "text": "7つ",
+    "ratio": 2,
+    "fs": 40,
+    "large": true,
+    "color": "rgb(108,179,63)"
+   },
+   {
+    "text": "対象：小学校中学年くらいから高校生まで",
+    "ratio": 2.06,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(243,154,30)"
+   },
+   {
+    "text": "対象：未就学児から小学校低学年くらいまで",
+    "ratio": 2.06,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(243,154,30)"
+   },
+   {
+    "text": "ぎ",
+    "ratio": 2.06,
+    "fs": 20,
+    "large": true,
+    "color": "rgb(243,154,30)"
+   },
+   {
+    "text": "ぎ",
+    "ratio": 2.17,
+    "fs": 26,
+    "large": true,
+    "color": "rgb(243,154,30)"
+   },
+   {
+    "text": "1",
+    "ratio": 2.22,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "2",
+    "ratio": 2.22,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "3",
+    "ratio": 2.22,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "4",
+    "ratio": 2.22,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "5",
+    "ratio": 2.22,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "6",
+    "ratio": 2.22,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "7",
+    "ratio": 2.22,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "す",
+    "ratio": 2.39,
+    "fs": 20,
+    "large": true,
+    "color": "rgb(108,179,63)"
+   },
+   {
+    "text": "と",
+    "ratio": 2.39,
+    "fs": 20,
+    "large": true,
+    "color": "rgb(108,179,63)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 20,
+   "samples": [
+    {
+     "target": "header > div:nth-child(1)",
+     "html": "<div style=\"background:var(--green);color:#fff;font-size:13px;padding:6px 16px;text-align:center;font-weight:700\">お電話 0480-53-6719（FAX兼用）｜受付 月〜金 10:00〜18:00（土日祝"
+    },
+    {
+     "target": "a[href$=\"jwasugito.com/\"] > div:nth-child(3)",
+     "html": "<div style=\"font-size:11px;color:var(--green);font-weight:700;letter-spacing:.08em\">GROW TOGETHER, STEP BY STEP.</div>"
+    },
+    {
+     "target": "#about > h2 > em",
+     "html": "<em>寄り添う場所。</em>"
+    }
+   ]
+  },
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "help": "Document should have one main landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html dir=\"ltr\" lang=\"ja\" prefix=\"og: https://ogp.me/ns#\">"
+    }
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html dir=\"ltr\" lang=\"ja\" prefix=\"og: https://ogp.me/ns#\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 22,
+   "samples": [
+    {
+     "target": "#about > h2",
+     "html": "<h2 class=\"h2\">「やってみたい」に、<em>寄り添う場所。</em></h2>"
+    },
+    {
+     "target": "#about > .lead",
+     "html": "<p class=\"lead\">遊びも、学びも、一人ひとりのペースで。毎日の小さな成長を、ご家族と一緒に育てます。</p>"
+    },
+    {
+     "target": "#about > .grid",
+     "html": "<div class=\"grid\" style=\"align-items:center\">"
+    }
+   ]
+  },
+  {
+   "id": "scrollable-region-focusable",
+   "impact": "serious",
+   "help": "Scrollable region must have keyboard access",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag211",
+    "wcag213"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#jw-hero",
+     "html": "<div id=\"jw-hero\" style=\"display:flex;overflow-x:auto;scrollbar-width:none;scroll-snap-type:x mandatory;gap:12px;border-radius:24px\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 3,
+   "cells": 0,
+   "fps": 12
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 2,
+    "intervals": 7,
+    "maxArea": 65.6
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 2,
+   "intervals": 7,
+   "maxArea": 65.6
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": []
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー"
+  ],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 59,
+ "score": 65,
+ "breakdown": {
+  "axe": 38,
+  "contrast": 71,
+  "keyboard": 81,
+  "structure": 71,
+  "motion": 75
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・20か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Scrollable region must have keyboard access（scrollable-region-focusable・1か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 32/112 個のテキストがAA未満（例：「お気軽に」1.79:1、「7つ」2:1、「対象：小学校中学年くらいから」2.06:1）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 11%（例：iframe「児童デイすぎとの地図」、iframe「児童デイすぎとの地図」、iframe「児童デイすぎとの地図」）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスが同じ要素から抜け出せない（キーボードトラップ）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビューで5秒を過ぎても動き続ける領域（画面の約65.6%）があり、止めるボタンが見つからない（「動きを減らす」設定では止まる）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Document should have one main landmark（landmark-one-main・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Page should contain a level-one heading（page-has-heading-one・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・22か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "h1 がない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "main ランドマークがない"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 20,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "header > div:nth-child(1)",
+     "html": "<div style=\"background:var(--green);color:#fff;font-size:13px;padding:6px 16px;text-align:center;font-weight:700\">お電話 0480-53-6719（FAX兼用）｜受付 月〜金 10:00〜18:00（土日祝"
+    },
+    {
+     "target": "a[href$=\"jwasugito.com/\"] > div:nth-child(3)",
+     "html": "<div style=\"font-size:11px;color:var(--green);font-weight:700;letter-spacing:.08em\">GROW TOGETHER, STEP BY STEP.</div>"
+    },
+    {
+     "target": "#about > h2 > em",
+     "html": "<em>寄り添う場所。</em>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "scrollable-region-focusable",
+   "impact": "serious",
+   "help": "Scrollable region must have keyboard access",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#jw-hero",
+     "html": "<div id=\"jw-hero\" style=\"display:flex;overflow-x:auto;scrollbar-width:none;scroll-snap-type:x mandatory;gap:12px;border-radius:24px\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag211",
+    "wcag213"
+   ]
+  },
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "help": "Document should have one main landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html dir=\"ltr\" lang=\"ja\" prefix=\"og: https://ogp.me/ns#\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "help": "Page should contain a level-one heading",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html dir=\"ltr\" lang=\"ja\" prefix=\"og: https://ogp.me/ns#\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 22,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#about > h2",
+     "html": "<h2 class=\"h2\">「やってみたい」に、<em>寄り添う場所。</em></h2>"
+    },
+    {
+     "target": "#about > .lead",
+     "html": "<p class=\"lead\">遊びも、学びも、一人ひとりのペースで。毎日の小さな成長を、ご家族と一緒に育てます。</p>"
+    },
+    {
+     "target": "#about > .grid",
+     "html": "<div class=\"grid\" style=\"align-items:center\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

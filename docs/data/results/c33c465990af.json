@@ -1,0 +1,503 @@
+{
+ "id": "c33c465990af",
+ "url": "https://tanigawa-group.com/lp/mukumuku56/",
+ "domain": "tanigawa-group.com",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-29",
+ "date": "2026-12-29",
+ "auditedAt": "2026-12-29T02:29:52.078Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://tanigawa-group.com/lp/mukumuku56/",
+ "static": {
+  "title": "むくむく材で、ぬくもりの冬。｜株式会社谷川建設",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "谷川建設"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 58,
+  "imgNoAlt": 3,
+  "ogImage": "",
+  "description": "むくむく材とは、谷川建設がこだわる、原木から切り出した天然の無垢材のこと。本物の木ならではの質感や自然な風合いを、毎日の暮らしの中で楽しめます。木の心地よさ、ぬくもり体験は住宅展示場で。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 6,
+   "samples": [
+    {
+     "target": "li[data-tab=\"saga\"]",
+     "html": "<li class=\"q_a_btn rela\" data-tab=\"saga\">\n                        佐賀県\n                    </li>"
+    },
+    {
+     "target": "li[data-tab=\"kumamoto\"]",
+     "html": "<li class=\"q_a_btn rela\" data-tab=\"kumamoto\">\n                        熊本県\n                    </li>"
+    },
+    {
+     "target": "li[data-tab=\"kagoshima\"]",
+     "html": "<li class=\"q_a_btn rela\" data-tab=\"kagoshima\">\n                        鹿児島\n                    </li>"
+    }
+   ]
+  },
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ],
+   "count": 3,
+   "samples": [
+    {
+     "target": "img[src$=\"about_img01.png\"]",
+     "html": "<img src=\"images/about_img01.png\" class=\"respon\">"
+    },
+    {
+     "target": "img[src$=\"about_img02.png\"]",
+     "html": "<img src=\"images/about_img02.png\" class=\"respon\">"
+    },
+    {
+     "target": "img[src$=\"about_img03.png\"]",
+     "html": "<img src=\"images/about_img03.png\" class=\"respon\">"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".drawer",
+     "html": "<nav class=\"drawer\">\n\t\t\t\t\t<ul class=\"head_nav_fl\">\n                        <li><a href=\"#nav01\">むくむく材とは</a></li>\n\t\t\t\t\t\t<li><a href=\"#nav02\">展示場について</a></li>\n\t\t\t"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".block",
+     "html": "<a href=\"https://tanigawa-group.com/housing/\" target=\"_blank\" class=\"center block\">\n            <img src=\"images/footer_logo.png\" class=\"max_respon\" alt=\"\">\n   "
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "intervals": 3,
+  "maxArea": 0,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 1,
+  "infiniteNormal": 1,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 9,
+  "trapped": true,
+  "indicatorRatio": 0,
+  "noIndicator": [
+   "a「」",
+   "a「むくむく材とは」",
+   "a「展示場について」",
+   "a「CM」",
+   "a「お近くの展示場」",
+   "a「」",
+   "iframe「YouTube video player」",
+   "iframe「YouTube video player」",
+   "iframe「YouTube video player」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 19,
+  "passAA": 11,
+  "passAAA": 11,
+  "min": 1.59,
+  "fails": [
+   {
+    "text": "CM",
+    "ratio": 1.59,
+    "fs": 18,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "むくむく材とは",
+    "ratio": 1.64,
+    "fs": 18,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "佐賀県",
+    "ratio": 3.95,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "熊本県",
+    "ratio": 3.95,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "鹿児島",
+    "ratio": 3.95,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "広島県",
+    "ratio": 3.95,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "福岡県",
+    "ratio": 3.95,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "大分県",
+    "ratio": 3.95,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 6,
+   "samples": [
+    {
+     "target": "li[data-tab=\"saga\"]",
+     "html": "<li class=\"q_a_btn rela\" data-tab=\"saga\">\n                        佐賀県\n                    </li>"
+    },
+    {
+     "target": "li[data-tab=\"kumamoto\"]",
+     "html": "<li class=\"q_a_btn rela\" data-tab=\"kumamoto\">\n                        熊本県\n                    </li>"
+    },
+    {
+     "target": "li[data-tab=\"kagoshima\"]",
+     "html": "<li class=\"q_a_btn rela\" data-tab=\"kagoshima\">\n                        鹿児島\n                    </li>"
+    }
+   ]
+  },
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ],
+   "count": 3,
+   "samples": [
+    {
+     "target": "img[src$=\"about_img01.png\"]",
+     "html": "<img src=\"images/about_img01.png\" class=\"respon\">"
+    },
+    {
+     "target": "img[src$=\"about_img02.png\"]",
+     "html": "<img src=\"images/about_img02.png\" class=\"respon\">"
+    },
+    {
+     "target": "img[src$=\"about_img03.png\"]",
+     "html": "<img src=\"images/about_img03.png\" class=\"respon\">"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".block",
+     "html": "<a href=\"https://tanigawa-group.com/housing/\" target=\"_blank\" class=\"center block\">\n            <img src=\"images/footer_logo.png\" class=\"max_respon\" alt=\"\">\n   "
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 60
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "intervals": 7,
+    "maxArea": 0
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 0,
+   "intervals": 7,
+   "maxArea": 0
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [
+   {
+    "host": "youtube",
+    "autoplay": false,
+    "muted": false,
+    "cc": false
+   }
+  ],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 1,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "intervals": 3,
+   "maxArea": 0,
+   "videos": []
+  },
+  "movingAfter5s": false,
+  "movingViews": [],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 91,
+ "score": 61,
+ "breakdown": {
+  "axe": 33,
+  "contrast": 58,
+  "keyboard": 44,
+  "structure": 96,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[致命的] Images must have alternative text（image-alt・3か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・6か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Links must have discernible text（link-name・1か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 8/19 個のテキストがAA未満（例：「CM」1.59:1、「むくむく材とは」1.64:1、「佐賀県」3.95:1）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 100%（例：a「」、a「むくむく材とは」、a「展示場について」）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスが同じ要素から抜け出せない（キーボードトラップ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Landmarks should have a unique role or role/label/title (i.e. accessible name) combination（landmark-unique・1か所・PC）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "alt 属性がない画像 3個"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "埋め込み動画 1本（youtube）：字幕の有無は目視で確認"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "読み込み5秒後に動き続ける要素なし"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "count": 3,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "img[src$=\"about_img01.png\"]",
+     "html": "<img src=\"images/about_img01.png\" class=\"respon\">"
+    },
+    {
+     "target": "img[src$=\"about_img02.png\"]",
+     "html": "<img src=\"images/about_img02.png\" class=\"respon\">"
+    },
+    {
+     "target": "img[src$=\"about_img03.png\"]",
+     "html": "<img src=\"images/about_img03.png\" class=\"respon\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 6,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "li[data-tab=\"saga\"]",
+     "html": "<li class=\"q_a_btn rela\" data-tab=\"saga\">\n                        佐賀県\n                    </li>"
+    },
+    {
+     "target": "li[data-tab=\"kumamoto\"]",
+     "html": "<li class=\"q_a_btn rela\" data-tab=\"kumamoto\">\n                        熊本県\n                    </li>"
+    },
+    {
+     "target": "li[data-tab=\"kagoshima\"]",
+     "html": "<li class=\"q_a_btn rela\" data-tab=\"kagoshima\">\n                        鹿児島\n                    </li>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".block",
+     "html": "<a href=\"https://tanigawa-group.com/housing/\" target=\"_blank\" class=\"center block\">\n            <img src=\"images/footer_logo.png\" class=\"max_respon\" alt=\"\">\n   "
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": ".drawer",
+     "html": "<nav class=\"drawer\">\n\t\t\t\t\t<ul class=\"head_nav_fl\">\n                        <li><a href=\"#nav01\">むくむく材とは</a></li>\n\t\t\t\t\t\t<li><a href=\"#nav02\">展示場について</a></li>\n\t\t\t"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

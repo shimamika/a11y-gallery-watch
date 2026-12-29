@@ -1,0 +1,254 @@
+{
+ "id": "1a7b38afeb20",
+ "url": "https://giordanobetti.com/",
+ "domain": "giordanobetti.com",
+ "sources": [
+  "brilliantdesign"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-29",
+ "date": "2026-12-29",
+ "auditedAt": "2026-12-29T02:26:38.944Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://giordanobetti.com/",
+ "static": {
+  "title": "Giordano Betti - Independent Cinematographer",
+  "lang": "en",
+  "h1Count": 1,
+  "h1Text": [
+   "Giordano Betti - Independent Cinematographer"
+  ],
+  "hasMain": true,
+  "skipLink": "Skip to content",
+  "zoomBlocked": false,
+  "imgTotal": 0,
+  "imgNoAlt": 0,
+  "ogImage": "https://images.prismic.io/giordanobetti/UUnd0ytGiXVKDkWE_frame_4.webp?auto=format%2Ccompress&rect=0%2C162%2C1440%2C756&w=1200&h=630&fit=crop",
+  "description": "Giordano Betti is an independent cinematographer and Director of Photography based in Tuscany, Italy."
+ },
+ "axePC": [
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".skip-link",
+     "html": "<a href=\"#main\" class=\"skip-link\">Skip to content</a>"
+    }
+   ]
+  },
+  {
+   "id": "skip-link",
+   "impact": "moderate",
+   "help": "The skip-link target should exist and be focusable",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/skip-link?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".skip-link",
+     "html": "<a href=\"#main\" class=\"skip-link\">Skip to content</a>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 1,
+  "intervals": 3,
+  "maxArea": 5.6,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": true
+ },
+ "keyboard": {
+  "stops": 9,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 0,
+  "items": []
+ },
+ "axeSP": [
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".skip-link",
+     "html": "<a href=\"#main\" class=\"skip-link\">Skip to content</a>"
+    }
+   ]
+  },
+  {
+   "id": "skip-link",
+   "impact": "moderate",
+   "help": "The skip-link target should exist and be focusable",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/skip-link?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".skip-link",
+     "html": "<a href=\"#main\" class=\"skip-link\">Skip to content</a>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "Contact",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": false,
+  "escCloses": true,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 61
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 1,
+    "intervals": 7,
+    "maxArea": 3.8
+   },
+   "second": null
+  },
+  "moving": {
+   "changedIntervals": 1,
+   "intervals": 7,
+   "maxArea": 3.8
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 1,
+   "intervals": 3,
+   "maxArea": 5.6,
+   "videos": []
+  },
+  "movingAfter5s": false,
+  "movingViews": [],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 34,
+ "score": 82,
+ "breakdown": {
+  "axe": 85,
+  "contrast": 50,
+  "keyboard": 92,
+  "structure": 100,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] The skip-link target should exist and be focusable（skip-link・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "テキストを測定できませんでした（ローディング画面や重なった要素で文字が隠れている可能性）。目視での確認を推奨"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューを開いたままTabを押すと、背後のページにフォーカスが移る"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escで閉じた後、フォーカスがメニューボタンに戻らない"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 9 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "読み込み5秒後に動き続ける要素なし"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".skip-link",
+     "html": "<a href=\"#main\" class=\"skip-link\">Skip to content</a>"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "skip-link",
+   "impact": "moderate",
+   "help": "The skip-link target should exist and be focusable",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/skip-link?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".skip-link",
+     "html": "<a href=\"#main\" class=\"skip-link\">Skip to content</a>"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

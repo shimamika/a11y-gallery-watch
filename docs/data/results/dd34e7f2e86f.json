@@ -1,0 +1,377 @@
+{
+ "id": "dd34e7f2e86f",
+ "url": "https://akarieda.com/",
+ "domain": "akarieda.com",
+ "sources": [
+  "brilliantdesign"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-29",
+ "date": "2026-12-29",
+ "auditedAt": "2026-12-29T02:27:13.354Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://akarieda.com/",
+ "static": {
+  "title": "Akari Eda Portfolio",
+  "lang": "ja",
+  "h1Count": 0,
+  "h1Text": [],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 27,
+  "imgNoAlt": 0,
+  "ogImage": "https://akarieda.com/asset/image/share-image.png",
+  "description": "Akari Eda is a Tokyo based film director working across music videos, commercial films, and fashion films."
+ },
+ "axePC": [
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".topVideo_link",
+     "html": "<a class=\"topVideo_link\" href=\"/works/refa-vw/\">"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 3,
+  "intervals": 3,
+  "maxArea": 87.5,
+  "videos": [
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 100
+   }
+  ]
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 10,
+  "trapped": false,
+  "indicatorRatio": 0.9,
+  "noIndicator": [
+   "button「E-MAIL」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 23,
+  "passAA": 0,
+  "passAAA": 0,
+  "min": 1.11,
+  "fails": [
+   {
+    "text": "Experimental",
+    "ratio": 1.11,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(53,36,227)"
+   },
+   {
+    "text": "E-MAIL",
+    "ratio": 1.11,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(53,36,227)"
+   },
+   {
+    "text": "1",
+    "ratio": 1.14,
+    "fs": 10,
+    "large": false,
+    "color": "rgb(53,36,227)"
+   },
+   {
+    "text": "For inquiries, please send an",
+    "ratio": 1.18,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(53,36,227)"
+   },
+   {
+    "text": "18",
+    "ratio": 1.19,
+    "fs": 10,
+    "large": false,
+    "color": "rgb(53,36,227)"
+   },
+   {
+    "text": "I also create",
+    "ratio": 1.19,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(53,36,227)"
+   },
+   {
+    "text": "4",
+    "ratio": 1.29,
+    "fs": 10,
+    "large": false,
+    "color": "rgb(53,36,227)"
+   },
+   {
+    "text": ".",
+    "ratio": 1.32,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(53,36,227)"
+   },
+   {
+    "text": ",",
+    "ratio": 1.37,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(53,36,227)"
+   },
+   {
+    "text": "PROFILE",
+    "ratio": 1.38,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(53,36,227)"
+   },
+   {
+    "text": "Fashion",
+    "ratio": 1.4,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(53,36,227)"
+   },
+   {
+    "text": "and",
+    "ratio": 1.43,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(53,36,227)"
+   },
+   {
+    "text": "Commercials",
+    "ratio": 1.5,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(53,36,227)"
+   },
+   {
+    "text": ", and I also update on",
+    "ratio": 1.56,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(53,36,227)"
+   },
+   {
+    "text": "works through self-initiated projects. L",
+    "ratio": 1.7,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(53,36,227)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".topVideo_link",
+     "html": "<a class=\"topVideo_link\" href=\"/works/refa-bxw/\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 375,
+  "overflow": 55
+ },
+ "media": {
+  "flash": {
+   "flashes": 2,
+   "cells": 0,
+   "fps": 29
+  },
+  "scrollVideos": [
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 100
+   }
+  ],
+  "views": {
+   "first": {
+    "changedIntervals": 7,
+    "intervals": 7,
+    "maxArea": 100
+   },
+   "second": null
+  },
+  "moving": {
+   "changedIntervals": 7,
+   "intervals": 7,
+   "maxArea": 100
+  },
+  "videos": [
+   {
+    "autoplay": true,
+    "playing": true,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 8,
+    "captions": false,
+    "audioBytes": 996,
+    "playedSec": 3,
+    "src": "https://cdn.sanity.io/files/m6dcvwjv/production/7553b52c27d91dc754e4319b04a20d5014dc3b0d.mp4"
+   }
+  ],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 3,
+   "intervals": 3,
+   "maxArea": 87.5,
+   "videos": [
+    {
+     "started": true,
+     "stillPlaying": true,
+     "loop": true,
+     "controls": false,
+     "area": 100
+    }
+   ]
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー",
+   "スクロール先の動画"
+  ],
+  "reducedStillMoving": true,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 54,
+ "score": 53,
+ "breakdown": {
+  "axe": 85,
+  "contrast": 0,
+  "keyboard": 86,
+  "structure": 65,
+  "motion": 35
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Links must have discernible text（link-name・1か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 23/23 個のテキストがAA未満（例：「Experimental」1.11:1、「E-MAIL」1.11:1、「1」1.14:1）"
+  },
+  {
+   "level": "bad",
+   "area": "構造",
+   "text": "幅320pxで横スクロールが発生（55pxはみ出し）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビュー・スクロール先の動画で5秒を過ぎても動き続ける領域（画面の約100%）があり、止めるボタンが見つからない"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 10%（例：button「E-MAIL」）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "h1 がない"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも動き続ける"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "音声付きの可能性がある動画 1本に字幕トラックがない（内容により必要）"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".topVideo_link",
+     "html": "<a class=\"topVideo_link\" href=\"/works/refa-vw/\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ]
+  }
+ ]
+}

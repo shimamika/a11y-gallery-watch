@@ -1,0 +1,274 @@
+{
+ "id": "516f6da3e632",
+ "url": "https://kozarie.com/",
+ "domain": "kozarie.com",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-29",
+ "date": "2026-12-29",
+ "auditedAt": "2026-12-29T02:28:59.987Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://kozarie.com/",
+ "static": {
+  "title": "公式ホームページ | 株式会社正直不動産",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "宅建で、未来をひらく。"
+  ],
+  "hasMain": true,
+  "skipLink": "本文へ移動",
+  "zoomBlocked": false,
+  "imgTotal": 15,
+  "imgNoAlt": 0,
+  "ogImage": "",
+  "description": "こざりえ宅建合格塾を運営する株式会社正直不動産の公式サイト。"
+ },
+ "axePC": [],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": true
+ },
+ "keyboard": {
+  "stops": 20,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [
+   "a「株式会社正直不動産」(2.79:1)",
+   "a「宅建合格講座」(2.79:1)",
+   "summary「事業内容」(2.79:1)",
+   "a「代表紹介」(2.79:1)",
+   "a「会社概要」(2.79:1)",
+   "a「NEWS」(2.79:1)",
+   "a「お問い合わせ」(2.79:1)",
+   "a「宅建合格講座を見る→」(2.79:1)",
+   "a「宅建で、未来をひらく。こざりえ宅建合格塾、公式サイトをリニューアル→」(2.5:1)",
+   "a「NEWS一覧を見る→」(2.5:1)"
+  ],
+  "weakOutlineCount": 20,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 45,
+  "passAA": 33,
+  "passAAA": 15,
+  "min": 2.28,
+  "fails": [
+   {
+    "text": "営業マン育成スクール",
+    "ratio": 2.28,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(8,100,166)"
+   },
+   {
+    "text": "宅建合格講座",
+    "ratio": 2.29,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(8,100,166)"
+   },
+   {
+    "text": "株式会社正直不動産",
+    "ratio": 2.55,
+    "fs": 29,
+    "large": true,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "宅建で、",
+    "ratio": 2.58,
+    "fs": 70,
+    "large": true,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "こざりえ宅建合格塾",
+    "ratio": 2.58,
+    "fs": 29,
+    "large": true,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "宅建合格講座",
+    "ratio": 2.69,
+    "fs": 17,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "事業内容",
+    "ratio": 2.71,
+    "fs": 17,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "代表紹介",
+    "ratio": 2.74,
+    "fs": 17,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "会社概要",
+    "ratio": 2.77,
+    "fs": 17,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "NEWS",
+    "ratio": 2.8,
+    "fs": 17,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "お問い合わせ",
+    "ratio": 2.83,
+    "fs": 17,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "代表・宅建講師",
+    "ratio": 2.83,
+    "fs": 18,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   }
+  ]
+ },
+ "axeSP": [],
+ "menu": {
+  "found": true,
+  "name": "メニューを開く",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": false,
+  "escCloses": true,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 61
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 1,
+    "intervals": 7,
+    "maxArea": 4.4
+   },
+   "second": {
+    "changedIntervals": 2,
+    "intervals": 2,
+    "maxArea": 6.9
+   }
+  },
+  "moving": {
+   "changedIntervals": 2,
+   "intervals": 2,
+   "maxArea": 6.9
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": "文字のスライドを一時停止 Ⅱ",
+  "carousels": 0,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": []
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "セカンドビュー"
+  ],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 52,
+ "score": 90,
+ "breakdown": {
+  "axe": 100,
+  "contrast": 73,
+  "keyboard": 83,
+  "structure": 100,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 12/45 個のテキストがAA未満（例：「営業マン育成スクール」2.28:1、「宅建合格講座」2.29:1、「株式会社正直不動産」2.55:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカス枠と背景のコントラストが3:1未満 20か所（例：a「株式会社正直不動産」(2.79:1)、a「宅建合格講座」(2.79:1)）"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューを開いたままTabを押すと、背後のページにフォーカスが移る"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escで閉じた後、フォーカスがメニューボタンに戻らない"
+  },
+  {
+   "level": "good",
+   "area": "axe",
+   "text": "axe-core（WCAG 2.2 A/AA＋ベストプラクティス）の違反ゼロ"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 20 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "動き続ける要素があり、止めるボタン「文字のスライドを一時停止 Ⅱ」がある"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "「動きを減らす」設定では動きが止まる"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": []
+}

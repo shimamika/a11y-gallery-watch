@@ -1,0 +1,243 @@
+{
+ "id": "bbe35e07bd65",
+ "url": "https://www.skword.co.jp/",
+ "domain": "skword.co.jp",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-29",
+ "date": "2026-12-29",
+ "auditedAt": "2026-12-29T02:28:26.815Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.skword.co.jp/",
+ "static": {
+  "title": "株式会社エスケイワード",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "共に価値ある未来をデザインする"
+  ],
+  "hasMain": true,
+  "skipLink": "本文へ移動",
+  "zoomBlocked": false,
+  "imgTotal": 43,
+  "imgNoAlt": 0,
+  "ogImage": "https://www.skword.co.jp/assets/images/ogp.jpg",
+  "description": "名古屋本社・東京オフィスを拠点に、Web・デジタルソリューション、ブランディング、専門領域支援を手がけるデザインパートナーです。1963年創業。「コミュニケーションで世界のあらゆる壁をなくす」をミッションに、お客様と共に価値ある未来をデザインします。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".p-mv__hero-bg-text",
+     "html": "<p class=\"p-mv__hero-bg-text\" aria-hidden=\"true\" data-mv-bg-text=\"\">Creating the future with you</p>"
+    },
+    {
+     "target": ".p-our-design__bgtext > span:nth-child(1)",
+     "html": "<span>Creating the future with you</span>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 1,
+  "autoplayVideosReduced": 0,
+  "pauseControl": true
+ },
+ "keyboard": {
+  "stops": 52,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 167,
+  "passAA": 166,
+  "passAAA": 138,
+  "min": 1.31,
+  "fails": [
+   {
+    "text": "前のカードを表示",
+    "ratio": 1.31,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(169,169,169)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 3,
+   "samples": [
+    {
+     "target": ".p-mv__hero-bg-text",
+     "html": "<p class=\"p-mv__hero-bg-text\" aria-hidden=\"true\" data-mv-bg-text=\"\">Creating the future with you</p>"
+    },
+    {
+     "target": "h1",
+     "html": "<h1 class=\"p-mv__hero-heading\">共に価値ある未来を<br>デザインする</h1>"
+    },
+    {
+     "target": ".p-our-design__bgtext > span:nth-child(1)",
+     "html": "<span>Creating the future with you</span>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "メニュー",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": true,
+  "focusReturns": true
+ },
+ "reflow": {
+  "width320": 390,
+  "overflow": 70
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 60
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "intervals": 7,
+    "maxArea": 0
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 0,
+   "intervals": 7,
+   "maxArea": 0
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": "画像のスクロールを一時停止",
+  "carousels": 26,
+  "infinite": 2,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": []
+  },
+  "movingAfter5s": false,
+  "movingViews": [],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 56,
+ "score": 93,
+ "breakdown": {
+  "axe": 84,
+  "contrast": 99,
+  "keyboard": 100,
+  "structure": 82,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・3か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "構造",
+   "text": "幅320pxで横スクロールが発生（70pxはみ出し）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 1/167 個のテキストがAA未満（例：「前のカードを表示」1.31:1）"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 52 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "スマホメニュー",
+   "text": "メニューボタン「メニュー」は開閉・フォーカス管理・Escまで正しく動く"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "読み込み5秒後に動き続ける要素なし"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 3,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".p-mv__hero-bg-text",
+     "html": "<p class=\"p-mv__hero-bg-text\" aria-hidden=\"true\" data-mv-bg-text=\"\">Creating the future with you</p>"
+    },
+    {
+     "target": ".p-our-design__bgtext > span:nth-child(1)",
+     "html": "<span>Creating the future with you</span>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  }
+ ]
+}

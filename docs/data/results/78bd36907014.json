@@ -1,0 +1,284 @@
+{
+ "id": "78bd36907014",
+ "url": "https://www.eco-oirase.com/",
+ "domain": "eco-oirase.com",
+ "sources": [
+  "io3000"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-29",
+ "date": "2026-12-29",
+ "auditedAt": "2026-12-29T02:25:00.219Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.eco-oirase.com/",
+ "static": {
+  "title": "奥入瀬自然博物館｜奥入瀬渓流の未来をつくるエコツーリズム",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "奥入瀬渓流が今、変わろうとしています。"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 138,
+  "imgNoAlt": 0,
+  "ogImage": "https://www.eco-oirase.com/images/oirase-og.jpg",
+  "description": "奥入瀬渓流全体を一つの野外博物館に。自然を守りながら渓流を楽しめる未来を目指し、地域が進めるエコツーリズムの取り組みを紹介します。オーバーツーリズムの課題や、マイカー交通規制、新たな移動手段についてもお伝えします。"
+ },
+ "axePC": [
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 3,
+   "samples": [
+    {
+     "target": "a[href$=\"uf2be68izhal/\"]",
+     "html": "<a class=\"DrmeSG_event__card\" href=\"/events/uf2be68izhal/\" aria-label=\"自動運転で出会う、新しい冬の奥入瀬の詳細を見る\">"
+    },
+    {
+     "target": "a[href$=\"alxz1-4uxpla/\"]",
+     "html": "<a class=\"DrmeSG_event__card\" href=\"/events/alxz1-4uxpla/\" aria-label=\"奥入瀬自然博物館完全交通規制Day 1日限定の特別ツアーの詳細を見る\">"
+    },
+    {
+     "target": "a[href$=\"fw-we9zxjw21/\"]",
+     "html": "<a class=\"DrmeSG_event__card\" href=\"/events/fw-we9zxjw21/\" aria-label=\"奥入瀬渓流温泉マルシェの詳細を見る\">"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "intervals": 3,
+  "maxArea": 0,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 3,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 58,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 132,
+  "passAA": 132,
+  "passAAA": 84,
+  "min": 3.06,
+  "fails": []
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".ZvMaya_step:nth-child(1) > .ZvMaya_step__number",
+     "html": "<span class=\"ZvMaya_step__number\">01</span>"
+    }
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "a[href$=\"uf2be68izhal/\"]",
+     "html": "<a class=\"DrmeSG_event__card\" href=\"/events/uf2be68izhal/\" aria-label=\"自動運転で出会う、新しい冬の奥入瀬の詳細を見る\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "メニュー",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": false,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 2
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "intervals": 7,
+    "maxArea": 0
+   },
+   "second": {
+    "changedIntervals": 2,
+    "intervals": 2,
+    "maxArea": 2.5
+   }
+  },
+  "moving": {
+   "changedIntervals": 2,
+   "intervals": 2,
+   "maxArea": 2.5
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 3,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "intervals": 3,
+   "maxArea": 0,
+   "videos": []
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "セカンドビュー"
+  ],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 207,
+ "score": 85,
+ "breakdown": {
+  "axe": 68,
+  "contrast": 100,
+  "keyboard": 83,
+  "structure": 100,
+  "motion": 75
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must have their visible text as part of their accessible name（label-content-name-mismatch・3か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・1か所・スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "セカンドビューで5秒を過ぎても動き続ける領域（画面の約2.5%）があり、止めるボタンが見つからない（「動きを減らす」設定では止まる）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escキーでメニューが閉じない"
+  },
+  {
+   "level": "good",
+   "area": "コントラスト",
+   "text": "実画面で測った 132 個のテキストがすべてAA合格（AAA合格 84個）"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 58 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "count": 3,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "a[href$=\"uf2be68izhal/\"]",
+     "html": "<a class=\"DrmeSG_event__card\" href=\"/events/uf2be68izhal/\" aria-label=\"自動運転で出会う、新しい冬の奥入瀬の詳細を見る\">"
+    },
+    {
+     "target": "a[href$=\"alxz1-4uxpla/\"]",
+     "html": "<a class=\"DrmeSG_event__card\" href=\"/events/alxz1-4uxpla/\" aria-label=\"奥入瀬自然博物館完全交通規制Day 1日限定の特別ツアーの詳細を見る\">"
+    },
+    {
+     "target": "a[href$=\"fw-we9zxjw21/\"]",
+     "html": "<a class=\"DrmeSG_event__card\" href=\"/events/fw-we9zxjw21/\" aria-label=\"奥入瀬渓流温泉マルシェの詳細を見る\">"
+    }
+   ],
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 1,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".ZvMaya_step:nth-child(1) > .ZvMaya_step__number",
+     "html": "<span class=\"ZvMaya_step__number\">01</span>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  }
+ ]
+}

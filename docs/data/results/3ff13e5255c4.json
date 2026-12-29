@@ -1,0 +1,496 @@
+{
+ "id": "3ff13e5255c4",
+ "url": "https://www.meisei-u.ac.jp/",
+ "domain": "meisei-u.ac.jp",
+ "sources": [
+  "io3000"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-29",
+ "date": "2026-12-29",
+ "auditedAt": "2026-12-29T02:25:10.167Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.meisei-u.ac.jp/",
+ "static": {
+  "title": "明星大学",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "ちかづく、 はじまる、 明星大学。"
+  ],
+  "hasMain": true,
+  "skipLink": "本文へ移動",
+  "zoomBlocked": false,
+  "imgTotal": 115,
+  "imgNoAlt": 4,
+  "ogImage": "https://www.meisei-u.ac.jp/general/qmueau0000000046-img/og_b.png",
+  "description": "教育の明星大学—明星大学の公式ウェブサイトです。大学案内、入試情報、学部・大学院の紹介のほか、サポート体制、就職・キャリア情報、教育研究機関など、「教育の明星大学」に関する情報をご覧いただけます。"
+ },
+ "axePC": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "wcag": [],
+   "count": 10,
+   "samples": [
+    {
+     "target": "#splide02-slide01",
+     "html": "<li class=\"splide__slide is-active is-visible\" id=\"splide02-slide01\" role=\"tabpanel\" aria-roledescription=\"slide\" aria-label=\"1 of 3\" style=\"margin-right: 31px;"
+    },
+    {
+     "target": "#splide02-slide02",
+     "html": "<li class=\"splide__slide is-visible is-next\" id=\"splide02-slide02\" role=\"tabpanel\" aria-roledescription=\"slide\" aria-label=\"2 of 3\" style=\"margin-right: 31px; w"
+    },
+    {
+     "target": "#splide02-slide03",
+     "html": "<li class=\"splide__slide is-visible\" id=\"splide02-slide03\" role=\"tabpanel\" aria-roledescription=\"slide\" aria-label=\"3 of 3\" style=\"margin-right: 31px; width: ca"
+    }
+   ]
+  },
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": "#ly_header_searchMenuBtn",
+     "html": "<button class=\"searchMenuBtn\" id=\"ly_header_searchMenuBtn\" type=\"button\" aria-expanded=\"false\" aria-controls=\"ly_header_searchMenu\"><span class=\"icon\" aria-hidd"
+    },
+    {
+     "target": "#ly_header_langMenuBtn",
+     "html": "<button class=\"langMenuBtn\" id=\"ly_header_langMenuBtn\" type=\"button\" aria-expanded=\"false\" aria-controls=\"ly_header_langMenu\"><span class=\"icon\" aria-hidden=\"tr"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 4,
+   "samples": [
+    {
+     "target": "#splide04-slide01 > a[target=\"_blank\"]",
+     "html": "<a href=\"https://www.instagram.com/meiseiuniv/reel/De1LrYshchJ/\" target=\"_blank\">"
+    },
+    {
+     "target": "#splide04-slide02 > a[target=\"_blank\"]",
+     "html": "<a href=\"https://www.instagram.com/meiseiuniv/reel/DaM6Sj1pgeM/\" target=\"_blank\">"
+    },
+    {
+     "target": "#splide04-slide03 > a[target=\"_blank\"]",
+     "html": "<a href=\"https://www.instagram.com/meiseiuniv/reel/DfO0fIPNmUE/\" target=\"_blank\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 8,
+   "samples": [
+    {
+     "target": ".impNewsSect",
+     "html": "<section class=\"impNewsSect\">"
+    },
+    {
+     "target": "h1",
+     "html": "<h1 class=\"mvArea_copy\"><span>\n          ちかづく、<br>\nはじまる、<br>\n明星大学。\n        </span></h1>"
+    },
+    {
+     "target": ".bl_convSect_item:nth-child(1) > .hdg > .txt",
+     "html": "<span class=\"txt\">資料請求</span>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "intervals": 3,
+  "maxArea": 0,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 10,
+  "infiniteNormal": 10,
+  "autoplayVideosReduced": 0,
+  "pauseControl": true
+ },
+ "keyboard": {
+  "stops": 80,
+  "trapped": false,
+  "indicatorRatio": 0.9875,
+  "noIndicator": [
+   "iframe「vimeo-player」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 201,
+  "passAA": 200,
+  "passAAA": 192,
+  "min": 2.58,
+  "fails": [
+   {
+    "text": "大学概要を詳しくみる",
+    "ratio": 2.58,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "wcag": [],
+   "count": 5,
+   "samples": [
+    {
+     "target": "#splide01-slide01",
+     "html": "<li class=\"splide__slide is-active is-visible\" id=\"splide01-slide01\" role=\"tabpanel\" aria-roledescription=\"slide\" aria-label=\"1 of 3\" style=\"margin-right: 18px;"
+    },
+    {
+     "target": "#splide02-slide01",
+     "html": "<li class=\"splide__slide is-active is-visible\" id=\"splide02-slide01\" role=\"tabpanel\" aria-roledescription=\"slide\" aria-label=\"1 of 3\" style=\"margin-right: 18px;"
+    },
+    {
+     "target": "#splide03-slide01",
+     "html": "<li class=\"splide__slide is-active is-visible\" id=\"splide03-slide01\" role=\"tabpanel\" aria-roledescription=\"slide\" aria-label=\"1 of 3\" style=\"margin-right: 18px;"
+    }
+   ]
+  },
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": "#ly_header_searchMenuBtn",
+     "html": "<button class=\"searchMenuBtn\" id=\"ly_header_searchMenuBtn\" type=\"button\" aria-expanded=\"false\" aria-controls=\"ly_header_searchMenu\" data-a11yw-menu=\"\"><span cla"
+    },
+    {
+     "target": "#ly_header_langMenuBtn",
+     "html": "<button class=\"langMenuBtn\" id=\"ly_header_langMenuBtn\" type=\"button\" aria-expanded=\"false\" aria-controls=\"ly_header_langMenu\"><span class=\"icon\" aria-hidden=\"tr"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": "#splide04-slide01 > a[target=\"_blank\"]",
+     "html": "<a href=\"https://www.instagram.com/meiseiuniv/reel/De1LrYshchJ/\" target=\"_blank\">"
+    },
+    {
+     "target": "#splide04-slide02 > a[target=\"_blank\"]",
+     "html": "<a href=\"https://www.instagram.com/meiseiuniv/reel/DaM6Sj1pgeM/\" target=\"_blank\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 8,
+   "samples": [
+    {
+     "target": ".impNewsSect",
+     "html": "<section class=\"impNewsSect\">"
+    },
+    {
+     "target": "h1",
+     "html": "<h1 class=\"mvArea_copy\"><span>\n          ちかづく、<br>\nはじまる、<br>\n明星大学。\n        </span></h1>"
+    },
+    {
+     "target": ".bl_convSect_item:nth-child(1) > .hdg > .txt",
+     "html": "<span class=\"txt\">資料請求</span>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": false,
+  "escCloses": false,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 1,
+   "cells": 0,
+   "fps": 60
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "intervals": 7,
+    "maxArea": 0
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 0,
+   "intervals": 7,
+   "maxArea": 0
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [
+   {
+    "host": "vimeo",
+    "autoplay": true,
+    "muted": true,
+    "cc": false
+   }
+  ],
+  "pauseControl": "画像スライドの自動再生を停止する",
+  "carousels": 4,
+  "infinite": 10,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "intervals": 3,
+   "maxArea": 0,
+   "videos": []
+  },
+  "movingAfter5s": false,
+  "movingViews": [],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 89,
+ "score": 80,
+ "breakdown": {
+  "axe": 38,
+  "contrast": 100,
+  "keyboard": 80,
+  "structure": 95,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[致命的] Buttons must have discernible text（button-name・2か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Links must have discernible text（link-name・4か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "スマホメニュー",
+   "text": "メニューボタンに名前がない"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・8か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[軽微] ARIA role should be appropriate for the element（aria-allowed-role・10か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 1/201 個のテキストがAA未満（例：「大学概要を詳しくみる」2.58:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 1%（例：iframe「vimeo-player」）"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューを開いたままTabを押すと、背後のページにフォーカスが移る"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escキーでメニューが閉じない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "alt 属性がない画像 4個"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "埋め込み動画 1本（vimeo）：字幕の有無は目視で確認"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "読み込み5秒後に動き続ける要素なし"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "button-name",
+   "impact": "critical",
+   "help": "Buttons must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#ly_header_searchMenuBtn",
+     "html": "<button class=\"searchMenuBtn\" id=\"ly_header_searchMenuBtn\" type=\"button\" aria-expanded=\"false\" aria-controls=\"ly_header_searchMenu\"><span class=\"icon\" aria-hidd"
+    },
+    {
+     "target": "#ly_header_langMenuBtn",
+     "html": "<button class=\"langMenuBtn\" id=\"ly_header_langMenuBtn\" type=\"button\" aria-expanded=\"false\" aria-controls=\"ly_header_langMenu\"><span class=\"icon\" aria-hidden=\"tr"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "count": 4,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#splide04-slide01 > a[target=\"_blank\"]",
+     "html": "<a href=\"https://www.instagram.com/meiseiuniv/reel/De1LrYshchJ/\" target=\"_blank\">"
+    },
+    {
+     "target": "#splide04-slide02 > a[target=\"_blank\"]",
+     "html": "<a href=\"https://www.instagram.com/meiseiuniv/reel/DaM6Sj1pgeM/\" target=\"_blank\">"
+    },
+    {
+     "target": "#splide04-slide03 > a[target=\"_blank\"]",
+     "html": "<a href=\"https://www.instagram.com/meiseiuniv/reel/DfO0fIPNmUE/\" target=\"_blank\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 8,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".impNewsSect",
+     "html": "<section class=\"impNewsSect\">"
+    },
+    {
+     "target": "h1",
+     "html": "<h1 class=\"mvArea_copy\"><span>\n          ちかづく、<br>\nはじまる、<br>\n明星大学。\n        </span></h1>"
+    },
+    {
+     "target": ".bl_convSect_item:nth-child(1) > .hdg > .txt",
+     "html": "<span class=\"txt\">資料請求</span>"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "count": 10,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#splide02-slide01",
+     "html": "<li class=\"splide__slide is-active is-visible\" id=\"splide02-slide01\" role=\"tabpanel\" aria-roledescription=\"slide\" aria-label=\"1 of 3\" style=\"margin-right: 31px;"
+    },
+    {
+     "target": "#splide02-slide02",
+     "html": "<li class=\"splide__slide is-visible is-next\" id=\"splide02-slide02\" role=\"tabpanel\" aria-roledescription=\"slide\" aria-label=\"2 of 3\" style=\"margin-right: 31px; w"
+    },
+    {
+     "target": "#splide02-slide03",
+     "html": "<li class=\"splide__slide is-visible\" id=\"splide02-slide03\" role=\"tabpanel\" aria-roledescription=\"slide\" aria-label=\"3 of 3\" style=\"margin-right: 31px; width: ca"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-27T22:56:45.514Z",
- "today": "2026-12-28",
+ "generatedAt": "2026-12-29T02:31:23.452Z",
+ "today": "2026-12-29",
  "nextThursday": "2026-12-31",
  "weekRange": {
   "from": "2026-12-25",
@@ -8,20 +8,20 @@
  },
  "thisWeek": [
   "07595383cb10",
+  "bbe35e07bd65",
   "acae5bcac87b",
-  "21c23a51b9ed",
-  "c0b91d53f706",
-  "b5495bef1e32"
+  "a0a0aa438a79",
+  "21c23a51b9ed"
  ],
  "queueLength": 0,
  "lastCollect": {
-  "date": "2026-12-28",
-  "at": "2026-12-27T22:52:05.558Z",
+  "date": "2026-12-29",
+  "at": "2026-12-29T02:24:10.673Z",
   "sources": [
    {
     "id": "good-web-design",
     "found": 24,
-    "added": 0
+    "added": 1
    },
    {
     "id": "minimal-gallery",
@@ -32,7 +32,7 @@
    {
     "id": "io3000",
     "found": 12,
-    "added": 0
+    "added": 2
    },
    {
     "id": "webdesigngarden",
@@ -46,22 +46,23 @@
    },
    {
     "id": "sankoudesign",
-    "error": "HTTP 403"
+    "found": 80,
+    "added": 0
    },
    {
     "id": "brilliantdesign",
     "found": 84,
-    "added": 1
+    "added": 2
    },
    {
     "id": "s5-style",
     "found": 119,
-    "added": 2
+    "added": 0
    },
    {
     "id": "muuuuu",
     "found": 95,
-    "added": 1
+    "added": 0
    },
    {
     "id": "901-design",
@@ -70,9 +71,9 @@
    },
    {
     "id": "prtimes",
-    "found": 15,
-    "added": 1,
-    "note": "タイトル条件に合うリリース 15件 "
+    "found": 13,
+    "added": 5,
+    "note": "タイトル条件に合うリリース 13件 "
    }
   ]
  },
@@ -123,6 +124,251 @@
   }
  ],
  "sites": [
+  {
+   "id": "bbe35e07bd65",
+   "url": "https://www.skword.co.jp/",
+   "domain": "skword.co.jp",
+   "title": "株式会社エスケイワード",
+   "ogImage": "https://www.skword.co.jp/assets/images/ogp.jpg",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-29",
+   "discoveredAt": "2026-12-29",
+   "ok": true,
+   "score": 93,
+   "breakdown": {
+    "axe": 84,
+    "contrast": 99,
+    "keyboard": 100,
+    "structure": 82,
+    "motion": 100
+   },
+   "axeSevere": 1,
+   "bad": 2,
+   "warn": 1
+  },
+  {
+   "id": "a0a0aa438a79",
+   "url": "https://copia-group.co.jp/",
+   "domain": "copia-group.co.jp",
+   "title": "株式会社Copia（コピア）",
+   "ogImage": "https://copia-group.co.jp/wp-content/themes/copia/assets/images/common/ogp.png",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-29",
+   "discoveredAt": "2026-12-29",
+   "ok": true,
+   "score": 91,
+   "breakdown": {
+    "axe": 83,
+    "contrast": 91,
+    "keyboard": 89,
+    "structure": 100,
+    "motion": 100
+   },
+   "axeSevere": 1,
+   "bad": 1,
+   "warn": 3
+  },
+  {
+   "id": "516f6da3e632",
+   "url": "https://kozarie.com/",
+   "domain": "kozarie.com",
+   "title": "公式ホームページ | 株式会社正直不動産",
+   "ogImage": "",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-29",
+   "discoveredAt": "2026-12-29",
+   "ok": true,
+   "score": 90,
+   "breakdown": {
+    "axe": 100,
+    "contrast": 73,
+    "keyboard": 83,
+    "structure": 100,
+    "motion": 100
+   },
+   "axeSevere": 0,
+   "bad": 1,
+   "warn": 3
+  },
+  {
+   "id": "78bd36907014",
+   "url": "https://www.eco-oirase.com/",
+   "domain": "eco-oirase.com",
+   "title": "奥入瀬自然博物館｜奥入瀬渓流の未来をつくるエコツーリズム",
+   "ogImage": "https://www.eco-oirase.com/images/oirase-og.jpg",
+   "sources": [
+    "io3000"
+   ],
+   "manual": false,
+   "date": "2026-12-29",
+   "discoveredAt": "2026-12-29",
+   "ok": true,
+   "score": 85,
+   "breakdown": {
+    "axe": 68,
+    "contrast": 100,
+    "keyboard": 83,
+    "structure": 100,
+    "motion": 75
+   },
+   "axeSevere": 2,
+   "bad": 3,
+   "warn": 2
+  },
+  {
+   "id": "1a7b38afeb20",
+   "url": "https://giordanobetti.com/",
+   "domain": "giordanobetti.com",
+   "title": "Giordano Betti - Independent Cinematographer",
+   "ogImage": "https://images.prismic.io/giordanobetti/UUnd0ytGiXVKDkWE_frame_4.webp?auto=format%2Ccompress&rect=0%2C162%2C1440%2C756&w=1200&h=630&fit=crop",
+   "sources": [
+    "brilliantdesign"
+   ],
+   "manual": false,
+   "date": "2026-12-29",
+   "discoveredAt": "2026-12-29",
+   "ok": true,
+   "score": 82,
+   "breakdown": {
+    "axe": 85,
+    "contrast": 50,
+    "keyboard": 92,
+    "structure": 100,
+    "motion": 100
+   },
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 5
+  },
+  {
+   "id": "3ff13e5255c4",
+   "url": "https://www.meisei-u.ac.jp/",
+   "domain": "meisei-u.ac.jp",
+   "title": "明星大学",
+   "ogImage": "https://www.meisei-u.ac.jp/general/qmueau0000000046-img/og_b.png",
+   "sources": [
+    "io3000"
+   ],
+   "manual": false,
+   "date": "2026-12-29",
+   "discoveredAt": "2026-12-29",
+   "ok": true,
+   "score": 80,
+   "breakdown": {
+    "axe": 38,
+    "contrast": 100,
+    "keyboard": 80,
+    "structure": 95,
+    "motion": 100
+   },
+   "axeSevere": 2,
+   "bad": 3,
+   "warn": 8
+  },
+  {
+   "id": "2347575ccd8e",
+   "url": "https://www.jwasugito.com/",
+   "domain": "jwasugito.com",
+   "title": "放課後等デイサービス・児童発達支援｜埼玉県杉戸町｜児童デイすぎと",
+   "ogImage": "https://www.jwasugito.com/sys/wp-content/uploads/2017/12/17db4d00d4b3ca1a66b8444ce0d7cff6.jpg",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-29",
+   "discoveredAt": "2026-12-29",
+   "ok": true,
+   "score": 65,
+   "breakdown": {
+    "axe": 38,
+    "contrast": 71,
+    "keyboard": 81,
+    "structure": 71,
+    "motion": 75
+   },
+   "axeSevere": 2,
+   "bad": 6,
+   "warn": 6
+  },
+  {
+   "id": "c33c465990af",
+   "url": "https://tanigawa-group.com/lp/mukumuku56/",
+   "domain": "tanigawa-group.com",
+   "title": "むくむく材で、ぬくもりの冬。｜株式会社谷川建設",
+   "ogImage": "",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-29",
+   "discoveredAt": "2026-12-29",
+   "ok": true,
+   "score": 61,
+   "breakdown": {
+    "axe": 33,
+    "contrast": 58,
+    "keyboard": 44,
+    "structure": 96,
+    "motion": 100
+   },
+   "axeSevere": 3,
+   "bad": 6,
+   "warn": 4
+  },
+  {
+   "id": "dd34e7f2e86f",
+   "url": "https://akarieda.com/",
+   "domain": "akarieda.com",
+   "title": "Akari Eda Portfolio",
+   "ogImage": "https://akarieda.com/asset/image/share-image.png",
+   "sources": [
+    "brilliantdesign"
+   ],
+   "manual": false,
+   "date": "2026-12-29",
+   "discoveredAt": "2026-12-29",
+   "ok": true,
+   "score": 53,
+   "breakdown": {
+    "axe": 85,
+    "contrast": 0,
+    "keyboard": 86,
+    "structure": 65,
+    "motion": 35
+   },
+   "axeSevere": 1,
+   "bad": 4,
+   "warn": 5
+  },
+  {
+   "id": "768bf3e87846",
+   "url": "https://picryl.com/",
+   "domain": "picryl.com",
+   "title": "",
+   "ogImage": "",
+   "sources": [
+    "good-web-design"
+   ],
+   "manual": false,
+   "date": "2026-12-29",
+   "discoveredAt": "2026-12-29",
+   "ok": false,
+   "error": "HTTP 403",
+   "score": null,
+   "breakdown": null,
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 0
+  },
   {
    "id": "8e2297b44e65",
    "url": "https://nadnova.com/",

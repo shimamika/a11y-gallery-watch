@@ -1,0 +1,294 @@
+{
+ "id": "a0a0aa438a79",
+ "url": "https://copia-group.co.jp/",
+ "domain": "copia-group.co.jp",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-29",
+ "date": "2026-12-29",
+ "auditedAt": "2026-12-29T02:28:07.364Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://copia-group.co.jp/",
+ "static": {
+  "title": "株式会社Copia（コピア）",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "社会を動かす、事業をつくれ。"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 68,
+  "imgNoAlt": 0,
+  "ogImage": "https://copia-group.co.jp/wp-content/themes/copia/assets/images/common/ogp.png",
+  "description": "Copia（コピア）は「Empower Japan-停滞する日本を復活させる」をパーパスとして、社会の不を解消する事業を創出していきます。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 5,
+   "samples": [
+    {
+     "target": "#purpose > .marquee[aria-hidden=\"true\"] > .marquee__track.js-marquee[lang=\"en\"] > span:nth-child(2)",
+     "html": "<span>Empower Japan.</span>"
+    },
+    {
+     "target": "#purpose > .marquee[aria-hidden=\"true\"] > .marquee__track.js-marquee[lang=\"en\"] > span:nth-child(3)",
+     "html": "<span>Empower Japan.</span>"
+    },
+    {
+     "target": "#purpose > .marquee[aria-hidden=\"true\"] > .marquee__track.js-marquee[lang=\"en\"] > span:nth-child(4)",
+     "html": "<span>Empower Japan.</span>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 2,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 33,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [
+   "a「About usAbout us」(1.11:1)",
+   "a「View moreView more」(1.11:1)"
+  ],
+  "weakOutlineCount": 2,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 70,
+  "passAA": 64,
+  "passAAA": 64,
+  "min": 2.44,
+  "fails": [
+   {
+    "text": "News",
+    "ratio": 2.44,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(250,120,15)"
+   },
+   {
+    "text": "Business",
+    "ratio": 2.44,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(250,120,15)"
+   },
+   {
+    "text": "Event",
+    "ratio": 2.44,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(250,120,15)"
+   },
+   {
+    "text": "Event",
+    "ratio": 2.44,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(250,120,15)"
+   },
+   {
+    "text": "And more・・・",
+    "ratio": 3.12,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(138,138,134)"
+   },
+   {
+    "text": "プライバシーポリシー",
+    "ratio": 3.95,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 3,
+   "samples": [
+    {
+     "target": "#purpose > .marquee[aria-hidden=\"true\"] > .marquee__track.js-marquee[lang=\"en\"] > span:nth-child(2)",
+     "html": "<span>Empower Japan.</span>"
+    },
+    {
+     "target": "#purpose > .marquee[aria-hidden=\"true\"] > .marquee__track.js-marquee[lang=\"en\"] > span:nth-child(3)",
+     "html": "<span>Empower Japan.</span>"
+    },
+    {
+     "target": "#purpose > .marquee[aria-hidden=\"true\"] > .marquee__track.js-marquee[lang=\"en\"] > span:nth-child(4)",
+     "html": "<span>Empower Japan.</span>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "メニュー",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": true,
+  "focusReturns": true
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 1,
+   "cells": 0,
+   "fps": 33
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "maxArea": 0,
+    "intervals": 7
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 7
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 6,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": []
+  },
+  "movingAfter5s": false,
+  "movingViews": [],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 53,
+ "score": 91,
+ "breakdown": {
+  "axe": 83,
+  "contrast": 91,
+  "keyboard": 89,
+  "structure": 100,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・5か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 6/70 個のテキストがAA未満（例：「News」2.44:1、「Business」2.44:1、「Event」2.44:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカス枠と背景のコントラストが3:1未満 2か所（例：a「About usAbout us」(1.11:1)、a「View moreView more」(1.11:1)）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 33 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "スマホメニュー",
+   "text": "メニューボタン「メニュー」は開閉・フォーカス管理・Escまで正しく動く"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "読み込み5秒後に動き続ける要素なし"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 5,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#purpose > .marquee[aria-hidden=\"true\"] > .marquee__track.js-marquee[lang=\"en\"] > span:nth-child(2)",
+     "html": "<span>Empower Japan.</span>"
+    },
+    {
+     "target": "#purpose > .marquee[aria-hidden=\"true\"] > .marquee__track.js-marquee[lang=\"en\"] > span:nth-child(3)",
+     "html": "<span>Empower Japan.</span>"
+    },
+    {
+     "target": "#purpose > .marquee[aria-hidden=\"true\"] > .marquee__track.js-marquee[lang=\"en\"] > span:nth-child(4)",
+     "html": "<span>Empower Japan.</span>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  }
+ ]
+}
