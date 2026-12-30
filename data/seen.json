@@ -655,7 +655,8 @@
  "https://lab.shed.co.jp/": {
   "firstSeen": "2026-12-09",
   "sources": [
-   "sankoudesign"
+   "sankoudesign",
+   "muuuuu"
   ]
  },
  "https://koga-log.co.jp/": {
@@ -2737,7 +2738,8 @@
  "https://www.recruit.coprec.co.jp/": {
   "firstSeen": "2026-12-14",
   "sources": [
-   "prtimes"
+   "prtimes",
+   "webdesigngarden"
   ]
  },
  "https://thefold.news/": {
@@ -3685,6 +3687,72 @@
  },
  "https://tanigawa-group.com/lp/mukumuku56/": {
   "firstSeen": "2026-12-29",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://www.sylvainmonchoce.com/": {
+  "firstSeen": "2026-12-30",
+  "sources": [
+   "minimal-gallery"
+  ]
+ },
+ "https://figaro.work/": {
+  "firstSeen": "2026-12-30",
+  "sources": [
+   "minimal-gallery"
+  ]
+ },
+ "https://systrastudios.de/en/": {
+  "firstSeen": "2026-12-30",
+  "sources": [
+   "minimal-gallery"
+  ]
+ },
+ "https://ourlifeswork.com/": {
+  "firstSeen": "2026-12-30",
+  "sources": [
+   "minimal-gallery"
+  ]
+ },
+ "https://hanspellejart.dk/": {
+  "firstSeen": "2026-12-30",
+  "sources": [
+   "minimal-gallery"
+  ]
+ },
+ "https://www.tar.com/": {
+  "firstSeen": "2026-12-30",
+  "sources": [
+   "minimal-gallery"
+  ]
+ },
+ "https://wanderstudio.co.jp/": {
+  "firstSeen": "2026-12-30",
+  "sources": [
+   "brilliantdesign"
+  ]
+ },
+ "https://www.goldmans.co.jp/": {
+  "firstSeen": "2026-12-30",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://safi-spa.com/okinawa/": {
+  "firstSeen": "2026-12-30",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://ai-erp.jp/hikaku/cloud-erp/": {
+  "firstSeen": "2026-12-30",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://probel.co.jp/media/": {
+  "firstSeen": "2026-12-30",
   "sources": [
    "prtimes"
   ]

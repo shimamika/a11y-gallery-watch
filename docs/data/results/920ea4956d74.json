@@ -1,0 +1,219 @@
+{
+ "id": "920ea4956d74",
+ "url": "https://figaro.work/",
+ "domain": "figaro.work",
+ "sources": [
+  "minimal-gallery"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-30",
+ "date": "2026-12-30",
+ "auditedAt": "2026-12-30T00:36:59.812Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://figaro.work/",
+ "static": {
+  "title": "FIGARO — A 1-Stop Hub for Creativity, Sound & Visual services",
+  "lang": "en",
+  "h1Count": 1,
+  "h1Text": [
+   "FIGARO — A 1-Stop Hub for Creativity, Sound & Visual services"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 0,
+  "imgNoAlt": 0,
+  "ogImage": "https://cdn.sanity.io/images/65uf7qkw/production/0a66a08ea60dc8036a0ff2e6e45afbb2b7b0ca29-1200x630.png?fm=jpg&fit=crop&w=1200&h=630&q=80",
+  "description": "A 1-Stop Hub for Creativity, Sound & Visual services. Selected work in direction, moving image and post-production."
+ },
+ "axePC": [],
+ "motionReduced": {
+  "changedIntervals": 3,
+  "intervals": 3,
+  "maxArea": 57.5,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": true
+ },
+ "keyboard": {
+  "stops": 6,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 15,
+  "passAA": 13,
+  "passAAA": 13,
+  "min": 3.55,
+  "fails": [
+   {
+    "text": "Grid",
+    "ratio": 3.55,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(133,84,194)"
+   },
+   {
+    "text": "Standard",
+    "ratio": 3.55,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(133,84,194)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": "a[href$=\"about\"]",
+     "html": "<a href=\"/about\" class=\"no-underline transition-colors duration-200 ease-2 hover:text-accent [&amp;.router-link-active]:text-accent\" data-aparece=\"\" style=\"opac"
+    },
+    {
+     "target": ".pl-2.whitespace-nowrap.hover\\:text-accent",
+     "html": "<button type=\"button\" class=\"w-max cursor-pointer whitespace-nowrap pl-2 transition-colors duration-200 ease-2 hover:text-accent\"> Order </button>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 2,
+   "cells": 0,
+   "fps": 18
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 7,
+    "intervals": 7,
+    "maxArea": 62.5
+   },
+   "second": null
+  },
+  "moving": {
+   "changedIntervals": 7,
+   "intervals": 7,
+   "maxArea": 62.5
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 3,
+   "intervals": 3,
+   "maxArea": 57.5,
+   "videos": []
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー"
+  ],
+  "reducedStillMoving": true,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 78,
+ "score": 83,
+ "breakdown": {
+  "axe": 84,
+  "contrast": 87,
+  "keyboard": 91,
+  "structure": 100,
+  "motion": 45
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] All touch targets must be 24px large, or leave sufficient space（target-size・2か所・スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビューで5秒を過ぎても動き続ける領域（画面の約62.5%）があり、止めるボタンが見つからない"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 2/15 個のテキストがAA未満（例：「Grid」3.55:1、「Standard」3.55:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも動き続ける"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 6 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "count": 2,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "a[href$=\"about\"]",
+     "html": "<a href=\"/about\" class=\"no-underline transition-colors duration-200 ease-2 hover:text-accent [&amp;.router-link-active]:text-accent\" data-aparece=\"\" style=\"opac"
+    },
+    {
+     "target": ".pl-2.whitespace-nowrap.hover\\:text-accent",
+     "html": "<button type=\"button\" class=\"w-max cursor-pointer whitespace-nowrap pl-2 transition-colors duration-200 ease-2 hover:text-accent\"> Order </button>"
+    }
+   ],
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ]
+  }
+ ]
+}

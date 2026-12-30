@@ -1,0 +1,406 @@
+{
+ "id": "0a1ab6dd3a72",
+ "url": "https://hanspellejart.dk/",
+ "domain": "hanspellejart.dk",
+ "sources": [
+  "minimal-gallery"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-30",
+ "date": "2026-12-30",
+ "auditedAt": "2026-12-30T00:38:20.146Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://hanspellejart.dk/",
+ "static": {
+  "title": "H.P.J.",
+  "lang": "en-US",
+  "h1Count": 1,
+  "h1Text": [
+   "Hans Pelle Jart"
+  ],
+  "hasMain": false,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 8,
+  "imgNoAlt": 0,
+  "ogImage": "https://hanspellejart.dk/wp-content/uploads/2026/11/hpj-open-graph.jpg",
+  "description": "Hans Pelle Jart – Graphic Designer"
+ },
+ "axePC": [
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".laynav-position-top-center",
+     "html": "<nav class=\"laynav desktop-nav nav-style-normal show-submenu-on-hover submenu-type-vertical laynav-position-top-center arrangement-horizontal position-top is-fi"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 5,
+   "samples": [
+    {
+     "target": ".push-6 > .lay-carousel-wrap.dont-place-buttons-outside.captions-and-numbers-not-same-position > .lay-carousel.content-alignment-middle.autoplay > .swiper-container.swiper > .swiper-wrapper > .lay-carousel-slide-html5video[data-slide-type=\"html5video\"][data-slide-ix=\"0\"] > .slide-inner > .video-slide[data-ar=\"1.35\"] > a[data-id=\"1717\"][data-title=\"The Royal Danish Collection\"][data-catid=\"[20,1,23]\"]",
+     "html": "<a href=\"https://hanspellejart.dk/the-royal-danish-collection/\" data-id=\"1717\" data-type=\"project\" data-title=\"The Royal Danish Collection\" data-catid=\"[20,1,23"
+    },
+    {
+     "target": ".push-6 > .lay-carousel-wrap.dont-place-buttons-outside.captions-and-numbers-not-same-position > .lay-carousel.content-alignment-middle.autoplay > .swiper-container.swiper > .swiper-wrapper > .is-selected.orientation-portrait[data-slide-ix=\"1\"] > a[data-id=\"1385\"][data-type=\"project\"]",
+     "html": "<a data-id=\"1385\" data-type=\"project\" href=\"https://hanspellejart.dk/smk-carl-bloch/\">"
+    },
+    {
+     "target": ".push-6 > .lay-carousel-wrap.dont-place-buttons-outside.captions-and-numbers-not-same-position > .lay-carousel.content-alignment-middle.autoplay > .swiper-container.swiper > .swiper-wrapper > .orientation-portrait.lay-carousel-slide-img[data-slide-ix=\"2\"] > a[data-id=\"1208\"][data-type=\"project\"]",
+     "html": "<a data-id=\"1208\" data-type=\"project\" href=\"https://hanspellejart.dk/medical-museion-publication/\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 4,
+   "samples": [
+    {
+     "target": ".sitetitle",
+     "html": "<a class=\"sitetitle position-top is-fixed txt\" href=\"https://hanspellejart.dk\" data-title=\"\" data-type=\"page\" data-id=\"1530\" data-catid=\"\">\n\t\t\t\t\t<div class=\"sit"
+    },
+    {
+     "target": ".lay-marquee-initialized",
+     "html": "<div class=\"lay-marquee marquee-...\" data-config=\"{\"desktop\":{\"spacebe...\">"
+    },
+    {
+     "target": ".colend-6",
+     "html": "<div class=\"col has-offset place...\" data-type=\"text\" style=\"transform:translate3...\" data-yvel=\"1\" data-offsetx=\"0\" data-offsetxmu=\"px\" data-offsety=\"-10\" data"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 3,
+  "intervals": 3,
+  "maxArea": 92.5,
+  "videos": [
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": true,
+    "controls": false,
+    "area": 45.8
+   }
+  ]
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 5,
+  "trapped": false,
+  "indicatorRatio": 0,
+  "noIndicator": [
+   "a「」",
+   "a「」",
+   "a「」",
+   "a「」",
+   "a「」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 4,
+  "passAA": 4,
+  "passAAA": 4,
+  "min": 17.75,
+  "fails": []
+ },
+ "axeSP": [
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 5,
+   "samples": [
+    {
+     "target": "div[data-offsety=\"-60\"] > .lay-carousel-wrap.dont-place-buttons-outside.captions-and-numbers-not-same-position > .lay-carousel.content-alignment-middle.autoplay > .swiper-container.swiper > .swiper-wrapper > .lay-carousel-slide-html5video[data-slide-type=\"html5video\"][data-slide-ix=\"0\"] > .slide-inner > .video-slide[data-ar=\"1.35\"] > a[data-id=\"1717\"][data-title=\"The Royal Danish Collection\"][data-catid=\"[20,1,23]\"]",
+     "html": "<a href=\"https://hanspellejart.dk/the-royal-danish-collection/\" data-id=\"1717\" data-type=\"project\" data-title=\"The Royal Danish Collection\" data-catid=\"[20,1,23"
+    },
+    {
+     "target": "div[data-offsety=\"-60\"] > .lay-carousel-wrap.dont-place-buttons-outside.captions-and-numbers-not-same-position > .lay-carousel.content-alignment-middle.autoplay > .swiper-container.swiper > .swiper-wrapper > .orientation-portrait.lay-carousel-slide-img[data-slide-ix=\"1\"] > a[data-id=\"1385\"][data-type=\"project\"]",
+     "html": "<a data-id=\"1385\" data-type=\"project\" href=\"https://hanspellejart.dk/smk-carl-bloch/\">"
+    },
+    {
+     "target": "div[data-offsety=\"-60\"] > .lay-carousel-wrap.dont-place-buttons-outside.captions-and-numbers-not-same-position > .lay-carousel.content-alignment-middle.autoplay > .swiper-container.swiper > .swiper-wrapper > .orientation-portrait.lay-carousel-slide-img[data-slide-ix=\"2\"] > a[data-id=\"1208\"][data-type=\"project\"]",
+     "html": "<a data-id=\"1208\" data-type=\"project\" href=\"https://hanspellejart.dk/medical-museion-publication/\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 4,
+   "samples": [
+    {
+     "target": ".mobile-title",
+     "html": "<a class=\"mobile-title text is-fixed  \" href=\"https://hanspellejart.dk\" data-title=\"\" data-type=\"page\" data-id=\"1530\" data-catid=\"\"><span>H.P.J.</span></a>"
+    },
+    {
+     "target": ".lay-marquee-initialized",
+     "html": "<div class=\"lay-marquee marquee-...\" data-config=\"{\"desktop\":{\"spacebe...\">"
+    },
+    {
+     "target": "div[data-original-100vh-height=\"100svh\"] > .row-inner._100vh > .column-wrap._100vh > .dynamic-carousel-caption.type-text.id-4",
+     "html": "<div class=\"col has-offset place...\" data-type=\"text\" style=\"transform:translate3...\" data-yvel=\"1\" data-offsetx=\"0\" data-offsetxmu=\"px\" data-offsety=\"-10\" data"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 2,
+   "cells": 0,
+   "fps": 58
+  },
+  "scrollVideos": [
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": true,
+    "controls": false,
+    "area": 45.3
+   }
+  ],
+  "views": {
+   "first": {
+    "changedIntervals": 7,
+    "intervals": 7,
+    "maxArea": 95
+   },
+   "second": null
+  },
+  "moving": {
+   "changedIntervals": 7,
+   "intervals": 7,
+   "maxArea": 95
+  },
+  "videos": [
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 10,
+    "captions": false,
+    "audioBytes": 1560,
+    "playedSec": 2,
+    "src": "https://hanspellejart.dk/wp-content/uploads/2026/11/KGL-S-thumb_02.1.mp4"
+   }
+  ],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 36,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 3,
+   "intervals": 3,
+   "maxArea": 92.5,
+   "videos": [
+    {
+     "started": false,
+     "stillPlaying": false,
+     "loop": true,
+     "controls": false,
+     "area": 45.8
+    }
+   ]
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー"
+  ],
+  "reducedStillMoving": true,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 51,
+ "score": 57,
+ "breakdown": {
+  "axe": 66,
+  "contrast": 50,
+  "keyboard": 48,
+  "structure": 88,
+  "motion": 35
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Links must have discernible text（link-name・5か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 100%（例：a「」、a「」、a「」）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビューで5秒を過ぎても動き続ける領域（画面の約95%）があり、止めるボタンが見つからない"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Landmarks should have a unique role or role/label/title (i.e. accessible name) combination（landmark-unique・1か所・PC）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・4か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "測定できたテキストが 4 個だけでした（canvas・画像中心のサイトの可能性）。目視での確認を推奨"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "main ランドマークがない"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも動き続ける"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "音声付きの可能性がある動画 1本に字幕トラックがない（内容により必要）"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "count": 5,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".push-6 > .lay-carousel-wrap.dont-place-buttons-outside.captions-and-numbers-not-same-position > .lay-carousel.content-alignment-middle.autoplay > .swiper-container.swiper > .swiper-wrapper > .lay-carousel-slide-html5video[data-slide-type=\"html5video\"][data-slide-ix=\"0\"] > .slide-inner > .video-slide[data-ar=\"1.35\"] > a[data-id=\"1717\"][data-title=\"The Royal Danish Collection\"][data-catid=\"[20,1,23]\"]",
+     "html": "<a href=\"https://hanspellejart.dk/the-royal-danish-collection/\" data-id=\"1717\" data-type=\"project\" data-title=\"The Royal Danish Collection\" data-catid=\"[20,1,23"
+    },
+    {
+     "target": ".push-6 > .lay-carousel-wrap.dont-place-buttons-outside.captions-and-numbers-not-same-position > .lay-carousel.content-alignment-middle.autoplay > .swiper-container.swiper > .swiper-wrapper > .is-selected.orientation-portrait[data-slide-ix=\"1\"] > a[data-id=\"1385\"][data-type=\"project\"]",
+     "html": "<a data-id=\"1385\" data-type=\"project\" href=\"https://hanspellejart.dk/smk-carl-bloch/\">"
+    },
+    {
+     "target": ".push-6 > .lay-carousel-wrap.dont-place-buttons-outside.captions-and-numbers-not-same-position > .lay-carousel.content-alignment-middle.autoplay > .swiper-container.swiper > .swiper-wrapper > .orientation-portrait.lay-carousel-slide-img[data-slide-ix=\"2\"] > a[data-id=\"1208\"][data-type=\"project\"]",
+     "html": "<a data-id=\"1208\" data-type=\"project\" href=\"https://hanspellejart.dk/medical-museion-publication/\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": ".laynav-position-top-center",
+     "html": "<nav class=\"laynav desktop-nav nav-style-normal show-submenu-on-hover submenu-type-vertical laynav-position-top-center arrangement-horizontal position-top is-fi"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 4,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".sitetitle",
+     "html": "<a class=\"sitetitle position-top is-fixed txt\" href=\"https://hanspellejart.dk\" data-title=\"\" data-type=\"page\" data-id=\"1530\" data-catid=\"\">\n\t\t\t\t\t<div class=\"sit"
+    },
+    {
+     "target": ".lay-marquee-initialized",
+     "html": "<div class=\"lay-marquee marquee-...\" data-config=\"{\"desktop\":{\"spacebe...\">"
+    },
+    {
+     "target": ".colend-6",
+     "html": "<div class=\"col has-offset place...\" data-type=\"text\" style=\"transform:translate3...\" data-yvel=\"1\" data-offsetx=\"0\" data-offsetxmu=\"px\" data-offsety=\"-10\" data"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

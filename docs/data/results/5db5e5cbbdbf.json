@@ -1,0 +1,195 @@
+{
+ "id": "5db5e5cbbdbf",
+ "url": "https://www.goldmans.co.jp/",
+ "domain": "goldmans.co.jp",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-30",
+ "date": "2026-12-30",
+ "auditedAt": "2026-12-30T00:39:54.165Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.goldmans.co.jp/",
+ "static": {
+  "title": "株式会社GOLDMAN PRODUCTS｜イベント・映像・プロモーションの企画から制作・運営まで",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "アイデアを社会に実装する。"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 18,
+  "imgNoAlt": 0,
+  "ogImage": "https://www.goldmans.co.jp/img/ogp.png",
+  "description": "GOLDMAN PRODUCTSのコーポレートサイト。イベント・映像・プロモーションの企画から制作・運営までを一貫してサポートします。学校法人・教育機関向けの設備・機器の導入にも対応。"
+ },
+ "axePC": [],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": true
+ },
+ "keyboard": {
+  "stops": 42,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [
+   "a「無料で相談する」(2.85:1)",
+   "button「2026.12.27お知らせコーポレートサイトをリニューアルしました」(2.85:1)",
+   "a「2021.07.21お知らせ相談から２週間で納品！商品リリース特化型動画サービス」(2.85:1)"
+  ],
+  "weakOutlineCount": 3,
+  "hiddenFocus": [
+   "a「無料で相談する」",
+   "a「事業内容を見る」"
+  ],
+  "hiddenFocusCount": 2,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 138,
+  "passAA": 138,
+  "passAAA": 109,
+  "min": 3.22,
+  "fails": []
+ },
+ "axeSP": [],
+ "menu": {
+  "found": true,
+  "name": "メニューを開く",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": false,
+  "escCloses": true,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 37
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 2,
+    "intervals": 7,
+    "maxArea": 68.1
+   },
+   "second": {
+    "changedIntervals": 1,
+    "intervals": 2,
+    "maxArea": 11.9
+   }
+  },
+  "moving": {
+   "changedIntervals": 2,
+   "intervals": 7,
+   "maxArea": 68.1
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": "03プロモーション・クリエイティブPROMOTION",
+  "carousels": 0,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": []
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー"
+  ],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 53,
+ "score": 95,
+ "breakdown": {
+  "axe": 100,
+  "contrast": 100,
+  "keyboard": 76,
+  "structure": 100,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 2か所（例：a「無料で相談する」、a「事業内容を見る」）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカス枠と背景のコントラストが3:1未満 3か所（例：a「無料で相談する」(2.85:1)、button「2026.12.27お知らせコーポレートサイトをリニューアルしました」(2.85:1)）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューを開いたままTabを押すと、背後のページにフォーカスが移る"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escで閉じた後、フォーカスがメニューボタンに戻らない"
+  },
+  {
+   "level": "good",
+   "area": "axe",
+   "text": "axe-core（WCAG 2.2 A/AA＋ベストプラクティス）の違反ゼロ"
+  },
+  {
+   "level": "good",
+   "area": "コントラスト",
+   "text": "実画面で測った 138 個のテキストがすべてAA合格（AAA合格 109個）"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 42 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "動き続ける要素があり、止めるボタン「03プロモーション・クリエイティブPRO」がある"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "「動きを減らす」設定では動きが止まる"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": []
+}

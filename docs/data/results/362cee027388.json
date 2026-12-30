@@ -1,0 +1,292 @@
+{
+ "id": "362cee027388",
+ "url": "https://systrastudios.de/en/",
+ "domain": "systrastudios.de",
+ "sources": [
+  "minimal-gallery"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-30",
+ "date": "2026-12-30",
+ "auditedAt": "2026-12-30T00:37:56.563Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://systrastudios.de/en/",
+ "static": {
+  "title": "Design studio from Germany: web design, branding & AI",
+  "lang": "en",
+  "h1Count": 1,
+  "h1Text": [
+   "Systra Studios, design studio from Germany for web design, branding and AI web a"
+  ],
+  "hasMain": true,
+  "skipLink": "Skip to content",
+  "zoomBlocked": false,
+  "imgTotal": 114,
+  "imgNoAlt": 0,
+  "ogImage": "https://systrastudios.de/og-image.jpg",
+  "description": "Founder-led design studio from Germany: web design, branding, social media and AI web apps. Personal service, fair fixed prices, 5.0★ on Google."
+ },
+ "axePC": [],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 80,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [
+   "a「Get a quoteGet a quote」(1:1)",
+   "a「Get a quoteGet a quote」(1.08:1)",
+   "a「View all projectsView all projects」(1:1)",
+   "a「Get your free checkGet your free check」(1:1)",
+   "button「Send inquiry」(1:1)"
+  ],
+  "weakOutlineCount": 5,
+  "hiddenFocus": [
+   "a「Web Design」",
+   "a「AI for Business」",
+   "a「Brand Design」",
+   "a「Print & Marketing」",
+   "a「Social Media」",
+   "input「」"
+  ],
+  "hiddenFocusCount": 6,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 266,
+  "passAA": 135,
+  "passAAA": 67,
+  "min": 1.2,
+  "fails": [
+   {
+    "text": "S",
+    "ratio": 1.2,
+    "fs": 33,
+    "large": true,
+    "color": "rgb(115,115,115)"
+   },
+   {
+    "text": "u",
+    "ratio": 1.2,
+    "fs": 33,
+    "large": true,
+    "color": "rgb(115,115,115)"
+   },
+   {
+    "text": "d",
+    "ratio": 1.2,
+    "fs": 33,
+    "large": true,
+    "color": "rgb(115,115,115)"
+   },
+   {
+    "text": "d",
+    "ratio": 1.2,
+    "fs": 33,
+    "large": true,
+    "color": "rgb(115,115,115)"
+   },
+   {
+    "text": "e",
+    "ratio": 1.2,
+    "fs": 33,
+    "large": true,
+    "color": "rgb(115,115,115)"
+   },
+   {
+    "text": "n",
+    "ratio": 1.2,
+    "fs": 33,
+    "large": true,
+    "color": "rgb(115,115,115)"
+   },
+   {
+    "text": "l",
+    "ratio": 1.2,
+    "fs": 33,
+    "large": true,
+    "color": "rgb(115,115,115)"
+   },
+   {
+    "text": "y",
+    "ratio": 1.2,
+    "fs": 33,
+    "large": true,
+    "color": "rgb(115,115,115)"
+   },
+   {
+    "text": "y",
+    "ratio": 1.2,
+    "fs": 33,
+    "large": true,
+    "color": "rgb(115,115,115)"
+   },
+   {
+    "text": "o",
+    "ratio": 1.2,
+    "fs": 33,
+    "large": true,
+    "color": "rgb(115,115,115)"
+   },
+   {
+    "text": "u",
+    "ratio": 1.2,
+    "fs": 33,
+    "large": true,
+    "color": "rgb(115,115,115)"
+   },
+   {
+    "text": "r",
+    "ratio": 1.2,
+    "fs": 33,
+    "large": true,
+    "color": "rgb(115,115,115)"
+   },
+   {
+    "text": "b",
+    "ratio": 1.2,
+    "fs": 33,
+    "large": true,
+    "color": "rgb(115,115,115)"
+   },
+   {
+    "text": "r",
+    "ratio": 1.2,
+    "fs": 33,
+    "large": true,
+    "color": "rgb(115,115,115)"
+   },
+   {
+    "text": "a",
+    "ratio": 1.2,
+    "fs": 33,
+    "large": true,
+    "color": "rgb(115,115,115)"
+   }
+  ]
+ },
+ "axeSP": [],
+ "menu": {
+  "found": true,
+  "name": "Open menu",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": true,
+  "focusReturns": true
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 1,
+   "cells": 0,
+   "fps": 54
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "intervals": 7,
+    "maxArea": 0
+   },
+   "second": {
+    "changedIntervals": 2,
+    "intervals": 2,
+    "maxArea": 5.6
+   }
+  },
+  "moving": {
+   "changedIntervals": 2,
+   "intervals": 2,
+   "maxArea": 5.6
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": []
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "セカンドビュー"
+  ],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 63,
+ "score": 81,
+ "breakdown": {
+  "axe": 100,
+  "contrast": 51,
+  "keyboard": 86,
+  "structure": 100,
+  "motion": 75
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 131/266 個のテキストがAA未満（例：「S」1.2:1、「u」1.2:1、「d」1.2:1）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 6か所（例：a「Web Design」、a「AI for Business」）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "セカンドビューで5秒を過ぎても動き続ける領域（画面の約5.6%）があり、止めるボタンが見つからない（「動きを減らす」設定では止まる）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカス枠と背景のコントラストが3:1未満 5か所（例：a「Get a quoteGet a quote」(1:1)、a「Get a quoteGet a quote」(1.08:1)）"
+  },
+  {
+   "level": "good",
+   "area": "axe",
+   "text": "axe-core（WCAG 2.2 A/AA＋ベストプラクティス）の違反ゼロ"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 80 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "スマホメニュー",
+   "text": "メニューボタン「Open menu」は開閉・フォーカス管理・Escまで正しく動く"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": []
+}

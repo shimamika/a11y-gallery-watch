@@ -1,0 +1,388 @@
+{
+ "id": "3a3ba8e03982",
+ "url": "https://ai-erp.jp/hikaku/cloud-erp/",
+ "domain": "ai-erp.jp",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-30",
+ "date": "2026-12-30",
+ "auditedAt": "2026-12-30T00:40:50.488Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://ai-erp.jp/hikaku/cloud-erp/",
+ "static": {
+  "title": "クラウドERPを徹底比較。全54製品の料金・機能ランキング【2026年12月最新版】",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "クラウドERP 料金比較54 製品 ランキング"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 60,
+  "imgNoAlt": 0,
+  "ogImage": "",
+  "description": "クラウドERP 54製品の料金を比較。社員数を入れると、その人数で使った場合の月額を全製品で計算します。料金は公式の料金ページで確認。業務ごとに別のSaaSを売る会社は、ERPとしてそろえた合計額と内訳で載せています。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 431,
+   "samples": [
+    {
+     "target": ".tp-bt > small",
+     "html": "<small>株式会社Emposy</small>"
+    },
+    {
+     "target": ".hk-major-src",
+     "html": "<p class=\"hk-section__inner hk-major-src\">"
+    },
+    {
+     "target": ".hk-major-src > a[rel=\"nofollow noopener\"][target=\"_blank\"]:nth-child(1)",
+     "html": "<a href=\"https://www.obc.co.jp/casestudies/list\" rel=\"nofollow noopener\" target=\"_blank\">株式会社オービックビジネスコンサルタント</a>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 80,
+  "trapped": false,
+  "indicatorRatio": 0.925,
+  "noIndicator": [
+   "a「1 奉行クラウド（勘定・商蔵・給与・勤怠）奉行シリーズ 累計導入 82万社以上 」",
+   "a「2 freee（会計・販売・人事労務）有料で使う事業者 60万以上（2025年6」",
+   "a「3 マネーフォワード クラウド スモールビジネス課金顧客 30万以上（2025年」",
+   "a「1 Reforma PSA株式会社オロ 30,000円〜/月詳しく →」",
+   "a「2 Zoho（Books・People・Expense）Zoho Corpora」",
+   "a「3 スマイルワークス株式会社スマイルワークス 35,000円〜/月詳しく →」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 423,
+  "passAA": 297,
+  "passAAA": 175,
+  "min": 1.92,
+  "fails": [
+   {
+    "text": "–",
+    "ratio": 1.92,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(180,188,199)"
+   },
+   {
+    "text": "–",
+    "ratio": 1.92,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(180,188,199)"
+   },
+   {
+    "text": "–",
+    "ratio": 1.92,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(180,188,199)"
+   },
+   {
+    "text": "–",
+    "ratio": 1.92,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(180,188,199)"
+   },
+   {
+    "text": "–",
+    "ratio": 1.92,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(180,188,199)"
+   },
+   {
+    "text": "–",
+    "ratio": 1.92,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(180,188,199)"
+   },
+   {
+    "text": "–",
+    "ratio": 1.92,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(180,188,199)"
+   },
+   {
+    "text": "–",
+    "ratio": 1.92,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(180,188,199)"
+   },
+   {
+    "text": "–",
+    "ratio": 1.92,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(180,188,199)"
+   },
+   {
+    "text": "–",
+    "ratio": 1.92,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(180,188,199)"
+   },
+   {
+    "text": "–",
+    "ratio": 1.92,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(180,188,199)"
+   },
+   {
+    "text": "–",
+    "ratio": 1.92,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(180,188,199)"
+   },
+   {
+    "text": "–",
+    "ratio": 1.92,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(180,188,199)"
+   },
+   {
+    "text": "–",
+    "ratio": 1.92,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(180,188,199)"
+   },
+   {
+    "text": "–",
+    "ratio": 1.92,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(180,188,199)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 427,
+   "samples": [
+    {
+     "target": ".tp-bt > small",
+     "html": "<small>株式会社Emposy</small>"
+    },
+    {
+     "target": ".hk-major-src",
+     "html": "<p class=\"hk-section__inner hk-major-src\">"
+    },
+    {
+     "target": ".hk-major-src > a[rel=\"nofollow noopener\"][target=\"_blank\"]:nth-child(1)",
+     "html": "<a href=\"https://www.obc.co.jp/casestudies/list\" rel=\"nofollow noopener\" target=\"_blank\">株式会社オービックビジネスコンサルタント</a>"
+    }
+   ]
+  },
+  {
+   "id": "scrollable-region-focusable",
+   "impact": "serious",
+   "help": "Scrollable region must have keyboard access",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag211",
+    "wcag213"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".hk-trust__inner",
+     "html": "<div class=\"hk-trust__inner\"><span class=\"hk-trust__item\">クラウドERP <b>54 製品</b> 掲載</span><span class=\"hk-trust__item\">料金は<b>公式の料金ページで確認</b></span><span class=\"hk"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 0
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "maxArea": 0,
+    "intervals": 7
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 7
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": []
+  },
+  "movingAfter5s": false,
+  "movingViews": [],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 64,
+ "score": 81,
+ "breakdown": {
+  "axe": 65,
+  "contrast": 70,
+  "keyboard": 87,
+  "structure": 100,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・431か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Scrollable region must have keyboard access（scrollable-region-focusable・1か所・スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 126/423 個のテキストがAA未満（例：「–」1.92:1、「–」1.92:1、「–」1.92:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 7%（例：a「1 奉行クラウド（勘定・商蔵・給与・勤怠）奉行シリーズ 累計導入 82万社以上 」、a「2 freee（会計・販売・人事労務）有料で使う事業者 60万以上（2025年6」、a「3 マネーフォワード クラウド スモールビジネス課金顧客 30万以上（2025年」）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "読み込み5秒後に動き続ける要素なし"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 431,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".tp-bt > small",
+     "html": "<small>株式会社Emposy</small>"
+    },
+    {
+     "target": ".hk-major-src",
+     "html": "<p class=\"hk-section__inner hk-major-src\">"
+    },
+    {
+     "target": ".hk-major-src > a[rel=\"nofollow noopener\"][target=\"_blank\"]:nth-child(1)",
+     "html": "<a href=\"https://www.obc.co.jp/casestudies/list\" rel=\"nofollow noopener\" target=\"_blank\">株式会社オービックビジネスコンサルタント</a>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "scrollable-region-focusable",
+   "impact": "serious",
+   "help": "Scrollable region must have keyboard access",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axeAPI",
+   "count": 1,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".hk-trust__inner",
+     "html": "<div class=\"hk-trust__inner\"><span class=\"hk-trust__item\">クラウドERP <b>54 製品</b> 掲載</span><span class=\"hk-trust__item\">料金は<b>公式の料金ページで確認</b></span><span class=\"hk"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag211",
+    "wcag213"
+   ]
+  }
+ ]
+}

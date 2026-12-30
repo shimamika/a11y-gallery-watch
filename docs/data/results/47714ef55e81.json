@@ -1,0 +1,460 @@
+{
+ "id": "47714ef55e81",
+ "url": "https://probel.co.jp/media/",
+ "domain": "probel.co.jp",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-30",
+ "date": "2026-12-30",
+ "auditedAt": "2026-12-30T00:41:48.169Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://probel.co.jp/media/",
+ "static": {
+  "title": "TODOKERU - 株式会社プロベル｜企業情報・採用情報",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "TODOKERUプロベルのこと、まるわかり"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 13,
+  "imgNoAlt": 0,
+  "ogImage": "",
+  "description": ""
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 9,
+   "samples": [
+    {
+     "target": ".om-link > small",
+     "html": "<small>プロベルのこと、まるわかり</small>"
+    },
+    {
+     "target": ".mcard:nth-child(2) > .bd > .meta > .cat-client.cat",
+     "html": "<span class=\"cat cat-client\">プロベルのクライアント</span>"
+    },
+    {
+     "target": ".mcard:nth-child(3) > .bd > .meta > .cat-client.cat",
+     "html": "<span class=\"cat cat-client\">プロベルのクライアント</span>"
+    }
+   ]
+  },
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "help": "Heading levels should only increase by one",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".mcard:nth-child(1) > .bd > h3",
+     "html": "<h3>3分でわかる、株式会社プロベル｜3つの事業とAIOのつながり</h3>"
+    }
+   ]
+  },
+  {
+   "id": "image-redundant-alt",
+   "impact": "minor",
+   "help": "Alternative text of images should not be repeated as text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".footer-logo",
+     "html": "<img class=\"footer-logo\" src=\"https://probel.co.jp/wp-content/themes/probel/assets/images/logo.svg\" alt=\"株式会社プロベル\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".contact-band",
+     "html": "<div class=\"contact-band\">"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 52,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 90,
+  "passAA": 81,
+  "passAAA": 63,
+  "min": 3.3,
+  "fails": [
+   {
+    "text": "株式会社プロベル",
+    "ratio": 3.3,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(95,96,115)"
+   },
+   {
+    "text": "プロベルのユーザー",
+    "ratio": 3.9,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "プロベルのユーザー",
+    "ratio": 3.9,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "プロベルのユーザー",
+    "ratio": 3.9,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "プロベルのユーザー",
+    "ratio": 3.9,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "プロベルのこと、まるわかり",
+    "ratio": 4.02,
+    "fs": 10,
+    "large": false,
+    "color": "rgb(154,122,60)"
+   },
+   {
+    "text": "プロベルのクライアント",
+    "ratio": 4.02,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "プロベルのクライアント",
+    "ratio": 4.02,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "プロベルのクライアント",
+    "ratio": 4.02,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 8,
+   "samples": [
+    {
+     "target": ".mcard:nth-child(2) > .bd > .meta > .cat-client.cat",
+     "html": "<span class=\"cat cat-client\">プロベルのクライアント</span>"
+    },
+    {
+     "target": ".mcard:nth-child(3) > .bd > .meta > .cat-client.cat",
+     "html": "<span class=\"cat cat-client\">プロベルのクライアント</span>"
+    },
+    {
+     "target": ".mcard:nth-child(4) > .bd > .meta > .cat-user.cat",
+     "html": "<span class=\"cat cat-user\">プロベルのユーザー</span>"
+    }
+   ]
+  },
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "help": "Heading levels should only increase by one",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".mcard:nth-child(1) > .bd > h3",
+     "html": "<h3>3分でわかる、株式会社プロベル｜3つの事業とAIOのつながり</h3>"
+    }
+   ]
+  },
+  {
+   "id": "image-redundant-alt",
+   "impact": "minor",
+   "help": "Alternative text of images should not be repeated as text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".footer-logo",
+     "html": "<img class=\"footer-logo\" src=\"https://probel.co.jp/wp-content/themes/probel/assets/images/logo.svg\" alt=\"株式会社プロベル\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".contact-band",
+     "html": "<div class=\"contact-band\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "メニュー",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": false,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 1,
+   "cells": 0,
+   "fps": 69
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "maxArea": 0,
+    "intervals": 7
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 7
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": []
+  },
+  "movingAfter5s": false,
+  "movingViews": [],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 51,
+ "score": 85,
+ "breakdown": {
+  "axe": 62,
+  "contrast": 90,
+  "keyboard": 83,
+  "structure": 100,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・9か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Heading levels should only increase by one（heading-order・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[軽微] Alternative text of images should not be repeated as text（image-redundant-alt・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 9/90 個のテキストがAA未満（例：「株式会社プロベル」3.3:1、「プロベルのユーザー」3.9:1、「プロベルのユーザー」3.9:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escキーでメニューが閉じない"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 52 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "読み込み5秒後に動き続ける要素なし"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 9,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".om-link > small",
+     "html": "<small>プロベルのこと、まるわかり</small>"
+    },
+    {
+     "target": ".mcard:nth-child(2) > .bd > .meta > .cat-client.cat",
+     "html": "<span class=\"cat cat-client\">プロベルのクライアント</span>"
+    },
+    {
+     "target": ".mcard:nth-child(3) > .bd > .meta > .cat-client.cat",
+     "html": "<span class=\"cat cat-client\">プロベルのクライアント</span>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "help": "Heading levels should only increase by one",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".mcard:nth-child(1) > .bd > h3",
+     "html": "<h3>3分でわかる、株式会社プロベル｜3つの事業とAIOのつながり</h3>"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".contact-band",
+     "html": "<div class=\"contact-band\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "image-redundant-alt",
+   "impact": "minor",
+   "help": "Alternative text of images should not be repeated as text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-redundant-alt?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".footer-logo",
+     "html": "<img class=\"footer-logo\" src=\"https://probel.co.jp/wp-content/themes/probel/assets/images/logo.svg\" alt=\"株式会社プロベル\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

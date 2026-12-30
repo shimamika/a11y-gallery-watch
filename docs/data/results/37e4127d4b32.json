@@ -1,0 +1,229 @@
+{
+ "id": "37e4127d4b32",
+ "url": "https://www.sylvainmonchoce.com/",
+ "domain": "sylvainmonchoce.com",
+ "sources": [
+  "minimal-gallery"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-30",
+ "date": "2026-12-30",
+ "auditedAt": "2026-12-30T00:36:59.812Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://www.sylvainmonchoce.com/",
+ "static": {
+  "title": "Sylvain Monchocé — Multi-instrumentalist improviser",
+  "lang": "en",
+  "h1Count": 1,
+  "h1Text": [
+   "Sylvain Monchocé — Multi-instrumentalist improviser"
+  ],
+  "hasMain": true,
+  "skipLink": "Skip to main content",
+  "zoomBlocked": false,
+  "imgTotal": 8,
+  "imgNoAlt": 0,
+  "ogImage": "https://www.sylvainmonchoce.com/sites/default/files/styles/1_1_m/public/uploads/images/DSCF5782nb_0.png.jpg?h=43a749f2&itok=MFssuHOg",
+  "description": "Sylvain Monchocé is a multi-instrumentalist improviser playing the flutes, the gayageum, the saxophones and the daegeum."
+ },
+ "axePC": [
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 5,
+   "samples": [
+    {
+     "target": "li:nth-child(2) > a[href$=\"projects\"]",
+     "html": "<a href=\"/projects\">Projects</a>"
+    },
+    {
+     "target": "li:nth-child(3) > a[href$=\"albums\"]",
+     "html": "<a href=\"/albums\">Albums</a>"
+    },
+    {
+     "target": "li:nth-child(4) > a[href$=\"events\"]",
+     "html": "<a href=\"/events\">Events</a>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "intervals": 3,
+  "maxArea": 0,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 6,
+  "infiniteNormal": 6,
+  "autoplayVideosReduced": 0,
+  "pauseControl": true
+ },
+ "keyboard": {
+  "stops": 20,
+  "trapped": false,
+  "indicatorRatio": 0.65,
+  "noIndicator": [
+   "a「Projects」",
+   "a「Albums」",
+   "a「Events」",
+   "a「About」",
+   "a「Contact」",
+   "a「Legal」",
+   "a「Kakonita」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 128,
+  "passAA": 128,
+  "passAAA": 128,
+  "min": 7.68,
+  "fails": []
+ },
+ "axeSP": [],
+ "menu": {
+  "found": true,
+  "name": "Menu",
+  "hasExpanded": false,
+  "expandedToggles": false,
+  "opened": true,
+  "focusStays": false,
+  "escCloses": false,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 57
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "intervals": 7,
+    "maxArea": 0
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 0,
+   "intervals": 7,
+   "maxArea": 0
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 1,
+  "infinite": 6,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "intervals": 3,
+   "maxArea": 0,
+   "videos": []
+  },
+  "movingAfter5s": false,
+  "movingViews": [],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 57,
+ "score": 90,
+ "breakdown": {
+  "axe": 83,
+  "contrast": 100,
+  "keyboard": 70,
+  "structure": 100,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] All touch targets must be 24px large, or leave sufficient space（target-size・5か所・PC）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 35%（例：a「Projects」、a「Albums」、a「Events」）"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューボタンに aria-expanded がない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューを開いたままTabを押すと、背後のページにフォーカスが移る"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escキーでメニューが閉じない"
+  },
+  {
+   "level": "good",
+   "area": "コントラスト",
+   "text": "実画面で測った 128 個のテキストがすべてAA合格（AAA合格 128個）"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "読み込み5秒後に動き続ける要素なし"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "count": 5,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": "li:nth-child(2) > a[href$=\"projects\"]",
+     "html": "<a href=\"/projects\">Projects</a>"
+    },
+    {
+     "target": "li:nth-child(3) > a[href$=\"albums\"]",
+     "html": "<a href=\"/albums\">Albums</a>"
+    },
+    {
+     "target": "li:nth-child(4) > a[href$=\"events\"]",
+     "html": "<a href=\"/events\">Events</a>"
+    }
+   ],
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "id": "ce3a1a6b9720",
+ "url": "https://ourlifeswork.com/",
+ "domain": "ourlifeswork.com",
+ "sources": [
+  "minimal-gallery"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-30",
+ "date": "2026-12-30",
+ "auditedAt": "2026-12-30T00:38:17.317Z",
+ "ok": false,
+ "status": 200,
+ "finalUrl": "https://ourlifeswork.com/",
+ "static": {
+  "title": "Our Life's Work – Brand Identity & Web Design Studio",
+  "lang": "en",
+  "h1Count": 1,
+  "h1Text": [
+   "Los Angeles creative studio, elevating brands and websites beyond the ordinary. "
+  ],
+  "hasMain": true,
+  "skipLink": "Skip to content",
+  "zoomBlocked": false,
+  "imgTotal": 90,
+  "imgNoAlt": 0,
+  "ogImage": "https://ourlifeswork.com/_image?href=%2F_astro%2Fimg-hero-clarasight.BHQs2b90.avif&w=1200&h=630&f=jpg&fit=cover&dpl=dpl_5dNdsnZU2kbeXkqHXG7vzmULaG6B",
+  "description": "Brand identity and web design for ambitious ventures and global icons. Our work has contributed to $250M+ commercial milestones and driven a 40%+ conversion lif"
+ },
+ "error": "page.addScriptTag: Executing inline script violates the following Content Security Policy directive 'script-src 'self' https://cdn.visitors.now https://app.cal.com'. Either the 'unsafe-inline' keyword, a hash ('sha256-KTSJmUUM3yhJqOcLeRL8LahahJ2jnA0NU5T1HUqe2Vw='), or a nonce ('nonce-...') is requir",
+ "durationSec": 3
+}

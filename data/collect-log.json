@@ -1,5 +1,67 @@
 [
  {
+  "date": "2026-12-30",
+  "at": "2026-12-30T00:35:59.325Z",
+  "sources": [
+   {
+    "id": "good-web-design",
+    "found": 24,
+    "added": 0
+   },
+   {
+    "id": "minimal-gallery",
+    "found": 23,
+    "added": 6
+   },
+   {
+    "id": "io3000",
+    "found": 12,
+    "added": 0
+   },
+   {
+    "id": "webdesigngarden",
+    "found": 10,
+    "added": 0
+   },
+   {
+    "id": "1guu",
+    "found": 20,
+    "added": 0
+   },
+   {
+    "id": "sankoudesign",
+    "found": 80,
+    "added": 0
+   },
+   {
+    "id": "brilliantdesign",
+    "found": 84,
+    "added": 1
+   },
+   {
+    "id": "s5-style",
+    "found": 119,
+    "added": 0
+   },
+   {
+    "id": "muuuuu",
+    "found": 95,
+    "added": 0
+   },
+   {
+    "id": "901-design",
+    "found": 12,
+    "added": 0
+   },
+   {
+    "id": "prtimes",
+    "found": 15,
+    "added": 4,
+    "note": "タイトル条件に合うリリース 15件 "
+   }
+  ]
+ },
+ {
   "date": "2026-12-29",
   "at": "2026-12-29T02:24:10.673Z",
   "sources": [

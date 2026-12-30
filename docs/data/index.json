@@ -1,38 +1,37 @@
 {
- "generatedAt": "2026-12-29T02:31:23.452Z",
- "today": "2026-12-29",
+ "generatedAt": "2026-12-30T00:42:39.155Z",
+ "today": "2026-12-30",
  "nextThursday": "2026-12-31",
  "weekRange": {
   "from": "2026-12-25",
   "to": "2026-12-31"
  },
  "thisWeek": [
+  "dbd78bfb21d7",
   "07595383cb10",
+  "5db5e5cbbdbf",
   "bbe35e07bd65",
-  "acae5bcac87b",
-  "a0a0aa438a79",
-  "21c23a51b9ed"
+  "acae5bcac87b"
  ],
  "queueLength": 0,
  "lastCollect": {
-  "date": "2026-12-29",
-  "at": "2026-12-29T02:24:10.673Z",
+  "date": "2026-12-30",
+  "at": "2026-12-30T00:35:59.325Z",
   "sources": [
    {
     "id": "good-web-design",
     "found": 24,
-    "added": 1
+    "added": 0
    },
    {
     "id": "minimal-gallery",
-    "found": 0,
-    "added": 0,
-    "note": "セレクタが0件のため外部リンク全体から抽出（ギャラリー側の構造変更の可能性）"
+    "found": 23,
+    "added": 6
    },
    {
     "id": "io3000",
     "found": 12,
-    "added": 2
+    "added": 0
    },
    {
     "id": "webdesigngarden",
@@ -52,7 +51,7 @@
    {
     "id": "brilliantdesign",
     "found": 84,
-    "added": 2
+    "added": 1
    },
    {
     "id": "s5-style",
@@ -71,9 +70,9 @@
    },
    {
     "id": "prtimes",
-    "found": 13,
-    "added": 5,
-    "note": "タイトル条件に合うリリース 13件 "
+    "found": 15,
+    "added": 4,
+    "note": "タイトル条件に合うリリース 15件 "
    }
   ]
  },
@@ -124,6 +123,276 @@
   }
  ],
  "sites": [
+  {
+   "id": "dbd78bfb21d7",
+   "url": "https://www.tar.com/",
+   "domain": "tar.com",
+   "title": "TAR - Powering Abundance",
+   "ogImage": "https://www.tar.com/opengraph-image.png?opengraph-image.3t55lozcl_d5a.png",
+   "sources": [
+    "minimal-gallery"
+   ],
+   "manual": false,
+   "date": "2026-12-30",
+   "discoveredAt": "2026-12-30",
+   "ok": true,
+   "score": 100,
+   "breakdown": {
+    "axe": 100,
+    "contrast": 100,
+    "keyboard": 100,
+    "structure": 100,
+    "motion": 100
+   },
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 0
+  },
+  {
+   "id": "5db5e5cbbdbf",
+   "url": "https://www.goldmans.co.jp/",
+   "domain": "goldmans.co.jp",
+   "title": "株式会社GOLDMAN PRODUCTS｜イベント・映像・プロモーションの企画から制作・運営まで",
+   "ogImage": "https://www.goldmans.co.jp/img/ogp.png",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-30",
+   "discoveredAt": "2026-12-30",
+   "ok": true,
+   "score": 95,
+   "breakdown": {
+    "axe": 100,
+    "contrast": 100,
+    "keyboard": 76,
+    "structure": 100,
+    "motion": 100
+   },
+   "axeSevere": 0,
+   "bad": 1,
+   "warn": 4
+  },
+  {
+   "id": "37e4127d4b32",
+   "url": "https://www.sylvainmonchoce.com/",
+   "domain": "sylvainmonchoce.com",
+   "title": "Sylvain Monchocé — Multi-instrumentalist improviser",
+   "ogImage": "https://www.sylvainmonchoce.com/sites/default/files/styles/1_1_m/public/uploads/images/DSCF5782nb_0.png.jpg?h=43a749f2&itok=MFssuHOg",
+   "sources": [
+    "minimal-gallery"
+   ],
+   "manual": false,
+   "date": "2026-12-30",
+   "discoveredAt": "2026-12-30",
+   "ok": true,
+   "score": 90,
+   "breakdown": {
+    "axe": 83,
+    "contrast": 100,
+    "keyboard": 70,
+    "structure": 100,
+    "motion": 100
+   },
+   "axeSevere": 1,
+   "bad": 2,
+   "warn": 3
+  },
+  {
+   "id": "47714ef55e81",
+   "url": "https://probel.co.jp/media/",
+   "domain": "probel.co.jp",
+   "title": "TODOKERU - 株式会社プロベル｜企業情報・採用情報",
+   "ogImage": "",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-30",
+   "discoveredAt": "2026-12-30",
+   "ok": true,
+   "score": 85,
+   "breakdown": {
+    "axe": 62,
+    "contrast": 90,
+    "keyboard": 83,
+    "structure": 100,
+    "motion": 100
+   },
+   "axeSevere": 1,
+   "bad": 1,
+   "warn": 6
+  },
+  {
+   "id": "920ea4956d74",
+   "url": "https://figaro.work/",
+   "domain": "figaro.work",
+   "title": "FIGARO — A 1-Stop Hub for Creativity, Sound & Visual services",
+   "ogImage": "https://cdn.sanity.io/images/65uf7qkw/production/0a66a08ea60dc8036a0ff2e6e45afbb2b7b0ca29-1200x630.png?fm=jpg&fit=crop&w=1200&h=630&q=80",
+   "sources": [
+    "minimal-gallery"
+   ],
+   "manual": false,
+   "date": "2026-12-30",
+   "discoveredAt": "2026-12-30",
+   "ok": true,
+   "score": 83,
+   "breakdown": {
+    "axe": 84,
+    "contrast": 87,
+    "keyboard": 91,
+    "structure": 100,
+    "motion": 45
+   },
+   "axeSevere": 1,
+   "bad": 2,
+   "warn": 3
+  },
+  {
+   "id": "362cee027388",
+   "url": "https://systrastudios.de/en/",
+   "domain": "systrastudios.de",
+   "title": "Design studio from Germany: web design, branding & AI",
+   "ogImage": "https://systrastudios.de/og-image.jpg",
+   "sources": [
+    "minimal-gallery"
+   ],
+   "manual": false,
+   "date": "2026-12-30",
+   "discoveredAt": "2026-12-30",
+   "ok": true,
+   "score": 81,
+   "breakdown": {
+    "axe": 100,
+    "contrast": 51,
+    "keyboard": 86,
+    "structure": 100,
+    "motion": 75
+   },
+   "axeSevere": 0,
+   "bad": 3,
+   "warn": 1
+  },
+  {
+   "id": "3a3ba8e03982",
+   "url": "https://ai-erp.jp/hikaku/cloud-erp/",
+   "domain": "ai-erp.jp",
+   "title": "クラウドERPを徹底比較。全54製品の料金・機能ランキング【2026年12月最新版】",
+   "ogImage": "",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-30",
+   "discoveredAt": "2026-12-30",
+   "ok": true,
+   "score": 81,
+   "breakdown": {
+    "axe": 65,
+    "contrast": 70,
+    "keyboard": 87,
+    "structure": 100,
+    "motion": 100
+   },
+   "axeSevere": 2,
+   "bad": 3,
+   "warn": 2
+  },
+  {
+   "id": "0a1ab6dd3a72",
+   "url": "https://hanspellejart.dk/",
+   "domain": "hanspellejart.dk",
+   "title": "H.P.J.",
+   "ogImage": "https://hanspellejart.dk/wp-content/uploads/2026/11/hpj-open-graph.jpg",
+   "sources": [
+    "minimal-gallery"
+   ],
+   "manual": false,
+   "date": "2026-12-30",
+   "discoveredAt": "2026-12-30",
+   "ok": true,
+   "score": 57,
+   "breakdown": {
+    "axe": 66,
+    "contrast": 50,
+    "keyboard": 48,
+    "structure": 88,
+    "motion": 35
+   },
+   "axeSevere": 1,
+   "bad": 3,
+   "warn": 7
+  },
+  {
+   "id": "521ea54b9a3a",
+   "url": "https://wanderstudio.co.jp/",
+   "domain": "wanderstudio.co.jp",
+   "title": "WandeR Studio Inc.",
+   "ogImage": "https://wanderstudio.co.jp/wp-content/themes/wanderstudio.co.jp/ogp.png",
+   "sources": [
+    "brilliantdesign"
+   ],
+   "manual": false,
+   "date": "2026-12-30",
+   "discoveredAt": "2026-12-30",
+   "ok": true,
+   "score": 54,
+   "breakdown": {
+    "axe": 65,
+    "contrast": 38,
+    "keyboard": 33,
+    "structure": 100,
+    "motion": 45
+   },
+   "axeSevere": 1,
+   "bad": 4,
+   "warn": 7
+  },
+  {
+   "id": "ea0243c76a80",
+   "url": "https://safi-spa.com/okinawa/",
+   "domain": "safi-spa.com",
+   "title": "沖縄・宜野湾の日帰りサウナ｜男女一緒に入れるアウトドアサウナ｜さふぃスパ沖縄",
+   "ogImage": "https://safi-spa.com/okinawa/wp-content/uploads/sites/5/2026/05/MG_6768.jpg",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2026-12-30",
+   "discoveredAt": "2026-12-30",
+   "ok": true,
+   "score": 54,
+   "breakdown": {
+    "axe": 10,
+    "contrast": 67,
+    "keyboard": 70,
+    "structure": 92,
+    "motion": 45
+   },
+   "axeSevere": 5,
+   "bad": 9,
+   "warn": 5
+  },
+  {
+   "id": "ce3a1a6b9720",
+   "url": "https://ourlifeswork.com/",
+   "domain": "ourlifeswork.com",
+   "title": "Our Life's Work – Brand Identity & Web Design Studio",
+   "ogImage": "https://ourlifeswork.com/_image?href=%2F_astro%2Fimg-hero-clarasight.BHQs2b90.avif&w=1200&h=630&f=jpg&fit=cover&dpl=dpl_5dNdsnZU2kbeXkqHXG7vzmULaG6B",
+   "sources": [
+    "minimal-gallery"
+   ],
+   "manual": false,
+   "date": "2026-12-30",
+   "discoveredAt": "2026-12-30",
+   "ok": false,
+   "error": "page.addScriptTag: Executing inline script violates the following Content Security Policy directive 'script-src 'self' https://cdn.visitors.now https://app.cal.com'. Either the 'unsafe-inline' keyword, a hash ('sha256-KTSJmUUM3yhJqOcLeRL8LahahJ2jnA0NU5T1HUqe2Vw='), or a nonce ('nonce-...') is requir",
+   "score": null,
+   "breakdown": null,
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 0
+  },
   {
    "id": "bbe35e07bd65",
    "url": "https://www.skword.co.jp/",

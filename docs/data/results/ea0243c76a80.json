@@ -1,0 +1,685 @@
+{
+ "id": "ea0243c76a80",
+ "url": "https://safi-spa.com/okinawa/",
+ "domain": "safi-spa.com",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-30",
+ "date": "2026-12-30",
+ "auditedAt": "2026-12-30T00:40:47.361Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://safi-spa.com/okinawa/",
+ "static": {
+  "title": "沖縄・宜野湾の日帰りサウナ｜男女一緒に入れるアウトドアサウナ｜さふぃスパ沖縄",
+  "lang": "ja",
+  "h1Count": 2,
+  "h1Text": [
+   "沖縄のサウナと言えばさふぃスパ沖縄",
+   "沖縄・宜野湾のホテルサウナ「さふぃスパ沖縄」アウトドアサウナとアウトドアプール水風呂"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 19,
+  "imgNoAlt": 0,
+  "ogImage": "https://safi-spa.com/okinawa/wp-content/uploads/sites/5/2026/05/MG_6768.jpg",
+  "description": "ラグナガーデンホテル内のサウナ＆スパ。プールサイドのアウトドアサウナは水着で男女一緒に。セルフロウリュのインドアサウナ、アウトドアプール。日帰り3,850円、サ飯&ドリンク付きWEB限定プランあり。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 3,
+   "samples": [
+    {
+     "target": "#gnav > .c-gnav > .menu-cta.menu-item-1722.menu-item-type-custom > a[target=\"_blank\"] > .ttl",
+     "html": "<span class=\"ttl\">日帰りプラン（予約）</span>"
+    },
+    {
+     "target": ".st-btn-gold",
+     "html": "<a href=\"https://www.tablecheck.com/shops/laguna-garden-paseo/reserve?menu_items=69f0b5801896231881f502bf&amp;utm_source=safi-spa-okinawa&amp;utm_medium=referra"
+    },
+    {
+     "target": ".st-news-loading > a",
+     "html": "<a href=\"https://safi-spa.com/okinawa/category/news/\" style=\"color:#6cb8a8;\">こちら</a>"
+    }
+   ]
+  },
+  {
+   "id": "frame-title",
+   "impact": "serious",
+   "help": "Frames must have an accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/frame-title?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "iframe",
+     "html": "<iframe src=\"https://www.google.c...\" width=\"100%\" height=\"450\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer-when-dow...\">"
+    }
+   ]
+  },
+  {
+   "id": "link-in-text-block",
+   "impact": "serious",
+   "help": "Links must be distinguishable without relying on color",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag141"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".st-news-loading > a",
+     "html": "<a href=\"https://safi-spa.com/okinawa/category/news/\" style=\"color:#6cb8a8;\">こちら</a>"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 2,
+   "samples": [
+    {
+     "target": "#swiper-wrapper-10410e89282fe38931",
+     "html": "<div class=\"swiper-wrapper\" id=\"swiper-wrapper-10410e89282fe38931\" aria-live=\"off\" style=\"transition-duration: 0ms;\">"
+    },
+    {
+     "target": ".p-mainVisual__textLayer",
+     "html": "<div class=\"p-mainVisual__textLayer l-parent l-container u-ta-c\" style=\"color:#ffffff;text-shadow:1px 1px 0px rgba(0, 0, 0, 0.2 )\">\n\t\t\t<div class=\"p-mainVisual_"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 5,
+   "samples": [
+    {
+     "target": ".swiper-pagination-bullet-active",
+     "html": "<span class=\"swiper-pagination-bullet swiper-pagination-bullet-active\" tabindex=\"0\" role=\"button\" aria-label=\"Go to slide 1\"></span>"
+    },
+    {
+     "target": "span[aria-label=\"Go to slide 2\"]",
+     "html": "<span class=\"swiper-pagination-bullet\" tabindex=\"0\" role=\"button\" aria-label=\"Go to slide 2\"></span>"
+    },
+    {
+     "target": "span[aria-label=\"Go to slide 3\"]",
+     "html": "<span class=\"swiper-pagination-bullet\" tabindex=\"0\" role=\"button\" aria-label=\"Go to slide 3\"></span>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 2,
+  "intervals": 3,
+  "maxArea": 61.3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 1,
+  "infiniteNormal": 1,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 57,
+  "trapped": false,
+  "indicatorRatio": 0.9821428571428571,
+  "noIndicator": [
+   "iframe「」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [
+   "iframe「」"
+  ],
+  "hiddenFocusCount": 1,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 184,
+  "passAA": 124,
+  "passAAA": 82,
+  "min": 1.5,
+  "fails": [
+   {
+    "text": "01",
+    "ratio": 1.5,
+    "fs": 48,
+    "large": true,
+    "color": "rgb(10,155,176)"
+   },
+   {
+    "text": "02",
+    "ratio": 1.5,
+    "fs": 48,
+    "large": true,
+    "color": "rgb(10,155,176)"
+   },
+   {
+    "text": "03",
+    "ratio": 1.5,
+    "fs": 48,
+    "large": true,
+    "color": "rgb(10,155,176)"
+   },
+   {
+    "text": "Indoor Pool",
+    "ratio": 1.85,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "01",
+    "ratio": 1.91,
+    "fs": 44,
+    "large": true,
+    "color": "rgb(10,155,176)"
+   },
+   {
+    "text": "02",
+    "ratio": 1.91,
+    "fs": 44,
+    "large": true,
+    "color": "rgb(10,155,176)"
+   },
+   {
+    "text": "03",
+    "ratio": 1.91,
+    "fs": 44,
+    "large": true,
+    "color": "rgb(10,155,176)"
+   },
+   {
+    "text": "04",
+    "ratio": 1.91,
+    "fs": 44,
+    "large": true,
+    "color": "rgb(10,155,176)"
+   },
+   {
+    "text": "05",
+    "ratio": 1.91,
+    "fs": 44,
+    "large": true,
+    "color": "rgb(10,155,176)"
+   },
+   {
+    "text": "06",
+    "ratio": 1.91,
+    "fs": 44,
+    "large": true,
+    "color": "rgb(10,155,176)"
+   },
+   {
+    "text": "07",
+    "ratio": 1.91,
+    "fs": 44,
+    "large": true,
+    "color": "rgb(10,155,176)"
+   },
+   {
+    "text": "NEW　近日プレOPEN",
+    "ratio": 2,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "宿泊なしでOK",
+    "ratio": 2,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "Outdoor Pool",
+    "ratio": 2.04,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "円",
+    "ratio": 2.31,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(242,115,90)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".st-btn-gold",
+     "html": "<a href=\"https://www.tablecheck.com/shops/laguna-garden-paseo/reserve?menu_items=69f0b5801896231881f502bf&amp;utm_source=safi-spa-okinawa&amp;utm_medium=referra"
+    },
+    {
+     "target": ".st-news-loading > a",
+     "html": "<a href=\"https://safi-spa.com/okinawa/category/news/\" style=\"color:#6cb8a8;\">こちら</a>"
+    }
+   ]
+  },
+  {
+   "id": "frame-title",
+   "impact": "serious",
+   "help": "Frames must have an accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/frame-title?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "iframe",
+     "html": "<iframe src=\"https://www.google.c...\" width=\"100%\" height=\"450\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer-when-dow...\">"
+    }
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "button[aria-label=\"メニューボタン\"]",
+     "html": "<button class=\"c-iconBtn -menuBtn c-plainBtn\" data-onclick=\"toggleMenu\" aria-label=\"メニューボタン\">\n\t\t<i class=\"c-iconBtn__icon icon-menu-thin\"></i>\n\t\t\t\t\t<span class="
+    }
+   ]
+  },
+  {
+   "id": "link-in-text-block",
+   "impact": "serious",
+   "help": "Links must be distinguishable without relying on color",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag141"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".st-news-loading > a",
+     "html": "<a href=\"https://safi-spa.com/okinawa/category/news/\" style=\"color:#6cb8a8;\">こちら</a>"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 5,
+   "samples": [
+    {
+     "target": ".-spmenu",
+     "html": "<div class=\"c-widget__title -spmenu\">\n\t\t\t\tMENU\t\t\t</div>"
+    },
+    {
+     "target": ".p-spMenu__nav",
+     "html": "<div class=\"p-spMenu__nav\">"
+    },
+    {
+     "target": "#custom_html-9 > .custom-html-widget.textwidget > dl > dt",
+     "html": "<dt><span class=\"fi fi-jp\"></span>日本語</dt>"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 5,
+   "samples": [
+    {
+     "target": ".swiper-pagination-bullet-active",
+     "html": "<span class=\"swiper-pagination-bullet swiper-pagination-bullet-active\" tabindex=\"0\" role=\"button\" aria-label=\"Go to slide 1\"></span>"
+    },
+    {
+     "target": "span[aria-label=\"Go to slide 2\"]",
+     "html": "<span class=\"swiper-pagination-bullet\" tabindex=\"0\" role=\"button\" aria-label=\"Go to slide 2\"></span>"
+    },
+    {
+     "target": "span[aria-label=\"Go to slide 3\"]",
+     "html": "<span class=\"swiper-pagination-bullet\" tabindex=\"0\" role=\"button\" aria-label=\"Go to slide 3\"></span>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "メニューを閉じる",
+  "hasExpanded": false,
+  "expandedToggles": false,
+  "opened": false,
+  "focusStays": null,
+  "escCloses": null,
+  "focusReturns": null
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 60
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 3,
+    "intervals": 7,
+    "maxArea": 62.5
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 3,
+   "intervals": 7,
+   "maxArea": 62.5
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 3,
+  "infinite": 1,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 2,
+   "intervals": 3,
+   "maxArea": 61.3,
+   "videos": []
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー"
+  ],
+  "reducedStillMoving": true,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 61,
+ "score": 54,
+ "breakdown": {
+  "axe": 10,
+  "contrast": 67,
+  "keyboard": 70,
+  "structure": 92,
+  "motion": 45
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・3か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Frames must have an accessible name（frame-title・1か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Links must be distinguishable without relying on color（link-in-text-block・1か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] All touch targets must be 24px large, or leave sufficient space（target-size・5か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must have their visible text as part of their accessible name（label-content-name-mismatch・1か所・スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 60/184 個のテキストがAA未満（例：「01」1.5:1、「02」1.5:1、「03」1.5:1）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 1か所（例：iframe「」）"
+  },
+  {
+   "level": "bad",
+   "area": "スマホメニュー",
+   "text": "Enterキーでメニューが開かない"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビューで5秒を過ぎても動き続ける領域（画面の約62.5%）があり、止めるボタンが見つからない"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・5か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 2%（例：iframe「」）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "h1 が 2 個ある"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも動き続ける"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 3,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#gnav > .c-gnav > .menu-cta.menu-item-1722.menu-item-type-custom > a[target=\"_blank\"] > .ttl",
+     "html": "<span class=\"ttl\">日帰りプラン（予約）</span>"
+    },
+    {
+     "target": ".st-btn-gold",
+     "html": "<a href=\"https://www.tablecheck.com/shops/laguna-garden-paseo/reserve?menu_items=69f0b5801896231881f502bf&amp;utm_source=safi-spa-okinawa&amp;utm_medium=referra"
+    },
+    {
+     "target": ".st-news-loading > a",
+     "html": "<a href=\"https://safi-spa.com/okinawa/category/news/\" style=\"color:#6cb8a8;\">こちら</a>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "frame-title",
+   "impact": "serious",
+   "help": "Frames must have an accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/frame-title?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "iframe",
+     "html": "<iframe src=\"https://www.google.c...\" width=\"100%\" height=\"450\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer-when-dow...\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "link-in-text-block",
+   "impact": "serious",
+   "help": "Links must be distinguishable without relying on color",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".st-news-loading > a",
+     "html": "<a href=\"https://safi-spa.com/okinawa/category/news/\" style=\"color:#6cb8a8;\">こちら</a>"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag141"
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "count": 5,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".swiper-pagination-bullet-active",
+     "html": "<span class=\"swiper-pagination-bullet swiper-pagination-bullet-active\" tabindex=\"0\" role=\"button\" aria-label=\"Go to slide 1\"></span>"
+    },
+    {
+     "target": "span[aria-label=\"Go to slide 2\"]",
+     "html": "<span class=\"swiper-pagination-bullet\" tabindex=\"0\" role=\"button\" aria-label=\"Go to slide 2\"></span>"
+    },
+    {
+     "target": "span[aria-label=\"Go to slide 3\"]",
+     "html": "<span class=\"swiper-pagination-bullet\" tabindex=\"0\" role=\"button\" aria-label=\"Go to slide 3\"></span>"
+    }
+   ],
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "count": 1,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "button[aria-label=\"メニューボタン\"]",
+     "html": "<button class=\"c-iconBtn -menuBtn c-plainBtn\" data-onclick=\"toggleMenu\" aria-label=\"メニューボタン\">\n\t\t<i class=\"c-iconBtn__icon icon-menu-thin\"></i>\n\t\t\t\t\t<span class="
+    }
+   ],
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 5,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#swiper-wrapper-10410e89282fe38931",
+     "html": "<div class=\"swiper-wrapper\" id=\"swiper-wrapper-10410e89282fe38931\" aria-live=\"off\" style=\"transition-duration: 0ms;\">"
+    },
+    {
+     "target": ".p-mainVisual__textLayer",
+     "html": "<div class=\"p-mainVisual__textLayer l-parent l-container u-ta-c\" style=\"color:#ffffff;text-shadow:1px 1px 0px rgba(0, 0, 0, 0.2 )\">\n\t\t\t<div class=\"p-mainVisual_"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}
