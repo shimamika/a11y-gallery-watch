@@ -8,7 +8,7 @@
  "manual": false,
  "discoveredAt": "2026-12-31",
  "date": "2026-12-31",
- "auditedAt": "2026-12-31T00:31:33.563Z",
+ "auditedAt": "2026-12-31T03:09:51.225Z",
  "ok": true,
  "status": 200,
  "finalUrl": "https://www.gentlehotels.com/",
@@ -44,9 +44,9 @@
   }
  ],
  "motionReduced": {
-  "changedIntervals": 1,
+  "changedIntervals": 0,
   "intervals": 3,
-  "maxArea": 2.5,
+  "maxArea": 0,
   "videos": []
  },
  "motion": {
@@ -69,9 +69,9 @@
   "skipLinkFirst": false
  },
  "contrast": {
-  "measured": 40,
-  "passAA": 39,
-  "passAAA": 39,
+  "measured": 37,
+  "passAA": 36,
+  "passAAA": 36,
   "min": 2.08,
   "fails": [
    {
@@ -107,20 +107,20 @@
   "scrollVideos": [],
   "views": {
    "first": {
-    "changedIntervals": 1,
+    "changedIntervals": 0,
     "intervals": 7,
-    "maxArea": 2.5
+    "maxArea": 0
    },
    "second": {
     "changedIntervals": 0,
-    "maxArea": 0,
-    "intervals": 2
+    "intervals": 2,
+    "maxArea": 0
    }
   },
   "moving": {
-   "changedIntervals": 1,
+   "changedIntervals": 0,
    "intervals": 7,
-   "maxArea": 2.5
+   "maxArea": 0
   },
   "videos": [],
   "audios": [],
@@ -130,9 +130,9 @@
   "infinite": 0,
   "animatedImages": [],
   "reduced": {
-   "changedIntervals": 1,
+   "changedIntervals": 0,
    "intervals": 3,
-   "maxArea": 2.5,
+   "maxArea": 0,
    "videos": []
   },
   "movingAfter5s": false,
@@ -141,11 +141,11 @@
   "autoAudio": false,
   "flashFail": false
  },
- "durationSec": 53,
+ "durationSec": 48,
  "score": 93,
  "breakdown": {
   "axe": 93,
-  "contrast": 98,
+  "contrast": 97,
   "keyboard": 77,
   "structure": 100,
   "motion": 100
@@ -159,7 +159,7 @@
   {
    "level": "warn",
    "area": "コントラスト",
-   "text": "実画面で 1/40 個のテキストがAA未満（例：「日本語」2.08:1）"
+   "text": "実画面で 1/37 個のテキストがAA未満（例：「日本語」2.08:1）"
   },
   {
    "level": "warn",

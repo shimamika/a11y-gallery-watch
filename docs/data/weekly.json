@@ -1,5 +1,95 @@
 [
  {
+  "week": "2026-12-31",
+  "range": {
+   "from": "2026-12-25",
+   "to": "2026-12-31"
+  },
+  "measured": 63,
+  "pick": {
+   "id": "dbd78bfb21d7",
+   "url": "https://www.tar.com/",
+   "title": "TAR - Powering Abundance",
+   "score": 100,
+   "breakdown": {
+    "axe": 100,
+    "contrast": 100,
+    "keyboard": 100,
+    "structure": 100,
+    "motion": 100
+   },
+   "sources": [
+    "minimal-gallery"
+   ]
+  },
+  "runnersUp": [
+   {
+    "id": "07595383cb10",
+    "url": "https://hakajimai-db.com/",
+    "title": "墓じまいの費用・手続き・補助金｜全国1,741市区町村のデータベース",
+    "score": 96,
+    "breakdown": {
+     "axe": 100,
+     "contrast": 100,
+     "keyboard": 81,
+     "structure": 100,
+     "motion": 100
+    },
+    "sources": [
+     "prtimes"
+    ]
+   },
+   {
+    "id": "5db5e5cbbdbf",
+    "url": "https://www.goldmans.co.jp/",
+    "title": "株式会社GOLDMAN PRODUCTS｜イベント・映像・プロモーションの企画から制作・運営まで",
+    "score": 95,
+    "breakdown": {
+     "axe": 100,
+     "contrast": 100,
+     "keyboard": 76,
+     "structure": 100,
+     "motion": 100
+    },
+    "sources": [
+     "prtimes"
+    ]
+   },
+   {
+    "id": "676e49ef82ee",
+    "url": "https://www.gentlehotels.com/",
+    "title": "GENTLE | 自分にも、やさしい生き方を。",
+    "score": 93,
+    "breakdown": {
+     "axe": 93,
+     "contrast": 97,
+     "keyboard": 77,
+     "structure": 100,
+     "motion": 100
+    },
+    "sources": [
+     "s5-style"
+    ]
+   },
+   {
+    "id": "bbe35e07bd65",
+    "url": "https://www.skword.co.jp/",
+    "title": "株式会社エスケイワード",
+    "score": 93,
+    "breakdown": {
+     "axe": 84,
+     "contrast": 99,
+     "keyboard": 100,
+     "structure": 82,
+     "motion": 100
+    },
+    "sources": [
+     "prtimes"
+    ]
+   }
+  ]
+ },
+ {
   "week": "2026-12-24",
   "range": {
    "from": "2026-12-18",
