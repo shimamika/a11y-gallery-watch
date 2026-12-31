@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-30T00:42:39.155Z",
- "today": "2026-12-30",
+ "generatedAt": "2026-12-31T00:33:22.641Z",
+ "today": "2026-12-31",
  "nextThursday": "2026-12-31",
  "weekRange": {
   "from": "2026-12-25",
@@ -10,13 +10,13 @@
   "dbd78bfb21d7",
   "07595383cb10",
   "5db5e5cbbdbf",
-  "bbe35e07bd65",
-  "acae5bcac87b"
+  "676e49ef82ee",
+  "bbe35e07bd65"
  ],
  "queueLength": 0,
  "lastCollect": {
-  "date": "2026-12-30",
-  "at": "2026-12-30T00:35:59.325Z",
+  "date": "2026-12-31",
+  "at": "2026-12-31T00:27:53.757Z",
   "sources": [
    {
     "id": "good-web-design",
@@ -26,12 +26,12 @@
    {
     "id": "minimal-gallery",
     "found": 23,
-    "added": 6
+    "added": 2
    },
    {
     "id": "io3000",
     "found": 12,
-    "added": 0
+    "added": 1
    },
    {
     "id": "webdesigngarden",
@@ -45,23 +45,22 @@
    },
    {
     "id": "sankoudesign",
-    "found": 80,
-    "added": 0
+    "error": "HTTP 403"
    },
    {
     "id": "brilliantdesign",
     "found": 84,
-    "added": 1
+    "added": 0
    },
    {
     "id": "s5-style",
     "found": 119,
-    "added": 0
+    "added": 3
    },
    {
     "id": "muuuuu",
     "found": 95,
-    "added": 0
+    "added": 1
    },
    {
     "id": "901-design",
@@ -70,9 +69,9 @@
    },
    {
     "id": "prtimes",
-    "found": 15,
-    "added": 4,
-    "note": "タイトル条件に合うリリース 15件 "
+    "found": 13,
+    "added": 0,
+    "note": "タイトル条件に合うリリース 13件 "
    }
   ]
  },
@@ -123,6 +122,181 @@
   }
  ],
  "sites": [
+  {
+   "id": "676e49ef82ee",
+   "url": "https://www.gentlehotels.com/",
+   "domain": "gentlehotels.com",
+   "title": "GENTLE | 自分にも、やさしい生き方を。",
+   "ogImage": "https://www.gentlehotels.com/assets/img/meta/ogp_gentle.jpg",
+   "sources": [
+    "s5-style"
+   ],
+   "manual": false,
+   "date": "2026-12-31",
+   "discoveredAt": "2026-12-31",
+   "ok": true,
+   "score": 93,
+   "breakdown": {
+    "axe": 93,
+    "contrast": 98,
+    "keyboard": 77,
+    "structure": 100,
+    "motion": 100
+   },
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 6
+  },
+  {
+   "id": "f8373fcec8c2",
+   "url": "https://sphery.app/",
+   "domain": "sphery.app",
+   "title": "Sphery（スフィアリー）— 世界遺産がわかる情報サイト",
+   "ogImage": "https://img.sphery.app/og/site-48cb0624235b.jpg",
+   "sources": [
+    "muuuuu"
+   ],
+   "manual": false,
+   "date": "2026-12-31",
+   "discoveredAt": "2026-12-31",
+   "ok": true,
+   "score": 93,
+   "breakdown": {
+    "axe": 85,
+    "contrast": 99,
+    "keyboard": 86,
+    "structure": 100,
+    "motion": 100
+   },
+   "axeSevere": 1,
+   "bad": 1,
+   "warn": 4
+  },
+  {
+   "id": "405800c67278",
+   "url": "https://www.christophergillespie.co/",
+   "domain": "christophergillespie.co",
+   "title": "Christopher Gillespie — Designer & Creative Director",
+   "ogImage": "https://www.christophergillespie.co/opengraph-image?bd6aa244dc543e24",
+   "sources": [
+    "minimal-gallery"
+   ],
+   "manual": false,
+   "date": "2026-12-31",
+   "discoveredAt": "2026-12-31",
+   "ok": true,
+   "score": 88,
+   "breakdown": {
+    "axe": 81,
+    "contrast": 100,
+    "keyboard": 91,
+    "structure": 88,
+    "motion": 75
+   },
+   "axeSevere": 0,
+   "bad": 1,
+   "warn": 5
+  },
+  {
+   "id": "5a0ad630d47e",
+   "url": "https://fashionpost.jp/special/TISSOT_NBA/",
+   "domain": "fashionpost.jp",
+   "title": "TIME IN MOTION — TISSOT × the fashion post",
+   "ogImage": "https://fashionpost.jp/special/TISSOT_NBA/assets/ogp.jpg",
+   "sources": [
+    "s5-style"
+   ],
+   "manual": false,
+   "date": "2026-12-31",
+   "discoveredAt": "2026-12-31",
+   "ok": true,
+   "score": 86,
+   "breakdown": {
+    "axe": 100,
+    "contrast": 50,
+    "keyboard": 96,
+    "structure": 95,
+    "motion": 100
+   },
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 3
+  },
+  {
+   "id": "f11d2fbf2a72",
+   "url": "https://tombow-b.jp/recruit/",
+   "domain": "tombow-b.jp",
+   "title": "トンボ飲料グループ Recruit",
+   "ogImage": "https://tombow-b.jp/recruit/wp-content/uploads/2026/12/tombow-recruit-ogp.jpg",
+   "sources": [
+    "io3000"
+   ],
+   "manual": false,
+   "date": "2026-12-31",
+   "discoveredAt": "2026-12-31",
+   "ok": true,
+   "score": 81,
+   "breakdown": {
+    "axe": 70,
+    "contrast": 85,
+    "keyboard": 82,
+    "structure": 100,
+    "motion": 75
+   },
+   "axeSevere": 1,
+   "bad": 4,
+   "warn": 2
+  },
+  {
+   "id": "e9b5360b8c4d",
+   "url": "https://permanentmaybe.com/",
+   "domain": "permanentmaybe.com",
+   "title": "Permanent Maybe",
+   "ogImage": "https://permanentmaybe.com/opengraph-image.png?opengraph-image.1p06roqmeb7vm.png",
+   "sources": [
+    "minimal-gallery"
+   ],
+   "manual": false,
+   "date": "2026-12-31",
+   "discoveredAt": "2026-12-31",
+   "ok": true,
+   "score": 77,
+   "breakdown": {
+    "axe": 93,
+    "contrast": 29,
+    "keyboard": 91,
+    "structure": 88,
+    "motion": 100
+   },
+   "axeSevere": 0,
+   "bad": 2,
+   "warn": 2
+  },
+  {
+   "id": "1e932f9e91c7",
+   "url": "https://shionomichi-itoigawa.com/",
+   "domain": "shionomichi-itoigawa.com",
+   "title": "塩の道資料館｜糸魚川市",
+   "ogImage": "https://shionomichi-itoigawa.com/meta-img/ogp.png",
+   "sources": [
+    "s5-style"
+   ],
+   "manual": false,
+   "date": "2026-12-31",
+   "discoveredAt": "2026-12-31",
+   "ok": true,
+   "score": 70,
+   "breakdown": {
+    "axe": 63,
+    "contrast": 48,
+    "keyboard": 87,
+    "structure": 92,
+    "motion": 75
+   },
+   "axeSevere": 2,
+   "bad": 4,
+   "warn": 3
+  },
   {
    "id": "dbd78bfb21d7",
    "url": "https://www.tar.com/",

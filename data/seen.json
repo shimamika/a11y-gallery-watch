@@ -2957,7 +2957,8 @@
  "https://sonywalkman.aiziza.com/": {
   "firstSeen": "2026-12-18",
   "sources": [
-   "s5-style"
+   "s5-style",
+   "brilliantdesign"
   ]
  },
  "https://www.florence-garden.com/": {
@@ -3610,7 +3611,8 @@
  "https://corp.dsp.co.jp/": {
   "firstSeen": "2026-12-28",
   "sources": [
-   "s5-style"
+   "s5-style",
+   "webdesigngarden"
   ]
  },
  "https://outer-space.qew.design/": {
@@ -3658,7 +3660,8 @@
  "https://akarieda.com/": {
   "firstSeen": "2026-12-29",
   "sources": [
-   "brilliantdesign"
+   "brilliantdesign",
+   "s5-style"
   ]
  },
  "https://copia-group.co.jp/": {
@@ -3755,6 +3758,48 @@
   "firstSeen": "2026-12-30",
   "sources": [
    "prtimes"
+  ]
+ },
+ "https://www.christophergillespie.co/": {
+  "firstSeen": "2026-12-31",
+  "sources": [
+   "minimal-gallery"
+  ]
+ },
+ "https://permanentmaybe.com/": {
+  "firstSeen": "2026-12-31",
+  "sources": [
+   "minimal-gallery"
+  ]
+ },
+ "https://tombow-b.jp/recruit/": {
+  "firstSeen": "2026-12-31",
+  "sources": [
+   "io3000"
+  ]
+ },
+ "https://fashionpost.jp/special/TISSOT_NBA/": {
+  "firstSeen": "2026-12-31",
+  "sources": [
+   "s5-style"
+  ]
+ },
+ "https://shionomichi-itoigawa.com/": {
+  "firstSeen": "2026-12-31",
+  "sources": [
+   "s5-style"
+  ]
+ },
+ "https://www.gentlehotels.com/": {
+  "firstSeen": "2026-12-31",
+  "sources": [
+   "s5-style"
+  ]
+ },
+ "https://sphery.app/": {
+  "firstSeen": "2026-12-31",
+  "sources": [
+   "muuuuu"
   ]
  }
 }

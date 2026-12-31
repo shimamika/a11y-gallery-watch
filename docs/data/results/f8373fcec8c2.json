@@ -1,0 +1,229 @@
+{
+ "id": "f8373fcec8c2",
+ "url": "https://sphery.app/",
+ "domain": "sphery.app",
+ "sources": [
+  "muuuuu"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-31",
+ "date": "2026-12-31",
+ "auditedAt": "2026-12-31T00:32:19.218Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://sphery.app/",
+ "static": {
+  "title": "Sphery（スフィアリー）— 世界遺産がわかる情報サイト",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "Sphery — 世界遺産がわかる情報サイト"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 60,
+  "imgNoAlt": 0,
+  "ogImage": "https://img.sphery.app/og/site-48cb0624235b.jpg",
+  "description": "日本語で読める世界遺産のサイト。UNESCO の世界遺産を 1 件ずつ、写真と日本語の解説で紹介します。国・テーマ・登録基準からも探せます。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".rounded-\\[4px\\]",
+     "html": "<span class=\"rounded-[4px] bg-accent px-2 py-0.5 text-xs leading-[1.25] font-bold text-white\">NEW</span>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 76,
+  "trapped": false,
+  "indicatorRatio": 0.9473684210526315,
+  "noIndicator": [
+   "button「01 タフテ・バヒーの仏教遺跡群とサハリ・バハロールの近隣都市遺跡群を開く」",
+   "button「02 シェラン島北部のパル・フォルス狩猟景観を開く」",
+   "button「03 トカイワイン産地の歴史的・文化的景観を開く」",
+   "button「04 スマトラの熱帯雨林遺産を開く」"
+  ],
+  "weakOutline": [
+   "button「自動送りを止める」(1.13:1)",
+   "a「Buddhist Ruins of Takht-i-Bahi and Neigh」(1.13:1)",
+   "a「続きを読む（タフテ・バヒーの仏教遺跡群とサハリ・バハロールの近隣都市遺跡群）」(1.13:1)"
+  ],
+  "weakOutlineCount": 3,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 182,
+  "passAA": 180,
+  "passAAA": 117,
+  "min": 2.96,
+  "fails": [
+   {
+    "text": "02 シェラン島北部のパル・フォルス狩猟景観を開く",
+    "ratio": 2.96,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(26,26,26)"
+   },
+   {
+    "text": "NEW",
+    "ratio": 4.49,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   }
+  ]
+ },
+ "axeSP": [],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 1,
+   "cells": 0,
+   "fps": 59
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 1,
+    "intervals": 7,
+    "maxArea": 53.8
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 1,
+   "intervals": 7,
+   "maxArea": 53.8
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": "自動送りを止める",
+  "carousels": 1,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": []
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー"
+  ],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 63,
+ "score": 93,
+ "breakdown": {
+  "axe": 85,
+  "contrast": 99,
+  "keyboard": 86,
+  "structure": 100,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・1か所・PC）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 2/182 個のテキストがAA未満（例：「02 シェラン島北部のパル・」2.96:1、「NEW」4.49:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 5%（例：button「01 タフテ・バヒーの仏教遺跡群とサハリ・バハロールの近隣都市遺跡群を開く」、button「02 シェラン島北部のパル・フォルス狩猟景観を開く」、button「03 トカイワイン産地の歴史的・文化的景観を開く」）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカス枠と背景のコントラストが3:1未満 3か所（例：button「自動送りを止める」(1.13:1)、a「Buddhist Ruins of Takht-i-Bahi and Neigh」(1.13:1)）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "動き続ける要素があり、止めるボタン「自動送りを止める」がある"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "「動きを減らす」設定では動きが止まる"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": ".rounded-\\[4px\\]",
+     "html": "<span class=\"rounded-[4px] bg-accent px-2 py-0.5 text-xs leading-[1.25] font-bold text-white\">NEW</span>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  }
+ ]
+}

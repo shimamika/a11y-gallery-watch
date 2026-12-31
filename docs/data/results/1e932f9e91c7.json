@@ -1,0 +1,456 @@
+{
+ "id": "1e932f9e91c7",
+ "url": "https://shionomichi-itoigawa.com/",
+ "domain": "shionomichi-itoigawa.com",
+ "sources": [
+  "s5-style"
+ ],
+ "manual": false,
+ "discoveredAt": "2026-12-31",
+ "date": "2026-12-31",
+ "auditedAt": "2026-12-31T00:31:16.703Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://shionomichi-itoigawa.com/",
+ "static": {
+  "title": "塩の道資料館｜糸魚川市",
+  "lang": "ja",
+  "h1Count": 2,
+  "h1Text": [
+   "塩の道資料館",
+   "塩の道資料館"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 102,
+  "imgNoAlt": 0,
+  "ogImage": "https://shionomichi-itoigawa.com/meta-img/ogp.png",
+  "description": "塩を辿って、海から山へ。国の重要有形民俗文化財を収蔵する塩の道資料館を拠点に、糸魚川エリアの「塩の道」をご紹介。地球の記憶と暮らしの文化が重なる道を歩いてみませんか。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 16,
+   "samples": [
+    {
+     "target": "span:nth-child(8)",
+     "html": "<span>Guided</span>"
+    },
+    {
+     "target": ".footer-en-row:nth-child(2) > span:nth-child(1)",
+     "html": "<span>Experience</span>"
+    },
+    {
+     "target": ".footer-en-row:nth-child(2) > span:nth-child(2)",
+     "html": "<span>Tours</span>"
+    }
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 3,
+   "samples": [
+    {
+     "target": "a[aria-current=\"location\"]",
+     "html": "<a href=\"#page-top\" aria-current=\"location\" aria-label=\"ページトップ\">"
+    },
+    {
+     "target": ".menu-label",
+     "html": "<button class=\"menu-label\" type=\"button\" aria-expanded=\"false\" aria-controls=\"menu-drawer\" aria-label=\"メニューを開く\"><span class=\"menu-label-content\"><span class=\"me"
+    },
+    {
+     "target": ".collection-copy[data-collection=\"0\"][aria-label=\"当時の記憶を感じる歩荷の運搬用具、携行用具の写真を見る\"]",
+     "html": "<button class=\"collection-copy\" data-collection=\"0\" aria-label=\"当時の記憶を感じる歩荷の運搬用具、携行用具の写真を見る\">"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 13,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [
+   "a「TEL: 025-558-2202」(2.71:1)",
+   "a「INSTAGRAM」(2.71:1)",
+   "a「NOTE」(2.71:1)",
+   "a「BACKTOTOP」(2.71:1)"
+  ],
+  "weakOutlineCount": 4,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 85,
+  "passAA": 41,
+  "passAAA": 41,
+  "min": 3.27,
+  "fails": [
+   {
+    "text": "新潟県糸魚川市山口５５２",
+    "ratio": 3.27,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(255,81,0)"
+   },
+   {
+    "text": "開館時間：９時〜１６時",
+    "ratio": 3.27,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(255,81,0)"
+   },
+   {
+    "text": "（金・土・日・祝のみ）",
+    "ratio": 3.27,
+    "fs": 10,
+    "large": false,
+    "color": "rgb(255,81,0)"
+   },
+   {
+    "text": "※冬季は閉館します。開館期間は事前にご確認ください。",
+    "ratio": 3.27,
+    "fs": 10,
+    "large": false,
+    "color": "rgb(255,81,0)"
+   },
+   {
+    "text": "入館料：中学生以上５００円／小学生１００円・幼児無料",
+    "ratio": 3.27,
+    "fs": 10,
+    "large": false,
+    "color": "rgb(255,81,0)"
+   },
+   {
+    "text": "from the sea",
+    "ratio": 3.99,
+    "fs": 21,
+    "large": false,
+    "color": "rgb(48,129,217)"
+   },
+   {
+    "text": "to the Alps.",
+    "ratio": 3.99,
+    "fs": 21,
+    "large": false,
+    "color": "rgb(48,129,217)"
+   },
+   {
+    "text": "Follow the salt,",
+    "ratio": 3.99,
+    "fs": 21,
+    "large": false,
+    "color": "rgb(48,129,217)"
+   },
+   {
+    "text": "NIIGATA",
+    "ratio": 3.99,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(48,129,217)"
+   },
+   {
+    "text": "新潟県",
+    "ratio": 3.99,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(48,129,217)"
+   },
+   {
+    "text": "NAGANO",
+    "ratio": 3.99,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(48,129,217)"
+   },
+   {
+    "text": "長野県",
+    "ratio": 3.99,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(48,129,217)"
+   },
+   {
+    "text": "Sea",
+    "ratio": 3.99,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(48,129,217)"
+   },
+   {
+    "text": "Land",
+    "ratio": 3.99,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(48,129,217)"
+   },
+   {
+    "text": "Festivals",
+    "ratio": 3.99,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(48,129,217)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 16,
+   "samples": [
+    {
+     "target": ".footer-en-row:nth-child(2) > span:nth-child(1)",
+     "html": "<span>Experience</span>"
+    },
+    {
+     "target": ".footer-en-row:nth-child(2) > span:nth-child(2)",
+     "html": "<span>Tours</span>"
+    },
+    {
+     "target": ".footer-en-row:nth-child(2) > span:nth-child(3)",
+     "html": "<span>will</span>"
+    }
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 4,
+   "samples": [
+    {
+     "target": ".menu-label",
+     "html": "<button class=\"menu-label\" type=\"button\" aria-expanded=\"false\" aria-controls=\"menu-drawer\" aria-label=\"メニューを開く\" data-a11yw-menu=\"\"><span class=\"menu-label-conte"
+    },
+    {
+     "target": ".collection-copy[data-collection=\"0\"][aria-label=\"当時の記憶を感じる歩荷の運搬用具、携行用具の写真を見る\"]",
+     "html": "<button class=\"collection-copy\" data-collection=\"0\" aria-label=\"当時の記憶を感じる歩荷の運搬用具、携行用具の写真を見る\">"
+    },
+    {
+     "target": ".collection-copy[data-collection=\"1\"][aria-label=\"土着の暮らしを彩った農耕用具や労働用具の写真を見る\"]",
+     "html": "<button class=\"collection-copy\" data-collection=\"1\" aria-label=\"土着の暮らしを彩った農耕用具や労働用具の写真を見る\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "メニューを開く",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": true,
+  "focusReturns": true
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 1
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 7,
+    "intervals": 7,
+    "maxArea": 12.5
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 7,
+   "intervals": 7,
+   "maxArea": 12.5
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": []
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー"
+  ],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 63,
+ "score": 70,
+ "breakdown": {
+  "axe": 63,
+  "contrast": 48,
+  "keyboard": 87,
+  "structure": 92,
+  "motion": 75
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・16か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must have their visible text as part of their accessible name（label-content-name-mismatch・4か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 44/85 個のテキストがAA未満（例：「新潟県糸魚川市山口５５２」3.27:1、「開館時間：９時〜１６時」3.27:1、「（金・土・日・祝のみ）」3.27:1）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビューで5秒を過ぎても動き続ける領域（画面の約12.5%）があり、止めるボタンが見つからない（「動きを減らす」設定では止まる）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカス枠と背景のコントラストが3:1未満 4か所（例：a「TEL: 025-558-2202」(2.71:1)、a「INSTAGRAM」(2.71:1)）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "h1 が 2 個ある"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 13 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "スマホメニュー",
+   "text": "メニューボタン「メニューを開く」は開閉・フォーカス管理・Escまで正しく動く"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 16,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "span:nth-child(8)",
+     "html": "<span>Guided</span>"
+    },
+    {
+     "target": ".footer-en-row:nth-child(2) > span:nth-child(1)",
+     "html": "<span>Experience</span>"
+    },
+    {
+     "target": ".footer-en-row:nth-child(2) > span:nth-child(2)",
+     "html": "<span>Tours</span>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "count": 4,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "a[aria-current=\"location\"]",
+     "html": "<a href=\"#page-top\" aria-current=\"location\" aria-label=\"ページトップ\">"
+    },
+    {
+     "target": ".menu-label",
+     "html": "<button class=\"menu-label\" type=\"button\" aria-expanded=\"false\" aria-controls=\"menu-drawer\" aria-label=\"メニューを開く\"><span class=\"menu-label-content\"><span class=\"me"
+    },
+    {
+     "target": ".collection-copy[data-collection=\"0\"][aria-label=\"当時の記憶を感じる歩荷の運搬用具、携行用具の写真を見る\"]",
+     "html": "<button class=\"collection-copy\" data-collection=\"0\" aria-label=\"当時の記憶を感じる歩荷の運搬用具、携行用具の写真を見る\">"
+    }
+   ],
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ]
+  }
+ ]
+}
