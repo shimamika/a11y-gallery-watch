@@ -1,0 +1,462 @@
+{
+ "id": "9337a5cca68e",
+ "url": "https://lp.lounge.dmm.com/wldd",
+ "domain": "lp.lounge.dmm.com",
+ "sources": [
+  "sankoudesign"
+ ],
+ "manual": false,
+ "discoveredAt": "2027-01-01",
+ "date": "2027-01-01",
+ "auditedAt": "2027-01-01T00:31:41.269Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://lp.lounge.dmm.com/wldd",
+ "static": {
+  "title": "Women's Life Design Days | DMMオンラインサロン",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   ".sd[data-r-2_0_0_0_0_0_3_2_0_687e92d7-fe5a-4e54-9ddd-44806f474a82]:before { back"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 180,
+  "imgNoAlt": 2,
+  "ogImage": "https://storage.googleapis.com/production-os-assets/assets/c1ea5ed2-320e-486c-b82b-6803d8b97611",
+  "description": "女性インフルエンサーを対象とした人生の次なるステージをデザインするための、特別な体験型イベントです。"
+ },
+ "axePC": [
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": "a[data-s-ba088ece-edf5-4aae-817a-7efc1b90f959=\"\"]",
+     "html": "<a aria-label=\"Instagramを見る\" data-s-ba088ece-edf5-4aae-817a-7efc1b90f959=\"\" href=\"https://www.instagram.com/wldd_dmm_event\" rel=\"noopener\" target=\"_blank\" class"
+    },
+    {
+     "target": "a[data-s-71a10202-8a83-4cc6-8258-4140c2c62b96=\"\"]",
+     "html": "<a aria-label=\"Instagramを見る\" data-s-71a10202-8a83-4cc6-8258-4140c2c62b96=\"\" href=\"https://www.instagram.com/wldd_dmm_event\" rel=\"noopener\" target=\"_blank\" class"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": "a[data-s-dbe26ff1-3a59-4452-b6ce-c9623094cc46=\"\"]",
+     "html": "<a data-s-dbe26ff1-3a59-4452-b6ce-c9623094cc46=\"\" href=\"https://www.bitatto-japan.com/\" rel=\"noopener\" target=\"_blank\" class=\"sd appear\">"
+    },
+    {
+     "target": "a[data-s-ba91a462-5018-41d7-b229-fa8d57170d4e=\"\"]",
+     "html": "<a data-s-ba91a462-5018-41d7-b229-fa8d57170d4e=\"\" href=\"https://chusme.jp/\" rel=\"noopener\" target=\"_blank\" class=\"sd appear\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 6,
+   "samples": [
+    {
+     "target": "img[data-s-1bb641b5-9502-477a-9c0f-d8966e18e9c9=\"\"]",
+     "html": "<img data-s-1bb641b5-9502-477a-9c0f-d8966e18e9c9=\"\" class=\"sd\" alt=\"ウィメンズ・ライフ・デザイン・デイズ\" src=\"https://assets.studio-site.com/studio-design-asset-files/projects/E"
+    },
+    {
+     "target": "img[data-s-9282e49c-1ad3-4ab7-b0e6-25ff0c55092b=\"\"]",
+     "html": "<img data-s-9282e49c-1ad3-4ab7-b0e6-25ff0c55092b=\"\" class=\"sd\" alt=\"私らしい 次の一歩を 選択する\" src=\"https://assets.studio-site.com/studio-design-asset-files/projects/EXaw"
+    },
+    {
+     "target": "div[data-s-ee30c8b8-3c5d-4080-8fa6-577e54c6cb61=\"\"]",
+     "html": "<div data-s-ee30c8b8-3c5d-4080-8fa6-577e54c6cb61=\"\" class=\"sd\">"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": "a[data-r-1_0_1_3_9_2_0_21812b1e-9da7-4741-9e78-fd64ed46d0b1_85413fb1-45c4-4174-a7ca-002a24e503a5=\"\"]",
+     "html": "<a data-s-85413fb1-45c4-4174-a7ca-002a24e503a5=\"\" href=\"https://terms.dmm.com/commerce/\" rel=\"noopener\" target=\"_blank\" data-r-1_0_1_3_9_2_0_21812b1e-9da7-4741-"
+    },
+    {
+     "target": "a[data-r-1_1_1_3_9_2_0_fc7c6b05-4f31-4e68-8123-caeb755f845a_85413fb1-45c4-4174-a7ca-002a24e503a5=\"\"]",
+     "html": "<a data-s-85413fb1-45c4-4174-a7ca-002a24e503a5=\"\" href=\"https://dmm-corp.com/business/partnership/\" rel=\"noopener\" target=\"_blank\" data-r-1_1_1_3_9_2_0_fc7c6b05"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 55,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [
+   "button「ありちゃん（有賀美沙紀）美容系クリエイター」",
+   "button「Sasamiインフルエンサー」",
+   "button「ゆうこす（菅本裕子）インフルエンサー / 起業家」",
+   "button「ありしゃんYouTuber / 実業家」",
+   "button「関根りさ美容系インフルエンサー」",
+   "button「西澤由夏 アナウンサー」",
+   "button「辻本菜々子映像ディレクター / タレント」",
+   "a「.sd[data-r-0_0_0_2_1_3_0_5_2_0_4e56741d-」",
+   "a「Pruth+」",
+   "button「Q.イベントの参加方法を教えてください。.sd[data-r-0_1_0_0_2」"
+  ],
+  "hiddenFocusCount": 14,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 21,
+  "passAA": 21,
+  "passAAA": 12,
+  "min": 5.01,
+  "fails": []
+ },
+ "axeSP": [
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "a[data-s-71a10202-8a83-4cc6-8258-4140c2c62b96=\"\"]",
+     "html": "<a aria-label=\"Instagramを見る\" data-s-71a10202-8a83-4cc6-8258-4140c2c62b96=\"\" href=\"https://www.instagram.com/wldd_dmm_event\" rel=\"noopener\" target=\"_blank\" class"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "count": 3,
+   "samples": [
+    {
+     "target": "a[data-s-039644ef-3272-4c3b-b3f0-98442b2ba0cd=\"\"]",
+     "html": "<a data-s-039644ef-3272-4c3b-b3f0-98442b2ba0cd=\"\" href=\"/wldd\" class=\"link sd appear\" referrerpolicy=\"no-referrer-when-downgrade\">"
+    },
+    {
+     "target": "a[data-s-dbe26ff1-3a59-4452-b6ce-c9623094cc46=\"\"]",
+     "html": "<a data-s-dbe26ff1-3a59-4452-b6ce-c9623094cc46=\"\" href=\"https://www.bitatto-japan.com/\" rel=\"noopener\" target=\"_blank\" class=\"sd appear\">"
+    },
+    {
+     "target": "a[data-s-ba91a462-5018-41d7-b229-fa8d57170d4e=\"\"]",
+     "html": "<a data-s-ba91a462-5018-41d7-b229-fa8d57170d4e=\"\" href=\"https://chusme.jp/\" rel=\"noopener\" target=\"_blank\" class=\"sd appear\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "img[data-s-8c617d97-3f6e-46fa-960b-c720aad6bfc9=\"\"]",
+     "html": "<img data-s-8c617d97-3f6e-46fa-960b-c720aad6bfc9=\"\" class=\"sd\" alt=\"参加費無料\" src=\"https://assets.studio-site.com/studio-design-asset-files/projects/EXawvdBRqD/s-9"
+    }
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": "a[data-r-1_0_1_3_9_2_0_6952fad0-aa60-4266-b433-bee2879b3925_85413fb1-45c4-4174-a7ca-002a24e503a5=\"\"]",
+     "html": "<a data-s-85413fb1-45c4-4174-a7ca-002a24e503a5=\"\" href=\"https://terms.dmm.com/commerce/\" rel=\"noopener\" target=\"_blank\" data-r-1_0_1_3_9_2_0_6952fad0-aa60-4266-"
+    },
+    {
+     "target": "a[data-r-1_1_1_3_9_2_0_ef52099b-4db5-44d4-bab8-0a43017542cc_85413fb1-45c4-4174-a7ca-002a24e503a5=\"\"]",
+     "html": "<a data-s-85413fb1-45c4-4174-a7ca-002a24e503a5=\"\" href=\"https://dmm-corp.com/business/partnership/\" rel=\"noopener\" target=\"_blank\" data-r-1_1_1_3_9_2_0_ef52099b"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "メニューを開く",
+  "hasExpanded": false,
+  "expandedToggles": false,
+  "opened": false,
+  "focusStays": null,
+  "escCloses": null,
+  "focusReturns": null
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 0
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "maxArea": 0,
+    "intervals": 7
+   },
+   "second": null
+  },
+  "moving": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 7
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": []
+  },
+  "movingAfter5s": false,
+  "movingViews": [],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 46,
+ "score": 78,
+ "breakdown": {
+  "axe": 42,
+  "contrast": 100,
+  "keyboard": 63,
+  "structure": 98,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must have their visible text as part of their accessible name（label-content-name-mismatch・2か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Links must have discernible text（link-name・3か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] All touch targets must be 24px large, or leave sufficient space（target-size・2か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 14か所（例：button「ありちゃん（有賀美沙紀）美容系クリエイター」、button「Sasamiインフルエンサー」）"
+  },
+  {
+   "level": "bad",
+   "area": "スマホメニュー",
+   "text": "Enterキーでメニューが開かない"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・6か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "alt 属性がない画像 2個"
+  },
+  {
+   "level": "good",
+   "area": "コントラスト",
+   "text": "実画面で測った 21 個のテキストがすべてAA合格（AAA合格 12個）"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 55 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "読み込み5秒後に動き続ける要素なし"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "a[data-s-ba088ece-edf5-4aae-817a-7efc1b90f959=\"\"]",
+     "html": "<a aria-label=\"Instagramを見る\" data-s-ba088ece-edf5-4aae-817a-7efc1b90f959=\"\" href=\"https://www.instagram.com/wldd_dmm_event\" rel=\"noopener\" target=\"_blank\" class"
+    },
+    {
+     "target": "a[data-s-71a10202-8a83-4cc6-8258-4140c2c62b96=\"\"]",
+     "html": "<a aria-label=\"Instagramを見る\" data-s-71a10202-8a83-4cc6-8258-4140c2c62b96=\"\" href=\"https://www.instagram.com/wldd_dmm_event\" rel=\"noopener\" target=\"_blank\" class"
+    }
+   ],
+   "wcag": [
+    "wcag21a",
+    "wcag253"
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+   "count": 3,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "a[data-s-dbe26ff1-3a59-4452-b6ce-c9623094cc46=\"\"]",
+     "html": "<a data-s-dbe26ff1-3a59-4452-b6ce-c9623094cc46=\"\" href=\"https://www.bitatto-japan.com/\" rel=\"noopener\" target=\"_blank\" class=\"sd appear\">"
+    },
+    {
+     "target": "a[data-s-ba91a462-5018-41d7-b229-fa8d57170d4e=\"\"]",
+     "html": "<a data-s-ba91a462-5018-41d7-b229-fa8d57170d4e=\"\" href=\"https://chusme.jp/\" rel=\"noopener\" target=\"_blank\" class=\"sd appear\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "a[data-r-1_0_1_3_9_2_0_21812b1e-9da7-4741-9e78-fd64ed46d0b1_85413fb1-45c4-4174-a7ca-002a24e503a5=\"\"]",
+     "html": "<a data-s-85413fb1-45c4-4174-a7ca-002a24e503a5=\"\" href=\"https://terms.dmm.com/commerce/\" rel=\"noopener\" target=\"_blank\" data-r-1_0_1_3_9_2_0_21812b1e-9da7-4741-"
+    },
+    {
+     "target": "a[data-r-1_1_1_3_9_2_0_fc7c6b05-4f31-4e68-8123-caeb755f845a_85413fb1-45c4-4174-a7ca-002a24e503a5=\"\"]",
+     "html": "<a data-s-85413fb1-45c4-4174-a7ca-002a24e503a5=\"\" href=\"https://dmm-corp.com/business/partnership/\" rel=\"noopener\" target=\"_blank\" data-r-1_1_1_3_9_2_0_fc7c6b05"
+    }
+   ],
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 6,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "img[data-s-1bb641b5-9502-477a-9c0f-d8966e18e9c9=\"\"]",
+     "html": "<img data-s-1bb641b5-9502-477a-9c0f-d8966e18e9c9=\"\" class=\"sd\" alt=\"ウィメンズ・ライフ・デザイン・デイズ\" src=\"https://assets.studio-site.com/studio-design-asset-files/projects/E"
+    },
+    {
+     "target": "img[data-s-9282e49c-1ad3-4ab7-b0e6-25ff0c55092b=\"\"]",
+     "html": "<img data-s-9282e49c-1ad3-4ab7-b0e6-25ff0c55092b=\"\" class=\"sd\" alt=\"私らしい 次の一歩を 選択する\" src=\"https://assets.studio-site.com/studio-design-asset-files/projects/EXaw"
+    },
+    {
+     "target": "div[data-s-ee30c8b8-3c5d-4080-8fa6-577e54c6cb61=\"\"]",
+     "html": "<div data-s-ee30c8b8-3c5d-4080-8fa6-577e54c6cb61=\"\" class=\"sd\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

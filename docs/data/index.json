@@ -1,22 +1,22 @@
 {
- "generatedAt": "2026-12-31T03:11:39.019Z",
- "today": "2026-12-31",
- "nextThursday": "2026-12-31",
+ "generatedAt": "2027-01-01T00:39:34.244Z",
+ "today": "2027-01-01",
+ "nextThursday": "2027-01-07",
  "weekRange": {
-  "from": "2026-12-25",
-  "to": "2026-12-31"
+  "from": "2027-01-01",
+  "to": "2027-01-07"
  },
  "thisWeek": [
-  "dbd78bfb21d7",
-  "07595383cb10",
-  "5db5e5cbbdbf",
-  "676e49ef82ee",
-  "bbe35e07bd65"
+  "f48e9d484dc4",
+  "e08cc8d46980",
+  "7de6a834e8a9",
+  "24645155d755",
+  "9337a5cca68e"
  ],
  "queueLength": 0,
  "lastCollect": {
-  "date": "2026-12-31",
-  "at": "2026-12-31T00:27:53.757Z",
+  "date": "2027-01-01",
+  "at": "2027-01-01T00:29:48.130Z",
   "sources": [
    {
     "id": "good-web-design",
@@ -25,8 +25,9 @@
    },
    {
     "id": "minimal-gallery",
-    "found": 23,
-    "added": 2
+    "found": 0,
+    "added": 0,
+    "note": "セレクタが0件のため外部リンク全体から抽出（ギャラリー側の構造変更の可能性）"
    },
    {
     "id": "io3000",
@@ -45,22 +46,23 @@
    },
    {
     "id": "sankoudesign",
-    "error": "HTTP 403"
+    "found": 80,
+    "added": 9
    },
    {
     "id": "brilliantdesign",
     "found": 84,
-    "added": 0
+    "added": 1
    },
    {
     "id": "s5-style",
     "found": 119,
-    "added": 3
+    "added": 1
    },
    {
     "id": "muuuuu",
     "found": 95,
-    "added": 1
+    "added": 0
    },
    {
     "id": "901-design",
@@ -70,7 +72,7 @@
    {
     "id": "prtimes",
     "found": 13,
-    "added": 0,
+    "added": 1,
     "note": "タイトル条件に合うリリース 13件 "
    }
   ]
@@ -122,6 +124,316 @@
   }
  ],
  "sites": [
+  {
+   "id": "f48e9d484dc4",
+   "url": "https://orchidheart.jp/",
+   "domain": "orchidheart.jp",
+   "title": "オーキッドハート訪問介護 | 東京都内対応の重度訪問介護サービス",
+   "ogImage": "https://orchidheart.jp/wp-content/themes/orchid-heart/assets/img/common/OGP.png",
+   "sources": [
+    "io3000"
+   ],
+   "manual": false,
+   "date": "2027-01-01",
+   "discoveredAt": "2027-01-01",
+   "ok": true,
+   "score": 89,
+   "breakdown": {
+    "axe": 83,
+    "contrast": 98,
+    "keyboard": 82,
+    "structure": 100,
+    "motion": 85
+   },
+   "axeSevere": 1,
+   "bad": 2,
+   "warn": 4
+  },
+  {
+   "id": "e08cc8d46980",
+   "url": "https://www.tokyo-skytree.jp/event/special/sanrio/hokusai/",
+   "domain": "tokyo-skytree.jp",
+   "title": "雲の上の浮世絵～サンリオキャラクターズとめぐる北斎展～in TOKYO SKYTREE",
+   "ogImage": "https://www.tokyo-skytree.jp/event/special/sanrio/hokusai/images/ogp.jpg",
+   "sources": [
+    "sankoudesign"
+   ],
+   "manual": false,
+   "date": "2027-01-01",
+   "discoveredAt": "2027-01-01",
+   "ok": true,
+   "score": 87,
+   "breakdown": {
+    "axe": 79,
+    "contrast": 72,
+    "keyboard": 100,
+    "structure": 95,
+    "motion": 100
+   },
+   "axeSevere": 1,
+   "bad": 2,
+   "warn": 2
+  },
+  {
+   "id": "7de6a834e8a9",
+   "url": "https://mokuharu.jp/",
+   "domain": "mokuharu.jp",
+   "title": "紀州・熊野の木でつくるオーダー家具・店舗什器｜株式会社杢美-MOKUHARU-",
+   "ogImage": "https://mokuharu.jp/app/wp-content/uploads/2026/11/ogp.jpg",
+   "sources": [
+    "sankoudesign"
+   ],
+   "manual": false,
+   "date": "2027-01-01",
+   "discoveredAt": "2027-01-01",
+   "ok": true,
+   "score": 81,
+   "breakdown": {
+    "axe": 88,
+    "contrast": 72,
+    "keyboard": 89,
+    "structure": 82,
+    "motion": 75
+   },
+   "axeSevere": 0,
+   "bad": 4,
+   "warn": 3
+  },
+  {
+   "id": "24645155d755",
+   "url": "https://gami-archi.com/",
+   "domain": "gami-archi.com",
+   "title": "浜上建築事務所｜心地よさから考える、サステナブルな家づくり",
+   "ogImage": "https://gami-archi.com/common/img/common/thumb_fb.jpg",
+   "sources": [
+    "sankoudesign"
+   ],
+   "manual": false,
+   "date": "2027-01-01",
+   "discoveredAt": "2027-01-01",
+   "ok": true,
+   "score": 80,
+   "breakdown": {
+    "axe": 85,
+    "contrast": 100,
+    "keyboard": 81,
+    "structure": 71,
+    "motion": 45
+   },
+   "axeSevere": 1,
+   "bad": 3,
+   "warn": 4
+  },
+  {
+   "id": "9337a5cca68e",
+   "url": "https://lp.lounge.dmm.com/wldd",
+   "domain": "lp.lounge.dmm.com",
+   "title": "Women's Life Design Days | DMMオンラインサロン",
+   "ogImage": "https://storage.googleapis.com/production-os-assets/assets/c1ea5ed2-320e-486c-b82b-6803d8b97611",
+   "sources": [
+    "sankoudesign"
+   ],
+   "manual": false,
+   "date": "2027-01-01",
+   "discoveredAt": "2027-01-01",
+   "ok": true,
+   "score": 78,
+   "breakdown": {
+    "axe": 42,
+    "contrast": 100,
+    "keyboard": 63,
+    "structure": 98,
+    "motion": 100
+   },
+   "axeSevere": 3,
+   "bad": 5,
+   "warn": 3
+  },
+  {
+   "id": "c1075f573e08",
+   "url": "https://theseed.volm.studio/",
+   "domain": "theseed.volm.studio",
+   "title": "SEED — A Life Cycle",
+   "ogImage": "https://seed.volm.studio/og.jpg",
+   "sources": [
+    "brilliantdesign"
+   ],
+   "manual": false,
+   "date": "2027-01-01",
+   "discoveredAt": "2027-01-01",
+   "ok": true,
+   "score": 74,
+   "breakdown": {
+    "axe": 92,
+    "contrast": 50,
+    "keyboard": 81,
+    "structure": 71,
+    "motion": 75
+   },
+   "axeSevere": 0,
+   "bad": 2,
+   "warn": 5
+  },
+  {
+   "id": "42d27ac86a84",
+   "url": "https://corp.sa-nu.com/",
+   "domain": "corp.sa-nu.com",
+   "title": "株式会社SANU｜Live with nature. / 自然と共に生きる。",
+   "ogImage": "https://corp.sa-nu.com/corp/og.png",
+   "sources": [
+    "s5-style"
+   ],
+   "manual": false,
+   "date": "2027-01-01",
+   "discoveredAt": "2027-01-01",
+   "ok": true,
+   "score": 71,
+   "breakdown": {
+    "axe": 24,
+    "contrast": 87,
+    "keyboard": 100,
+    "structure": 82,
+    "motion": 75
+   },
+   "axeSevere": 4,
+   "bad": 6,
+   "warn": 1
+  },
+  {
+   "id": "fd947df323c7",
+   "url": "https://sca-shizuoka.jp/",
+   "domain": "sca-shizuoka.jp",
+   "title": "【公式】静岡市アリーナ｜2030年開業予定",
+   "ogImage": "https://sca-shizuoka.jp/assets/config/ogp.jpg",
+   "sources": [
+    "sankoudesign"
+   ],
+   "manual": false,
+   "date": "2027-01-01",
+   "discoveredAt": "2027-01-01",
+   "ok": true,
+   "score": 68,
+   "breakdown": {
+    "axe": 76,
+    "contrast": 50,
+    "keyboard": 72,
+    "structure": 100,
+    "motion": 45
+   },
+   "axeSevere": 1,
+   "bad": 3,
+   "warn": 7
+  },
+  {
+   "id": "b313216eb933",
+   "url": "https://stspot-yokohama.org/",
+   "domain": "stspot-yokohama.org",
+   "title": "ST Spot Yokohama｜アートの持つ力を現代社会に活かす",
+   "ogImage": "images/sns.jpg",
+   "sources": [
+    "sankoudesign"
+   ],
+   "manual": false,
+   "date": "2027-01-01",
+   "discoveredAt": "2027-01-01",
+   "ok": true,
+   "score": 59,
+   "breakdown": {
+    "axe": 15,
+    "contrast": 77,
+    "keyboard": 48,
+    "structure": 76,
+    "motion": 100
+   },
+   "axeSevere": 3,
+   "bad": 5,
+   "warn": 5
+  },
+  {
+   "id": "dc728c9109a8",
+   "url": "https://www.good2garden.com/",
+   "domain": "good2garden.com",
+   "title": "神戸の外構工事・エクステリア専門店｜株式会社グッドツーガーデン",
+   "ogImage": "https://www.good2garden.com/app/wp-content/uploads/2026/06/OGP-1.jpg",
+   "sources": [
+    "sankoudesign"
+   ],
+   "manual": false,
+   "date": "2027-01-01",
+   "discoveredAt": "2027-01-01",
+   "ok": true,
+   "score": 53,
+   "breakdown": {
+    "axe": 20,
+    "contrast": 50,
+    "keyboard": 91,
+    "structure": 82,
+    "motion": 35
+   },
+   "axeSevere": 4,
+   "bad": 8,
+   "warn": 4
+  },
+  {
+   "id": "0e1db8fe5df0",
+   "url": "https://www.yakitateno-karubi.jp/",
+   "domain": "yakitateno-karubi.jp",
+   "title": "",
+   "ogImage": "",
+   "sources": [
+    "sankoudesign"
+   ],
+   "manual": false,
+   "date": "2027-01-01",
+   "discoveredAt": "2027-01-01",
+   "ok": false,
+   "error": "HTTP 403",
+   "score": null,
+   "breakdown": null,
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 0
+  },
+  {
+   "id": "9ecc2a3b9c6d",
+   "url": "https://www.florentyna.co.jp/2027/",
+   "domain": "florentyna.co.jp",
+   "title": "謹賀新年 2027｜フロレンティナ × アメリア・テクノロジー",
+   "ogImage": "https://www.florentyna.co.jp/assets/greeting/2027/og.jpg?v=6dc48176",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2027-01-01",
+   "discoveredAt": "2027-01-01",
+   "ok": false,
+   "error": "page.addScriptTag: Executing inline script violates the following Content Security Policy directive 'script-src 'self' 'sha256-CPHgQvkl01T6ach3RlmeVNAkSf6805+B9OG7S72WmMY=' 'sha256-uT8hHOrhIXjDdESxtKJT7FvUWPkQtOEK7+4ty4Fx7tg=' 'sha256-wp0LZ8rdL3zVrHjQaB0mdFqjsdLF2HSJtE91KUIf2dw=' https://*.googletag",
+   "score": null,
+   "breakdown": null,
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 0
+  },
+  {
+   "id": "c6e5557bc8ad",
+   "url": "https://fudge.jp/fashion/feature/414585/",
+   "domain": "fudge.jp",
+   "title": "",
+   "ogImage": "",
+   "sources": [
+    "sankoudesign"
+   ],
+   "manual": false,
+   "date": "2027-01-01",
+   "discoveredAt": "2027-01-01",
+   "ok": false,
+   "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://fudge.jp/fashion/feature/414585/\", waiting until \"load\"\n",
+   "score": null,
+   "breakdown": null,
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 0
+  },
   {
    "id": "676e49ef82ee",
    "url": "https://www.gentlehotels.com/",

@@ -1,0 +1,278 @@
+{
+ "id": "f48e9d484dc4",
+ "url": "https://orchidheart.jp/",
+ "domain": "orchidheart.jp",
+ "sources": [
+  "io3000"
+ ],
+ "manual": false,
+ "discoveredAt": "2027-01-01",
+ "date": "2027-01-01",
+ "auditedAt": "2027-01-01T00:30:47.761Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://orchidheart.jp/",
+ "static": {
+  "title": "オーキッドハート訪問介護 | 東京都内対応の重度訪問介護サービス",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "オーキッドハート訪問介護"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 39,
+  "imgNoAlt": 0,
+  "ogImage": "https://orchidheart.jp/wp-content/themes/orchid-heart/assets/img/common/OGP.png",
+  "description": "東京都内を対象に重度訪問介護サービスを行う「オーキッドハート訪問介護」の公式サイトです。医療的ケアも、24時間対応も、外出支援もお任せください。看護師スタッフによる医療的ケアの研修、安定した稼働体制などの仕組みづくりを徹底し、安心のサービスをご提供します。"
+ },
+ "axePC": [
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 4,
+   "samples": [
+    {
+     "target": ".swiper-pagination-bullet-active",
+     "html": "<span class=\"swiper-pagination-bullet swiper-pagination-bullet-active\" tabindex=\"0\" role=\"button\" aria-label=\"1枚目のスライドへ\" aria-current=\"true\"></span>"
+    },
+    {
+     "target": "span[aria-label=\"2枚目のスライドへ\"]",
+     "html": "<span class=\"swiper-pagination-bullet\" tabindex=\"0\" role=\"button\" aria-label=\"2枚目のスライドへ\"></span>"
+    },
+    {
+     "target": "span[aria-label=\"3枚目のスライドへ\"]",
+     "html": "<span class=\"swiper-pagination-bullet\" tabindex=\"0\" role=\"button\" aria-label=\"3枚目のスライドへ\"></span>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 2,
+  "intervals": 3,
+  "maxArea": 43.1,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 3,
+  "infiniteNormal": 3,
+  "autoplayVideosReduced": 0,
+  "pauseControl": true
+ },
+ "keyboard": {
+  "stops": 23,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [
+   "a「看護師の視点を活かし、チーム全体のサポートも意識。 木内」",
+   "a「特別なことではなく、一つ一つの対応を丁寧に。 林」",
+   "a「たとえ意思の疎通が難しくても、誠実さを忘れない。 河合」"
+  ],
+  "hiddenFocusCount": 3,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 48,
+  "passAA": 47,
+  "passAAA": 32,
+  "min": 2.99,
+  "fails": [
+   {
+    "text": "Recruit",
+    "ratio": 2.99,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(0,85,165)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ],
+   "count": 4,
+   "samples": [
+    {
+     "target": ".swiper-pagination-bullet-active",
+     "html": "<span class=\"swiper-pagination-bullet swiper-pagination-bullet-active\" tabindex=\"0\" role=\"button\" aria-label=\"1枚目のスライドへ\" aria-current=\"true\"></span>"
+    },
+    {
+     "target": "span[aria-label=\"2枚目のスライドへ\"]",
+     "html": "<span class=\"swiper-pagination-bullet\" tabindex=\"0\" role=\"button\" aria-label=\"2枚目のスライドへ\"></span>"
+    },
+    {
+     "target": "span[aria-label=\"3枚目のスライドへ\"]",
+     "html": "<span class=\"swiper-pagination-bullet\" tabindex=\"0\" role=\"button\" aria-label=\"3枚目のスライドへ\"></span>"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "Menu",
+  "hasExpanded": false,
+  "expandedToggles": false,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": true,
+  "focusReturns": true
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 2,
+   "cells": 0,
+   "fps": 60
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 4,
+    "intervals": 7,
+    "maxArea": 42.5
+   },
+   "second": {
+    "changedIntervals": 2,
+    "intervals": 2,
+    "maxArea": 7.5
+   }
+  },
+  "moving": {
+   "changedIntervals": 4,
+   "intervals": 7,
+   "maxArea": 42.5
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": "メインビジュアルのスライダーを一時停止",
+  "carousels": 7,
+  "infinite": 3,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 2,
+   "intervals": 3,
+   "maxArea": 43.1,
+   "videos": []
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー",
+   "セカンドビュー"
+  ],
+  "reducedStillMoving": true,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 54,
+ "score": 89,
+ "breakdown": {
+  "axe": 83,
+  "contrast": 98,
+  "keyboard": 82,
+  "structure": 100,
+  "motion": 85
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] All touch targets must be 24px large, or leave sufficient space（target-size・4か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 3か所（例：a「看護師の視点を活かし、チーム全体のサポートも意識。 木内」、a「特別なことではなく、一つ一つの対応を丁寧に。 林」）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 1/48 個のテキストがAA未満（例：「Recruit」2.99:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューボタンに aria-expanded がない"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも動き続ける"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 23 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "スマホメニュー",
+   "text": "メニューボタン「Menu」は開閉・フォーカス管理・Escまで正しく動く"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "動き続ける要素があり、止めるボタン「メインビジュアルのスライダーを一時停止」がある"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "target-size",
+   "impact": "serious",
+   "help": "All touch targets must be 24px large, or leave sufficient space",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+   "count": 4,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".swiper-pagination-bullet-active",
+     "html": "<span class=\"swiper-pagination-bullet swiper-pagination-bullet-active\" tabindex=\"0\" role=\"button\" aria-label=\"1枚目のスライドへ\" aria-current=\"true\"></span>"
+    },
+    {
+     "target": "span[aria-label=\"2枚目のスライドへ\"]",
+     "html": "<span class=\"swiper-pagination-bullet\" tabindex=\"0\" role=\"button\" aria-label=\"2枚目のスライドへ\"></span>"
+    },
+    {
+     "target": "span[aria-label=\"3枚目のスライドへ\"]",
+     "html": "<span class=\"swiper-pagination-bullet\" tabindex=\"0\" role=\"button\" aria-label=\"3枚目のスライドへ\"></span>"
+    }
+   ],
+   "wcag": [
+    "wcag22aa",
+    "wcag258"
+   ]
+  }
+ ]
+}

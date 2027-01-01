@@ -1,0 +1,260 @@
+{
+ "id": "24645155d755",
+ "url": "https://gami-archi.com/",
+ "domain": "gami-archi.com",
+ "sources": [
+  "sankoudesign"
+ ],
+ "manual": false,
+ "discoveredAt": "2027-01-01",
+ "date": "2027-01-01",
+ "auditedAt": "2027-01-01T00:30:47.762Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://gami-archi.com/",
+ "static": {
+  "title": "浜上建築事務所｜心地よさから考える、サステナブルな家づくり",
+  "lang": "ja",
+  "h1Count": 0,
+  "h1Text": [],
+  "hasMain": false,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 44,
+  "imgNoAlt": 0,
+  "ogImage": "https://gami-archi.com/common/img/common/thumb_fb.jpg",
+  "description": "浜上建築事務所は、住む人の心地よさから未来の環境までを考える建築設計事務所です。LEED®の視点をもとに、自然素材、住まいの性能、街とのつながりを大切にしたサステナブルな家づくりを提案します。"
+ },
+ "axePC": [],
+ "motionReduced": {
+  "changedIntervals": 2,
+  "intervals": 3,
+  "maxArea": 28.1,
+  "videos": [
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 100
+   }
+  ]
+ },
+ "motion": {
+  "infiniteReduced": 1,
+  "infiniteNormal": 1,
+  "autoplayVideosReduced": 1,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 16,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [
+   "a「Works 01」",
+   "a「Works 02 #木の家」",
+   "a「Works 04 #キッチン」",
+   "a「視点が広がっていく4つのストーリー」",
+   "a「「サステナブル」な家づくり まとめ編 「サステナブル」な家づくり まとめ編 「サ」"
+  ],
+  "hiddenFocusCount": 5,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 84,
+  "passAA": 84,
+  "passAAA": 77,
+  "min": 5.38,
+  "fails": []
+ },
+ "axeSP": [
+  {
+   "id": "scrollable-region-focusable",
+   "impact": "serious",
+   "help": "Scrollable region must have keyboard access",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag211",
+    "wcag213"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".index-content",
+     "html": "<div class=\"index-content grid-index\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 22
+  },
+  "scrollVideos": [
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 100
+   }
+  ],
+  "views": {
+   "first": {
+    "changedIntervals": 7,
+    "intervals": 7,
+    "maxArea": 31.3
+   },
+   "second": {
+    "changedIntervals": 2,
+    "intervals": 2,
+    "maxArea": 6.3
+   }
+  },
+  "moving": {
+   "changedIntervals": 7,
+   "intervals": 7,
+   "maxArea": 31.3
+  },
+  "videos": [
+   {
+    "autoplay": true,
+    "playing": true,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": 16,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 13,
+    "src": "https://gami-archi.com/common/img/top/main-visual.mp4"
+   }
+  ],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 4,
+  "infinite": 1,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 2,
+   "intervals": 3,
+   "maxArea": 28.1,
+   "videos": [
+    {
+     "started": true,
+     "stillPlaying": true,
+     "loop": true,
+     "controls": false,
+     "area": 100
+    }
+   ]
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー",
+   "セカンドビュー",
+   "スクロール先の動画"
+  ],
+  "reducedStillMoving": true,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 85,
+ "score": 80,
+ "breakdown": {
+  "axe": 85,
+  "contrast": 100,
+  "keyboard": 81,
+  "structure": 71,
+  "motion": 45
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Scrollable region must have keyboard access（scrollable-region-focusable・1か所・スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 5か所（例：a「Works 01」、a「Works 02 #木の家」）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビュー・セカンドビュー・スクロール先の動画で5秒を過ぎても動き続ける領域（画面の約31.3%）があり、止めるボタンが見つからない"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "h1 がない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "main ランドマークがない"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも動き続ける"
+  },
+  {
+   "level": "good",
+   "area": "コントラスト",
+   "text": "実画面で測った 84 個のテキストがすべてAA合格（AAA合格 77個）"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 16 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "scrollable-region-focusable",
+   "impact": "serious",
+   "help": "Scrollable region must have keyboard access",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axeAPI",
+   "count": 1,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".index-content",
+     "html": "<div class=\"index-content grid-index\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag211",
+    "wcag213"
+   ]
+  }
+ ]
+}

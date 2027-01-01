@@ -1,0 +1,325 @@
+{
+ "id": "fd947df323c7",
+ "url": "https://sca-shizuoka.jp/",
+ "domain": "sca-shizuoka.jp",
+ "sources": [
+  "sankoudesign"
+ ],
+ "manual": false,
+ "discoveredAt": "2027-01-01",
+ "date": "2027-01-01",
+ "auditedAt": "2027-01-01T00:32:12.620Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://sca-shizuoka.jp/",
+ "static": {
+  "title": "【公式】静岡市アリーナ｜2030年開業予定",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "静岡市アリーナ2030年開業予定"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 10,
+  "imgNoAlt": 0,
+  "ogImage": "https://sca-shizuoka.jp/assets/config/ogp.jpg",
+  "description": "2030年、東静岡に誕生する「静岡市アリーナ」。スポーツや音楽の感動、静岡ならではの食、イベントのない日も人々が集い楽しめる、新たなランドマーク。開業に向けた最新情報をお届けします。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".tl\\:w-545.w-sp290.-one:nth-child(1) > .p-10.tl\\:p-20.bottom-0 > .min-h-25.px-8.py-5 > .-mt-3.-mb-2.text-10",
+     "html": "<p class=\"text-10 leading-12 font-extrabold -mt-3 -mb-2\">#静岡の新しいランドマーク</p>"
+    },
+    {
+     "target": ".tl\\:w-545.w-sp290.-one:nth-child(2) > .p-10.tl\\:p-20.bottom-0 > .min-h-25.px-8.py-5 > .-mt-3.-mb-2.text-10",
+     "html": "<p class=\"text-10 leading-12 font-extrabold -mt-3 -mb-2\">#食と会話を楽しむフードホール</p>"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 2,
+   "samples": [
+    {
+     "target": "#-ldLastBody > .text-center.al.items-center",
+     "html": "<div class=\"w-full al items-center text-center\"><div class=\"text-18 leading-p-150 font-extrabold -mt-8 -mb-6 tl:text-20 tl:leading-p-160 tl:-mt-9 tl:-mb-8\">感動を、"
+    },
+    {
+     "target": ".top-20",
+     "html": "<div class=\"g-hdn fixed top-20 left-sp20 visible z-900 tl:top-39 tl:left-pc40 s--op\">"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 3,
+  "intervals": 3,
+  "maxArea": 77.5,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 20,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [
+   "button「01」",
+   "button「02」"
+  ],
+  "hiddenFocusCount": 2,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 0,
+  "items": []
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".tl\\:w-545.w-sp290.-one:nth-child(1) > .p-10.tl\\:p-20.bottom-0 > .min-h-25.px-8.py-5 > .-mt-3.-mb-2.text-10",
+     "html": "<p class=\"text-10 leading-12 font-extrabold -mt-3 -mb-2\">#静岡の新しいランドマーク</p>"
+    },
+    {
+     "target": ".tl\\:w-545.w-sp290.-one:nth-child(2) > .p-10.tl\\:p-20.bottom-0 > .min-h-25.px-8.py-5 > .-mt-3.-mb-2.text-10",
+     "html": "<p class=\"text-10 leading-12 font-extrabold -mt-3 -mb-2\">#食と会話を楽しむフードホール</p>"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 3,
+   "samples": [
+    {
+     "target": "#-ldLastBody > .text-center.al.items-center",
+     "html": "<div class=\"w-full al items-center text-center\"><div class=\"text-18 leading-p-150 font-extrabold -mt-8 -mb-6 tl:text-20 tl:leading-p-160 tl:-mt-9 tl:-mb-8\">感動を、"
+    },
+    {
+     "target": ".top-20",
+     "html": "<div class=\"g-hdn fixed top-20 left-sp20 visible z-900 tl:top-39 tl:left-pc40 s--op\">"
+    },
+    {
+     "target": ".h-vh",
+     "html": "<div class=\"g-hdn w-full h-vh min-h-vh fixed bottom-0 left-0 z-0 pointer-events-none visible overflow-hidden\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "Menu",
+  "hasExpanded": false,
+  "expandedToggles": false,
+  "opened": true,
+  "focusStays": false,
+  "escCloses": false,
+  "focusReturns": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 2,
+   "cells": 0,
+   "fps": 60
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 5,
+    "intervals": 7,
+    "maxArea": 100
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 5,
+   "intervals": 7,
+   "maxArea": 100
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 3,
+   "intervals": 3,
+   "maxArea": 77.5,
+   "videos": []
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー"
+  ],
+  "reducedStillMoving": true,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 52,
+ "score": 68,
+ "breakdown": {
+  "axe": 76,
+  "contrast": 50,
+  "keyboard": 72,
+  "structure": 100,
+  "motion": 45
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・2か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 2か所（例：button「01」、button「02」）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビューで5秒を過ぎても動き続ける領域（画面の約100%）があり、止めるボタンが見つからない"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・3か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "テキストを測定できませんでした（ローディング画面や重なった要素で文字が隠れている可能性）。目視での確認を推奨"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューボタンに aria-expanded がない"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "メニューを開いたままTabを押すと、背後のページにフォーカスが移る"
+  },
+  {
+   "level": "warn",
+   "area": "スマホメニュー",
+   "text": "Escキーでメニューが閉じない"
+  },
+  {
+   "level": "warn",
+   "area": "動き",
+   "text": "「動きを減らす」設定でも動き続ける"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 20 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".tl\\:w-545.w-sp290.-one:nth-child(1) > .p-10.tl\\:p-20.bottom-0 > .min-h-25.px-8.py-5 > .-mt-3.-mb-2.text-10",
+     "html": "<p class=\"text-10 leading-12 font-extrabold -mt-3 -mb-2\">#静岡の新しいランドマーク</p>"
+    },
+    {
+     "target": ".tl\\:w-545.w-sp290.-one:nth-child(2) > .p-10.tl\\:p-20.bottom-0 > .min-h-25.px-8.py-5 > .-mt-3.-mb-2.text-10",
+     "html": "<p class=\"text-10 leading-12 font-extrabold -mt-3 -mb-2\">#食と会話を楽しむフードホール</p>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 3,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#-ldLastBody > .text-center.al.items-center",
+     "html": "<div class=\"w-full al items-center text-center\"><div class=\"text-18 leading-p-150 font-extrabold -mt-8 -mb-6 tl:text-20 tl:leading-p-160 tl:-mt-9 tl:-mb-8\">感動を、"
+    },
+    {
+     "target": ".top-20",
+     "html": "<div class=\"g-hdn fixed top-20 left-sp20 visible z-900 tl:top-39 tl:left-pc40 s--op\">"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

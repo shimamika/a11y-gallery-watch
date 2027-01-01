@@ -1,0 +1,32 @@
+{
+ "id": "9ecc2a3b9c6d",
+ "url": "https://www.florentyna.co.jp/2027/",
+ "domain": "florentyna.co.jp",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2027-01-01",
+ "date": "2027-01-01",
+ "auditedAt": "2027-01-01T00:37:06.177Z",
+ "ok": false,
+ "status": 200,
+ "finalUrl": "https://www.florentyna.co.jp/2027/",
+ "static": {
+  "title": "謹賀新年 2027｜フロレンティナ × アメリア・テクノロジー",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "謹賀新年"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 5,
+  "imgNoAlt": 0,
+  "ogImage": "https://www.florentyna.co.jp/assets/greeting/2027/og.jpg?v=6dc48176",
+  "description": "フロレンティナ株式会社とアメリア・テクノロジー株式会社の、2027年の新年のご挨拶です。新春の映像「撚る」と、両社のサービス、運営するサイトのご案内を掲載しています。"
+ },
+ "error": "page.addScriptTag: Executing inline script violates the following Content Security Policy directive 'script-src 'self' 'sha256-CPHgQvkl01T6ach3RlmeVNAkSf6805+B9OG7S72WmMY=' 'sha256-uT8hHOrhIXjDdESxtKJT7FvUWPkQtOEK7+4ty4Fx7tg=' 'sha256-wp0LZ8rdL3zVrHjQaB0mdFqjsdLF2HSJtE91KUIf2dw=' https://*.googletag",
+ "durationSec": 4
+}

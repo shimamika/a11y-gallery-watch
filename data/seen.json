@@ -403,7 +403,8 @@
   "sources": [
    "webdesigngarden",
    "muuuuu",
-   "s5-style"
+   "s5-style",
+   "sankoudesign"
   ]
  },
  "https://www.hyperion.co.jp/": {
@@ -730,7 +731,8 @@
  "https://www.plazastyle.com/contents/wraplaza/": {
   "firstSeen": "2026-12-09",
   "sources": [
-   "sankoudesign"
+   "sankoudesign",
+   "webdesigngarden"
   ]
  },
  "https://mei-sis.com/": {
@@ -2538,7 +2540,8 @@
  "https://ddf.zebrasand.co.jp/": {
   "firstSeen": "2026-12-11",
   "sources": [
-   "muuuuu"
+   "muuuuu",
+   "sankoudesign"
   ]
  },
  "https://www.jintec.com/": {
@@ -2769,7 +2772,8 @@
  "https://go-drive.co.jp/": {
   "firstSeen": "2026-12-15",
   "sources": [
-   "webdesigngarden"
+   "webdesigngarden",
+   "sankoudesign"
   ]
  },
  "https://radio.stans.jp/": {
@@ -2815,7 +2819,8 @@
   "sources": [
    "muuuuu",
    "webdesigngarden",
-   "s5-style"
+   "s5-style",
+   "sankoudesign"
   ]
  },
  "https://www.dh-realestate.co.jp/tsunagari/": {
@@ -3067,7 +3072,8 @@
  "https://ima-create.com/": {
   "firstSeen": "2026-12-20",
   "sources": [
-   "s5-style"
+   "s5-style",
+   "muuuuu"
   ]
  },
  "https://www.iamas.ac.jp/exhibit27/": {
@@ -3151,7 +3157,8 @@
  "https://go-drive-management.com/": {
   "firstSeen": "2026-12-22",
   "sources": [
-   "io3000"
+   "io3000",
+   "sankoudesign"
   ]
  },
  "https://www.meiji.ac.jp/": {
@@ -3242,7 +3249,8 @@
  "https://itso.co.jp/": {
   "firstSeen": "2026-12-23",
   "sources": [
-   "s5-style"
+   "s5-style",
+   "sankoudesign"
   ]
  },
  "https://suki-project.com/": {
@@ -3575,7 +3583,8 @@
   "sources": [
    "webdesigngarden",
    "good-web-design",
-   "muuuuu"
+   "muuuuu",
+   "s5-style"
   ]
  },
  "https://lab.daikifujita.com/": {
@@ -3800,6 +3809,84 @@
   "firstSeen": "2026-12-31",
   "sources": [
    "muuuuu"
+  ]
+ },
+ "https://orchidheart.jp/": {
+  "firstSeen": "2027-01-01",
+  "sources": [
+   "io3000"
+  ]
+ },
+ "https://gami-archi.com/": {
+  "firstSeen": "2027-01-01",
+  "sources": [
+   "sankoudesign"
+  ]
+ },
+ "https://lp.lounge.dmm.com/wldd": {
+  "firstSeen": "2027-01-01",
+  "sources": [
+   "sankoudesign"
+  ]
+ },
+ "https://sca-shizuoka.jp/": {
+  "firstSeen": "2027-01-01",
+  "sources": [
+   "sankoudesign"
+  ]
+ },
+ "https://mokuharu.jp/": {
+  "firstSeen": "2027-01-01",
+  "sources": [
+   "sankoudesign"
+  ]
+ },
+ "https://www.tokyo-skytree.jp/event/special/sanrio/hokusai/": {
+  "firstSeen": "2027-01-01",
+  "sources": [
+   "sankoudesign"
+  ]
+ },
+ "https://stspot-yokohama.org/": {
+  "firstSeen": "2027-01-01",
+  "sources": [
+   "sankoudesign"
+  ]
+ },
+ "https://www.yakitateno-karubi.jp/": {
+  "firstSeen": "2027-01-01",
+  "sources": [
+   "sankoudesign"
+  ]
+ },
+ "https://www.good2garden.com/": {
+  "firstSeen": "2027-01-01",
+  "sources": [
+   "sankoudesign"
+  ]
+ },
+ "https://fudge.jp/fashion/feature/414585/": {
+  "firstSeen": "2027-01-01",
+  "sources": [
+   "sankoudesign"
+  ]
+ },
+ "https://theseed.volm.studio/": {
+  "firstSeen": "2027-01-01",
+  "sources": [
+   "brilliantdesign"
+  ]
+ },
+ "https://corp.sa-nu.com/": {
+  "firstSeen": "2027-01-01",
+  "sources": [
+   "s5-style"
+  ]
+ },
+ "https://www.florentyna.co.jp/2027/": {
+  "firstSeen": "2027-01-01",
+  "sources": [
+   "prtimes"
   ]
  }
 }

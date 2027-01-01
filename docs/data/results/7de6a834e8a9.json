@@ -1,0 +1,399 @@
+{
+ "id": "7de6a834e8a9",
+ "url": "https://mokuharu.jp/",
+ "domain": "mokuharu.jp",
+ "sources": [
+  "sankoudesign"
+ ],
+ "manual": false,
+ "discoveredAt": "2027-01-01",
+ "date": "2027-01-01",
+ "auditedAt": "2027-01-01T00:32:27.374Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://mokuharu.jp/",
+ "static": {
+  "title": "紀州・熊野の木でつくるオーダー家具・店舗什器｜株式会社杢美-MOKUHARU-",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "MOKUHARU"
+  ],
+  "hasMain": true,
+  "skipLink": "本文までスキップする",
+  "zoomBlocked": false,
+  "imgTotal": 29,
+  "imgNoAlt": 0,
+  "ogImage": "https://mokuharu.jp/app/wp-content/uploads/2026/11/ogp.jpg",
+  "description": "紀州・新宮の杢美（MOKUHARU）は、原木の製材から家具・店舗什器の製作、空間づくりまで、木に関わる仕事を一貫して手がける会社です。紀州材のオーダー家具、店舗什器・造作家具、OEM・ノベルティ、無垢一枚板まで、木のことならお気軽にご相談ください。"
+ },
+ "axePC": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "wcag": [],
+   "count": 2,
+   "samples": [
+    {
+     "target": "#splide03-slide01",
+     "html": "<li class=\"splide__slide is-active is-visible\" id=\"splide03-slide01\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"1 of 4\" style=\"width: calc(100%); tra"
+    },
+    {
+     "target": "#splide04-slide01",
+     "html": "<li class=\"splide__slide top-case__slide is-active is-visible\" id=\"splide04-slide01\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"1 of 3\" style=\"width:"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": ".l-header__gnav",
+     "html": "<nav class=\"l-header__gnav\">"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 1,
+  "intervals": 3,
+  "maxArea": 3.8,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 80,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [
+   "button「Previous slide」(2.2:1)",
+   "button「Next slide」(2.2:1)"
+  ],
+  "weakOutlineCount": 2,
+  "hiddenFocus": [
+   "a「詳しくみる」",
+   "a「一覧をみる」",
+   "a「詳しくみる」",
+   "a「BASE」",
+   "a「一覧をみる」",
+   "a「」",
+   "a「一覧をみる」",
+   "a「一覧をみる」",
+   "a「詳しくみる」"
+  ],
+  "hiddenFocusCount": 9,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 74,
+  "passAA": 53,
+  "passAAA": 29,
+  "min": 3.17,
+  "fails": [
+   {
+    "text": "#オルトレマテリア",
+    "ratio": 3.17,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(95,92,85)"
+   },
+   {
+    "text": "#ダイニングテーブル",
+    "ratio": 3.17,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(95,92,85)"
+   },
+   {
+    "text": "#モールテックス",
+    "ratio": 3.17,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(95,92,85)"
+   },
+   {
+    "text": "#オーダー家具",
+    "ratio": 3.17,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(95,92,85)"
+   },
+   {
+    "text": "#店舗什器・店舗販促備品",
+    "ratio": 3.17,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(95,92,85)"
+   },
+   {
+    "text": "#キッチン・テーブルウェア",
+    "ratio": 3.17,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(95,92,85)"
+   },
+   {
+    "text": "#ダイニングテーブル",
+    "ratio": 3.17,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(95,92,85)"
+   },
+   {
+    "text": "#チェア",
+    "ratio": 3.17,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(95,92,85)"
+   },
+   {
+    "text": "#ヒノキ",
+    "ratio": 3.25,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(95,92,85)"
+   },
+   {
+    "text": "#OEM",
+    "ratio": 3.25,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(95,92,85)"
+   },
+   {
+    "text": "#インテリア雑貨",
+    "ratio": 3.25,
+    "fs": 13,
+    "large": false,
+    "color": "rgb(95,92,85)"
+   },
+   {
+    "text": "#OEM",
+    "ratio": 4.1,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(95,92,85)"
+   },
+   {
+    "text": "#インテリア雑貨",
+    "ratio": 4.1,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(95,92,85)"
+   },
+   {
+    "text": "#店舗什器・店舗販促備品",
+    "ratio": 4.1,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(95,92,85)"
+   },
+   {
+    "text": "#OEM",
+    "ratio": 4.1,
+    "fs": 11,
+    "large": false,
+    "color": "rgb(95,92,85)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "wcag": [],
+   "count": 4,
+   "samples": [
+    {
+     "target": "#splide03-slide01",
+     "html": "<li class=\"splide__slide is-active is-visible\" id=\"splide03-slide01\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"1 of 4\" style=\"width: calc(100%); tra"
+    },
+    {
+     "target": "#splide01-slide01",
+     "html": "<li class=\"splide__slide is-active is-visible\" id=\"splide01-slide01\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"1 of 3\" style=\"margin-right: 18px; wi"
+    },
+    {
+     "target": "#splide04-slide01",
+     "html": "<li class=\"splide__slide top-case__slide is-active is-visible\" id=\"splide04-slide01\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"1 of 3\" style=\"width:"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": true,
+  "name": "メニューを開閉する",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": true,
+  "focusReturns": true
+ },
+ "reflow": {
+  "width320": 375,
+  "overflow": 55
+ },
+ "media": {
+  "flash": {
+   "flashes": 1,
+   "cells": 0,
+   "fps": 20
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 5,
+    "intervals": 7,
+    "maxArea": 91.9
+   },
+   "second": {
+    "changedIntervals": 1,
+    "intervals": 2,
+    "maxArea": 45
+   }
+  },
+  "moving": {
+   "changedIntervals": 5,
+   "intervals": 7,
+   "maxArea": 91.9
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 5,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 1,
+   "intervals": 3,
+   "maxArea": 3.8,
+   "videos": []
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー",
+   "セカンドビュー"
+  ],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 68,
+ "score": 81,
+ "breakdown": {
+  "axe": 88,
+  "contrast": 72,
+  "keyboard": 89,
+  "structure": 82,
+  "motion": 75
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 21/74 個のテキストがAA未満（例：「#オルトレマテリア」3.17:1、「#ダイニングテーブル」3.17:1、「#モールテックス」3.17:1）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 9か所（例：a「詳しくみる」、a「一覧をみる」）"
+  },
+  {
+   "level": "bad",
+   "area": "構造",
+   "text": "幅320pxで横スクロールが発生（55pxはみ出し）"
+  },
+  {
+   "level": "bad",
+   "area": "動き",
+   "text": "ファーストビュー・セカンドビューで5秒を過ぎても動き続ける領域（画面の約91.9%）があり、止めるボタンが見つからない（「動きを減らす」設定では止まる）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Landmarks should have a unique role or role/label/title (i.e. accessible name) combination（landmark-unique・1か所・PC）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[軽微] ARIA role should be appropriate for the element（aria-allowed-role・4か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカス枠と背景のコントラストが3:1未満 2か所（例：button「Previous slide」(2.2:1)、button「Next slide」(2.2:1)）"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 80 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "スマホメニュー",
+   "text": "メニューボタン「メニューを開閉する」は開閉・フォーカス管理・Escまで正しく動く"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC"
+   ],
+   "samples": [
+    {
+     "target": ".l-header__gnav",
+     "html": "<nav class=\"l-header__gnav\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "help": "ARIA role should be appropriate for the element",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-role?application=axeAPI",
+   "count": 4,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#splide03-slide01",
+     "html": "<li class=\"splide__slide is-active is-visible\" id=\"splide03-slide01\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"1 of 4\" style=\"width: calc(100%); tra"
+    },
+    {
+     "target": "#splide04-slide01",
+     "html": "<li class=\"splide__slide top-case__slide is-active is-visible\" id=\"splide04-slide01\" role=\"group\" aria-roledescription=\"slide\" aria-label=\"1 of 3\" style=\"width:"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

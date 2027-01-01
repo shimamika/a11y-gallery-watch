@@ -1,0 +1,591 @@
+{
+ "id": "b313216eb933",
+ "url": "https://stspot-yokohama.org/",
+ "domain": "stspot-yokohama.org",
+ "sources": [
+  "sankoudesign"
+ ],
+ "manual": false,
+ "discoveredAt": "2027-01-01",
+ "date": "2027-01-01",
+ "auditedAt": "2027-01-01T00:33:35.487Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://stspot-yokohama.org/",
+ "static": {
+  "title": "ST Spot Yokohama｜アートの持つ力を現代社会に活かす",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "ST Spot Yokohama"
+  ],
+  "hasMain": false,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 63,
+  "imgNoAlt": 33,
+  "ogImage": "images/sns.jpg",
+  "description": "アートの持つ力を現代社会に活かすことをミッションに、小劇場・ＳＴスポットの運営、学校や福祉施設への芸術家派遣、地域のアートプロジェクト支援などを行っています。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 27,
+   "samples": [
+    {
+     "target": "a[href$=\"stspot.jp/\"] > span",
+     "html": "<span>ウェブサイトへ</span>"
+    },
+    {
+     "target": "a[href$=\"y-platform.org/\"] > span",
+     "html": "<span>ウェブサイトへ</span>"
+    },
+    {
+     "target": "a[href$=\"y-michikusa.org/\"] > span",
+     "html": "<span>ウェブサイトへ</span>"
+    }
+   ]
+  },
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ],
+   "count": 33,
+   "samples": [
+    {
+     "target": ".shadow > img[src$=\"logo.svg\"]",
+     "html": "<img src=\"images/logo.svg\">"
+    },
+    {
+     "target": "img[src$=\"il02_s.svg\"]",
+     "html": "<img src=\"images/il02_s.svg\">"
+    },
+    {
+     "target": "img[src$=\"il03_s.svg\"]",
+     "html": "<img src=\"images/il03_s.svg\">"
+    }
+   ]
+  },
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "help": "Document should have one main landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja\" class=\"lenis lenis-smooth\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 18,
+   "samples": [
+    {
+     "target": ".load_icon",
+     "html": "<span class=\"load_icon hide\"><img src=\"images/loading.svg\" alt=\"読み込み中\"></span>"
+    },
+    {
+     "target": ".chart > .red.title",
+     "html": "<h2 class=\"title red\">地域連携<br class=\"sp_only\">事業</h2>"
+    },
+    {
+     "target": ".chart > .copy",
+     "html": "<h3 class=\"copy\">4事業が繋がって<br>\nアートの力を<br>社会に活かす</h3>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 3,
+  "infiniteNormal": 3,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 30,
+  "trapped": false,
+  "indicatorRatio": 0,
+  "noIndicator": [
+   "a「令和７年度の事業報告書を公開しました」",
+   "a「事業紹介」",
+   "a「寄付」",
+   "a「採用情報」",
+   "a「沿革・法人資料」",
+   "a「法人概要・お問い合わせ」",
+   "a「詳細へ」",
+   "a「詳細へ」",
+   "a「詳細へ」",
+   "a「詳細へ」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 53,
+  "passAA": 41,
+  "passAAA": 33,
+  "min": 2.71,
+  "fails": [
+   {
+    "text": "劇場事業",
+    "ratio": 2.71,
+    "fs": 32,
+    "large": true,
+    "color": "rgb(11,160,131)"
+   },
+   {
+    "text": "劇場事業",
+    "ratio": 2.93,
+    "fs": 60,
+    "large": true,
+    "color": "rgb(11,160,131)"
+   },
+   {
+    "text": "詳細へ",
+    "ratio": 3.3,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "ウェブサイトへ",
+    "ratio": 3.3,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "詳細へ",
+    "ratio": 4.38,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "詳細へ",
+    "ratio": 4.38,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "詳細へ",
+    "ratio": 4.38,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "ウェブサイトへ",
+    "ratio": 4.38,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "ウェブサイトへ",
+    "ratio": 4.38,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "ウェブサイトへ",
+    "ratio": 4.38,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "ウェブサイトへ",
+    "ratio": 4.38,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "ウェブサイトへ",
+    "ratio": 4.38,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 35,
+   "samples": [
+    {
+     "target": "a[href$=\"stspot.jp/\"] > span",
+     "html": "<span>ウェブサイトへ</span>"
+    },
+    {
+     "target": "a[href$=\"y-platform.org/\"] > span",
+     "html": "<span>ウェブサイトへ</span>"
+    },
+    {
+     "target": "a[href$=\"y-michikusa.org/\"] > span",
+     "html": "<span>ウェブサイトへ</span>"
+    }
+   ]
+  },
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ],
+   "count": 33,
+   "samples": [
+    {
+     "target": ".shadow > img[src$=\"logo.svg\"]",
+     "html": "<img src=\"images/logo.svg\">"
+    },
+    {
+     "target": "img[src$=\"il02_s.svg\"]",
+     "html": "<img src=\"images/il02_s.svg\">"
+    },
+    {
+     "target": "img[src$=\"il03_s.svg\"]",
+     "html": "<img src=\"images/il03_s.svg\">"
+    }
+   ]
+  },
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "help": "Document should have one main landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja\">"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 21,
+   "samples": [
+    {
+     "target": ".load_icon",
+     "html": "<span class=\"load_icon hide\"><img src=\"images/loading.svg\" alt=\"読み込み中\"></span>"
+    },
+    {
+     "target": ".chart > .red.title",
+     "html": "<h2 class=\"title red\">地域連携<br class=\"sp_only\">事業</h2>"
+    },
+    {
+     "target": ".chart > .copy",
+     "html": "<h3 class=\"copy\">4事業が繋がって<br>\nアートの力を<br>社会に活かす</h3>"
+    }
+   ]
+  },
+  {
+   "id": "scrollable-region-focusable",
+   "impact": "serious",
+   "help": "Scrollable region must have keyboard access",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag211",
+    "wcag213"
+   ],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#history > .box",
+     "html": "<div class=\"box\">"
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 1,
+   "cells": 0,
+   "fps": 60
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "intervals": 7,
+    "maxArea": 0
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 0,
+   "intervals": 7,
+   "maxArea": 0
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 1,
+  "infinite": 3,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": []
+  },
+  "movingAfter5s": false,
+  "movingViews": [],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 76,
+ "score": 59,
+ "breakdown": {
+  "axe": 15,
+  "contrast": 77,
+  "keyboard": 48,
+  "structure": 76,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[致命的] Images must have alternative text（image-alt・33か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・35か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Scrollable region must have keyboard access（scrollable-region-focusable・1か所・スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 12/53 個のテキストがAA未満（例：「劇場事業」2.71:1、「劇場事業」2.93:1、「詳細へ」3.3:1）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 100%（例：a「令和７年度の事業報告書を公開しました」、a「事業紹介」、a「寄付」）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Document should have one main landmark（landmark-one-main・1か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・21か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "main ランドマークがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "alt 属性がない画像 33個"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "読み込み5秒後に動き続ける要素なし"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "image-alt",
+   "impact": "critical",
+   "help": "Images must have alternative text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+   "count": 33,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".shadow > img[src$=\"logo.svg\"]",
+     "html": "<img src=\"images/logo.svg\">"
+    },
+    {
+     "target": "img[src$=\"il02_s.svg\"]",
+     "html": "<img src=\"images/il02_s.svg\">"
+    },
+    {
+     "target": "img[src$=\"il03_s.svg\"]",
+     "html": "<img src=\"images/il03_s.svg\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag111"
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 35,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "a[href$=\"stspot.jp/\"] > span",
+     "html": "<span>ウェブサイトへ</span>"
+    },
+    {
+     "target": "a[href$=\"y-platform.org/\"] > span",
+     "html": "<span>ウェブサイトへ</span>"
+    },
+    {
+     "target": "a[href$=\"y-michikusa.org/\"] > span",
+     "html": "<span>ウェブサイトへ</span>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "scrollable-region-focusable",
+   "impact": "serious",
+   "help": "Scrollable region must have keyboard access",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axeAPI",
+   "count": 1,
+   "where": [
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#history > .box",
+     "html": "<div class=\"box\">"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag211",
+    "wcag213"
+   ]
+  },
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "help": "Document should have one main landmark",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+   "count": 1,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "html",
+     "html": "<html lang=\"ja\" class=\"lenis lenis-smooth\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 21,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".load_icon",
+     "html": "<span class=\"load_icon hide\"><img src=\"images/loading.svg\" alt=\"読み込み中\"></span>"
+    },
+    {
+     "target": ".chart > .red.title",
+     "html": "<h2 class=\"title red\">地域連携<br class=\"sp_only\">事業</h2>"
+    },
+    {
+     "target": ".chart > .copy",
+     "html": "<h3 class=\"copy\">4事業が繋がって<br>\nアートの力を<br>社会に活かす</h3>"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

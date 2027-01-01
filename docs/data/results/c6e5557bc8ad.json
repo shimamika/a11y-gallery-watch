@@ -1,0 +1,15 @@
+{
+ "id": "c6e5557bc8ad",
+ "url": "https://fudge.jp/fashion/feature/414585/",
+ "domain": "fudge.jp",
+ "sources": [
+  "sankoudesign"
+ ],
+ "manual": false,
+ "discoveredAt": "2027-01-01",
+ "date": "2027-01-01",
+ "auditedAt": "2027-01-01T00:34:51.556Z",
+ "ok": false,
+ "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://fudge.jp/fashion/feature/414585/\", waiting until \"load\"\n",
+ "durationSec": 45
+}

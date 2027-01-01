@@ -1,0 +1,17 @@
+{
+ "id": "0e1db8fe5df0",
+ "url": "https://www.yakitateno-karubi.jp/",
+ "domain": "yakitateno-karubi.jp",
+ "sources": [
+  "sankoudesign"
+ ],
+ "manual": false,
+ "discoveredAt": "2027-01-01",
+ "date": "2027-01-01",
+ "auditedAt": "2027-01-01T00:34:18.470Z",
+ "ok": false,
+ "status": 403,
+ "finalUrl": "https://www.yakitateno-karubi.jp/",
+ "error": "HTTP 403",
+ "durationSec": 2
+}
