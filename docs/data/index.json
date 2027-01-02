@@ -1,22 +1,22 @@
 {
- "generatedAt": "2027-01-01T00:39:34.244Z",
- "today": "2027-01-01",
+ "generatedAt": "2027-01-02T00:48:26.972Z",
+ "today": "2027-01-02",
  "nextThursday": "2027-01-07",
  "weekRange": {
   "from": "2027-01-01",
   "to": "2027-01-07"
  },
  "thisWeek": [
+  "6985453db455",
   "f48e9d484dc4",
   "e08cc8d46980",
-  "7de6a834e8a9",
-  "24645155d755",
-  "9337a5cca68e"
+  "5c73af222be9",
+  "7de6a834e8a9"
  ],
  "queueLength": 0,
  "lastCollect": {
-  "date": "2027-01-01",
-  "at": "2027-01-01T00:29:48.130Z",
+  "date": "2027-01-02",
+  "at": "2027-01-02T00:42:12.477Z",
   "sources": [
    {
     "id": "good-web-design",
@@ -32,7 +32,7 @@
    {
     "id": "io3000",
     "found": 12,
-    "added": 1
+    "added": 0
    },
    {
     "id": "webdesigngarden",
@@ -47,7 +47,7 @@
    {
     "id": "sankoudesign",
     "found": 80,
-    "added": 9
+    "added": 3
    },
    {
     "id": "brilliantdesign",
@@ -57,12 +57,12 @@
    {
     "id": "s5-style",
     "found": 119,
-    "added": 1
+    "added": 0
    },
    {
     "id": "muuuuu",
     "found": 95,
-    "added": 0
+    "added": 1
    },
    {
     "id": "901-design",
@@ -71,9 +71,9 @@
    },
    {
     "id": "prtimes",
-    "found": 13,
-    "added": 1,
-    "note": "タイトル条件に合うリリース 13件 "
+    "found": 14,
+    "added": 2,
+    "note": "タイトル条件に合うリリース 14件 "
    }
   ]
  },
@@ -124,6 +124,176 @@
   }
  ],
  "sites": [
+  {
+   "id": "6985453db455",
+   "url": "https://duo-studio.co/",
+   "domain": "duo-studio.co",
+   "title": "Duo Studio | An Independent Baltimore Design Studio",
+   "ogImage": "https://cdn.sanity.io/images/lxuwskr6/production/22b3811edc22a37203bc46fd293f061981dd5990-1200x630.png?fm=jpg&fit=crop&w=1200&h=630&q=90",
+   "sources": [
+    "muuuuu"
+   ],
+   "manual": false,
+   "date": "2027-01-02",
+   "discoveredAt": "2027-01-02",
+   "ok": true,
+   "score": 97,
+   "breakdown": {
+    "axe": 100,
+    "contrast": 91,
+    "keyboard": 97,
+    "structure": 100,
+    "motion": 100
+   },
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 2
+  },
+  {
+   "id": "5c73af222be9",
+   "url": "https://ndstudio.gov/",
+   "domain": "ndstudio.gov",
+   "title": "National Design Studio",
+   "ogImage": "https://ndstudio.gov/large.webp",
+   "sources": [
+    "brilliantdesign"
+   ],
+   "manual": false,
+   "date": "2027-01-02",
+   "discoveredAt": "2027-01-02",
+   "ok": true,
+   "score": 84,
+   "breakdown": {
+    "axe": 82,
+    "contrast": 100,
+    "keyboard": 82,
+    "structure": 100,
+    "motion": 45
+   },
+   "axeSevere": 1,
+   "bad": 3,
+   "warn": 1
+  },
+  {
+   "id": "8b847ae3077d",
+   "url": "https://spicato.com/hitsuji-atsume2027/",
+   "domain": "spicato.com",
+   "title": "めぇいっぱい 福いっぱい! | spicato 2027",
+   "ogImage": "https://spicato.com/hitsuji-atsume2027/ogimage.jpg",
+   "sources": [
+    "sankoudesign"
+   ],
+   "manual": false,
+   "date": "2027-01-02",
+   "discoveredAt": "2027-01-02",
+   "ok": true,
+   "score": 78,
+   "breakdown": {
+    "axe": 88,
+    "contrast": 50,
+    "keyboard": 81,
+    "structure": 82,
+    "motion": 100
+   },
+   "axeSevere": 0,
+   "bad": 1,
+   "warn": 4
+  },
+  {
+   "id": "21cb2fe14092",
+   "url": "https://rensa.jp.net/shichusuimei/2027ranking",
+   "domain": "rensa.jp.net",
+   "title": "【無料】四柱推命で占う2027年の運勢｜干支別ランキングと起こる出来事・開運アドバイス | みのり｜無料占い【四柱推命・算命学・姓名判断・西洋占星術】本格占いの総合サイト",
+   "ogImage": "https://rensa.s3.ap-southeast-1.amazonaws.com/images/owned-media/2026/12/shichusuimei-2027ranking-img.webp",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2027-01-02",
+   "discoveredAt": "2027-01-02",
+   "ok": true,
+   "score": 74,
+   "breakdown": {
+    "axe": 45,
+    "contrast": 73,
+    "keyboard": 71,
+    "structure": 100,
+    "motion": 100
+   },
+   "axeSevere": 2,
+   "bad": 5,
+   "warn": 3
+  },
+  {
+   "id": "99b447365f91",
+   "url": "https://to27.4wide.jp/",
+   "domain": "to27.4wide.jp",
+   "title": "to 2027 | 4WIDE",
+   "ogImage": "https://to27.4wide.jp/ogp.png",
+   "sources": [
+    "sankoudesign"
+   ],
+   "manual": false,
+   "date": "2027-01-02",
+   "discoveredAt": "2027-01-02",
+   "ok": true,
+   "score": 63,
+   "breakdown": {
+    "axe": 93,
+    "contrast": 0,
+    "keyboard": 91,
+    "structure": 100,
+    "motion": 45
+   },
+   "axeSevere": 0,
+   "bad": 2,
+   "warn": 3
+  },
+  {
+   "id": "f4c1c5b6f6ce",
+   "url": "https://jp.shokz.com/",
+   "domain": "jp.shokz.com",
+   "title": "オープンイヤー イヤホン | 骨伝導イヤホン - Shokz JP",
+   "ogImage": "http://jp.shokz.com/cdn/shop/files/Shokz_Logo_with_Square_CMYK_1200x1200.jpg?v=1721291814",
+   "sources": [
+    "prtimes"
+   ],
+   "manual": false,
+   "date": "2027-01-02",
+   "discoveredAt": "2027-01-02",
+   "ok": true,
+   "score": 55,
+   "breakdown": {
+    "axe": 0,
+    "contrast": 75,
+    "keyboard": 80,
+    "structure": 88,
+    "motion": 45
+   },
+   "axeSevere": 7,
+   "bad": 10,
+   "warn": 7
+  },
+  {
+   "id": "fa9e25f25c7d",
+   "url": "https://2027.unshift.co.jp/",
+   "domain": "2027.unshift.co.jp",
+   "title": "Sheep of the Year 2027",
+   "ogImage": "https://2027.unshift.co.jp/assets/img/exhibition/sheep-of-the-year-2027.jpg",
+   "sources": [
+    "sankoudesign"
+   ],
+   "manual": false,
+   "date": "2027-01-02",
+   "discoveredAt": "2027-01-02",
+   "ok": false,
+   "error": "page.addScriptTag: Executing inline script violates the following Content Security Policy directive 'script-src 'self' 'wasm-unsafe-eval' https://challenges.cloudflare.com https://static.cloudflareinsights.com'. Either the 'unsafe-inline' keyword, a hash ('sha256-KTSJmUUM3yhJqOcLeRL8LahahJ2jnA0NU5T1",
+   "score": null,
+   "breakdown": null,
+   "axeSevere": 0,
+   "bad": 0,
+   "warn": 0
+  },
   {
    "id": "f48e9d484dc4",
    "url": "https://orchidheart.jp/",

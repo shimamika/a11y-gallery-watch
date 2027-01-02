@@ -1,0 +1,273 @@
+{
+ "id": "6985453db455",
+ "url": "https://duo-studio.co/",
+ "domain": "duo-studio.co",
+ "sources": [
+  "muuuuu"
+ ],
+ "manual": false,
+ "discoveredAt": "2027-01-02",
+ "date": "2027-01-02",
+ "auditedAt": "2027-01-02T00:45:11.561Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://duo-studio.co/",
+ "static": {
+  "title": "Duo Studio | An Independent Baltimore Design Studio",
+  "lang": "en",
+  "h1Count": 1,
+  "h1Text": [
+   "WE WORK ON THE System"
+  ],
+  "hasMain": true,
+  "skipLink": "Skip to content",
+  "zoomBlocked": false,
+  "imgTotal": 118,
+  "imgNoAlt": 0,
+  "ogImage": "https://cdn.sanity.io/images/lxuwskr6/production/22b3811edc22a37203bc46fd293f061981dd5990-1200x630.png?fm=jpg&fit=crop&w=1200&h=630&q=90",
+  "description": "Brand strategy, design and websites for organizations taking their next step. Made together with Duo, an independent Baltimore studio."
+ },
+ "axePC": [],
+ "motionReduced": {
+  "changedIntervals": 1,
+  "intervals": 3,
+  "maxArea": 18.8,
+  "videos": [
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": true,
+    "controls": false,
+    "area": 20.9
+   }
+  ]
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 38,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [
+   "a「Start a conversation」(1:1)",
+   "button「Close and deny cookies」(1:1)",
+   "button「AllowAllow」(1.11:1)"
+  ],
+  "weakOutlineCount": 3,
+  "hiddenFocus": [],
+  "hiddenFocusCount": 0,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 55,
+  "passAA": 50,
+  "passAAA": 50,
+  "min": 2.48,
+  "fails": [
+   {
+    "text": "Africa Dream Safaris",
+    "ratio": 2.48,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "Maryland Film Festival",
+    "ratio": 2.6,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "PM",
+    "ratio": 3.28,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(215,36,36)"
+   },
+   {
+    "text": "Here & Away",
+    "ratio": 3.75,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "Frenos",
+    "ratio": 4.33,
+    "fs": 16,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   }
+  ]
+ },
+ "axeSP": [],
+ "menu": {
+  "found": true,
+  "name": "Menu",
+  "hasExpanded": true,
+  "expandedToggles": true,
+  "opened": true,
+  "focusStays": true,
+  "escCloses": true,
+  "focusReturns": true
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 3,
+   "cells": 0,
+   "fps": 28
+  },
+  "scrollVideos": [
+   {
+    "started": true,
+    "stillPlaying": true,
+    "loop": true,
+    "controls": false,
+    "area": 20.9
+   },
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": true,
+    "controls": false,
+    "area": 13.3
+   },
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": true,
+    "controls": false,
+    "area": 19.7
+   },
+   {
+    "started": false,
+    "stillPlaying": false,
+    "loop": true,
+    "controls": false,
+    "area": 16.7
+   }
+  ],
+  "views": {
+   "first": {
+    "changedIntervals": 7,
+    "intervals": 7,
+    "maxArea": 67.5
+   },
+   "second": {
+    "changedIntervals": 2,
+    "intervals": 2,
+    "maxArea": 26.3
+   }
+  },
+  "moving": {
+   "changedIntervals": 7,
+   "intervals": 7,
+   "maxArea": 67.5
+  },
+  "videos": [
+   {
+    "autoplay": false,
+    "playing": false,
+    "muted": true,
+    "loop": true,
+    "controls": false,
+    "duration": null,
+    "captions": false,
+    "audioBytes": 0,
+    "playedSec": 0,
+    "src": "https://media.duo-studio.co/724ddfb6070645b7f2eab3794cceac5818430f11.webm"
+   }
+  ],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": "Pause motion",
+  "carousels": 23,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 1,
+   "intervals": 3,
+   "maxArea": 18.8,
+   "videos": [
+    {
+     "started": false,
+     "stillPlaying": false,
+     "loop": true,
+     "controls": false,
+     "area": 20.9
+    }
+   ]
+  },
+  "movingAfter5s": true,
+  "movingViews": [
+   "ファーストビュー",
+   "セカンドビュー",
+   "スクロール先の動画"
+  ],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 69,
+ "score": 97,
+ "breakdown": {
+  "axe": 100,
+  "contrast": 91,
+  "keyboard": 97,
+  "structure": 100,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "実画面で 5/55 個のテキストがAA未満（例：「Africa Dream S」2.48:1、「Maryland Film 」2.6:1、「PM」3.28:1）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "フォーカス枠と背景のコントラストが3:1未満 3か所（例：a「Start a conversation」(1:1)、button「Close and deny cookies」(1:1)）"
+  },
+  {
+   "level": "good",
+   "area": "axe",
+   "text": "axe-core（WCAG 2.2 A/AA＋ベストプラクティス）の違反ゼロ"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 38 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "スマホメニュー",
+   "text": "メニューボタン「Menu」は開閉・フォーカス管理・Escまで正しく動く"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "動き続ける要素があり、止めるボタン「Pause motion」がある"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "「動きを減らす」設定では動きが止まる"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "危険な点滅は検出されなかった"
+  }
+ ],
+ "axeMerged": []
+}

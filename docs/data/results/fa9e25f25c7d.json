@@ -1,0 +1,32 @@
+{
+ "id": "fa9e25f25c7d",
+ "url": "https://2027.unshift.co.jp/",
+ "domain": "2027.unshift.co.jp",
+ "sources": [
+  "sankoudesign"
+ ],
+ "manual": false,
+ "discoveredAt": "2027-01-02",
+ "date": "2027-01-02",
+ "auditedAt": "2027-01-02T00:43:08.777Z",
+ "ok": false,
+ "status": 200,
+ "finalUrl": "https://2027.unshift.co.jp/",
+ "static": {
+  "title": "Sheep of the Year 2027",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "Sheep of the Year 2027"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 1,
+  "imgNoAlt": 0,
+  "ogImage": "https://2027.unshift.co.jp/assets/img/exhibition/sheep-of-the-year-2027.jpg",
+  "description": "It’s the Year of the Sheep. But which sheep? Meet the flock and enter your own sheep for a chance to take the crown."
+ },
+ "error": "page.addScriptTag: Executing inline script violates the following Content Security Policy directive 'script-src 'self' 'wasm-unsafe-eval' https://challenges.cloudflare.com https://static.cloudflareinsights.com'. Either the 'unsafe-inline' keyword, a hash ('sha256-KTSJmUUM3yhJqOcLeRL8LahahJ2jnA0NU5T1",
+ "durationSec": 17
+}

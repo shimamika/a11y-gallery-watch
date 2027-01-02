@@ -1,0 +1,557 @@
+{
+ "id": "21cb2fe14092",
+ "url": "https://rensa.jp.net/shichusuimei/2027ranking",
+ "domain": "rensa.jp.net",
+ "sources": [
+  "prtimes"
+ ],
+ "manual": false,
+ "discoveredAt": "2027-01-02",
+ "date": "2027-01-02",
+ "auditedAt": "2027-01-02T00:46:20.285Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://rensa.jp.net/shichusuimei/2027ranking",
+ "static": {
+  "title": "【無料】四柱推命で占う2027年の運勢｜干支別ランキングと起こる出来事・開運アドバイス | みのり｜無料占い【四柱推命・算命学・姓名判断・西洋占星術】本格占いの総合サイト",
+  "lang": "ja",
+  "h1Count": 1,
+  "h1Text": [
+   "【無料】四柱推命で占う2027年の運勢｜干支別ランキングと起こる出来事・開運アドバイス"
+  ],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 43,
+  "imgNoAlt": 0,
+  "ogImage": "https://rensa.s3.ap-southeast-1.amazonaws.com/images/owned-media/2026/12/shichusuimei-2027ranking-img.webp",
+  "description": "四柱推命で2027年の運勢を無料で占います。干支別の運勢ランキングで、あなたの順位をチェック。2027年に起こる出来事と、その出来事を活かして良い1年にするための開運アドバイスもわかります。"
+ },
+ "axePC": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 46,
+   "samples": [
+    {
+     "target": "div:nth-child(2) > .line.line-stack > .unit-block.unit",
+     "html": "<label style=\"width:15%;min-width:60px;display:inline-block;text-align:center;\" class=\"unit unit-block\">生年月日</label>"
+    },
+    {
+     "target": "div:nth-child(3) > .line.line-stack > .unit-block.unit",
+     "html": "<label style=\"display:inline-block; width:15%; min-width:70px; text-align:center;\" class=\"unit unit-block\">出生時刻</label>"
+    },
+    {
+     "target": "label[for=\"fromPref\"]",
+     "html": "<label for=\"fromPref\" style=\"display:inline-block; width:15%; min-width:40px; text-align:center;\" class=\"unit unit-block\">出身地</label>"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".textwidget > .widget_search.widget-shortcode.area-arbitrary > .searchform[method=\"get\"][action=\"https://rensa.jp.net/\"]",
+     "html": "<form method=\"get\" class=\"searchform\" action=\"https://rensa.jp.net/\" role=\"search\">\n\t<input type=\"text\" placeholder=\"検索\" name=\"s\" class=\"s\">\n\t<input type=\"submi"
+    },
+    {
+     "target": "#onlynav",
+     "html": "<nav id=\"onlynav\" class=\"onlynav\" role=\"navigation\" itemscope=\"itemscope\" itemtype=\"http://scheme.org/SiteNavigationElement\">"
+    }
+   ]
+  },
+  {
+   "id": "nested-interactive",
+   "impact": "serious",
+   "help": "Interactive controls must not be nested",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/nested-interactive?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".honkaku",
+     "html": "<button class=\"honkaku\"><a href=\"https://rensa.jp.net/premium_fortune\">本格占い</a></button>"
+    },
+    {
+     "target": ".freebutton",
+     "html": "<button class=\"freebutton\"><a href=\"https://rensa.jp.net\">無料占い&amp;コラム</a></button>"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 5,
+   "samples": [
+    {
+     "target": "#recommended-environment",
+     "html": "<div class=\"recommended-environment\" id=\"recommended-environment\">"
+    },
+    {
+     "target": ".capo-contents",
+     "html": "<div class=\"capo-contents\">"
+    },
+    {
+     "target": "section:nth-child(4) > .ggg",
+     "html": "<div class=\"ggg\">人気キーワードから探す</div>"
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 80,
+  "trapped": false,
+  "indicatorRatio": 0.569620253164557,
+  "noIndicator": [
+   "a「」",
+   "a「無料占い」",
+   "a「恋愛占い」",
+   "a「あの人の気持ち」",
+   "a「相性占い」",
+   "a「片想い」",
+   "a「人生」",
+   "a「結婚」",
+   "a「仕事」",
+   "a「復縁」"
+  ],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [
+   "iframe「Advertisement」"
+  ],
+  "hiddenFocusCount": 1,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 243,
+  "passAA": 178,
+  "passAAA": 74,
+  "min": 1.67,
+  "fails": [
+   {
+    "text": "お気に入りに追加する",
+    "ratio": 1.67,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(163,209,203)"
+   },
+   {
+    "text": "男性",
+    "ratio": 1.68,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(162,209,202)"
+   },
+   {
+    "text": "あなたについて教えてください",
+    "ratio": 1.78,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "性格診断",
+    "ratio": 2.48,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "性格診断",
+    "ratio": 2.48,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "性格診断",
+    "ratio": 2.48,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "性格診断",
+    "ratio": 2.48,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "占術別ランキングも公開",
+    "ratio": 2.85,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(89,137,131)"
+   },
+   {
+    "text": "命式の構成・特徴",
+    "ratio": 2.85,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(89,137,131)"
+   },
+   {
+    "text": "相性占い",
+    "ratio": 2.96,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(255,255,255)"
+   },
+   {
+    "text": "https://www.hoshiyomishi.com/",
+    "ratio": 3.05,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(95,158,160)"
+   },
+   {
+    "text": "https://www.hoshiyomitaka.com/",
+    "ratio": 3.05,
+    "fs": 14,
+    "large": false,
+    "color": "rgb(95,158,160)"
+   },
+   {
+    "text": "個人情報保護方針",
+    "ratio": 3.08,
+    "fs": 10,
+    "large": false,
+    "color": "rgb(111,151,188)"
+   },
+   {
+    "text": "女性",
+    "ratio": 3.09,
+    "fs": 15,
+    "large": false,
+    "color": "rgb(74,145,134)"
+   },
+   {
+    "text": "カテゴリ別占い一覧",
+    "ratio": 3.41,
+    "fs": 12,
+    "large": false,
+    "color": "rgb(124,93,123)"
+   }
+  ]
+ },
+ "axeSP": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "count": 37,
+   "samples": [
+    {
+     "target": "div:nth-child(2) > .line.line-stack > .unit-block.unit",
+     "html": "<label style=\"width:15%;min-width:60px;display:inline-block;text-align:center;\" class=\"unit unit-block\">生年月日</label>"
+    },
+    {
+     "target": "div:nth-child(3) > .line.line-stack > .unit-block.unit",
+     "html": "<label style=\"display:inline-block; width:15%; min-width:70px; text-align:center;\" class=\"unit unit-block\">出生時刻</label>"
+    },
+    {
+     "target": "label[for=\"fromPref\"]",
+     "html": "<label for=\"fromPref\" style=\"display:inline-block; width:15%; min-width:40px; text-align:center;\" class=\"unit unit-block\">出身地</label>"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "wcag": [],
+   "count": 1,
+   "samples": [
+    {
+     "target": "#scrollnav",
+     "html": "<nav id=\"scrollnav\" class=\"inline-nospace\" role=\"navigation\" itemscope=\"itemscope\" itemtype=\"http://scheme.org/SiteNavigationElement\">\n\t\t\t\t\t</nav>"
+    }
+   ]
+  },
+  {
+   "id": "nested-interactive",
+   "impact": "serious",
+   "help": "Interactive controls must not be nested",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/nested-interactive?application=axeAPI",
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ],
+   "count": 2,
+   "samples": [
+    {
+     "target": ".honkaku",
+     "html": "<button class=\"honkaku\"><a href=\"https://rensa.jp.net/premium_fortune\">本格占い</a></button>"
+    },
+    {
+     "target": ".freebutton",
+     "html": "<button class=\"freebutton\"><a href=\"https://rensa.jp.net\">無料占い&amp;コラム</a></button>"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 8,
+   "samples": [
+    {
+     "target": "#row-fortune",
+     "html": "<div class=\"m-dropdown-panel\" id=\"row-fortune\">"
+    },
+    {
+     "target": "#row-senjutsu",
+     "html": "<div class=\"m-dropdown-panel\" id=\"row-senjutsu\">"
+    },
+    {
+     "target": "#row-column",
+     "html": "<div class=\"m-dropdown-panel\" id=\"row-column\">"
+    }
+   ]
+  }
+ ],
+ "menu": null,
+ "reflow": null,
+ "mobileError": "locator.evaluate: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('[data-a11yw-menu]').first()\n    - waiting for \"https://rensa.jp.net/free-fortune\" navigation to finish...\n    - navigated to \"https://rensa.jp.net/free-fortune\"\n",
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 0
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "maxArea": 0,
+    "intervals": 7
+   },
+   "second": {
+    "changedIntervals": 0,
+    "intervals": 2,
+    "maxArea": 0
+   }
+  },
+  "moving": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 7
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": []
+  },
+  "movingAfter5s": false,
+  "movingViews": [],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 88,
+ "score": 74,
+ "breakdown": {
+  "axe": 45,
+  "contrast": 73,
+  "keyboard": 71,
+  "structure": 100,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Elements must meet minimum color contrast ratio thresholds（color-contrast・46か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "axe",
+   "text": "[重大] Interactive controls must not be nested（nested-interactive・2か所・PC/スマホ）"
+  },
+  {
+   "level": "bad",
+   "area": "コントラスト",
+   "text": "実画面で 65/243 個のテキストがAA未満（例：「お気に入りに追加する」1.67:1、「男性」1.68:1、「あなたについて教えてください」1.78:1）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "フォーカスしても見た目が変わらない要素 43%（例：a「」、a「無料占い」、a「恋愛占い」）"
+  },
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 1か所（例：iframe「Advertisement」）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] Landmarks should have a unique role or role/label/title (i.e. accessible name) combination（landmark-unique・2か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・8か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "読み込み5秒後に動き続ける要素なし"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "count": 46,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "div:nth-child(2) > .line.line-stack > .unit-block.unit",
+     "html": "<label style=\"width:15%;min-width:60px;display:inline-block;text-align:center;\" class=\"unit unit-block\">生年月日</label>"
+    },
+    {
+     "target": "div:nth-child(3) > .line.line-stack > .unit-block.unit",
+     "html": "<label style=\"display:inline-block; width:15%; min-width:70px; text-align:center;\" class=\"unit unit-block\">出生時刻</label>"
+    },
+    {
+     "target": "label[for=\"fromPref\"]",
+     "html": "<label for=\"fromPref\" style=\"display:inline-block; width:15%; min-width:40px; text-align:center;\" class=\"unit unit-block\">出身地</label>"
+    }
+   ],
+   "wcag": [
+    "wcag2aa",
+    "wcag143"
+   ]
+  },
+  {
+   "id": "nested-interactive",
+   "impact": "serious",
+   "help": "Interactive controls must not be nested",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/nested-interactive?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".honkaku",
+     "html": "<button class=\"honkaku\"><a href=\"https://rensa.jp.net/premium_fortune\">本格占い</a></button>"
+    },
+    {
+     "target": ".freebutton",
+     "html": "<button class=\"freebutton\"><a href=\"https://rensa.jp.net\">無料占い&amp;コラム</a></button>"
+    }
+   ],
+   "wcag": [
+    "wcag2a",
+    "wcag412"
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-unique?application=axeAPI",
+   "count": 2,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".textwidget > .widget_search.widget-shortcode.area-arbitrary > .searchform[method=\"get\"][action=\"https://rensa.jp.net/\"]",
+     "html": "<form method=\"get\" class=\"searchform\" action=\"https://rensa.jp.net/\" role=\"search\">\n\t<input type=\"text\" placeholder=\"検索\" name=\"s\" class=\"s\">\n\t<input type=\"submi"
+    },
+    {
+     "target": "#onlynav",
+     "html": "<nav id=\"onlynav\" class=\"onlynav\" role=\"navigation\" itemscope=\"itemscope\" itemtype=\"http://scheme.org/SiteNavigationElement\">"
+    }
+   ],
+   "wcag": []
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 8,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": "#recommended-environment",
+     "html": "<div class=\"recommended-environment\" id=\"recommended-environment\">"
+    },
+    {
+     "target": ".capo-contents",
+     "html": "<div class=\"capo-contents\">"
+    },
+    {
+     "target": "section:nth-child(4) > .ggg",
+     "html": "<div class=\"ggg\">人気キーワードから探す</div>"
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}

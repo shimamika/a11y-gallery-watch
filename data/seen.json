@@ -2412,7 +2412,8 @@
   "sources": [
    "s5-style",
    "sankoudesign",
-   "good-web-design"
+   "good-web-design",
+   "webdesigngarden"
   ]
  },
  "https://mirapro.miraillu.co.jp/": {
@@ -3183,7 +3184,8 @@
  "https://nativejapan.qew.design/": {
   "firstSeen": "2026-12-22",
   "sources": [
-   "s5-style"
+   "s5-style",
+   "webdesigngarden"
   ]
  },
  "https://www.sankyu.co.jp/recruit/": {
@@ -3885,6 +3887,48 @@
  },
  "https://www.florentyna.co.jp/2027/": {
   "firstSeen": "2027-01-01",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://spicato.com/hitsuji-atsume2027/": {
+  "firstSeen": "2027-01-02",
+  "sources": [
+   "sankoudesign"
+  ]
+ },
+ "https://2027.unshift.co.jp/": {
+  "firstSeen": "2027-01-02",
+  "sources": [
+   "sankoudesign"
+  ]
+ },
+ "https://to27.4wide.jp/": {
+  "firstSeen": "2027-01-02",
+  "sources": [
+   "sankoudesign"
+  ]
+ },
+ "https://ndstudio.gov/": {
+  "firstSeen": "2027-01-02",
+  "sources": [
+   "brilliantdesign"
+  ]
+ },
+ "https://duo-studio.co/": {
+  "firstSeen": "2027-01-02",
+  "sources": [
+   "muuuuu"
+  ]
+ },
+ "https://rensa.jp.net/shichusuimei/2027ranking": {
+  "firstSeen": "2027-01-02",
+  "sources": [
+   "prtimes"
+  ]
+ },
+ "https://jp.shokz.com/": {
+  "firstSeen": "2027-01-02",
   "sources": [
    "prtimes"
   ]

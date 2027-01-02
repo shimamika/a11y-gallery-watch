@@ -1,0 +1,234 @@
+{
+ "id": "8b847ae3077d",
+ "url": "https://spicato.com/hitsuji-atsume2027/",
+ "domain": "spicato.com",
+ "sources": [
+  "sankoudesign"
+ ],
+ "manual": false,
+ "discoveredAt": "2027-01-02",
+ "date": "2027-01-02",
+ "auditedAt": "2027-01-02T00:43:08.777Z",
+ "ok": true,
+ "status": 200,
+ "finalUrl": "https://spicato.com/hitsuji-atsume2027/",
+ "static": {
+  "title": "めぇいっぱい 福いっぱい! | spicato 2027",
+  "lang": "ja",
+  "h1Count": 0,
+  "h1Text": [],
+  "hasMain": true,
+  "skipLink": null,
+  "zoomBlocked": false,
+  "imgTotal": 1018,
+  "imgNoAlt": 0,
+  "ogImage": "https://spicato.com/hitsuji-atsume2027/ogimage.jpg",
+  "description": "今年は、福を連れてくるひつじの年。30秒でひつじをめぇ〜いっぱい集める、spicatoの2027年の年賀サイトです。"
+ },
+ "axePC": [
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 17,
+   "samples": [
+    {
+     "target": ".cOpening__note",
+     "html": "<p class=\"cOpening__note js-openingNote\" style=\"--_x-sp: 79; --_y-sp: 286; --_w-sp: 242; --_size-sp: 13; --_x-pc: 614; --_y-pc: 333; --_w-pc: 261; --_size-pc: 1"
+    },
+    {
+     "target": ".cOpening__char:nth-child(2)",
+     "html": "<span class=\"cOpening__char\" style=\"--_x-sp:160;--_y-sp:319;--_x-pc:571;--_y-pc:386\"> <span class=\"cOpening__glyph js-openingChar\" data-dx-sp=\"-98\" data-dy-sp=\""
+    },
+    {
+     "target": ".cOpening__char:nth-child(3)",
+     "html": "<span class=\"cOpening__char\" style=\"--_x-sp:186;--_y-sp:319;--_x-pc:610;--_y-pc:386\"> <span class=\"cOpening__glyph js-openingChar\" data-dx-sp=\"-87\" data-dy-sp=\""
+    }
+   ]
+  }
+ ],
+ "motionReduced": {
+  "changedIntervals": 0,
+  "maxArea": 0,
+  "intervals": 3,
+  "videos": []
+ },
+ "motion": {
+  "infiniteReduced": 0,
+  "infiniteNormal": 0,
+  "autoplayVideosReduced": 0,
+  "pauseControl": false
+ },
+ "keyboard": {
+  "stops": 79,
+  "trapped": false,
+  "indicatorRatio": 1,
+  "noIndicator": [],
+  "weakOutline": [],
+  "weakOutlineCount": 0,
+  "hiddenFocus": [
+   "button「毛玉」",
+   "button「毛玉」",
+   "button「毛玉」",
+   "button「毛玉」",
+   "button「毛玉」",
+   "button「毛玉」",
+   "button「毛玉」",
+   "button「毛玉」",
+   "button「毛玉」",
+   "button「毛玉」"
+  ],
+  "hiddenFocusCount": 70,
+  "skipLinkFirst": false
+ },
+ "contrast": {
+  "measured": 0,
+  "items": []
+ },
+ "axeSP": [
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "wcag": [],
+   "count": 17,
+   "samples": [
+    {
+     "target": ".cOpening__note",
+     "html": "<p class=\"cOpening__note js-openingNote\" style=\"--_x-sp: 79; --_y-sp: 286; --_w-sp: 242; --_size-sp: 13; --_x-pc: 614; --_y-pc: 333; --_w-pc: 261; --_size-pc: 1"
+    },
+    {
+     "target": ".cOpening__char:nth-child(2)",
+     "html": "<span class=\"cOpening__char\" style=\"--_x-sp:160;--_y-sp:319;--_x-pc:571;--_y-pc:386\"> <span class=\"cOpening__glyph js-openingChar\" data-dx-sp=\"-98\" data-dy-sp=\""
+    },
+    {
+     "target": ".cOpening__char:nth-child(3)",
+     "html": "<span class=\"cOpening__char\" style=\"--_x-sp:186;--_y-sp:319;--_x-pc:610;--_y-pc:386\"> <span class=\"cOpening__glyph js-openingChar\" data-dx-sp=\"-87\" data-dy-sp=\""
+    }
+   ]
+  }
+ ],
+ "menu": {
+  "found": false
+ },
+ "reflow": {
+  "width320": 320,
+  "overflow": 0
+ },
+ "media": {
+  "flash": {
+   "flashes": 0,
+   "cells": 0,
+   "fps": 60
+  },
+  "scrollVideos": [],
+  "views": {
+   "first": {
+    "changedIntervals": 0,
+    "intervals": 7,
+    "maxArea": 0
+   },
+   "second": null
+  },
+  "moving": {
+   "changedIntervals": 0,
+   "intervals": 7,
+   "maxArea": 0
+  },
+  "videos": [],
+  "audios": [],
+  "embeds": [],
+  "pauseControl": null,
+  "carousels": 0,
+  "infinite": 0,
+  "animatedImages": [],
+  "reduced": {
+   "changedIntervals": 0,
+   "maxArea": 0,
+   "intervals": 3,
+   "videos": []
+  },
+  "movingAfter5s": false,
+  "movingViews": [],
+  "reducedStillMoving": false,
+  "autoAudio": false,
+  "flashFail": false
+ },
+ "durationSec": 57,
+ "score": 78,
+ "breakdown": {
+  "axe": 88,
+  "contrast": 50,
+  "keyboard": 81,
+  "structure": 82,
+  "motion": 100
+ },
+ "findings": [
+  {
+   "level": "bad",
+   "area": "キーボード",
+   "text": "見えない要素にフォーカスが当たる 70か所（例：button「毛玉」、button「毛玉」）"
+  },
+  {
+   "level": "warn",
+   "area": "axe",
+   "text": "[中] All page content should be contained by landmarks（region・17か所・PC/スマホ）"
+  },
+  {
+   "level": "warn",
+   "area": "コントラスト",
+   "text": "テキストを測定できませんでした（ローディング画面や重なった要素で文字が隠れている可能性）。目視での確認を推奨"
+  },
+  {
+   "level": "warn",
+   "area": "キーボード",
+   "text": "スキップリンクがない"
+  },
+  {
+   "level": "warn",
+   "area": "構造",
+   "text": "h1 がない"
+  },
+  {
+   "level": "good",
+   "area": "キーボード",
+   "text": "Tabで止まる 79 か所すべてでフォーカスが見える"
+  },
+  {
+   "level": "good",
+   "area": "動き",
+   "text": "読み込み5秒後に動き続ける要素なし"
+  }
+ ],
+ "axeMerged": [
+  {
+   "id": "region",
+   "impact": "moderate",
+   "help": "All page content should be contained by landmarks",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+   "count": 17,
+   "where": [
+    "PC",
+    "スマホ"
+   ],
+   "samples": [
+    {
+     "target": ".cOpening__note",
+     "html": "<p class=\"cOpening__note js-openingNote\" style=\"--_x-sp: 79; --_y-sp: 286; --_w-sp: 242; --_size-sp: 13; --_x-pc: 614; --_y-pc: 333; --_w-pc: 261; --_size-pc: 1"
+    },
+    {
+     "target": ".cOpening__char:nth-child(2)",
+     "html": "<span class=\"cOpening__char\" style=\"--_x-sp:160;--_y-sp:319;--_x-pc:571;--_y-pc:386\"> <span class=\"cOpening__glyph js-openingChar\" data-dx-sp=\"-98\" data-dy-sp=\""
+    },
+    {
+     "target": ".cOpening__char:nth-child(3)",
+     "html": "<span class=\"cOpening__char\" style=\"--_x-sp:186;--_y-sp:319;--_x-pc:610;--_y-pc:386\"> <span class=\"cOpening__glyph js-openingChar\" data-dx-sp=\"-87\" data-dy-sp=\""
+    }
+   ],
+   "wcag": []
+  }
+ ]
+}
